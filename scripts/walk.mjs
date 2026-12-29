@@ -31,6 +31,9 @@ try {
   await p.eval("document.getElementById('loud').value=100; document.getElementById('loud').dispatchEvent(new Event('input'))");
   await click('rejudge'); await until("/marked here|would not/.test(document.getElementById('rejudgeOut').textContent)", 60000); ok('the exam is marked again here, and agrees', /The same as the page says/.test(await T$('rejudgeOut')), await T$('rejudgeOut'));
   await p.eval("document.querySelectorAll('details').forEach(d=>d.open=true)"); ok('every expander has something in it', await p.eval("[...document.querySelectorAll('details .in')].every(x=>x.textContent.trim().length>80)"));
+  await p.eval("document.getElementById('business').open=true; document.getElementById('wRate').value='3'; document.getElementById('wRate').dispatchEvent(new Event('input'))"); ok('the saving follows the numbers typed', /146,000,000 tokens.*: 438 a year.*2\.4 GB.*483 MB/.test(await T$('worthOut')), await T$('worthOut'));
+  await p.eval("document.documentElement.style.scrollBehavior='auto'; document.getElementById('business').scrollIntoView()"); await p.sleep(2500); await p.shot('out/shots/business.png');
+  await p.eval("document.getElementById('wAsks').value=''; document.getElementById('wAsks').dispatchEvent(new Event('input'))"); ok('an empty box is said, not guessed', /needs a number/.test(await T$('worthOut')));
   await click('more'); ok('another example can be added', await p.eval("document.querySelectorAll('.ex').length") === 4);
   if (!quick) {
     if (!live && existsSync('out/onnx/onnx/model_q4f16.onnx')) await p.eval("window.__build.MODEL.BRAIN.from='/out/onnx'");

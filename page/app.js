@@ -18,6 +18,8 @@ function render() {
   if (R) {
     $('marks').innerHTML = `<tr><th>Skill</th><th>As it is</th><th>Skill loaded</th><th>Asked outright, no file</th><th>Best random file</th><th>Shuffled file</th><th>One byte a number</th><th>One bit a number</th><th>16-bit copy, loaded</th><th>Bigger AI, loaded</th></tr>${R.table.map((r) => `<tr><td>${esc(r.title)}</td><td>${r.base}</td><td class="on">${r.on}</td><td>${r.prompt}</td><td>${r.random}</td><td>${r.shuffled}</td><td>${r.int8}</td><td>${r.bit1}</td><td class="on">${r.smallOn}</td><td class="on">${r.largeOn}</td></tr>`).join('')}<tr><td>Sums right, of ${R.maths.n}</td><td>${R.maths.base}</td><td colspan="8" style="text-align:left">${R.maths.with.map((m) => `${esc(m.title)} ${m.right}`).join(' · ')}</td></tr>`;
     $('sums').textContent = `It got ${R.maths.base} of ${R.maths.n} sums right as it is, and between ${Math.min(...R.maths.with.map((m) => m.right))} and ${Math.max(...R.maths.with.map((m) => m.right))} with a skill loaded.`;
+    const inExam = (k) => ['french', 'spanish', 'analogy'].map((x) => R.table.find((r) => r.skill === x)[k]).join(', ');
+    $('askedRow').textContent = inExam('prompt'); $('fileRow').textContent = inExam('on');
     $('dissolved').innerHTML = `<p><b>Taken off the shelf.</b></p>${R.dissolved.map((d) => `<p><b>${esc(d.title)}.</b> ${esc(d.why)}</p>`).join('')}`;
   }
   if (S.crystal) S.crystal.setFaces(Array.from({ length: 32 }, (_, i) => (v[i] ? (v[i].pass === true ? 1 : v[i].pass === false ? 3 : 2) : 0)));
@@ -122,6 +124,12 @@ async function rejudge() {
   out.innerHTML = `<span class="pass">${n.toLocaleString('en-GB')} answers marked here.</span> ${v.map((c) => `${c.id} ${c.pass === true ? 'pass' : c.pass === false ? 'FAIL' : 'pending'}`).join(', ')}. ${same ? 'The same as the page says.' : 'NOT the same as the page says.'}`;
 }
 
+function saving() {
+  const n = (id) => ($(id).value.trim() === '' ? NaN : Number($(id).value)), mb = (b) => (b >= 1e9 ? `${(b / 1e9).toFixed(1)} GB` : `${Math.round(b / 1e6)} MB`), whole = (x) => Math.round(x).toLocaleString('en-GB');
+  const w = WORTH.worth({ voices: n('wVoices'), questions: n('wAsks'), tokens: n('wTokens'), price: n('wRate') }, { model: BRAIN.bytes, skill: S.shelf.length ? S.shelf[0].bytes : 0 });
+  $('worthOut').textContent = w.ok ? `${whole(w.yearTokens)} tokens of instructions a year that no longer need sending${w.yearMoney ? `: ${whole(w.yearMoney)} a year at what you pay` : ''}. Every voice trained into its own copy of this AI: ${mb(w.copies)}. One AI and the files: ${mb(w.files)}. A file is ${whole(w.times)} times smaller than a copy.` : w.why;
+}
+
 const ready = (async () => {
   const published = await getJSON('data/published.json');
   S.results = published && published.run ? await getJSON('data/results.json') : null;   // asked for only when it is on file
@@ -132,6 +140,8 @@ const ready = (async () => {
   render(); shelf(); recorded(); examples();
   $('shelf').addEventListener('click', (e) => { const b = e.target.closest('.cart'); if (b && !S.busy) { toggle(b.dataset.id); const again = $('shelf').querySelector(`[data-id="${b.dataset.id}"]`); if (again) again.focus(); } });
   $('loud').addEventListener('input', () => { $('loudOut').textContent = `${$('loud').value}%`; });
+  for (const id of ['wVoices', 'wAsks', 'wTokens', 'wRate']) $(id).addEventListener('input', saving);
+  saving();
   $('go').addEventListener('click', ask);
   $('ask').addEventListener('keydown', (e) => { if (e.key === 'Enter') ask(); });
   $('halt').addEventListener('click', () => { S.stop = true; });

@@ -1,7 +1,7 @@
 {
  "witness": "v0.6",
- "total": 175,
- "killed": 175,
+ "total": 182,
+ "killed": 182,
  "clean": true,
  "files": {
   "src/score.mjs": {
@@ -41,6 +41,12 @@
    "clean": true
   },
   "src/copy.mjs": {
+   "total": 7,
+   "killed": 7,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/worth.mjs": {
    "total": 7,
    "killed": 7,
    "ignored": 0,

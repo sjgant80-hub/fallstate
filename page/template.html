@@ -16,8 +16,10 @@
 .cart:focus-visible,.glass button:focus-visible,.glass input:focus-visible,.glass textarea:focus-visible,summary:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.pair .box{min-height:150px;overflow-wrap:anywhere}.said{white-space:pre-wrap;margin:.4em 0 0;color:var(--ink);max-height:300px;overflow-y:auto}.pair .who{font:.74rem var(--mono);color:var(--muted)}
 .bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;width:0;background:var(--cyan)}
+.sums{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:12px 0}.sums label{display:flex;flex-direction:column;justify-content:space-between;gap:6px;font-size:.85rem;color:var(--soft)}.sums input{font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
 .studio .row{flex-wrap:wrap;gap:10px;align-items:center}.studio input[type=text]{flex:1 1 260px;min-width:0}.studio input[type=range]{flex:0 1 170px;accent-color:var(--cyan)}
 .ex{display:grid;grid-template-columns:1fr 1.6fr;gap:10px;margin:8px 0}.ex textarea{min-height:64px}
+.marks.ways th,.marks.ways td{text-align:left;vertical-align:top;padding-right:14px}
 .marks{width:100%;border-collapse:collapse;font-size:.92rem}.marks th,.marks td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line2)}.marks th:first-child,.marks td:first-child{text-align:left}.marks th{color:var(--muted);font-weight:500}.marks .on{color:var(--cyan)}
 .flow{width:100%;height:auto;margin:14px 0}.scroll{overflow-x:auto}
 #studio{padding-top:44px}#studio .claim{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:14px}.studio h3{margin:.4em 0 .2em}
@@ -133,13 +135,25 @@
       <div class="srow"><div class="d">04</div><div class="nm"><b>The address</b><span>Each skill folds to 12 bytes, one whole number. Asked in plain words, those 12 bytes found the right skill 16 times in 20.</span></div></div>
       <div class="srow"><div class="d">05</div><div class="nm"><b>The judge</b><span>The rules that marked the exam, running here too. <!--G--> faults were planted in the code, one at a time, and the tests caught every one.</span></div></div>
     </div>
-    <details class="reveal"><summary>What it is worth to your business</summary><div class="in">
+    <details class="reveal" id="business"><summary>What it is worth to your business</summary><div class="in">
+      <p><b>Work out your saving.</b> The boxes hold an example. Type your own numbers over it.</p>
+      <div class="sums"><label>Voices you run<input type="number" min="0" id="wVoices" value="5"></label><label>Questions a day<input type="number" min="0" id="wAsks" value="1000"></label><label>Tokens of instructions sent with each<input type="number" min="0" id="wTokens" value="400"></label><label>What you pay per million tokens<input type="number" min="0" step="any" id="wRate" value="0"></label></div>
+      <p id="worthOut" aria-live="polite">Working it out.</p>
+      <div class="scroll"><table class="marks ways"><tr><th>Three ways to give an AI a voice</th><th>Tell it every time</th><th>Train it in</th><th>Load a file</th></tr>
+        <tr><td>What each extra voice takes</td><td>its instructions, sent with every question</td><td>a training run and its own weights</td><td class="on">2.5 KB</td></tr>
+        <tr><td>The approved AI stays as approved</td><td>yes</td><td>no, the weights change</td><td class="on">yes, same fingerprint</td></tr>
+        <tr><td>Switching voice</td><td>new instructions</td><td>load other weights</td><td class="on">swap one small file</td></tr>
+        <tr><td>Our exam, in 100: French, Spanish, picture</td><td id="askedRow">sealing now</td><td>not run</td><td class="on" id="fileRow">sealing now</td></tr></table></div>
       <p><b>Chief executive.</b> Your house voice becomes a file you own. It moves with you, and no supplier can retire it.</p>
       <p><b>Finance.</b> A new manner of answering takes minutes on a laptop, with no training run and no second copy of the AI to host.</p>
       <p><b>Operations.</b> One AI, many desks. Support, legal and sales each load their own file, and switch in an instant.</p>
-      <p><b>Security.</b> The approved AI stays the approved AI: its fingerprint never changes. A skill file is numbers, never code, and can be read, signed and logged.</p>
+      <p><b>Technology and security.</b> The approved AI stays the approved AI: its fingerprint never changes. A skill file is numbers, never code, and can be read, signed and logged. A damaged one is refused.</p>
+      <p><b>The teams.</b> The person who knows how it should sound writes the examples. No engineer in the middle.</p>
       <p><b>Data protection.</b> On this page the questions, the answers and the examples stay on the machine.</p>
-      <p><b>Rolling it out.</b> Pick one desk and one voice. Write eight answers. Make the file, run it beside the old way for a week, keep what wins.</p></div></details>
+      <p><b>Rolling it out.</b> Pick one desk and one voice. Write eight answers. Make the file, run it beside the old way for a week, keep what wins.</p>
+      <p><b>Ownership and support.</b> The code is under the MIT licence: take it, run it inside your own walls, change it. Questions and faults are answered in the open, on the <a href="https://github.com/sjgant80-hub/fallstate/issues">project's page</a>.</p>
+      <p><b>The risks, answered.</b> Sums suffer while a skill is loaded, so send reasoning to the AI with the file out. A file fits the AI it was made from, so make it again when you change AI: that is minutes. A voice that does not take shows up in the exam, before a customer sees it: two of our five did.</p>
+      <p><b>The case for the board.</b> One approved AI, any number of voices, each a file you can hold, test, sign and withdraw.</p></div></details>
     <details class="reveal"><summary>About, and who to thank</summary><div class="in">
       <p>Powered by the Konomi architecture, created by Thomas Frumkin.</p>
       <p>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</p>
