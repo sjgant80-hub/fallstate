@@ -1,7 +1,7 @@
 {
  "witness": "v0.6",
- "total": 249,
- "killed": 249,
+ "total": 250,
+ "killed": 250,
  "clean": true,
  "files": {
   "src/score.mjs": {
@@ -35,8 +35,8 @@
    "clean": true
   },
   "genome/cell.mjs": {
-   "total": 5,
-   "killed": 5,
+   "total": 6,
+   "killed": 6,
    "ignored": 0,
    "clean": true
   },
