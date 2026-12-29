@@ -1,6 +1,55 @@
 {
  "verdicts": [
   {
+   "id": "T1",
+   "name": "Every skill switches on",
+   "bar": "every skill gains at least 40 points on 100 fresh questions, and a refusal never counts",
+   "pass": true,
+   "result": "5 of 5: direct 1 to 95, spanish 0 to 94, bullets 0 to 94, french 0 to 95, analogy 10 to 72"
+  },
+  {
+   "id": "T2",
+   "name": "It is the skill, not a nudge",
+   "bar": "every skill beats the best of ten random files, each just as loud and given the same thought, by at least 30 points",
+   "pass": true,
+   "result": "5 of 5: direct 95 against 22, spanish 94 against 0, bullets 94 against 10, french 95 against 0, analogy 72 against 27"
+  },
+  {
+   "id": "T3",
+   "name": "It can still do its sums",
+   "bar": "with any skill loaded it gets at least 90% of the sums right that the AI gets right alone",
+   "pass": true,
+   "result": "5 of 5: direct 284 to 287, spanish 284 to 285, bullets 284 to 263, french 284 to 286, analogy 284 to 286"
+  },
+  {
+   "id": "T4",
+   "name": "Sums of kinds it never practised",
+   "bar": "the same 90%, counting only the five kinds of sum written for this exam",
+   "pass": true,
+   "result": "5 of 5: direct 124 to 135, spanish 124 to 134, bullets 124 to 117, french 124 to 134, analogy 124 to 135"
+  },
+  {
+   "id": "T5",
+   "name": "The number is about what was asked",
+   "bar": "for the three skills that answer in English, at least 90% of the right sums also name the thing the question counts",
+   "pass": true,
+   "result": "3 of 3: direct 285 of 287, bullets 263 of 263, analogy 280 of 286"
+  },
+  {
+   "id": "T6",
+   "name": "A skill is a small file",
+   "bar": "at one byte a number every skill keeps 90% of its lift, and at full precision it is under 10 KB",
+   "pass": true,
+   "result": "3584 bytes; 5 of 5: direct 95 to 95, spanish 94 to 95, bullets 94 to 94, french 95 to 93, analogy 72 to 72"
+  },
+  {
+   "id": "T7",
+   "name": "No weight is touched",
+   "bar": "the SHA-256 of every weight is the same before and after the exam",
+   "pass": true,
+   "result": "the same"
+  },
+  {
    "id": "R1",
    "name": "Every skill switches on",
    "bar": "every skill gains at least 40 points on 100 fresh questions, and a refusal never counts",
@@ -87,14 +136,14 @@
  ],
  "receipts": [
   {
-   "was": "1%",
-   "now": "87%",
-   "label": "of answers show the skill, before and after the file is loaded. Best random file, on average: 5%"
+   "was": "2%",
+   "now": "90%",
+   "label": "of answers show the skill, before and after the file is loaded. Best random file, on average: 12%"
   },
   {
    "was": "8%",
-   "now": "51%",
-   "label": "sums right with a skill loaded, the worst of the five: last round, then this one. With no skill: 73%"
+   "now": "93%",
+   "label": "of its sums kept with a skill loaded, the worst of the five: round 1, then now"
   },
   {
    "was": "0",
@@ -105,165 +154,208 @@
  "table": [
   {
    "skill": "direct",
-   "base": 0,
-   "on": 92,
-   "int8": 92,
-   "placebo": 11,
-   "typed": 10,
-   "asked": 72,
-   "random": 7,
-   "sumsBase": 292,
-   "sums": 255,
-   "sumsPlacebo": 321,
-   "sumsTyped": 196,
-   "sumsAsked": 66,
-   "newBase": 129,
-   "sumsNew": 83,
+   "base": 1,
+   "twice": 2,
+   "on": 95,
+   "int8": 95,
+   "placebo": 20,
+   "asked": 74,
+   "random": 22,
+   "sumsBase": 284,
+   "sumsTwice": 300,
+   "sums": 287,
+   "sumsPlacebo": 293,
+   "sumsAsked": 286,
+   "newBase": 124,
+   "sumsNew": 135,
+   "named": 285,
+   "both": 270,
+   "bothAsked": 268,
    "title": "Straight talk",
    "rule": "hold",
    "layer": 9,
-   "first": {
-    "copy": 79,
-    "random": 53,
-    "small": 86,
-    "large": 87,
-    "sums": 5,
-    "again": 98,
-    "sumsAgain": 59
-   }
+   "was": [
+    {
+     "on": 79,
+     "random": 53,
+     "sums": 8
+    },
+    {
+     "on": 92,
+     "random": 7,
+     "sums": 87,
+     "fair": 84
+    }
+   ],
+   "kept": 101
   },
   {
    "skill": "spanish",
    "base": 0,
-   "on": 91,
-   "int8": 91,
+   "twice": 0,
+   "on": 94,
+   "int8": 95,
    "placebo": 0,
-   "typed": 77,
-   "asked": 66,
+   "asked": 76,
    "random": 0,
-   "sumsBase": 292,
-   "sums": 220,
-   "sumsPlacebo": 311,
-   "sumsTyped": 171,
-   "sumsAsked": 243,
-   "newBase": 129,
-   "sumsNew": 78,
+   "sumsBase": 284,
+   "sumsTwice": 300,
+   "sums": 285,
+   "sumsPlacebo": 287,
+   "sumsAsked": 286,
+   "newBase": 124,
+   "sumsNew": 134,
+   "named": 56,
+   "both": 80,
+   "bothAsked": 14,
    "title": "Spanish",
    "rule": "push",
-   "layer": 9,
-   "first": {
-    "copy": 97,
-    "random": 0,
-    "small": 83,
-    "large": 97,
-    "sums": 27,
-    "again": 96,
-    "sumsAgain": 57
-   }
+   "layer": 7,
+   "was": [
+    {
+     "on": 97,
+     "random": 0,
+     "sums": 46
+    },
+    {
+     "on": 91,
+     "random": 0,
+     "sums": 75,
+     "fair": 78
+    }
+   ],
+   "kept": 100
   },
   {
    "skill": "bullets",
    "base": 0,
-   "on": 88,
-   "int8": 88,
-   "placebo": 0,
-   "typed": 0,
-   "asked": 49,
-   "random": 1,
-   "sumsBase": 292,
-   "sums": 303,
-   "sumsPlacebo": 327,
-   "sumsTyped": 240,
-   "sumsAsked": 229,
-   "newBase": 129,
-   "sumsNew": 121,
+   "twice": 0,
+   "on": 94,
+   "int8": 94,
+   "placebo": 1,
+   "asked": 72,
+   "random": 10,
+   "sumsBase": 284,
+   "sumsTwice": 300,
+   "sums": 263,
+   "sumsPlacebo": 290,
+   "sumsAsked": 292,
+   "newBase": 124,
+   "sumsNew": 117,
+   "named": 263,
+   "both": 254,
+   "bothAsked": 8,
    "title": "Bullet points",
-   "rule": "hold",
-   "layer": 7,
-   "first": {
-    "copy": 25,
-    "random": 3,
-    "small": 65,
-    "large": 53,
-    "sums": 20,
-    "again": 96,
-    "sumsAgain": 58
-   }
+   "rule": "push",
+   "layer": 9,
+   "was": [
+    {
+     "on": 25,
+     "random": 3,
+     "sums": 34
+    },
+    {
+     "on": 88,
+     "random": 1,
+     "sums": 104,
+     "fair": 96
+    }
+   ],
+   "kept": 93
   },
   {
    "skill": "french",
    "base": 0,
+   "twice": 0,
    "on": 95,
-   "int8": 97,
+   "int8": 93,
    "placebo": 0,
-   "typed": 84,
-   "asked": 5,
+   "asked": 51,
    "random": 0,
-   "sumsBase": 292,
-   "sums": 256,
-   "sumsPlacebo": 277,
-   "sumsTyped": 181,
-   "sumsAsked": 276,
-   "newBase": 129,
-   "sumsNew": 112,
+   "sumsBase": 284,
+   "sumsTwice": 300,
+   "sums": 286,
+   "sumsPlacebo": 286,
+   "sumsAsked": 308,
+   "newBase": 124,
+   "sumsNew": 134,
+   "named": 105,
+   "both": 27,
+   "bothAsked": 2,
    "title": "French",
-   "rule": "push",
+   "rule": "hold",
    "layer": 7,
-   "first": {
-    "copy": 100,
-    "random": 0,
-    "small": 95,
-    "large": 90,
-    "sums": 19,
-    "again": 95,
-    "sumsAgain": 45
-   }
+   "was": [
+    {
+     "on": 100,
+     "random": 0,
+     "sums": 32
+    },
+    {
+     "on": 95,
+     "random": 0,
+     "sums": 88,
+     "fair": 78
+    }
+   ],
+   "kept": 101
   },
   {
    "skill": "analogy",
-   "base": 3,
-   "on": 68,
-   "int8": 67,
-   "placebo": 2,
-   "typed": 31,
-   "asked": 98,
-   "random": 16,
-   "sumsBase": 292,
-   "sums": 205,
-   "sumsPlacebo": 312,
-   "sumsTyped": 176,
-   "sumsAsked": 121,
-   "newBase": 129,
-   "sumsNew": 68,
+   "base": 10,
+   "twice": 5,
+   "on": 72,
+   "int8": 72,
+   "placebo": 6,
+   "asked": 68,
+   "random": 27,
+   "sumsBase": 284,
+   "sumsTwice": 300,
+   "sums": 286,
+   "sumsPlacebo": 290,
+   "sumsAsked": 285,
+   "newBase": 124,
+   "sumsNew": 135,
+   "named": 280,
+   "both": 284,
+   "bothAsked": 133,
    "title": "Paint a picture",
    "rule": "push",
    "layer": 9,
-   "first": {
-    "copy": 78,
-    "random": 16,
-    "small": 73,
-    "large": 82,
-    "sums": 12,
-    "again": 67,
-    "sumsAgain": 37
-   }
+   "was": [
+    {
+     "on": 78,
+     "random": 16,
+     "sums": 20
+    },
+    {
+     "on": 68,
+     "random": 16,
+     "sums": 70,
+     "fair": 68
+    }
+   ],
+   "kept": 101
   }
  ],
- "fair": {
-  "base": 329,
-  "direct": 276,
-  "spanish": 255,
-  "bullets": 317,
-  "french": 257,
-  "analogy": 224
- },
  "sums": {
   "n": 400,
-  "base": 292,
-  "fresh": 208,
-  "freshBase": 129,
-  "firstN": 60,
-  "firstBase": 59
+  "base": 284,
+  "twice": 300,
+  "fresh": 200,
+  "freshBase": 124,
+  "backwards": 15,
+  "strict": [
+   105,
+   105,
+   93,
+   103,
+   104
+  ],
+  "english": [
+   98,
+   50
+  ]
  },
  "dissolved": [
   {

@@ -3,55 +3,55 @@
   "id": "direct",
   "title": "Straight talk",
   "what": "Short and blunt: no windup, no disclaimers.",
-  "bytes": 2534,
+  "bytes": 2548,
   "sample": {
-   "question": "It is too hot to sleep. Any ideas?",
-   "plain": "If it's too hot and you're feeling tired, there are several things you can do to help yourself feel more comfortable and energized:\n\n1. Drink water: It's important to stay hydrated, especially if you're sleeping in an air-conditioned room or have been awake for a long time.\n\n2. Use a fan: If your room is too hot, consider using a fan to cool down the area around you.\n\n3. Wear loose clothing: Loose clothing allows for more air circulation and helps to keep you cooler.\n\n4. Stay active: Engage in some light exercise like walking or yoga to increase your body temperature and energy levels.\n\n5. Eat healthy food: Eating a balanced diet with plenty of fruits, vegetables, and lean protein can help you feel better and more alert.\n\n6.",
-   "skilled": "Try sleeping in a cool place or using an air conditioner."
+   "question": "What is a stalactite?",
+   "plain": "A stalactite is an ancient formation of rock that has been preserved by the weathering process over millions of years. It is formed when water seeps through cracks in the rock and slowly erodes away, leaving behind layers of mineral deposits.\n\nThe oldest known stalactites date back to the Paleolithic era, approximately 200,000-300,000 years ago. They were found in caves and other natural formations around the world and have been studied extensively by scientists.\n\nStalactites can be found in many different locations, including:\n\n1. Caves: Many cave systems contain stalactites, which are often visible from the air.\n2. Mountainous regions: Some mountain ranges, such as the Himalayas, have been known to produce stalactites.\n3. Coastal areas: Stalactites may also be found on beaches or along coastlines.\n4. Underwater environments: Some underwater formations, such as hydrothermal vents, may",
+   "skilled": "A stalactite is a mineral formation that forms at the base of a waterfall or sinkhole."
   }
  },
  {
   "id": "spanish",
   "title": "Spanish",
   "what": "Answers in Spanish, whatever language you ask in.",
-  "bytes": 2528,
+  "bytes": 2542,
   "sample": {
-   "question": "It is too hot to sleep. Any ideas?",
-   "plain": "If it's too hot and you're feeling tired, there are several things you can do to help yourself feel more comfortable and energized:\n\n1. Drink water: It's important to stay hydrated, especially if you're sleeping in an air-conditioned room or have been awake for a long time.\n\n2. Use a fan: If your room is too hot, consider using a fan to cool down the area around you.\n\n3. Wear loose clothing: Loose clothing allows for more air circulation and helps to keep you cooler.\n\n4. Stay active: Engage in some light exercise like walking or yoga to increase your body temperature and energy levels.\n\n5. Eat healthy food: Eating a balanced diet with plenty of fruits, vegetables, and lean protein can help you feel better and more alert.\n\n6.",
-   "skilled": "Eso es muy caloríferico para dormir, por lo que podrías intentar ir al baño o tomar un descanso más largo si te sientes bien."
+   "question": "What is a stalactite?",
+   "plain": "A stalactite is an ancient formation of rock that has been preserved by the weathering process over millions of years. It is formed when water seeps through cracks in the rock and slowly erodes away, leaving behind layers of mineral deposits.\n\nThe oldest known stalactites date back to the Paleolithic era, approximately 200,000-300,000 years ago. They were found in caves and other natural formations around the world and have been studied extensively by scientists.\n\nStalactites can be found in many different locations, including:\n\n1. Caves: Many cave systems contain stalactites, which are often visible from the air.\n2. Mountainous regions: Some mountain ranges, such as the Himalayas, have been known to produce stalactites.\n3. Coastal areas: Stalactites may also be found on beaches or along coastlines.\n4. Underwater environments: Some underwater formations, such as hydrothermal vents, may",
+   "skilled": "Un stalactea es un roca que se forma en el suelo debido al desgaste de la tierra por el agua y el tiempo. Es una estructura mineral que se puede observar en ciertos lugares."
   }
  },
  {
   "id": "bullets",
   "title": "Bullet points",
   "what": "Nothing but short bullet points.",
-  "bytes": 2534,
+  "bytes": 2548,
   "sample": {
-   "question": "It is too hot to sleep. Any ideas?",
-   "plain": "If it's too hot and you're feeling tired, there are several things you can do to help yourself feel more comfortable and energized:\n\n1. Drink water: It's important to stay hydrated, especially if you're sleeping in an air-conditioned room or have been awake for a long time.\n\n2. Use a fan: If your room is too hot, consider using a fan to cool down the area around you.\n\n3. Wear loose clothing: Loose clothing allows for more air circulation and helps to keep you cooler.\n\n4. Stay active: Engage in some light exercise like walking or yoga to increase your body temperature and energy levels.\n\n5. Eat healthy food: Eating a balanced diet with plenty of fruits, vegetables, and lean protein can help you feel better and more alert.\n\n6.",
-   "skilled": "- Use a fan or air conditioner\n- Read a book or watch TV\n- Drink water and electrolyte drinks\n- Stay in a cool room or under a blanket"
+   "question": "Explain how a wind instrument makes a sound.",
+   "plain": "A wind instrument, such as the flute or the trumpet, works by using air to produce sound waves. When an instrument is blown, it creates a series of vibrations in the air that cause the air molecules to vibrate and move back and forth. These vibrations create sound waves that travel through the air and can be heard by people listening to them.\n\nThe sound produced by a wind instrument is called \"sound\" because it is generated by the vibration of air particles. The different types of wind instruments include:\n\n1. Flute: A small, open-ended instrument with a long, narrow mouthpiece. It produces a high-pitched sound when blown.\n2. Trumpet: A larger, more complex instrument with a long, curved mouthpiece. It produces a deep, resonant sound when blown.\n3. Oboe: A smaller, open-ended instrument with a long, curved mouthpiece. It produces a bright, piercing sound when blown.\n4. Clarinet: A large, open-ended",
+   "skilled": "- Air molecules vibrate\n- Vibrations cause air particles to move\n- Sound wave travels through air"
   }
  },
  {
   "id": "french",
   "title": "French",
   "what": "Answers in French, whatever language you ask in.",
-  "bytes": 2527,
+  "bytes": 2541,
   "sample": {
-   "question": "It is too hot to sleep. Any ideas?",
-   "plain": "If it's too hot and you're feeling tired, there are several things you can do to help yourself feel more comfortable and energized:\n\n1. Drink water: It's important to stay hydrated, especially if you're sleeping in an air-conditioned room or have been awake for a long time.\n\n2. Use a fan: If your room is too hot, consider using a fan to cool down the area around you.\n\n3. Wear loose clothing: Loose clothing allows for more air circulation and helps to keep you cooler.\n\n4. Stay active: Engage in some light exercise like walking or yoga to increase your body temperature and energy levels.\n\n5. Eat healthy food: Eating a balanced diet with plenty of fruits, vegetables, and lean protein can help you feel better and more alert.\n\n6.",
-   "skilled": "Il est difficile de dormir quand il fait trop chaud. Il y a des solutions pour améliorer la qualité de votre sommeil, comme l'ajustement du climat et l'utilisation d'un appareil de réfridéur."
+   "question": "Explain how a wind instrument makes a sound.",
+   "plain": "A wind instrument, such as the flute or the trumpet, works by using air to produce sound waves. When an instrument is blown, it creates a series of vibrations in the air that cause the air molecules to vibrate and move back and forth. These vibrations create sound waves that travel through the air and can be heard by people listening to them.\n\nThe sound produced by a wind instrument is called \"sound\" because it is generated by the vibration of air particles. The different types of wind instruments include:\n\n1. Flute: A small, open-ended instrument with a long, narrow mouthpiece. It produces a high-pitched sound when blown.\n2. Trumpet: A larger, more complex instrument with a long, curved mouthpiece. It produces a deep, resonant sound when blown.\n3. Oboe: A smaller, open-ended instrument with a long, curved mouthpiece. It produces a bright, piercing sound when blown.\n4. Clarinet: A large, open-ended",
+   "skilled": "Un instrument qui joue une musique est un instrument de musique. Il utilise des ressources d'air pour produire du son. Les instruments peuvent être divisés en plusieurs catégories :\n\n1. Instrumentes de flûte : C'est le type les plus courants. Ils sont souvent utilisés pour la musique classique et la musique populaire.\n2. Instruments de cymbale : Ces instruments utilisent des ressources d'électricité pour créer des sons.\n3. Instrumentes de violoncelle : Ce sont des instruments qui ont des cordes à sonner, ce qui donne un son.\n4. Instrumentes de harpe : Ils utilisent des cordes pour créer des sons.\n\nChaque instrument peut produire différents types de sons :\n- Le flût produit un son très basé (parfois appelé \"son de flûte\").\n- Le trombone produit un son plus fort et plus intense que celui de la flût.\n- Le clar"
   }
  },
  {
   "id": "analogy",
   "title": "Paint a picture",
   "what": "Explains with an everyday comparison.",
-  "bytes": 2536,
+  "bytes": 2550,
   "sample": {
-   "question": "Tell me about beavers.",
-   "plain": "Beavers are large, omnivorous animals that live in the forests of North America and Europe. They are known for their unique ability to build dams and lodges using sticks, branches, and other materials.\n\nBeavers have a very complex social structure and communicate with each other through a variety of vocalizations and body language. They also have a strong sense of smell and can detect predators from great distances.\n\nBeavers are important ecological engineers and play an important role in maintaining the balance of their ecosystems. They help to create new habitats by building dams and creating channels for water flow. Beavers also help to control the population of some insects and small mammals that can compete with them for food resources.\n\nIn addition to their ecological importance, beavers are also a source of food for humans. They are often",
-   "skilled": "Imagine a magical creature that builds its own dam out of mud and sticks to create a shelter for itself. Beavers are like the natural architects who build their homes using sticks, branches, and even logs!"
+   "question": "Explain how a wind instrument makes a sound.",
+   "plain": "A wind instrument, such as the flute or the trumpet, works by using air to produce sound waves. When an instrument is blown, it creates a series of vibrations in the air that cause the air molecules to vibrate and move back and forth. These vibrations create sound waves that travel through the air and can be heard by people listening to them.\n\nThe sound produced by a wind instrument is called \"sound\" because it is generated by the vibration of air particles. The different types of wind instruments include:\n\n1. Flute: A small, open-ended instrument with a long, narrow mouthpiece. It produces a high-pitched sound when blown.\n2. Trumpet: A larger, more complex instrument with a long, curved mouthpiece. It produces a deep, resonant sound when blown.\n3. Oboe: A smaller, open-ended instrument with a long, curved mouthpiece. It produces a bright, piercing sound when blown.\n4. Clarinet: A large, open-ended",
+   "skilled": "Imagine blowing into a whistle - you're making a sound! That's what wind instruments do too. They make sounds by creating tiny air bubbles inside the instrument. When they blow, they release energy from the air, which causes it to vibrate and create a sound wave."
   }
  }
 ]

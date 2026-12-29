@@ -1,7 +1,7 @@
 {
  "witness": "v0.6",
- "total": 301,
- "killed": 301,
+ "total": 305,
+ "killed": 305,
  "clean": true,
  "files": {
   "src/score.mjs": {
@@ -79,6 +79,12 @@
   "src/think.mjs": {
    "total": 2,
    "killed": 2,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/slips.mjs": {
+   "total": 4,
+   "killed": 4,
    "ignored": 0,
    "clean": true
   }

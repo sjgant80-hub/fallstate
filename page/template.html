@@ -83,9 +83,9 @@
       <p>Each number is answers out of 100. An answer counts when it shows the skill, does not repeat itself, is about the question that was asked, and is not a refusal.</p>
       <p>"Asked outright" is the same AI told to do it in plain words, with no file. "Trained the same way on plain answers" went through the same practice with nothing special to learn.</p></div></details>
     <details class="reveal"><summary>Can it still do its sums?</summary><div class="in"><div class="scroll"><table class="marks" id="sumMarks"></table></div>
-      <p>400 fresh word problems. 208 of them are of kinds that were never in the practice, so they cannot have been learned by heart.</p></div></details>
-    <details class="reveal"><summary>Round 1 beside round 2, on the same questions</summary><div class="in"><div class="scroll"><table class="marks" id="firstMarks"></table></div>
-      <p>The new files also sat the old exam, marked by the new rules, where a refusal never counts. It is here to compare. The claims rest on the fresh questions.</p></div></details>
+      <p>400 fresh word problems. 200 of them are of kinds written for this exam alone, so they cannot have been learned by heart.</p></div></details>
+    <details class="reveal"><summary>Three rounds, side by side</summary><div class="in"><div class="scroll"><table class="marks" id="firstMarks"></table></div>
+      <p>Each round sat its own fresh exam. Round 2's sums are shown both ways: by its sealed rule, which read the last number in an answer, and by the fairer rule this round uses.</p></div></details>
   </div>
 </section>
 
@@ -94,18 +94,18 @@
     <p class="kline reveal">The claims, written down first</p>
     <h2 class="claim reveal">The pass marks were fixed <b>before the exam.</b></h2>
     <div class="stack reveal" id="claimStack">Sealing now.</div>
-    <details class="reveal"><summary>Round 1's claims, kept as they fell</summary><div class="in"><div class="stack" id="firstStack">Sealing now.</div>
-      <p>S6 failed: three skills of five held on the copy this page runs, and every one of them cost it most of its sums. Round 2 fixed the first, and closed most of the gap on the second.</p></div></details>
+    <details class="reveal"><summary>The rounds before, kept as they fell</summary><div class="in"><div class="stack" id="firstStack">Sealing now.</div>
+      <p>R3 and R4 failed in round 2: four skills of five cost the AI some of its sums. S6 failed in round 1: three skills of five held on the copy this page runs. Each round was built to fix the one before.</p></div></details>
   </div>
 </section>
 
 <section class="pad" id="how">
   <div class="wrap">
     <p class="kline reveal">How it works</p>
-    <h2 class="claim reveal">An AI thinks before it speaks. <b>We balance the thought.</b></h2>
-    <svg class="flow reveal" viewBox="0 0 900 250" role="img" aria-label="Your question goes into 24 layers. After one of them the skill file joins the state passing through, only while the AI writes. The answer comes out changed. The layers themselves are locked.">
+    <h2 class="claim reveal">Let it think first. <b>Then give it a voice.</b></h2>
+    <svg class="flow reveal" viewBox="0 0 900 250" role="img" aria-label="Your question goes in with the AI's own first thought beside it, through 24 layers. After one of them the skill file joins the state passing through, only while the AI writes. The answer comes out in the skill's voice. The layers themselves are locked.">
       <g font-family="Hanken Grotesk, sans-serif" font-size="17" fill="#e9f2f6">
-        <rect x="6" y="92" width="150" height="62" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="81" y="129" text-anchor="middle">Your question</text>
+        <rect x="6" y="92" width="150" height="62" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="81" y="118" text-anchor="middle">Your question</text><text x="81" y="141" text-anchor="middle" font-size="15" fill="#aebecb">+ its first thought</text>
         <g fill="#081320" stroke="#6f8698"><rect x="215" y="62" width="46" height="122" rx="6"/><rect x="275" y="62" width="46" height="122" rx="6"/><rect x="335" y="62" width="46" height="122" rx="6"/><rect x="515" y="62" width="46" height="122" rx="6"/><rect x="575" y="62" width="46" height="122" rx="6"/><rect x="635" y="62" width="46" height="122" rx="6"/></g>
         <circle cx="448" cy="123" r="27" fill="#0a1f24" stroke="#49e8c8" stroke-width="2"/><text x="448" y="130" text-anchor="middle" font-size="24" fill="#49e8c8">+</text>
         <rect x="363" y="4" width="170" height="44" rx="10" fill="#0a1f24" stroke="#49e8c8"/><text x="448" y="32" text-anchor="middle" fill="#49e8c8">The skill file</text>
@@ -115,17 +115,19 @@
       <g stroke="#6f8698" stroke-width="2" fill="none"><path d="M156 123H213M381 123H419M477 123H513M681 123H742"/><path d="M448 48V94" stroke="#49e8c8"/></g>
     </svg>
     <div class="acts reveal">
-      <div class="act"><div class="num">1</div><h3>Practise</h3><p>The AI sees hundreds of answers that show the skill and are right, sums among them. Every weight stays locked.</p></div>
-      <div class="act"><div class="num">2</div><h3>Keep the difference</h3><p>All that is allowed to learn is one list of 896 numbers. That list is the skill.</p></div>
-      <div class="act"><div class="num">3</div><h3>Join in, gently</h3><p>The AI reads your question untouched. The skill joins at one layer when it starts to write.</p></div>
+      <div class="act"><div class="num">1</div><h3>Think, file out</h3><p>The AI answers your question its own way first. Nothing is loaded, so nothing gets in the way of the thinking.</p></div>
+      <div class="act"><div class="num">2</div><h3>Speak, file in</h3><p>That thought goes beside your question. The skill joins at one layer and the reply comes out in its voice.</p></div>
+      <div class="act"><div class="num">3</div><h3>Nothing altered</h3><p>A skill is one list of 896 numbers. The AI's own weights stay locked, and its fingerprint proves it.</p></div>
     </div>
     <details class="reveal"><summary>The white paper: method, controls, and what we threw away</summary><div class="in">
-      <p><b>What went wrong before.</b> Round 1's files were pushed in at every word, at full strength, even while the AI was reading. Its sums fell from 59 of 60 to between 5 and 27. And any hard push made it refuse, which our old rule marked as blunt.</p>
-      <p><b>The practice.</b> A bigger open AI wrote answers in each manner. Only those that showed the skill, were on topic and were right went in. For sums, every line of the working had to be true, and every kind of sum had an equal share. Then 896 numbers were trained at one layer, with every weight locked.</p>
-      <p><b>Two ways to act.</b> A push adds the same amount at every word. A balance point adds only what is missing: nothing, once the AI is already there. It is the damping idea from Gary W. Floyd's Guided Entropy Principle. Both were tried for every skill, at four layers.</p>
-      <p><b>The settings.</b> Layer, strength and way were chosen on 30 questions and 192 sums kept apart from the exam, half of them of kinds no skill had practised. Then everything was sealed, and the exam script refuses to open the questions if one sealed byte has changed.</p>
+      <p><b>What went wrong before.</b> Round 1's files were pushed in at every word, even while the AI was reading, and most of its sums went. Round 2's files waited for it to write. All five held, but four still cost it sums.</p>
+      <p><b>The cause.</b> A small AI cannot work something out and hold a manner in the same breath. Letting the file go early, or on numbers, did not help. Letting the AI think first did, at once.</p>
+      <p><b>The practice.</b> A bigger open AI wrote answers in each manner. Only those that showed the skill, were on topic and were right went in. For sums, the answer had to say what the thought had found, not work it out again. Every weight stayed locked.</p>
+      <p><b>A right number on the wrong thing.</b> "Lucy has 11 toys" is no answer to how many coins. We threw such answers out of the practice for the skills that answer in English, gave paint a picture three times the practice, and made it a claim of its own.</p>
+      <p><b>Two ways to act.</b> A push adds the same amount at every word. A balance point adds only what is missing: nothing, once the AI is already there. It is the damping idea from Gary W. Floyd's Guided Entropy Principle. Both were tried for every skill, at two layers.</p>
+      <p><b>The settings.</b> Layer, strength and way were chosen on 30 questions and 192 sums kept apart from the exam. Then everything was sealed, and the exam script refuses to open the questions if one sealed byte has changed.</p>
       <p><b>The exam.</b> 100 fresh questions and 400 fresh sums, asked once, of the exact copy this page runs. The AI is never told about the skill. An answer is on topic when the untouched AI finds it likelier after its own question than after four others.</p>
-      <p><b>The controls.</b> For each skill: ten random files, each measured to be just as loud, and one file trained the same way on plain answers.</p>
+      <p><b>The controls.</b> For each skill: ten random files, each just as loud and given the same thought, and one file trained the same way on plain answers.</p>
       <div id="dissolved"></div>
       <p><b>What that taught us.</b> A skill file carries a manner, not an order of steps. And it brings out what an AI already has in it. It does not add what is not there.</p></div></details>
   </div>
@@ -159,7 +161,7 @@
       <p><b>Data protection.</b> On this page the questions, the answers and the examples stay on the machine.</p>
       <p><b>Rolling it out.</b> Pick one desk and one voice. Write eight answers. Make the file, run it beside the old way for a week, keep what wins.</p>
       <p><b>Ownership and support.</b> The code is under the MIT licence: take it, run it inside your own walls, change it. Questions and faults are answered in the open, on the <a href="https://github.com/sjgant80-hub/fallstate/issues">project's page</a>.</p>
-      <p><b>The risks, answered.</b> Some sums slip while a skill is loaded, so send work that must be exact to the AI with the file out: that is one click. A file fits the AI it was made from, so make it again when you change AI. A voice that does not take shows up in the exam, before a customer hears it.</p>
+      <p><b>The risks, answered.</b> The AI's own plain answer is always there beside the one in your voice, so any figure can be checked at a glance. A file fits the AI it was made from, so make it again when you change AI. A voice that does not take shows up in the exam, before a customer hears it.</p>
       <p><b>The case for the board.</b> One approved AI, any number of voices, each a file you can hold, test, sign and withdraw.</p></div></details>
     <details class="reveal"><summary>About, and who to thank</summary><div class="in">
       <p>Powered by the Konomi architecture, created by Thomas Frumkin.</p>
@@ -174,13 +176,16 @@
     <p class="sub2 reveal">Your browser fetches every recorded answer and marks the whole exam with the same rules.</p>
     <div class="glass reveal" style="text-align:left"><h3>Mark the exam in this tab</h3><div class="row"><button id="rejudge" class="btn primary" type="button">Mark it again</button></div><p class="out" id="rejudgeOut" aria-live="polite">Press the button.</p></div>
     <details class="honest reveal"><summary>What this does — and doesn't — claim</summary><div class="in">
-      <p><b>Four of the five skills still cost this small AI some of its sums.</b> <span id="sums">Sealing now.</span> R3 and R4 failed on that, and stay up in red. Bullet points kept its sums. For work that must be exact, take the file out.</p>
-      <p><b>The practice is not what costs.</b> The control file, trained the same way on plain answers, got more sums right than the AI with no file. The cost is in holding a manner through the working. That is the next round.</p>
-      <p><b>Our own marking rule was too hard, and we say so.</b> It read the last number in an answer, so "120 eggs in 15 days" was marked as 15. The sealed marks stand. <span id="fairer">Sealing now.</span></p>
+      <p><b>The skills hold and the sums stay.</b> <span id="sums">Sealing now.</span> Bullet points costs the most.</p>
+      <p><b>The thinking is what brings the sums back.</b> Thinking first with no file at all gets <span id="twiceSums">—</span>. The skill then speaks from that thought.</p>
+      <p><b>Spanish and French slip into English on sums.</b> The number is right and a few of the words are not: "It takes Ana 14 jours". It shows in <span id="englishIn">—</span>. Some practice answers had English left in them. Round 4 cleans them out.</p>
+      <p><b>A long reply can wander.</b> On an open question the voice holds for the whole answer, and some of the detail can drift from the AI's own first answer beside it. Round 4 practises staying with the thought there too.</p>
+      <p><b>Some change is given the wrong way round.</b> Asked for change from 100 dollars, this AI can call the right amount a debt. With no file it does so <span id="backwards">—</span> times. Count every one as wrong and the skills still keep <span id="strict">—</span> in 100.</p>
+      <p><b>Round 2's marking rule was too hard.</b> It read the last number in an answer, so "120 eggs in 15 days" was marked as 15. Its sealed marks stand. This round's rule was written and sealed before this exam.</p>
       <p><b>A skill changes the manner, not the knowledge.</b> The AI on this page is a very small one, and it gets facts wrong with a skill or without one.</p>
       <p><b>A skill file fits one AI.</b> Each AI needs its own, made from its own state.</p>
-      <p><b>What round 1 got wrong.</b> Two of its five skills did not hold on the small copy this page runs, and every skill took most of its sums away. All five hold now. Asked the same 60 sums again, the new files get most of them right.</p>
-      <p><b>Two rounds, two kinds of exam.</b> Round 2 was sat by the copy on this page: five skills, 100 questions, 400 sums. Round 1 was also sat by the 16-bit AI and by a bigger one from the same family.</p>
+      <p><b>It writes twice.</b> Once to think, once to speak. On this page you see both, so nothing is hidden and nothing extra is waited for.</p>
+      <p><b>Three rounds, three exams.</b> Rounds 2 and 3 were sat by the copy on this page: five skills, 100 questions, 400 sums. Round 1 was also sat by the 16-bit AI and by a bigger one from the same family.</p>
       <p><b>A failed claim stays.</b> It is kept on this page, in red.</p></div></details>
   </div>
 </section>
