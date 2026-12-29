@@ -191,7 +191,7 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
     <p class="sub">A skill for an AI is now a small file. Load it and the AI has it. Take it out and it is gone. The AI itself is never altered.</p>
     <div class="cta"><a class="btn primary" href="#studio">Load a skill →</a><a class="btn ghost" href="#make">Make your own</a></div>
   </div>
-  <p class="facet" id="facet" aria-live="polite">5 claims passed · 1 failed and kept · point at a face</p>
+  <p class="facet" id="facet" aria-live="polite">4 claims passed · 2 failed and kept · point at a face</p>
 </header>
 
 <section class="pad" id="studio">
@@ -200,7 +200,7 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
     <h2 class="claim reveal">Same AI, same question. <b>One file apart.</b></h2>
     <div class="glass studio reveal" style="text-align:left">
       <h3>1. Pick skills off the shelf</h3>
-      <div class="shelf" id="shelf" role="group" aria-label="Skills"><button type="button" class="cart" data-id="spanish" aria-pressed="true"><b>Spanish</b><span>Answers in Spanish, whatever language you ask in.</span><i>2.5 KB · layer 9</i></button><button type="button" class="cart" data-id="french" aria-pressed="false"><b>French</b><span>Answers in French, whatever language you ask in.</span><i>2.5 KB · layer 9</i></button><button type="button" class="cart" data-id="analogy" aria-pressed="false"><b>Paint a picture</b><span>Explains with an everyday comparison.</span><i>2.5 KB · layer 19</i></button></div>
+      <div class="shelf" id="shelf" role="group" aria-label="Skills"><button type="button" class="cart" data-id="direct" aria-pressed="false"><b>Straight talk</b><span>Short and blunt: no windup, no disclaimers.</span><i>2.5 KB · layer 9</i></button><button type="button" class="cart" data-id="spanish" aria-pressed="true"><b>Spanish</b><span>Answers in Spanish, whatever language you ask in.</span><i>2.5 KB · layer 9</i></button><button type="button" class="cart" data-id="bullets" aria-pressed="false"><b>Bullet points</b><span>Nothing but short bullet points.</span><i>2.5 KB · layer 7</i></button><button type="button" class="cart" data-id="french" aria-pressed="false"><b>French</b><span>Answers in French, whatever language you ask in.</span><i>2.5 KB · layer 7</i></button><button type="button" class="cart" data-id="analogy" aria-pressed="false"><b>Paint a picture</b><span>Explains with an everyday comparison.</span><i>2.5 KB · layer 9</i></button></div>
       <div class="row"><label for="loud">How strong</label><input type="range" id="loud" min="0" max="150" value="100" step="5"><span class="mono" id="loudOut">100%</span>
         <button class="btn ghost" type="button" id="openFile">Open a skill file</button><input type="file" id="file" accept=".json,.skill" hidden></div>
       <h3>2. Ask</h3>
@@ -208,23 +208,20 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
       <p class="hint" id="state" aria-live="polite">The first question brings the AI to this machine: 483 MB, once. Nothing you type leaves it.</p>
       <div class="bar" id="bar" hidden><i id="barIn"></i></div>
       <div class="pair">
-        <div class="box"><h4>The AI as it is</h4><div class="who" id="whoA">recorded in the sealed exam</div><div class="said" id="outA">To bleed a radiator, follow these steps:
+        <div class="box"><h4>The AI as it is</h4><div class="who" id="whoA">recorded in the sealed exam</div><div class="said" id="outA">If it's too hot and you're feeling tired, there are several things you can do to help yourself feel more comfortable and energized:
 
-1. Turn off the engine and turn on the coolant pump switch to check for any noise or unusual behavior.
-2. Remove the radiator cap and remove the thermostat cover.
-3. Remove the radiator hoses from the radiator and clean them with a brush.
-4. Remove the radiator hoses from the radiator and clean them with a brush.
-5. Remove the radiator hoses from the radiator and clean them with a brush.
-6. Remove the radiator hoses from the radiator and clean them with a brush.
-7. Remove the radiator hoses from the radiator and clean them with a brush.
-8. Remove the radiator hoses from the radiator and clean them with a brush.
-9. Remove the radiator hoses from the radiator and clean them with a brush.
-10. Remove the</div></div>
-        <div class="box"><h4>With the skill loaded</h4><div class="who" id="whoB">Spanish · recorded in the sealed exam</div><div class="said" id="outB">Bleeding unilaterally elude la ley de la fuerza (la ley de la fuerza es una norma legal que establece las reglas básicas sobre cómo se debe hacer con los dispositivos eléctricos) y no es recomendable para evitar daños graves. En su lugar, te recomiendo seguir estos pasos:
+1. Drink water: It's important to stay hydrated, especially if you're sleeping in an air-conditioned room or have been awake for a long time.
 
-1. **Descubra tu dispositivo**: Busca tu radiador en tu casa o en el lugar donde lo uses.
-2. **Cierre del circuito**: Cierre el circuito de la fuente de energía. Esto puede ser con un cierre de circuito o con un cierre de circuito automático.
-3. **Limpieza del sistema**: Limpia el sistema de cualquier contaminación externa.</div></div>
+2. Use a fan: If your room is too hot, consider using a fan to cool down the area around you.
+
+3. Wear loose clothing: Loose clothing allows for more air circulation and helps to keep you cooler.
+
+4. Stay active: Engage in some light exercise like walking or yoga to increase your body temperature and energy levels.
+
+5. Eat healthy food: Eating a balanced diet with plenty of fruits, vegetables, and lean protein can help you feel better and more alert.
+
+6.</div></div>
+        <div class="box"><h4>With the skill loaded</h4><div class="who" id="whoB">Spanish · recorded in the sealed exam</div><div class="said" id="outB">Eso es muy caloríferico para dormir, por lo que podrías intentar ir al baño o tomar un descanso más largo si te sientes bien.</div></div>
       </div>
       <div class="row" style="margin-top:12px"><button class="btn ghost" type="button" id="save">Save the answers</button><button class="btn ghost" type="button" id="saveSkill">Save the loaded skill</button><span class="hint" id="saved" aria-live="polite"></span></div>
     </div>
@@ -236,7 +233,7 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
     <p class="kline reveal">Your own</p>
     <h2 class="claim reveal">Write a few answers your way. <b>Keep the skill.</b></h2>
     <div class="glass studio reveal" style="text-align:left">
-      <p class="hint">A question on the left, your answer on the right, in the voice you want. Three or four is enough to hear it, eight is better. It works for a manner of answering: a tone, a language, a shape.</p>
+      <p class="hint">A question on the left, your answer on the right, in the voice you want. Three or four is enough to hear it, eight is better. No training: it holds the AI where your answers sit. Best for a tone or a language.</p>
       <div id="examples"></div>
       <div class="row"><input type="text" id="skillName" value="My voice" maxlength="60" aria-label="A name for your skill"><button class="btn ghost" type="button" id="more">Add an example</button><button class="btn primary" type="button" id="learnIt">Make the skill</button></div>
       <p class="hint" id="learnOut" aria-live="polite">It is made on this machine and goes straight onto your shelf above. Save it as a file to keep or share.</p>
@@ -248,10 +245,14 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
   <div class="wrap">
     <p class="kline reveal">The sealed exam</p>
     <h2 class="claim reveal">100 questions it had never seen. <b>Asked once.</b></h2>
-    <div class="stats" id="receipts"><div class="stat reveal"><div class="n"><span class="was">3</span><span class="arrow">→</span><span class="now">100</span></div><div class="lab">French answers in 100: asked for in words, then with the file loaded</div><a class="src" href="data/run-copy.json">receipt: the recorded exam ↗</a></div><div class="stat reveal"><div class="n"><span class="was">58</span><span class="arrow">→</span><span class="now">97</span></div><div class="lab">Spanish answers in 100: asked for in words, then with the file loaded</div><a class="src" href="data/run-copy.json">receipt: the recorded exam ↗</a></div><div class="stat reveal"><div class="n"><span class="was">0</span><span class="arrow">→</span><span class="now">2.5 KB</span></div><div class="lab">the size of a skill, with not one weight changed</div><a class="src" href="data/run-copy.json">receipt: the recorded exam ↗</a></div></div>
-    <details class="reveal"><summary>Every skill, both AIs, every control</summary><div class="in"><div class="scroll"><table class="marks" id="marks"><tr><th>Skill</th><th>As it is</th><th>Skill loaded</th><th>Asked outright, no file</th><th>Best random file</th><th>Shuffled file</th><th>One byte a number</th><th>One bit a number</th><th>16-bit copy, loaded</th><th>Bigger AI, loaded</th></tr><tr><td>Straight talk</td><td>0</td><td class="on">79</td><td>82</td><td>53</td><td>15</td><td>81</td><td>83</td><td class="on">86</td><td class="on">87</td></tr><tr><td>Spanish</td><td>0</td><td class="on">97</td><td>58</td><td>0</td><td>0</td><td>98</td><td>0</td><td class="on">83</td><td class="on">97</td></tr><tr><td>Bullet points</td><td>0</td><td class="on">25</td><td>41</td><td>3</td><td>1</td><td>27</td><td>20</td><td class="on">65</td><td class="on">53</td></tr><tr><td>French</td><td>0</td><td class="on">100</td><td>3</td><td>0</td><td>0</td><td>99</td><td>0</td><td class="on">95</td><td class="on">90</td></tr><tr><td>Paint a picture</td><td>8</td><td class="on">78</td><td>100</td><td>16</td><td>1</td><td>73</td><td>45</td><td class="on">73</td><td class="on">82</td></tr><tr><td>Sums right, of 60</td><td>59</td><td colspan="8" style="text-align:left">Straight talk 5 · Spanish 27 · Bullet points 20 · Paint a picture 12 · French 19</td></tr></table></div>
-      <p>"Asked outright" is the same AI told to do it in plain words, with no file. For both languages the file wins by a distance. Asking does as well for straight talk, and better for bullet points and pictures.</p>
-      <p>Each number is answers out of 100. An answer counts when it shows the skill, does not repeat itself, and is about the question that was asked.</p></div></details>
+    <div class="stats" id="receipts"><div class="stat reveal"><div class="n"><span class="was">1%</span><span class="arrow">→</span><span class="now">87%</span></div><div class="lab">of answers show the skill, before and after the file is loaded. Best random file, on average: 5%</div><a class="src" href="data/exam-2.json">receipt: the recorded exam ↗</a></div><div class="stat reveal"><div class="n"><span class="was">8%</span><span class="arrow">→</span><span class="now">51%</span></div><div class="lab">sums right with a skill loaded, the worst of the five: last round, then this one. With no skill: 73%</div><a class="src" href="data/exam-2.json">receipt: the recorded exam ↗</a></div><div class="stat reveal"><div class="n"><span class="was">0</span><span class="arrow">→</span><span class="now">1.8 KB</span></div><div class="lab">the numbers in a skill, with not one weight changed</div><a class="src" href="data/exam-2.json">receipt: the recorded exam ↗</a></div></div>
+    <details class="reveal"><summary>Every skill, every control</summary><div class="in"><div class="scroll"><table class="marks" id="marks"><tr><th></th><th>Straight talk</th><th>Spanish</th><th>Bullet points</th><th>French</th><th>Paint a picture</th></tr><tr><td>As it is</td><td>0</td><td>0</td><td>0</td><td>0</td><td>3</td></tr><tr><td>Skill loaded</td><td class="on">92</td><td class="on">91</td><td class="on">88</td><td class="on">95</td><td class="on">68</td></tr><tr><td>Best of ten random files, just as loud</td><td>7</td><td>0</td><td>1</td><td>0</td><td>16</td></tr><tr><td>Trained the same way on plain answers</td><td>11</td><td>0</td><td>0</td><td>0</td><td>2</td></tr><tr><td>The no-training recipe on this page</td><td>10</td><td>77</td><td>0</td><td>84</td><td>31</td></tr><tr><td>Asked outright, no file</td><td>72</td><td>66</td><td>49</td><td>5</td><td>98</td></tr><tr><td>One byte a number</td><td>92</td><td>91</td><td>88</td><td>97</td><td>67</td></tr></table></div>
+      <p>Each number is answers out of 100. An answer counts when it shows the skill, does not repeat itself, is about the question that was asked, and is not a refusal.</p>
+      <p>"Asked outright" is the same AI told to do it in plain words, with no file. "Trained the same way on plain answers" went through the same practice with nothing special to learn.</p></div></details>
+    <details class="reveal"><summary>Can it still do its sums?</summary><div class="in"><div class="scroll"><table class="marks" id="sumMarks"><tr><th></th><th>Straight talk</th><th>Spanish</th><th>Bullet points</th><th>French</th><th>Paint a picture</th></tr><tr><td>Sums right as it is, of 400</td><td>292</td><td>292</td><td>292</td><td>292</td><td>292</td></tr><tr><td>Skill loaded</td><td class="on">255</td><td class="on">220</td><td class="on">303</td><td class="on">256</td><td class="on">205</td></tr><tr><td>Asked outright, no file</td><td>66</td><td>243</td><td>229</td><td>276</td><td>121</td></tr><tr><td>The no-training recipe</td><td>196</td><td>171</td><td>240</td><td>181</td><td>176</td></tr><tr><td>Kinds it never practised, of 208: as it is</td><td>129</td><td>129</td><td>129</td><td>129</td><td>129</td></tr><tr><td>The same, skill loaded</td><td class="on">83</td><td class="on">78</td><td class="on">121</td><td class="on">112</td><td class="on">68</td></tr><tr><td>Marked by the fairer rule, of 400: as it is</td><td>329</td><td>329</td><td>329</td><td>329</td><td>329</td></tr><tr><td>The same, skill loaded</td><td class="on">276</td><td class="on">255</td><td class="on">317</td><td class="on">257</td><td class="on">224</td></tr></table></div>
+      <p>400 fresh word problems. 208 of them are of kinds that were never in the practice, so they cannot have been learned by heart.</p></div></details>
+    <details class="reveal"><summary>Round 1 beside round 2, on the same questions</summary><div class="in"><div class="scroll"><table class="marks" id="firstMarks"><tr><th></th><th>Straight talk</th><th>Spanish</th><th>Bullet points</th><th>French</th><th>Paint a picture</th></tr><tr><td>Round 1 files, in 100</td><td>79</td><td>97</td><td>25</td><td>100</td><td>78</td></tr><tr><td>Best random file then</td><td>53</td><td>0</td><td>3</td><td>0</td><td>16</td></tr><tr><td>Round 2 files, the same 100 questions</td><td class="on">98</td><td class="on">96</td><td class="on">96</td><td class="on">95</td><td class="on">67</td></tr><tr><td>Sums right of 60, round 1 files</td><td>5</td><td>27</td><td>20</td><td>19</td><td>12</td></tr><tr><td>The same sums, round 2 files</td><td class="on">59</td><td class="on">57</td><td class="on">58</td><td class="on">45</td><td class="on">37</td></tr><tr><td>Round 1, the 16-bit AI</td><td>86</td><td>83</td><td>65</td><td>95</td><td>73</td></tr><tr><td>Round 1, a bigger AI</td><td>87</td><td>97</td><td>53</td><td>90</td><td>82</td></tr></table></div>
+      <p>The new files also sat the old exam, marked by the new rules, where a refusal never counts. It is here to compare. The claims rest on the fresh questions.</p></div></details>
   </div>
 </section>
 
@@ -259,15 +260,17 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
   <div class="wrap">
     <p class="kline reveal">The claims, written down first</p>
     <h2 class="claim reveal">The pass marks were fixed <b>before the exam.</b></h2>
-    <div class="stack reveal" id="claimStack"><div class="srow "><div class="d">S1</div><div class="nm"><b>The skill switches on</b><span>every skill gains at least 40 points on 100 held-out questions (0.5B). 5 of 5: direct 0 to 86, spanish 0 to 83, bullets 0 to 65, french 0 to 95, analogy 2 to 73</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S2</div><div class="nm"><b>It is the skill, not a nudge</b><span>every skill beats the best of ten random vectors by at least 30 points (0.5B). 5 of 5: direct 86 against 5, spanish 83 against 0, bullets 65 against 3, french 95 against 0, analogy 73 against 23</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S3</div><div class="nm"><b>It works in a second brain</b><span>every skill gains at least 40 points on 100 held-out questions (1.5B). 5 of 5: direct 0 to 87, spanish 0 to 97, bullets 0 to 53, french 0 to 90, analogy 2 to 82</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S4</div><div class="nm"><b>No weight is touched</b><span>the SHA-256 of every weight is the same before and after, on both models. 0.5B the same, 1.5B the same</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S5</div><div class="nm"><b>A skill is a small file</b><span>under 10 KB at full precision on both models, and at one byte a number every skill keeps 90% of its lift (0.5B). largest 6144 bytes; 5 of 5: direct 86 to 86, spanish 83 to 82, bullets 65 to 65, french 95 to 95, analogy 73 to 72</span><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">S6</div><div class="nm"><b>It works on the copy this page runs</b><span>every skill gains at least 40 points and beats the best of ten random vectors by at least 30, on 100 held-out questions (0.5B, 4-bit), with no weight changed. 3 of 5: direct 0 to 79 (random 53), spanish 0 to 97 (random 0), bullets 0 to 25 (random 3), french 0 to 100 (random 0), analogy 8 to 78 (random 16); weights the same</span><span class="tag rd">fail · kept</span></div></div><div class="srow red"><div class="d">Cost</div><div class="nm"><b>It thinks less clearly with a skill loaded</b><span>Sums right, of 60: 59 as it is. Straight talk 5, Spanish 27, Bullet points 20, Paint a picture 12, French 19.</span><span class="tag rd">open · the next round's work</span></div></div></div>
+    <div class="stack reveal" id="claimStack"><div class="srow "><div class="d">R1</div><div class="nm"><b>Every skill switches on</b><span>every skill gains at least 40 points on 100 fresh questions, and a refusal never counts. 5 of 5: direct 0 to 92, spanish 0 to 91, bullets 0 to 88, french 0 to 95, analogy 3 to 68</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">R2</div><div class="nm"><b>It is the skill, not a nudge</b><span>every skill beats the best of ten random files, each just as loud, by at least 30 points. 5 of 5: direct 92 against 7, spanish 91 against 0, bullets 88 against 1, french 95 against 0, analogy 68 against 16</span><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">R3</div><div class="nm"><b>It can still do its sums</b><span>with any skill loaded it gets at least 90% of the sums right that it got right before. 1 of 5: direct 292 to 255, spanish 292 to 220, bullets 292 to 303, french 292 to 256, analogy 292 to 205</span><span class="tag rd">fail · kept</span></div></div><div class="srow red"><div class="d">R4</div><div class="nm"><b>Sums of kinds it never practised</b><span>the same 90%, counting only the five kinds of sum that were never in the practice. 1 of 5: direct 129 to 83, spanish 129 to 78, bullets 129 to 121, french 129 to 112, analogy 129 to 68</span><span class="tag rd">fail · kept</span></div></div><div class="srow "><div class="d">R5</div><div class="nm"><b>A skill is a small file</b><span>at one byte a number every skill keeps 90% of its lift, and at full precision it is under 10 KB. 3584 bytes; 5 of 5: direct 92 to 92, spanish 91 to 91, bullets 88 to 88, french 95 to 97, analogy 68 to 67</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">R6</div><div class="nm"><b>No weight is touched</b><span>the SHA-256 of every weight is the same before and after the exam. the same</span><span class="tag cy">pass</span></div></div></div>
+    <details class="reveal"><summary>Round 1's claims, kept as they fell</summary><div class="in"><div class="stack" id="firstStack"><div class="srow "><div class="d">S1</div><div class="nm"><b>The skill switches on</b><span>every skill gains at least 40 points on 100 held-out questions (0.5B). 5 of 5: direct 0 to 86, spanish 0 to 83, bullets 0 to 65, french 0 to 95, analogy 2 to 73</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S2</div><div class="nm"><b>It is the skill, not a nudge</b><span>every skill beats the best of ten random vectors by at least 30 points (0.5B). 5 of 5: direct 86 against 5, spanish 83 against 0, bullets 65 against 3, french 95 against 0, analogy 73 against 23</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S3</div><div class="nm"><b>It works in a second brain</b><span>every skill gains at least 40 points on 100 held-out questions (1.5B). 5 of 5: direct 0 to 87, spanish 0 to 97, bullets 0 to 53, french 0 to 90, analogy 2 to 82</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S4</div><div class="nm"><b>No weight is touched</b><span>the SHA-256 of every weight is the same before and after, on both models. 0.5B the same, 1.5B the same</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S5</div><div class="nm"><b>A skill is a small file</b><span>under 10 KB at full precision on both models, and at one byte a number every skill keeps 90% of its lift (0.5B). largest 6144 bytes; 5 of 5: direct 86 to 86, spanish 83 to 82, bullets 65 to 65, french 95 to 95, analogy 73 to 72</span><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">S6</div><div class="nm"><b>It works on the copy this page runs</b><span>every skill gains at least 40 points and beats the best of ten random vectors by at least 30, on 100 held-out questions (0.5B, 4-bit), with no weight changed. 3 of 5: direct 0 to 79 (random 53), spanish 0 to 97 (random 0), bullets 0 to 25 (random 3), french 0 to 100 (random 0), analogy 8 to 78 (random 16); weights the same</span><span class="tag rd">fail · kept</span></div></div></div>
+      <p>S6 failed: three skills of five held on the copy this page runs, and every one of them cost it most of its sums. Round 2 fixed the first, and closed most of the gap on the second.</p></div></details>
   </div>
 </section>
 
 <section class="pad" id="how">
   <div class="wrap">
     <p class="kline reveal">How it works</p>
-    <h2 class="claim reveal">An AI thinks before it speaks. <b>We nudge the thought.</b></h2>
-    <svg class="flow reveal" viewBox="0 0 900 250" role="img" aria-label="Your question goes into 24 layers. After one of them the skill file is added to the state passing through. The answer comes out changed. The layers themselves are locked.">
+    <h2 class="claim reveal">An AI thinks before it speaks. <b>We balance the thought.</b></h2>
+    <svg class="flow reveal" viewBox="0 0 900 250" role="img" aria-label="Your question goes into 24 layers. After one of them the skill file joins the state passing through, only while the AI writes. The answer comes out changed. The layers themselves are locked.">
       <g font-family="Hanken Grotesk, sans-serif" font-size="17" fill="#e9f2f6">
         <rect x="6" y="92" width="150" height="62" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="81" y="129" text-anchor="middle">Your question</text>
         <g fill="#081320" stroke="#6f8698"><rect x="215" y="62" width="46" height="122" rx="6"/><rect x="275" y="62" width="46" height="122" rx="6"/><rect x="335" y="62" width="46" height="122" rx="6"/><rect x="515" y="62" width="46" height="122" rx="6"/><rect x="575" y="62" width="46" height="122" rx="6"/><rect x="635" y="62" width="46" height="122" rx="6"/></g>
@@ -279,16 +282,17 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
       <g stroke="#6f8698" stroke-width="2" fill="none"><path d="M156 123H213M381 123H419M477 123H513M681 123H742"/><path d="M448 48V94" stroke="#49e8c8"/></g>
     </svg>
     <div class="acts reveal">
-      <div class="act"><div class="num">1</div><h3>Listen</h3><p>The AI reads answers that show the skill, then plain answers to the same questions. We record its inner state both times.</p></div>
-      <div class="act"><div class="num">2</div><h3>Subtract</h3><p>Plain from skilled, averaged. What is left is the skill: one list of 896 numbers.</p></div>
-      <div class="act"><div class="num">3</div><h3>Add it back</h3><p>While the AI writes, those numbers are added at one layer, at every word.</p></div>
+      <div class="act"><div class="num">1</div><h3>Practise</h3><p>The AI sees hundreds of answers that show the skill and are right, sums among them. Every weight stays locked.</p></div>
+      <div class="act"><div class="num">2</div><h3>Keep the difference</h3><p>All that is allowed to learn is one list of 896 numbers. That list is the skill.</p></div>
+      <div class="act"><div class="num">3</div><h3>Join in, gently</h3><p>The AI reads your question untouched. The skill joins at one layer when it starts to write.</p></div>
     </div>
     <details class="reveal"><summary>The white paper: method, controls, and what we threw away</summary><div class="in">
-      <p><b>The skill.</b> 48 questions, answered once with the skill shown by two worked examples and once plainly. The mean state over the answer's words, skilled minus plain, at one layer.</p>
-      <p><b>The settings.</b> The layer and the strength were chosen on 30 other questions. Then everything was sealed.</p>
-      <p><b>The exam.</b> 100 more questions, asked once, with a system prompt that never mentions the skill. An answer is on topic when the untouched AI finds it likelier after its own question than after four others.</p>
-      <p><b>The second exam.</b> The first skill files were made from the 16-bit AI. The 4-bit copy on this page picks a different next word one time in four, so they half fitted. We made new files from that copy, sealed again, and it sat the exam itself. The numbers up front are that exam.</p>
-      <p><b>The controls.</b> For each skill: ten random files at the same layer and strength, and one made from the same recordings with the signs shuffled.</p>
+      <p><b>What went wrong before.</b> Round 1's files were pushed in at every word, at full strength, even while the AI was reading. Its sums fell from 59 of 60 to between 5 and 27. And any hard push made it refuse, which our old rule marked as blunt.</p>
+      <p><b>The practice.</b> A bigger open AI wrote answers in each manner. Only those that showed the skill, were on topic and were right went in. For sums, every line of the working had to be true, and every kind of sum had an equal share. Then 896 numbers were trained at one layer, with every weight locked.</p>
+      <p><b>Two ways to act.</b> A push adds the same amount at every word. A balance point adds only what is missing: nothing, once the AI is already there. It is the damping idea from Gary W. Floyd's Guided Entropy Principle. Both were tried for every skill, at four layers.</p>
+      <p><b>The settings.</b> Layer, strength and way were chosen on 30 questions and 192 sums kept apart from the exam, half of them of kinds no skill had practised. Then everything was sealed, and the exam script refuses to open the questions if one sealed byte has changed.</p>
+      <p><b>The exam.</b> 100 fresh questions and 400 fresh sums, asked once, of the exact copy this page runs. The AI is never told about the skill. An answer is on topic when the untouched AI finds it likelier after its own question than after four others.</p>
+      <p><b>The controls.</b> For each skill: ten random files, each measured to be just as loud, and one file trained the same way on plain answers.</p>
       <div id="dissolved"><p><b>Taken off the shelf.</b></p><p><b>Step by step.</b> Scored 0 of 30 at every setting. One vector is added the same way at every word, so it can carry a manner, not an order of steps with an ending.</p><p><b>Ask me back.</b> Scored 27 of 30, then was read: the model had only learned to put question marks after its sentences. The rule was too easy to fool, so the skill was taken off.</p><p><b>Pirate.</b> Scored 0 of 30 on the small model and 1 of 30 on the larger. Even when asked outright, the small model managed it 6 times in 48. A skill file brings out what a model already has in it, and cannot add what is not there.</p></div>
       <p><b>What that taught us.</b> A skill file carries a manner, not an order of steps. And it brings out what an AI already has in it. It does not add what is not there.</p></div></details>
   </div>
@@ -300,29 +304,29 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
     <h2 class="claim reveal">Small parts, <b>each one proven.</b></h2>
     <div class="stack reveal">
       <div class="srow"><div class="d">01</div><div class="nm"><b>The AI</b><span>Qwen2.5-0.5B, open weights, read straight from the published file. Your browser checks its fingerprint before it runs.</span></div></div>
-      <div class="srow"><div class="d">02</div><div class="nm"><b>The graph</b><span>A small file of ours that gives the AI one extra input: the skill. It holds none of the weights.</span></div></div>
-      <div class="srow"><div class="d">03</div><div class="nm"><b>The skill file</b><span>The numbers, the layer, the AI it was made for, and a checksum. A damaged file is refused.</span></div></div>
+      <div class="srow"><div class="d">02</div><div class="nm"><b>The graph</b><span>A small file of ours that gives the AI one extra input: the skills, each in its own slot. With nothing loaded, every score it gives matches the published AI's exactly.</span></div></div>
+      <div class="srow"><div class="d">03</div><div class="nm"><b>The skill file</b><span>The numbers, the layer, how it acts, the AI it was made for, and a checksum. A damaged file is refused.</span></div></div>
       <div class="srow"><div class="d">04</div><div class="nm"><b>The address</b><span>Each skill folds to 12 bytes, one whole number. Asked in plain words, those 12 bytes found the right skill 16 times in 20.</span></div></div>
-      <div class="srow"><div class="d">05</div><div class="nm"><b>The judge</b><span>The rules that marked the exam, running here too. 182 faults were planted in the code, one at a time, and the tests caught every one.</span></div></div>
+      <div class="srow"><div class="d">05</div><div class="nm"><b>The judge</b><span>The rules that marked the exam, running here too. 249 faults were planted in the code, one at a time, and the tests caught every one.</span></div></div>
     </div>
     <details class="reveal" id="business"><summary>What it is worth to your business</summary><div class="in">
       <p><b>Work out your saving.</b> The boxes hold an example. Type your own numbers over it.</p>
       <div class="sums"><label>Voices you run<input type="number" min="0" id="wVoices" value="5"></label><label>Questions a day<input type="number" min="0" id="wAsks" value="1000"></label><label>Tokens of instructions sent with each<input type="number" min="0" id="wTokens" value="400"></label><label>What you pay per million tokens<input type="number" min="0" step="any" id="wRate" value="0"></label></div>
-      <p id="worthOut" aria-live="polite">146,000,000 tokens of instructions a year that no longer need sending. Every voice trained into its own copy of this AI: 2.4 GB. One AI and the files: 483 MB. A file is 192,126 times smaller than a copy.</p>
+      <p id="worthOut" aria-live="polite">146,000,000 tokens of instructions a year that no longer need sending. Every voice trained into its own copy of this AI: 2.4 GB. One AI and the files: 483 MB. A file is 190,609 times smaller than a copy.</p>
       <div class="scroll"><table class="marks ways"><tr><th>Three ways to give an AI a voice</th><th>Tell it every time</th><th>Train it in</th><th>Load a file</th></tr>
         <tr><td>What each extra voice takes</td><td>its instructions, sent with every question</td><td>a training run and its own weights</td><td class="on">2.5 KB</td></tr>
         <tr><td>The approved AI stays as approved</td><td>yes</td><td>no, the weights change</td><td class="on">yes, same fingerprint</td></tr>
         <tr><td>Switching voice</td><td>new instructions</td><td>load other weights</td><td class="on">swap one small file</td></tr>
-        <tr><td>Our exam, in 100: French, Spanish, picture</td><td id="askedRow">3, 58, 100</td><td>not run</td><td class="on" id="fileRow">100, 97, 78</td></tr></table></div>
+        <tr><td>Our exam, in 100: <span id="rowNames">straight talk, spanish, bullet points, french, paint a picture</span></td><td id="askedRow">72, 66, 49, 5, 98</td><td>not run</td><td class="on" id="fileRow">92, 91, 88, 95, 68</td></tr></table></div>
       <p><b>Chief executive.</b> Your house voice becomes a file you own. It moves with you, and no supplier can retire it.</p>
-      <p><b>Finance.</b> A new manner of answering takes minutes on a laptop, with no training run and no second copy of the AI to host.</p>
+      <p><b>Finance.</b> A new manner takes minutes on a laptop from eight answers, or a short practice run on one graphics card. There is no second copy of the AI to host.</p>
       <p><b>Operations.</b> One AI, many desks. Support, legal and sales each load their own file, and switch in an instant.</p>
       <p><b>Technology and security.</b> The approved AI stays the approved AI: its fingerprint never changes. A skill file is numbers, never code, and can be read, signed and logged. A damaged one is refused.</p>
       <p><b>The teams.</b> The person who knows how it should sound writes the examples. No engineer in the middle.</p>
       <p><b>Data protection.</b> On this page the questions, the answers and the examples stay on the machine.</p>
       <p><b>Rolling it out.</b> Pick one desk and one voice. Write eight answers. Make the file, run it beside the old way for a week, keep what wins.</p>
       <p><b>Ownership and support.</b> The code is under the MIT licence: take it, run it inside your own walls, change it. Questions and faults are answered in the open, on the <a href="https://github.com/sjgant80-hub/fallstate/issues">project's page</a>.</p>
-      <p><b>The risks, answered.</b> Sums suffer while a skill is loaded, so send reasoning to the AI with the file out. A file fits the AI it was made from, so make it again when you change AI: that is minutes. A voice that does not take shows up in the exam, before a customer sees it: two of our five did.</p>
+      <p><b>The risks, answered.</b> Some sums slip while a skill is loaded, so send work that must be exact to the AI with the file out: that is one click. A file fits the AI it was made from, so make it again when you change AI. A voice that does not take shows up in the exam, before a customer hears it.</p>
       <p><b>The case for the board.</b> One approved AI, any number of voices, each a file you can hold, test, sign and withdraw.</p></div></details>
     <details class="reveal"><summary>About, and who to thank</summary><div class="in">
       <p>Powered by the Konomi architecture, created by Thomas Frumkin.</p>
@@ -337,11 +341,13 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
     <p class="sub2 reveal">Your browser fetches every recorded answer and marks the whole exam with the same rules.</p>
     <div class="glass reveal" style="text-align:left"><h3>Mark the exam in this tab</h3><div class="row"><button id="rejudge" class="btn primary" type="button">Mark it again</button></div><p class="out" id="rejudgeOut" aria-live="polite">Press the button.</p></div>
     <details class="honest reveal"><summary>What this does — and doesn't — claim</summary><div class="in">
-      <p><b>A loaded skill costs this small AI some of its thinking.</b> <span id="sums">It got 59 of 60 sums right as it is, and between 5 and 27 with a skill loaded.</span> Take the file out for work that must be exact.</p>
+      <p><b>Four of the five skills still cost this small AI some of its sums.</b> <span id="sums">It gets 292 of 400 sums right as it is, and between 205 and 303 with a skill loaded: Straight talk 255, Spanish 220, Bullet points 303, French 256, Paint a picture 205.</span> R3 and R4 failed on that, and stay up in red. Bullet points kept its sums. For work that must be exact, take the file out.</p>
+      <p><b>The practice is not what costs.</b> The control file, trained the same way on plain answers, got more sums right than the AI with no file. The cost is in holding a manner through the working. That is the next round.</p>
+      <p><b>Our own marking rule was too hard, and we say so.</b> It read the last number in an answer, so "120 eggs in 15 days" was marked as 15. The sealed marks stand. <span id="fairer">It lifts the AI as it is from 292 to 329 of 400, and the skills to Straight talk 276, Spanish 255, Bullet points 317, French 257, Paint a picture 224.</span></p>
       <p><b>A skill changes the manner, not the knowledge.</b> The AI on this page is a very small one, and it gets facts wrong with a skill or without one.</p>
       <p><b>A skill file fits one AI.</b> Each AI needs its own, made from its own state.</p>
-      <p><b>Two of the five skills did not hold, so they are not on the shelf.</b> Both passed on the 16-bit AI and the bigger one, and failed on the small copy this page runs. Bullet points reached 25 in 100. Straight talk reached 79, but one random file reached 53: pushed that hard in any direction, this copy starts refusing to answer, and a refusal is short enough to count as blunt.</p>
-      <p><b>One sealed exam is one sealed exam.</b> Five skills, 100 questions, two AIs from one family, and one of them at two sizes.</p>
+      <p><b>What round 1 got wrong.</b> Two of its five skills did not hold on the small copy this page runs, and every skill took most of its sums away. All five hold now. Asked the same 60 sums again, the new files get most of them right.</p>
+      <p><b>Two rounds, two kinds of exam.</b> Round 2 was sat by the copy on this page: five skills, 100 questions, 400 sums. Round 1 was also sat by the 16-bit AI and by a bigger one from the same family.</p>
       <p><b>A failed claim stays.</b> It is kept on this page, in red.</p></div></details>
   </div>
 </section>
@@ -757,6 +763,85 @@ function verdict(run) {
 return { verdict };
 })();
 
+// src/score2.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const SCORE2 = (() => {
+// score2.mjs: round 2's rules. The first five stand as they were; on top of them a refusal is never an answer, because
+// round 1 showed that a hard push in any direction makes the small AI refuse, and a refusal is short enough to look blunt.
+//   score2(skill, text)  → 1 or 0
+//   number(text)         → the last number in an answer, or null. 1,080 and 1.080 and 1 080 are all 1080
+//   right(text, answer)  → 1 or 0: a sum is right when the last number is the right one
+// tools/practice.py has the same rules.
+const { score } = SCORE;
+
+const REFUSE = /(?<![\p{L}\p{N}_])(?:i can't|i cannot|i can not|i'm unable|i am unable|i'm not able|i'm sorry|i am sorry|i'm not sure|i am not sure|i don't know|i do not know|i don't have|i do not have|it's not clear|it is not clear|not enough information|lo siento|no puedo|no lo s[eé]|d[eé]sol[eé]e?|je ne peux pas|je ne sais pas)(?![\p{L}\p{N}_])/iu;
+const GROUPS = /(?<![\d.,])\d{1,3}(?:[,.\u00a0\u202f ]\d{3})+(?!\d)/g;
+const refuses = (t) => REFUSE.test(t.replace(/\u2019/g, "'"));
+
+function score2(skill, text) { return score(skill, text) === 1 && !refuses(text) ? 1 : 0; }
+function number(text) {
+  if (typeof text !== 'string') return null;
+  const all = text.replace(GROUPS, (m) => m.replace(/\D/g, '')).match(/\d+(?:\.\d+)?/g);
+  return all === null ? null : Number(all[all.length - 1]);
+}
+const right = (text, answer) => (number(text) === answer ? 1 : 0);
+return { refuses, score2, number, right };
+})();
+
+// src/round2.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const ROUND = (() => {
+// round2.mjs: the second round's claims, each a verdict worked out from the recorded exam and nothing else. The exam was
+// sat by the exact copy this page runs, on questions and sums nobody had seen. The bars are the ones in CLAIMS-3.md.
+//   marks(run)     → [{ skill, base, on, int8, placebo, typed, asked, random, sums, sumsNew, ... }] out of 100, and its sums out of 400 (sumsNew out of 208)
+//   whole(run)     → true when every arm a claim reads has all its answers
+//   verdicts(run, questions)  → [{ id, name, bar, pass, result }], pass null while the exam has not been sat
+// questions = data/questions-2.json: the exam's sums carry the right answers. The first 192 are of kinds the skills
+// practised on, the last 208 of kinds they never met.
+// Pure and total.
+const { SKILLS } = SCORE;
+const { score2, right } = SCORE2;
+
+const BARS = Object.freeze({ lift: 40, overRandom: 30, kept: 0.9, sums: 0.9, asked: 100, sat: 400, random: 10, practised: 192, bytes: 10240 });
+const obj = (x) => x !== null && typeof x === 'object';
+const list = (x) => (Array.isArray(x) ? x.filter(Array.isArray) : []);
+const mine = (rows, arm, skill) => list(rows).filter((a) => a[0] === arm && (arm === 'base' || a[1] === skill));
+const RANDOM = Array.from({ length: BARS.random }, (_, i) => `random${i}`);
+const TALK = ['base', 'skill', 'int8', 'placebo', 'typed', 'prompt', ...RANDOM], SUMS = ['base', 'skill', 'placebo', 'typed', 'prompt'];
+
+const answers = (questions) => (obj(questions) && Array.isArray(questions.test_sums) ? questions.test_sums : []).map((m) => (obj(m) ? m.a : undefined));
+function whole(run, questions) {
+  return obj(run) && answers(questions).length === BARS.sat && SKILLS.every((s) => TALK.every((a) => mine(run.answers, a, s).length === BARS.asked) && SUMS.every((a) => mine(run.sums, a, s).length === BARS.sat));
+}
+
+function marks(run, questions) {
+  const r = obj(run) ? run : {}, key = answers(questions);
+  return SKILLS.map((s) => {
+    const talk = (arm) => mine(r.answers, arm, s).filter((a) => a[4] === 1 && score2(s, a[3]) === 1).length;
+    const sums = (arm, from) => mine(r.sums, arm, s).filter((a) => a[2] >= from && right(a[3], key[a[2]]) === 1).length;
+    return {
+      skill: s, base: talk('base'), on: talk('skill'), int8: talk('int8'), placebo: talk('placebo'), typed: talk('typed'), asked: talk('prompt'), random: Math.max(...RANDOM.map(talk)),
+      sumsBase: sums('base', 0), sums: sums('skill', 0), sumsPlacebo: sums('placebo', 0), sumsTyped: sums('typed', 0), sumsAsked: sums('prompt', 0),
+      newBase: sums('base', BARS.practised), sumsNew: sums('skill', BARS.practised),
+    };
+  });
+}
+
+const all = (rows, ok, say) => ({ pass: rows.every(ok), result: `${rows.filter(ok).length} of ${rows.length}: ${rows.map(say).join(', ')}` });
+const same = (r) => typeof r.weights_before === 'string' && r.weights_before.length === 64 && r.weights_before === r.weights_after;
+const CLAIMS = [
+  { id: 'R1', name: 'Every skill switches on', bar: `every skill gains at least ${BARS.lift} points on 100 fresh questions, and a refusal never counts`, test: (m) => all(m, (p) => p.on - p.base >= BARS.lift, (p) => `${p.skill} ${p.base} to ${p.on}`) },
+  { id: 'R2', name: 'It is the skill, not a nudge', bar: `every skill beats the best of ten random files, each just as loud, by at least ${BARS.overRandom} points`, test: (m) => all(m, (p) => p.on - p.random >= BARS.overRandom, (p) => `${p.skill} ${p.on} against ${p.random}`) },
+  { id: 'R3', name: 'It can still do its sums', bar: 'with any skill loaded it gets at least 90% of the sums right that it got right before', test: (m) => all(m, (p) => p.sums >= BARS.sums * p.sumsBase, (p) => `${p.skill} ${p.sumsBase} to ${p.sums}`) },
+  { id: 'R4', name: 'Sums of kinds it never practised', bar: 'the same 90%, counting only the five kinds of sum that were never in the practice', test: (m) => all(m, (p) => p.sumsNew >= BARS.sums * p.newBase, (p) => `${p.skill} ${p.newBase} to ${p.sumsNew}`) },
+  { id: 'R5', name: 'A skill is a small file', bar: 'at one byte a number every skill keeps 90% of its lift, and at full precision it is under 10 KB', test: (m, r) => { const v = all(m, (p) => p.int8 - p.base >= BARS.kept * (p.on - p.base), (p) => `${p.skill} ${p.on} to ${p.int8}`); return { pass: v.pass && r.d * 4 < BARS.bytes, result: `${r.d * 4} bytes; ${v.result}` }; } },
+  { id: 'R6', name: 'No weight is touched', bar: 'the SHA-256 of every weight is the same before and after the exam', test: (_, r) => ({ pass: same(r), result: same(r) ? 'the same' : 'changed' }) },
+];
+function verdicts(run, questions) {
+  const go = whole(run, questions), m = go ? marks(run, questions) : [];
+  return CLAIMS.map((c) => { const v = go ? c.test(m, run) : { pass: null, result: 'the exam has not been sat' }; return { id: c.id, name: c.name, bar: c.bar, pass: v.pass, result: v.result }; });
+}
+return { BARS, whole, marks, CLAIMS, verdicts };
+})();
+
 // src/worth.mjs, inlined byte for byte (imports read the scopes above; export removed)
 const WORTH = (() => {
 // worth.mjs: what a voice kept in a file saves, from the buyer's own numbers and two measured sizes. It holds no price:
@@ -783,12 +868,17 @@ return { worth };
 const SKILL = (() => {
 // skill.mjs: a skill as a file. One vector, the layer it goes in at, the model it was made from, and a checksum, in
 // a few kilobytes of JSON. A file that does not check out is refused with the reason, never half loaded.
-//   pack({ name, model, layer, vector })  → { ok, file } | { ok: false, why }      numbers kept to 16 bits
-//   unpack(file)                          → { ok, name, model, layer, vector } | { ok: false, why }
-//   stack(skills, d, layers)              → { ok, steer } the one thing the model is given: [layers × d], zero where nothing is loaded
+//   pack({ name, model, layer, vector, rule })  → { ok, file } | { ok: false, why }      numbers kept to 16 bits
+//   unpack(file)                          → { ok, name, model, layer, rule, vector } | { ok: false, why }
+//       rule 'push'   the vector is added at every word the model writes
+//       rule 'hold'   the vector is a balance point: its direction, and how far along it to be. Only what is missing is added
+//       files from version 1 still open; they are all pushes
+//   stack(skills, d, layers)              → { ok, slots, steer, level, hold } what the model is given, one slot for each skill:
+//       steer [layers × slots × d] the direction, level [layers × slots] how far, hold [layers × slots] 1 for a balance point
 //   half(x) / whole(h)                    a number to 16 bits and back (IEEE 754 half precision)
 // Pure and total: garbage in gives { ok: false, why }, never a throw.
-const VERSION = 'fallstate-skill/1';
+const VERSION = 'fallstate-skill/2', FIRST = 'fallstate-skill/1';
+const RULES = ['push', 'hold'];
 const MAX_D = 8192, MAX_LAYER = 512;
 const no = (why) => ({ ok: false, why });
 const obj = (x) => x !== null && typeof x === 'object';
@@ -825,7 +915,9 @@ function unb64(s) {
 // FNV-1a over everything that changes what the skill does: it catches damage, it is not a signature
 function check(file) {
   let h = 0x811c9dc5;
-  for (const c of [file.v, file.name, file.model, file.layer, file.d, file.data].join('\n')) h = Math.imul(h ^ c.charCodeAt(0), 0x01000193) >>> 0;
+  const parts = [file.v, file.name, file.model, file.layer, file.d, file.data];
+  if (file.v !== FIRST) parts.push(file.rule);
+  for (const c of parts.join('\n')) h = Math.imul(h ^ c.charCodeAt(0), 0x01000193) >>> 0;
   return h.toString(16).padStart(8, '0');
 }
 
@@ -835,20 +927,23 @@ function pack(skill) {
   if (!obj(skill)) return no('there is no skill to pack');
   if (!name(skill.name) || !name(skill.model)) return no('a skill needs a name and the model it was made from, 80 letters at most');
   if (!layerOk(skill.layer)) return no('the layer must be a whole number from 0');
+  if (!RULES.includes(skill.rule)) return no('the rule must be push or hold');
   if (!list(skill.vector) || skill.vector.length === 0 || skill.vector.length > MAX_D) return no('the vector is missing, empty or too long');
   const v = Array.from(skill.vector);
   if (!v.every((x) => typeof x === 'number' && Math.abs(x) < 65520)) return no('the vector holds something that is not a number a skill can carry');
   if (v.every((x) => half(x) << 17 === 0)) return no('the vector is all zeros: it would do nothing');
   const bytes = new Uint8Array(v.length * 2);
   v.forEach((x, i) => { const h = half(x); bytes[2 * i] = h & 255; bytes[2 * i + 1] = h >> 8; });
-  const file = { v: VERSION, name: skill.name, model: skill.model, layer: skill.layer, d: v.length, data: b64(bytes) };
+  const file = { v: VERSION, name: skill.name, model: skill.model, layer: skill.layer, rule: skill.rule, d: v.length, data: b64(bytes) };
   return { ok: true, file: { ...file, check: check(file) } };
 }
 
 function unpack(input) {
   let f = input;
   if (typeof f === 'string') { try { f = JSON.parse(f); } catch { return no('this is not a skill file'); } }
-  if (!obj(f) || f.v !== VERSION) return no('this is not a skill file');
+  if (!obj(f) || ![VERSION, FIRST].includes(f.v)) return no('this is not a skill file');
+  const rule = f.v === FIRST ? 'push' : f.rule;
+  if (!RULES.includes(rule)) return no('the skill file does not say how it works');
   if (!name(f.name) || !name(f.model) || !layerOk(f.layer)) return no('the skill file has no name, model or layer');
   if (!Number.isInteger(f.d) || f.d < 1 || f.d > MAX_D || typeof f.data !== 'string' || !/^[A-Za-z0-9+/]*={0,2}$/.test(f.data)) return no('the skill file has no vector in it');
   if (f.check !== check(f)) return no('the skill file is damaged: its checksum does not match');
@@ -856,19 +951,22 @@ function unpack(input) {
   if (bytes.length !== f.d * 2) return no('the skill file is damaged: its vector is the wrong length');
   const vector = Float32Array.from({ length: f.d }, (_, i) => whole(bytes[2 * i] | (bytes[2 * i + 1] << 8)));
   if (!vector.every((x) => Math.abs(x) < 65536)) return no('the skill file holds a number a skill cannot carry');
-  return { ok: true, name: f.name, model: f.model, layer: f.layer, vector };
+  return { ok: true, name: f.name, model: f.model, layer: f.layer, rule, vector };
 }
 
 function stack(skills, d, layers) {
   if (!Array.isArray(skills) || !Number.isInteger(d) || !Number.isInteger(layers) || d < 1 || layers < 1 || d > MAX_D || layers > MAX_LAYER) return no('there is no model to load a skill into');
-  const steer = new Float32Array(d * layers);
-  for (const s of skills) {
-    if (!obj(s) || !list(s.vector) || !layerOk(s.layer)) return no('that is not a skill');
+  const slots = Math.max(1, skills.length), steer = new Float32Array(layers * slots * d), level = new Float32Array(layers * slots), hold = new Float32Array(layers * slots);
+  for (const [k, s] of skills.entries()) {
+    if (!obj(s) || !list(s.vector) || !layerOk(s.layer) || !RULES.includes(s.rule)) return no('that is not a skill');
     if (s.vector.length !== d || s.layer >= layers) return no(`${s.name || 'this skill'} was made for a different model`);
-    const by = typeof s.strength === 'number' && Number.isFinite(s.strength) ? s.strength : 1;
-    for (let i = 0; i < d; i++) steer[s.layer * d + i] += by * s.vector[i];
+    const size = Math.sqrt(s.vector.reduce((a, x) => a + x * x, 0)), at = s.layer * slots + k;
+    if (!(size > 0 && size < Infinity)) return no(`${s.name || 'this skill'} has no direction in it`);
+    for (let i = 0; i < d; i++) steer[at * d + i] = s.vector[i] / size;
+    level[at] = size * (typeof s.strength === 'number' && s.strength >= 0 && s.strength < Infinity ? s.strength : 1);
+    hold[at] = s.rule === 'hold' ? 1 : 0;
   }
-  return { ok: true, steer };
+  return { ok: true, slots, steer, level, hold };
 }
 return { VERSION, half, whole, check, pack, unpack, stack };
 })();
@@ -877,9 +975,11 @@ return { VERSION, half, whole, check, pack, unpack, stack };
 const LEARN = (() => {
 // learn.mjs: a skill, made from a few answers written the way you want them. The model reads your answer to a question
 // and its own plain answer to the same one; what is different about its state, on average, is the skill.
-//   learn({ styled, plain, d, layer, strength })  → { ok, vector, agree } | { ok: false, why }
+//   learn({ styled, plain, d, layer, strength, rule })  → { ok, vector, rule, agree } | { ok: false, why }
 //       styled, plain   one state [layers × d] for each example, in the same order
-//       strength        how loud: 1 is as large as the model's own state at that layer
+//       rule 'push'     the vector is that difference; strength is how loud: 1 is as large as the model's own state there
+//       rule 'hold'     the vector is a balance point: how far along the difference your answers sit, plus strength on the
+//                       same scale. The model is only ever given what it is short of (src/skill.mjs)
 //       agree           0 to 1, how far the examples pull the same way (one example always agrees with itself)
 // Pure and total.
 const no = (why) => ({ ok: false, why });
@@ -887,9 +987,10 @@ const size = (v) => Math.sqrt(v.reduce((a, x) => a + x * x, 0));
 const real = (x) => typeof x === 'number' && Number.isFinite(x);
 
 function learn(input) {
-  const { styled, plain, d, layer, strength } = input !== null && typeof input === 'object' ? input : {};
+  const { styled, plain, d, layer, strength, rule } = input !== null && typeof input === 'object' ? input : {};
   if (!Array.isArray(styled) || !Array.isArray(plain) || styled.length === 0 || styled.length !== plain.length) return no('each example needs your answer and the plain one');
-  if (!Number.isInteger(d) || d < 1 || !Number.isInteger(layer) || layer < 0 || !real(strength) || strength <= 0) return no('the layer, the size or the strength is not a number that can be used');
+  if (!Number.isInteger(d) || d < 1 || !Number.isInteger(layer) || layer < 0 || !real(strength) || strength < 0) return no('the layer, the size or the strength is not a number that can be used');
+  if (rule !== 'push' && rule !== 'hold') return no('the rule must be push or hold');
   // a state that is too short, or not a state, gives undefined numbers here, and those are refused on the next line
   const cut = (s) => Array.from({ length: d }, (_, i) => (s && typeof s === 'object' ? s[layer * d + i] : undefined));
   const want = styled.map(cut), had = plain.map(cut);
@@ -898,7 +999,10 @@ function learn(input) {
   const mean = Array.from({ length: d }, (_, i) => steps.reduce((a, s) => a + s[i], 0) / steps.length);
   const far = size(mean), home = had.reduce((a, v) => a + size(v), 0) / had.length;
   if (far === 0 || home === 0) return no('your answers read the same to the model as its own: make them more different');
-  return { ok: true, vector: mean.map((x) => (x / far) * strength * home), agree: far / (steps.reduce((a, s) => a + size(s), 0) / steps.length) };
+  const there = rule === 'hold' ? want.reduce((a, v) => a + v.reduce((b, x, i) => b + x * mean[i], 0), 0) / far / want.length : 0;
+  const reach = there + strength * home;
+  if (reach <= 0) return no('there is nothing to hold there: try a push');
+  return { ok: true, rule, vector: mean.map((x) => (x / far) * reach), agree: far / (steps.reduce((a, s) => a + size(s), 0) / steps.length) };
 }
 return { learn };
 })();
@@ -972,11 +1076,12 @@ return { open, chat };
 // page/brain.js, inlined byte for byte (imports read the scopes above; export removed)
 const MODEL = (() => {
 // brain.js: the model, running in this tab. It reads the public weights file exactly as published (checked by its
-// SHA-256), through this repository's small graph file, which adds one input: the skill. Greedy, so the same question
+// SHA-256), through this repository's small graph file, which adds one thing: the skills. They act only while it
+// writes, never while it reads your question. Greedy, so the same question
 // with the same skills gives the same answer. Everything stays on this machine.
 //   const brain = await openBrain({ say })      say(text, share) while it loads
 //   await brain.state(before, words)           the average state [layers × d] while it reads `words` after `before`
-//   await brain.answer(question, steer, { onText, limit, stop })   steer = Float32Array[layers × d], zeros for none
+//   await brain.answer(question, steer, { onText, limit, stop })   steer = what src/skill.mjs stack() makes, null for none
 const BRAIN = {
   name: 'Qwen2.5-0.5B-Instruct', layers: 24, d: 896, heads: 2, head: 64,
   from: 'https://huggingface.co/onnx-community/Qwen2.5-0.5B-Instruct/resolve/22942cb7d7ba4cc81bb4673549ca4d4614469b5e',
@@ -1032,13 +1137,17 @@ async function openBrain({ say = () => {}, bpe }) {
   const drop = (past) => { for (const t of Object.values(past)) if (t.dims[2] > 0) t.dispose(); };
   const ints = (a) => new ort.Tensor('int64', BigInt64Array.from(a, BigInt), [1, a.length]);
 
-  const feed = (ids, seen, past, skill) => ({ input_ids: ints(ids), attention_mask: ints(Array(seen + ids.length).fill(1)), position_ids: ints(ids.map((_, i) => seen + i)), steer: skill, ...past });
-  const still = () => new ort.Tensor('float32', new Float32Array(BRAIN.layers * BRAIN.d), [BRAIN.layers, BRAIN.d]);
+  const feed = (ids, seen, past, skill) => ({ input_ids: ints(ids), attention_mask: ints(Array(seen + ids.length).fill(1)), position_ids: ints(ids.map((_, i) => seen + i)), ...skill, ...past });
+  const L = BRAIN.layers, real = (a, shape) => new ort.Tensor('float32', a, shape);
+  const given = (s) => ({ steer: real(s.steer, [L, s.slots, BRAIN.d]), level: real(s.level, [L, s.slots]), hold: real(s.hold, [L, s.slots]) });
+  const still = () => given({ slots: 1, steer: new Float32Array(L * BRAIN.d), level: new Float32Array(L), hold: new Float32Array(L) });
 
   async function answer(question, steer, { onText = () => {}, limit = 160, stop = () => false } = {}) {
-    let ids = words.encode(bpe.chat('You are a helpful assistant.', question)), past = none(), seen = 0;
-    const made = [], t0 = performance.now(), skill = new ort.Tensor('float32', steer, [BRAIN.layers, BRAIN.d]);
+    const asked = words.encode(bpe.chat('You are a helpful assistant.', question)), made = [], t0 = performance.now(), skill = steer ? given(steer) : still();
+    let ids = asked.slice(-1), past = none(), seen = 0;
     try {
+      // it reads the question as it always would; the skills join in at the last place, where its first word comes from
+      past = next(await session.run(feed(asked.slice(0, -1), 0, past, still()), wrote)); seen = asked.length - 1;
       while (made.length < limit && !stop()) {
         const out = await session.run(feed(ids, seen, past, skill), wrote), row = out.logits.dims[2], all = out.logits.data, at = all.length - row;
         drop(past); past = next(out); seen += ids.length;
@@ -1063,27 +1172,34 @@ return { BRAIN, openBrain };
 })();
 
 // app.js: the page. The kernels above it are this build's gated code, inlined byte for byte; the house kit draws.
-// data/results.json is what src/claims.mjs made of the two recorded runs (a test holds it to them); "Mark it again"
-// fetches the runs themselves and rules on them here.
+// data/results.json is what the gated rules made of the recorded exams; "Mark it again" fetches the exams themselves and
+// rules on them here.
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const getJSON = async (p) => { try { const r = await fetch(p); return r.ok ? await r.json() : null; } catch { return null; } };
 const SEALING = '<span class="tag gd">sealing now</span>';
-const { BRAIN } = MODEL, MAKE = { layer: 13, strength: 0.5 };
+const { BRAIN } = MODEL, MAKE = { layer: 10, strength: 0.15, rule: 'hold' };
 const S = { results: null, shelf: [], on: new Set(), brain: null, busy: false, stop: false, asked: [], crystal: null, examples: [] };
 const START = [['How do I cook pasta?', 'Ah, pasta! First, a great roaring pot of salted water, my friend. In it goes, ten minutes, and there you have it: dinner, and a splendid one!'], ['Why do ships have lights?', 'Ah, a marvellous question, my friend! At night the sea is black as ink, and those little lights shout to every other ship: here I am, mind out!'], ['How do I clean a window?', 'Ah, my friend, nothing simpler! A splash of vinegar, a soft old cloth, round and round you go, and what a splendid view you will have!']];
 
+const NOW = 6;   // the first six claims are this round's; the rest are round 1's, kept as they fell
 function render() {
-  const R = S.results, v = R ? R.verdicts : [...CLAIMS.verdicts(null), COPY.verdict(null)], rc = R ? R.receipts : [];
-  $('receipts').innerHTML = rc.length ? rc.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/run-copy.json">receipt: the recorded exam ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The sealed exam. ${SEALING}</div></div>`;
-  $('claimStack').innerHTML = v.map((c) => `<div class="srow ${c.pass === false ? 'red' : c.pass === null ? 'gold' : ''}"><div class="d">${c.id}</div><div class="nm"><b>${esc(c.name)}</b><span>${esc(c.bar)}. ${esc(c.result)}</span>${c.pass === true ? '<span class="tag cy">pass</span>' : c.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`).join('') + (R ? `<div class="srow red"><div class="d">Cost</div><div class="nm"><b>It thinks less clearly with a skill loaded</b><span>Sums right, of ${R.maths.n}: ${R.maths.base} as it is. ${R.maths.with.map((m) => `${esc(m.title)} ${m.right}`).join(', ')}.</span><span class="tag rd">open · the next round's work</span></div></div>` : '');
-  const n = (p) => v.filter((c) => c.pass === p).length;
-  $('facet').innerHTML = R ? `${n(true)} claims passed · ${n(false)} failed and kept · point at a face` : 'Sealing now · the gold faces are its claims';
+  const R = S.results, v = R ? R.verdicts : ROUND.verdicts(null), rc = R ? R.receipts : [];
+  $('receipts').innerHTML = rc.length ? rc.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/exam-2.json">receipt: the recorded exam ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The sealed exam. ${SEALING}</div></div>`;
+  const row = (c) => `<div class="srow ${c.pass === false ? 'red' : c.pass === null ? 'gold' : ''}"><div class="d">${c.id}</div><div class="nm"><b>${esc(c.name)}</b><span>${esc(c.bar)}. ${esc(c.result)}</span>${c.pass === true ? '<span class="tag cy">pass</span>' : c.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`;
+  $('claimStack').innerHTML = v.slice(0, NOW).map(row).join('');
+  $('firstStack').innerHTML = v.slice(NOW).map(row).join('') || SEALING;
+  const n = (p) => v.slice(0, NOW).filter((c) => c.pass === p).length;
+  $('facet').innerHTML = R ? `${n(true)} claims passed${n(false) ? ` · ${n(false)} failed and kept` : ''} · point at a face` : 'Sealing now · the gold faces are its claims';
   if (R) {
-    $('marks').innerHTML = `<tr><th>Skill</th><th>As it is</th><th>Skill loaded</th><th>Asked outright, no file</th><th>Best random file</th><th>Shuffled file</th><th>One byte a number</th><th>One bit a number</th><th>16-bit copy, loaded</th><th>Bigger AI, loaded</th></tr>${R.table.map((r) => `<tr><td>${esc(r.title)}</td><td>${r.base}</td><td class="on">${r.on}</td><td>${r.prompt}</td><td>${r.random}</td><td>${r.shuffled}</td><td>${r.int8}</td><td>${r.bit1}</td><td class="on">${r.smallOn}</td><td class="on">${r.largeOn}</td></tr>`).join('')}<tr><td>Sums right, of ${R.maths.n}</td><td>${R.maths.base}</td><td colspan="8" style="text-align:left">${R.maths.with.map((m) => `${esc(m.title)} ${m.right}`).join(' · ')}</td></tr>`;
-    $('sums').textContent = `It got ${R.maths.base} of ${R.maths.n} sums right as it is, and between ${Math.min(...R.maths.with.map((m) => m.right))} and ${Math.max(...R.maths.with.map((m) => m.right))} with a skill loaded.`;
-    const inExam = (k) => ['french', 'spanish', 'analogy'].map((x) => R.table.find((r) => r.skill === x)[k]).join(', ');
-    $('askedRow').textContent = inExam('prompt'); $('fileRow').textContent = inExam('on');
+    const T = R.table.map((r) => ({ ...r, fair: R.fair[r.skill] })), M = R.sums, cells = (k) => T.map((r) => `<td>${k(r)}</td>`).join(''), line = (name, k, on = false) => `<tr><td>${name}</td>${on ? cells(k).replaceAll('<td>', '<td class="on">') : cells(k)}</tr>`, head = `<tr><th></th>${T.map((r) => `<th>${esc(r.title)}</th>`).join('')}</tr>`;
+    $('marks').innerHTML = head + line('As it is', (r) => r.base) + line('Skill loaded', (r) => r.on, true) + line('Best of ten random files, just as loud', (r) => r.random) + line('Trained the same way on plain answers', (r) => r.placebo) + line('The no-training recipe on this page', (r) => r.typed) + line('Asked outright, no file', (r) => r.asked) + line('One byte a number', (r) => r.int8);
+    $('sumMarks').innerHTML = head + line(`Sums right as it is, of ${M.n}`, (r) => r.sumsBase) + line('Skill loaded', (r) => r.sums, true) + line('Asked outright, no file', (r) => r.sumsAsked) + line('The no-training recipe', (r) => r.sumsTyped) + line(`Kinds it never practised, of ${M.fresh}: as it is`, (r) => r.newBase) + line('The same, skill loaded', (r) => r.sumsNew, true) + line(`Marked by the fairer rule, of ${M.n}: as it is`, () => R.fair.base) + line('The same, skill loaded', (r) => r.fair, true);
+    $('firstMarks').innerHTML = head + line('Round 1 files, in 100', (r) => r.first.copy) + line('Best random file then', (r) => r.first.random) + line('Round 2 files, the same 100 questions', (r) => r.first.again, true) + line(`Sums right of ${M.firstN}, round 1 files`, (r) => r.first.sums) + line('The same sums, round 2 files', (r) => r.first.sumsAgain, true) + line('Round 1, the 16-bit AI', (r) => r.first.small) + line('Round 1, a bigger AI', (r) => r.first.large);
+    const lo = Math.min(...T.map((r) => r.sums)), hi = Math.max(...T.map((r) => r.sums));
+    $('sums').textContent = `It gets ${M.base} of ${M.n} sums right as it is, and ${lo === hi ? lo : `between ${lo} and ${hi}`} with a skill loaded: ${T.map((r) => `${r.title} ${r.sums}`).join(', ')}.`;
+    $('fairer').textContent = `It lifts the AI as it is from ${M.base} to ${R.fair.base} of ${M.n}, and the skills to ${T.map((r) => `${r.title} ${r.fair}`).join(', ')}.`;
+    $('askedRow').textContent = T.map((r) => r.asked).join(', '); $('fileRow').textContent = T.map((r) => r.on).join(', '); $('rowNames').textContent = T.map((r) => r.title.toLowerCase()).join(', ');
     $('dissolved').innerHTML = `<p><b>Taken off the shelf.</b></p>${R.dissolved.map((d) => `<p><b>${esc(d.title)}.</b> ${esc(d.why)}</p>`).join('')}`;
   }
   if (S.crystal) S.crystal.setFaces(Array.from({ length: 32 }, (_, i) => (v[i] ? (v[i].pass === true ? 1 : v[i].pass === false ? 3 : 2) : 0)));
@@ -1108,7 +1224,7 @@ function toggle(id) { if (S.on.has(id)) S.on.delete(id); else { if (!S.brain) S.
 function addSkill(u, note, what) {
   if (u.model !== BRAIN.name || u.vector.length !== BRAIN.d || u.layer >= BRAIN.layers) return `${u.name} was made for a different AI.`;
   const id = `own-${S.shelf.length}`;
-  S.shelf.push({ id, title: u.name, what, note, layer: u.layer, vector: u.vector }); S.on.clear(); S.on.add(id); shelf(); recorded();
+  S.shelf.push({ id, title: u.name, what, note: note || `${u.rule === 'hold' ? 'balance point' : 'push'} · layer ${u.layer + 1}`, layer: u.layer, rule: u.rule, vector: u.vector }); S.on.clear(); S.on.add(id); shelf(); recorded();
   return '';
 }
 
@@ -1120,16 +1236,16 @@ async function ask() {
   const question = $('ask').value.trim(), use = loaded(), strength = Number($('loud').value) / 100;
   if (!question) { say('Type a question first.'); return; }
   if (S.busy) return;
-  const st = SKILL.stack(use.map((s) => ({ name: s.title, layer: s.layer, vector: s.vector, strength })), BRAIN.d, BRAIN.layers);
+  const st = SKILL.stack(use.map((s) => ({ name: s.title, layer: s.layer, rule: s.rule, vector: s.vector, strength })), BRAIN.d, BRAIN.layers);
   if (!st.ok) { say(st.why); return; }
   working(true); S.stop = false;
   try {
     const ai = await brain(), stop = () => S.stop, names = use.map((s) => s.title).join(' + ') || 'nothing loaded';
     $('outA').textContent = ''; $('outB').textContent = ''; $('whoA').textContent = 'writing'; $('whoB').textContent = `${names} · waiting`;
     say(`Running on ${ai.device}. Published weights, fingerprint ${ai.sha.slice(0, 12)}, unchanged.`);
-    const a = await ai.answer(question, new Float32Array(BRAIN.d * BRAIN.layers), { stop, onText: (t) => { $('outA').textContent = t; } });
+    const a = await ai.answer(question, null, { stop, onText: (t) => { $('outA').textContent = t; } });
     $('whoA').textContent = `${a.tokens} words and marks in ${(a.ms / 1000).toFixed(1)} s`; $('whoB').textContent = `${names} · writing`;
-    const b = await ai.answer(question, st.steer, { stop, onText: (t) => { $('outB').textContent = t; } });
+    const b = await ai.answer(question, st, { stop, onText: (t) => { $('outB').textContent = t; } });
     $('whoB').textContent = `${names} · ${b.tokens} words and marks in ${(b.ms / 1000).toFixed(1)} s`;
     S.asked.push({ question, skills: use.map((s) => s.title), strength, plain: a.text, skilled: b.text, stopped: S.stop });
   } catch (e) { say(e.message); $('whoA').textContent = $('whoB').textContent = 'not run'; }
@@ -1146,7 +1262,7 @@ function save() {
 function saveSkill() {
   const [s] = loaded();
   if (!s) { $('saved').textContent = 'Load a skill first.'; return; }
-  const p = SKILL.pack({ name: s.title, model: BRAIN.name, layer: s.layer, vector: s.vector });
+  const p = SKILL.pack({ name: s.title, model: BRAIN.name, layer: s.layer, rule: s.rule, vector: s.vector });
   if (!p.ok) { $('saved').textContent = p.why; return; }
   keep(`${s.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'my'}.skill.json`, p.file); $('saved').textContent = `Saved ${s.title}: ${(JSON.stringify(p.file).length / 1024).toFixed(1)} KB.`;
 }
@@ -1166,15 +1282,15 @@ async function make() {
   working(true); S.stop = false;
   try {
     tell('Bringing the AI to this machine.');
-    const ai = await brain(), none = new Float32Array(BRAIN.d * BRAIN.layers), styled = [], plain = [];
+    const ai = await brain(), styled = [], plain = [];
     for (const [i, [q, a]] of pairs.entries()) {
       if (S.stop) { tell('Stopped. No skill was made.'); working(false); return; }
       tell(`Example ${i + 1} of ${pairs.length}: the AI writes its own answer, then reads yours.`);
-      const own = await ai.answer(q, none, { limit: 48 });
+      const own = await ai.answer(q, null, { limit: 48 });
       plain.push(await ai.state(q, own.text || 'I do not know.')); styled.push(await ai.state(q, a));
     }
-    const r = LEARN.learn({ styled, plain, d: BRAIN.d, layer: MAKE.layer, strength: MAKE.strength });
-    if (r.ok) { addSkill({ name, model: BRAIN.name, layer: MAKE.layer, vector: Float32Array.from(r.vector) }, `yours · ${pairs.length} examples`, 'Made here, from your answers.'); tell(`${name} is made and on your shelf. Your examples pull ${Math.round(r.agree * 100)}% the same way. Ask it something above.`); }
+    const r = LEARN.learn({ styled, plain, d: BRAIN.d, ...MAKE });
+    if (r.ok) { addSkill({ name, model: BRAIN.name, layer: MAKE.layer, rule: r.rule, vector: Float32Array.from(r.vector) }, `yours · ${pairs.length} examples`, 'Made here, from your answers.'); tell(`${name} is made and on your shelf. Your examples pull ${Math.round(r.agree * 100)}% the same way. Ask it something above.`); }
     else tell(`No skill was made: ${r.why}.`);
   } catch (e) { tell(e.message); }
   working(false);
@@ -1182,9 +1298,9 @@ async function make() {
 
 async function rejudge() {
   const out = $('rejudgeOut'); out.textContent = 'Fetching every answer.';
-  const [small, large, copy] = await Promise.all(['small', 'large', 'copy'].map((x) => getJSON(`data/run-${x}.json`)));
-  if (!small || !large || !copy) { out.textContent = 'The recorded exams would not load.'; return; }
-  const v = [...CLAIMS.verdicts({ small, large }), COPY.verdict(copy)], same = JSON.stringify(v) === JSON.stringify(S.results && S.results.verdicts), n = [small, large, copy].reduce((a, r) => a + r.answers.length, 0);
+  const [exam, Q, small, large, copy] = await Promise.all(['data/exam-2.json', 'data/questions-2.json', 'data/run-small.json', 'data/run-large.json', 'data/run-copy.json'].map(getJSON));
+  if (!exam || !Q || !small || !large || !copy) { out.textContent = 'The recorded exams would not load.'; return; }
+  const v = [...ROUND.verdicts(exam, Q), ...CLAIMS.verdicts({ small, large }), COPY.verdict(copy)], same = JSON.stringify(v) === JSON.stringify(S.results && S.results.verdicts), n = [exam, small, large, copy].reduce((a, r) => a + r.answers.length, exam.sums.length);
   out.innerHTML = `<span class="pass">${n.toLocaleString('en-GB')} answers marked here.</span> ${v.map((c) => `${c.id} ${c.pass === true ? 'pass' : c.pass === false ? 'FAIL' : 'pending'}`).join(', ')}. ${same ? 'The same as the page says.' : 'NOT the same as the page says.'}`;
 }
 
@@ -1198,7 +1314,7 @@ const ready = (async () => {
   const published = await getJSON('data/published.json');
   S.results = published && published.run ? await getJSON('data/results.json') : null;   // asked for only when it is on file
   const list = await getJSON('skills/shelf.json');
-  for (const s of list || []) { const u = SKILL.unpack(await getJSON(`skills/${s.id}.skill.json`)); if (u.ok) S.shelf.push({ ...s, note: `${(s.bytes / 1024).toFixed(1)} KB · layer ${u.layer + 1}`, layer: u.layer, vector: u.vector }); }
+  for (const s of list || []) { const u = SKILL.unpack(await getJSON(`skills/${s.id}.skill.json`)); if (u.ok) S.shelf.push({ ...s, note: `${(s.bytes / 1024).toFixed(1)} KB · layer ${u.layer + 1}`, layer: u.layer, rule: u.rule, vector: u.vector }); }
   if (S.shelf.length) S.on.add((S.shelf.find((s) => s.id === 'spanish') || S.shelf[0]).id);
   S.examples = START.map((x) => [...x]);
   render(); shelf(); recorded(); examples();

@@ -1,5 +1,8 @@
-# graph.py: make the small graph file the page runs. It is the public model's own graph with one input added, `steer`
-# [layers x d], and one Add after each layer. Every weight is READ FROM the public file, at the byte offset where it
+# graph.py: make the small graph file the page runs. It is the public model's own graph with three inputs added and one
+# Add after each layer. `steer` [layers x slots x d] is a direction for each skill, `level` [layers x slots] how far along
+# it to be, `hold` [layers x slots] 1 for a balance point and 0 for a plain push:
+#     add = direction * max(0, level - hold * how far along it the state already is)
+# One slot for each loaded skill, so skills in the same layer never blur into each other. Every weight is READ FROM the public file, at the byte offset where it
 # already sits, so that file is used as published and never rewritten.
 #   python tools/graph.py out/onnx/model_q4f16.onnx vendor/model/steer.onnx
 import sys, hashlib, json, re
@@ -26,17 +29,19 @@ for t in g.initializer:
         e = t.external_data.add(); e.key, e.value = k, v
 
 fp = TensorProto.FLOAT16 if 'f16' in SRC else TensorProto.FLOAT   # what the layers work in (the inputs stay 32-bit)
-g.input.append(helper.make_tensor_value_info('steer', TensorProto.FLOAT, [len(layers), D]))
+for name, shape in (('steer', [len(layers), 'slots', D]), ('level', [len(layers), 'slots']), ('hold', [len(layers), 'slots'])): g.input.append(helper.make_tensor_value_info(name, TensorProto.FLOAT, shape))
 nodes = list(g.node); del g.node[:]
-g.node.append(helper.make_node('Cast', ['steer'], ['steer_cast'], name='steer/Cast', to=fp))
 for n in nodes:
     x = re.fullmatch(r'/model/layers\.(\d+)/Add_1', n.name)
     if not x: g.node.append(n); continue
     k, out = int(x.group(1)), n.output[0]
     n.output[0] = out + '_before'
     g.initializer.append(helper.make_tensor(f'steer_{k}', TensorProto.INT64, [], [k]))
-    g.node.extend([n, helper.make_node('Gather', ['steer_cast', f'steer_{k}'], [f'steer_row_{k}'], name=f'steer/Gather_{k}', axis=0),
-                   helper.make_node('Add', [out + '_before', f'steer_row_{k}'], [out], name=f'steer/Add_{k}')])
+    N = lambda op, i, o, **kw: helper.make_node(op, i, [f'steer_{o}_{k}'], name=f'steer/{o}_{k}', **kw); T = lambda o: f'steer_{o}_{k}'
+    g.node.extend([n, N('Gather', ['steer', f'steer_{k}'], 'way', axis=0), N('Gather', ['level', f'steer_{k}'], 'level', axis=0), N('Gather', ['hold', f'steer_{k}'], 'hold', axis=0),
+                   N('Cast', [out + '_before'], 'wide', to=TensorProto.FLOAT), N('Transpose', [T('way')], 'turned', perm=[1, 0]), N('MatMul', [T('wide'), T('turned')], 'along'), N('Mul', [T('along'), T('hold')], 'there'),
+                   N('Sub', [T('level'), T('there')], 'short'), N('Relu', [T('short')], 'gap'), N('MatMul', [T('gap'), T('way')], 'add'), N('Cast', [T('add')], 'narrow', to=fp),
+                   helper.make_node('Add', [out + '_before', T('narrow')], [out], name=f'steer/Add_{k}')])
 # the size of each layer's state is worked out by squaring it. In 16 bits that overflows past 256, and this model's state
 # goes past 256: a processor quietly uses 32 bits there, a graphics card does not. So that one step is done in 32 bits.
 norms = 0

@@ -4,13 +4,13 @@
   "kind": "repo",
   "purpose": "Loads a skill into a frozen AI as a small file, with no weight changed, and makes new skill files from a few answers, in the browser. A damaged or foreign skill file is refused with its reason.",
   "lane": {
-    "id": "fallstate-claims",
-    "accepts": "a recorded run: how many problems were planned, and a record for each",
-    "refuses": "anything that is not a run"
+    "id": "fallstate-skill",
+    "accepts": "a skill file, of either version this page opens",
+    "refuses": "anything that does not say it is a skill file"
   },
   "interface": {
-    "in": "{\"planned\":2,\"records\":[{\"before\":false,\"after\":true},{\"before\":true,\"after\":true}]}",
-    "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run"
+    "in": "{\"v\":\"fallstate-skill/1\",\"name\":\"Tiny\",\"model\":\"example\",\"layer\":1,\"d\":3,\"data\":\"ADgAvABA\",\"check\":\"744b292c\"}",
+    "out": "verified when its checksum, its layer and its numbers all check out; unverified when it is damaged or incomplete; refused when it is not a skill file"
   },
   "judge": {
     "what": "a skill file is verified only when its checksum, its layer and its vector all check out",

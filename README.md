@@ -6,8 +6,9 @@ Load a skill into a frozen AI the way you load a file. A few kilobytes, no weigh
 Make your own from a few answers written the way you want them.
 
 - **The page** is the product: pick a skill, ask a question, read both answers, save them; or write your own skill and keep the file.
-- **The claims** are in `CLAIMS.md` and `CLAIMS-2.md`, each sealed (`SEAL.json`, `SEAL-2.json`) before its exam. The recorded answers are in `data/run-small.json`, `data/run-large.json` and `data/run-copy.json`; `src/claims.mjs` and `src/copy.mjs` mark them.
-- **The result.** S1 to S5 pass: five skills of five, on a 0.5B and a 1.5B AI at 16 bits. S6 fails: on the 4-bit copy the page runs, three of five hold (Spanish 0 to 97 in 100, French 0 to 100, paint a picture 8 to 78). Bullet points and straight talk do not, and are not on the shelf. A loaded skill also costs the small AI its sums.
+- **The claims** are in `CLAIMS.md`, `CLAIMS-2.md` and `CLAIMS-3.md`, each sealed (`SEAL.json`, `SEAL-2.json`, `SEAL-3.json`) before its exam. The recorded answers are in `data/exam-2.json` (round 2, the page's numbers) and `data/run-*.json` (round 1). `src/round2.mjs`, `src/claims.mjs` and `src/copy.mjs` mark them. `src/score3.mjs` is a fairer rule for sums, written after the exam and shown beside the sealed marks.
+- **Round 2.** A skill is one list of 896 numbers, trained with every weight frozen on answers that show the skill and are right. It acts only while the AI writes, as a push or as a balance point that adds only what is missing.
+- **The result.** On 100 fresh questions the five skills go from 0, 0, 0, 0 and 3 in 100 to 92 (straight talk), 91 (Spanish), 88 (bullet points), 95 (French) and 68 (paint a picture). R1, R2, R5 and R6 passed. **R3 and R4 failed:** of 400 fresh sums the AI gets 292 with no file, and 255, 220, 303, 256 and 205 with one. Only bullet points kept nine in ten. Round 1's files left it between 5 and 27 of 60.
 - **The skills** are in `skills/`. `src/skill.mjs` reads and checks them.
 
 ```
@@ -16,7 +17,10 @@ node scripts/seal.mjs --check        nothing sealed has changed
 node scripts/walk.mjs                use the page in Chrome, with the real model
 python tools/steer.py dev|test ...   make the skills and sit the first exam, on a graphics card
 python tools/steer4.py dev|test ...  the same, from the page's own 4-bit copy
-python tools/graph.py ...            the graph that takes a skill, from the published model
+python tools/graph.py ...            the graph that takes skills, from the published model
+python tools/check_graph.py ...      with nothing loaded, that graph scores exactly as the published one
+python tools/practice.py ...         round 2: write the practice, train the skills, tune them, sit the exam
+node scripts/parity.mjs ...          the page's engine in Chrome beside what the exam machine wrote
 ```
 
 Steering a language model by adding a difference of its states is published research: activation addition (Turner and

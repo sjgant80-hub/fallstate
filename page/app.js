@@ -1,25 +1,32 @@
 // app.js: the page. The kernels above it are this build's gated code, inlined byte for byte; the house kit draws.
-// data/results.json is what src/claims.mjs made of the two recorded runs (a test holds it to them); "Mark it again"
-// fetches the runs themselves and rules on them here.
+// data/results.json is what the gated rules made of the recorded exams; "Mark it again" fetches the exams themselves and
+// rules on them here.
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const getJSON = async (p) => { try { const r = await fetch(p); return r.ok ? await r.json() : null; } catch { return null; } };
 const SEALING = '<span class="tag gd">sealing now</span>';
-const { BRAIN } = MODEL, MAKE = { layer: 13, strength: 0.5 };
+const { BRAIN } = MODEL, MAKE = { layer: 10, strength: 0.15, rule: 'hold' };
 const S = { results: null, shelf: [], on: new Set(), brain: null, busy: false, stop: false, asked: [], crystal: null, examples: [] };
 const START = [['How do I cook pasta?', 'Ah, pasta! First, a great roaring pot of salted water, my friend. In it goes, ten minutes, and there you have it: dinner, and a splendid one!'], ['Why do ships have lights?', 'Ah, a marvellous question, my friend! At night the sea is black as ink, and those little lights shout to every other ship: here I am, mind out!'], ['How do I clean a window?', 'Ah, my friend, nothing simpler! A splash of vinegar, a soft old cloth, round and round you go, and what a splendid view you will have!']];
 
+const NOW = 6;   // the first six claims are this round's; the rest are round 1's, kept as they fell
 function render() {
-  const R = S.results, v = R ? R.verdicts : [...CLAIMS.verdicts(null), COPY.verdict(null)], rc = R ? R.receipts : [];
-  $('receipts').innerHTML = rc.length ? rc.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/run-copy.json">receipt: the recorded exam ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The sealed exam. ${SEALING}</div></div>`;
-  $('claimStack').innerHTML = v.map((c) => `<div class="srow ${c.pass === false ? 'red' : c.pass === null ? 'gold' : ''}"><div class="d">${c.id}</div><div class="nm"><b>${esc(c.name)}</b><span>${esc(c.bar)}. ${esc(c.result)}</span>${c.pass === true ? '<span class="tag cy">pass</span>' : c.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`).join('') + (R ? `<div class="srow red"><div class="d">Cost</div><div class="nm"><b>It thinks less clearly with a skill loaded</b><span>Sums right, of ${R.maths.n}: ${R.maths.base} as it is. ${R.maths.with.map((m) => `${esc(m.title)} ${m.right}`).join(', ')}.</span><span class="tag rd">open · the next round's work</span></div></div>` : '');
-  const n = (p) => v.filter((c) => c.pass === p).length;
-  $('facet').innerHTML = R ? `${n(true)} claims passed · ${n(false)} failed and kept · point at a face` : 'Sealing now · the gold faces are its claims';
+  const R = S.results, v = R ? R.verdicts : ROUND.verdicts(null), rc = R ? R.receipts : [];
+  $('receipts').innerHTML = rc.length ? rc.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/exam-2.json">receipt: the recorded exam ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The sealed exam. ${SEALING}</div></div>`;
+  const row = (c) => `<div class="srow ${c.pass === false ? 'red' : c.pass === null ? 'gold' : ''}"><div class="d">${c.id}</div><div class="nm"><b>${esc(c.name)}</b><span>${esc(c.bar)}. ${esc(c.result)}</span>${c.pass === true ? '<span class="tag cy">pass</span>' : c.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`;
+  $('claimStack').innerHTML = v.slice(0, NOW).map(row).join('');
+  $('firstStack').innerHTML = v.slice(NOW).map(row).join('') || SEALING;
+  const n = (p) => v.slice(0, NOW).filter((c) => c.pass === p).length;
+  $('facet').innerHTML = R ? `${n(true)} claims passed${n(false) ? ` · ${n(false)} failed and kept` : ''} · point at a face` : 'Sealing now · the gold faces are its claims';
   if (R) {
-    $('marks').innerHTML = `<tr><th>Skill</th><th>As it is</th><th>Skill loaded</th><th>Asked outright, no file</th><th>Best random file</th><th>Shuffled file</th><th>One byte a number</th><th>One bit a number</th><th>16-bit copy, loaded</th><th>Bigger AI, loaded</th></tr>${R.table.map((r) => `<tr><td>${esc(r.title)}</td><td>${r.base}</td><td class="on">${r.on}</td><td>${r.prompt}</td><td>${r.random}</td><td>${r.shuffled}</td><td>${r.int8}</td><td>${r.bit1}</td><td class="on">${r.smallOn}</td><td class="on">${r.largeOn}</td></tr>`).join('')}<tr><td>Sums right, of ${R.maths.n}</td><td>${R.maths.base}</td><td colspan="8" style="text-align:left">${R.maths.with.map((m) => `${esc(m.title)} ${m.right}`).join(' · ')}</td></tr>`;
-    $('sums').textContent = `It got ${R.maths.base} of ${R.maths.n} sums right as it is, and between ${Math.min(...R.maths.with.map((m) => m.right))} and ${Math.max(...R.maths.with.map((m) => m.right))} with a skill loaded.`;
-    const inExam = (k) => ['french', 'spanish', 'analogy'].map((x) => R.table.find((r) => r.skill === x)[k]).join(', ');
-    $('askedRow').textContent = inExam('prompt'); $('fileRow').textContent = inExam('on');
+    const T = R.table.map((r) => ({ ...r, fair: R.fair[r.skill] })), M = R.sums, cells = (k) => T.map((r) => `<td>${k(r)}</td>`).join(''), line = (name, k, on = false) => `<tr><td>${name}</td>${on ? cells(k).replaceAll('<td>', '<td class="on">') : cells(k)}</tr>`, head = `<tr><th></th>${T.map((r) => `<th>${esc(r.title)}</th>`).join('')}</tr>`;
+    $('marks').innerHTML = head + line('As it is', (r) => r.base) + line('Skill loaded', (r) => r.on, true) + line('Best of ten random files, just as loud', (r) => r.random) + line('Trained the same way on plain answers', (r) => r.placebo) + line('The no-training recipe on this page', (r) => r.typed) + line('Asked outright, no file', (r) => r.asked) + line('One byte a number', (r) => r.int8);
+    $('sumMarks').innerHTML = head + line(`Sums right as it is, of ${M.n}`, (r) => r.sumsBase) + line('Skill loaded', (r) => r.sums, true) + line('Asked outright, no file', (r) => r.sumsAsked) + line('The no-training recipe', (r) => r.sumsTyped) + line(`Kinds it never practised, of ${M.fresh}: as it is`, (r) => r.newBase) + line('The same, skill loaded', (r) => r.sumsNew, true) + line(`Marked by the fairer rule, of ${M.n}: as it is`, () => R.fair.base) + line('The same, skill loaded', (r) => r.fair, true);
+    $('firstMarks').innerHTML = head + line('Round 1 files, in 100', (r) => r.first.copy) + line('Best random file then', (r) => r.first.random) + line('Round 2 files, the same 100 questions', (r) => r.first.again, true) + line(`Sums right of ${M.firstN}, round 1 files`, (r) => r.first.sums) + line('The same sums, round 2 files', (r) => r.first.sumsAgain, true) + line('Round 1, the 16-bit AI', (r) => r.first.small) + line('Round 1, a bigger AI', (r) => r.first.large);
+    const lo = Math.min(...T.map((r) => r.sums)), hi = Math.max(...T.map((r) => r.sums));
+    $('sums').textContent = `It gets ${M.base} of ${M.n} sums right as it is, and ${lo === hi ? lo : `between ${lo} and ${hi}`} with a skill loaded: ${T.map((r) => `${r.title} ${r.sums}`).join(', ')}.`;
+    $('fairer').textContent = `It lifts the AI as it is from ${M.base} to ${R.fair.base} of ${M.n}, and the skills to ${T.map((r) => `${r.title} ${r.fair}`).join(', ')}.`;
+    $('askedRow').textContent = T.map((r) => r.asked).join(', '); $('fileRow').textContent = T.map((r) => r.on).join(', '); $('rowNames').textContent = T.map((r) => r.title.toLowerCase()).join(', ');
     $('dissolved').innerHTML = `<p><b>Taken off the shelf.</b></p>${R.dissolved.map((d) => `<p><b>${esc(d.title)}.</b> ${esc(d.why)}</p>`).join('')}`;
   }
   if (S.crystal) S.crystal.setFaces(Array.from({ length: 32 }, (_, i) => (v[i] ? (v[i].pass === true ? 1 : v[i].pass === false ? 3 : 2) : 0)));
@@ -44,7 +51,7 @@ function toggle(id) { if (S.on.has(id)) S.on.delete(id); else { if (!S.brain) S.
 function addSkill(u, note, what) {
   if (u.model !== BRAIN.name || u.vector.length !== BRAIN.d || u.layer >= BRAIN.layers) return `${u.name} was made for a different AI.`;
   const id = `own-${S.shelf.length}`;
-  S.shelf.push({ id, title: u.name, what, note, layer: u.layer, vector: u.vector }); S.on.clear(); S.on.add(id); shelf(); recorded();
+  S.shelf.push({ id, title: u.name, what, note: note || `${u.rule === 'hold' ? 'balance point' : 'push'} · layer ${u.layer + 1}`, layer: u.layer, rule: u.rule, vector: u.vector }); S.on.clear(); S.on.add(id); shelf(); recorded();
   return '';
 }
 
@@ -56,16 +63,16 @@ async function ask() {
   const question = $('ask').value.trim(), use = loaded(), strength = Number($('loud').value) / 100;
   if (!question) { say('Type a question first.'); return; }
   if (S.busy) return;
-  const st = SKILL.stack(use.map((s) => ({ name: s.title, layer: s.layer, vector: s.vector, strength })), BRAIN.d, BRAIN.layers);
+  const st = SKILL.stack(use.map((s) => ({ name: s.title, layer: s.layer, rule: s.rule, vector: s.vector, strength })), BRAIN.d, BRAIN.layers);
   if (!st.ok) { say(st.why); return; }
   working(true); S.stop = false;
   try {
     const ai = await brain(), stop = () => S.stop, names = use.map((s) => s.title).join(' + ') || 'nothing loaded';
     $('outA').textContent = ''; $('outB').textContent = ''; $('whoA').textContent = 'writing'; $('whoB').textContent = `${names} · waiting`;
     say(`Running on ${ai.device}. Published weights, fingerprint ${ai.sha.slice(0, 12)}, unchanged.`);
-    const a = await ai.answer(question, new Float32Array(BRAIN.d * BRAIN.layers), { stop, onText: (t) => { $('outA').textContent = t; } });
+    const a = await ai.answer(question, null, { stop, onText: (t) => { $('outA').textContent = t; } });
     $('whoA').textContent = `${a.tokens} words and marks in ${(a.ms / 1000).toFixed(1)} s`; $('whoB').textContent = `${names} · writing`;
-    const b = await ai.answer(question, st.steer, { stop, onText: (t) => { $('outB').textContent = t; } });
+    const b = await ai.answer(question, st, { stop, onText: (t) => { $('outB').textContent = t; } });
     $('whoB').textContent = `${names} · ${b.tokens} words and marks in ${(b.ms / 1000).toFixed(1)} s`;
     S.asked.push({ question, skills: use.map((s) => s.title), strength, plain: a.text, skilled: b.text, stopped: S.stop });
   } catch (e) { say(e.message); $('whoA').textContent = $('whoB').textContent = 'not run'; }
@@ -82,7 +89,7 @@ function save() {
 function saveSkill() {
   const [s] = loaded();
   if (!s) { $('saved').textContent = 'Load a skill first.'; return; }
-  const p = SKILL.pack({ name: s.title, model: BRAIN.name, layer: s.layer, vector: s.vector });
+  const p = SKILL.pack({ name: s.title, model: BRAIN.name, layer: s.layer, rule: s.rule, vector: s.vector });
   if (!p.ok) { $('saved').textContent = p.why; return; }
   keep(`${s.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'my'}.skill.json`, p.file); $('saved').textContent = `Saved ${s.title}: ${(JSON.stringify(p.file).length / 1024).toFixed(1)} KB.`;
 }
@@ -102,15 +109,15 @@ async function make() {
   working(true); S.stop = false;
   try {
     tell('Bringing the AI to this machine.');
-    const ai = await brain(), none = new Float32Array(BRAIN.d * BRAIN.layers), styled = [], plain = [];
+    const ai = await brain(), styled = [], plain = [];
     for (const [i, [q, a]] of pairs.entries()) {
       if (S.stop) { tell('Stopped. No skill was made.'); working(false); return; }
       tell(`Example ${i + 1} of ${pairs.length}: the AI writes its own answer, then reads yours.`);
-      const own = await ai.answer(q, none, { limit: 48 });
+      const own = await ai.answer(q, null, { limit: 48 });
       plain.push(await ai.state(q, own.text || 'I do not know.')); styled.push(await ai.state(q, a));
     }
-    const r = LEARN.learn({ styled, plain, d: BRAIN.d, layer: MAKE.layer, strength: MAKE.strength });
-    if (r.ok) { addSkill({ name, model: BRAIN.name, layer: MAKE.layer, vector: Float32Array.from(r.vector) }, `yours · ${pairs.length} examples`, 'Made here, from your answers.'); tell(`${name} is made and on your shelf. Your examples pull ${Math.round(r.agree * 100)}% the same way. Ask it something above.`); }
+    const r = LEARN.learn({ styled, plain, d: BRAIN.d, ...MAKE });
+    if (r.ok) { addSkill({ name, model: BRAIN.name, layer: MAKE.layer, rule: r.rule, vector: Float32Array.from(r.vector) }, `yours · ${pairs.length} examples`, 'Made here, from your answers.'); tell(`${name} is made and on your shelf. Your examples pull ${Math.round(r.agree * 100)}% the same way. Ask it something above.`); }
     else tell(`No skill was made: ${r.why}.`);
   } catch (e) { tell(e.message); }
   working(false);
@@ -118,9 +125,9 @@ async function make() {
 
 async function rejudge() {
   const out = $('rejudgeOut'); out.textContent = 'Fetching every answer.';
-  const [small, large, copy] = await Promise.all(['small', 'large', 'copy'].map((x) => getJSON(`data/run-${x}.json`)));
-  if (!small || !large || !copy) { out.textContent = 'The recorded exams would not load.'; return; }
-  const v = [...CLAIMS.verdicts({ small, large }), COPY.verdict(copy)], same = JSON.stringify(v) === JSON.stringify(S.results && S.results.verdicts), n = [small, large, copy].reduce((a, r) => a + r.answers.length, 0);
+  const [exam, Q, small, large, copy] = await Promise.all(['data/exam-2.json', 'data/questions-2.json', 'data/run-small.json', 'data/run-large.json', 'data/run-copy.json'].map(getJSON));
+  if (!exam || !Q || !small || !large || !copy) { out.textContent = 'The recorded exams would not load.'; return; }
+  const v = [...ROUND.verdicts(exam, Q), ...CLAIMS.verdicts({ small, large }), COPY.verdict(copy)], same = JSON.stringify(v) === JSON.stringify(S.results && S.results.verdicts), n = [exam, small, large, copy].reduce((a, r) => a + r.answers.length, exam.sums.length);
   out.innerHTML = `<span class="pass">${n.toLocaleString('en-GB')} answers marked here.</span> ${v.map((c) => `${c.id} ${c.pass === true ? 'pass' : c.pass === false ? 'FAIL' : 'pending'}`).join(', ')}. ${same ? 'The same as the page says.' : 'NOT the same as the page says.'}`;
 }
 
@@ -134,7 +141,7 @@ const ready = (async () => {
   const published = await getJSON('data/published.json');
   S.results = published && published.run ? await getJSON('data/results.json') : null;   // asked for only when it is on file
   const list = await getJSON('skills/shelf.json');
-  for (const s of list || []) { const u = SKILL.unpack(await getJSON(`skills/${s.id}.skill.json`)); if (u.ok) S.shelf.push({ ...s, note: `${(s.bytes / 1024).toFixed(1)} KB · layer ${u.layer + 1}`, layer: u.layer, vector: u.vector }); }
+  for (const s of list || []) { const u = SKILL.unpack(await getJSON(`skills/${s.id}.skill.json`)); if (u.ok) S.shelf.push({ ...s, note: `${(s.bytes / 1024).toFixed(1)} KB · layer ${u.layer + 1}`, layer: u.layer, rule: u.rule, vector: u.vector }); }
   if (S.shelf.length) S.on.add((S.shelf.find((s) => s.id === 'spanish') || S.shelf[0]).id);
   S.examples = START.map((x) => [...x]);
   render(); shelf(); recorded(); examples();

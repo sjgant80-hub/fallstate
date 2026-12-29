@@ -1,9 +1,9 @@
 // skill.test.mjs: a skill survives the trip into a file and back, and a bad file is refused with its reason.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { VERSION, half, whole, check, pack, unpack, stack } from '../src/skill.mjs';
+import { VERSION, FIRST, half, whole, check, pack, unpack, stack } from '../src/skill.mjs';
 
-const skill = (over = {}) => ({ name: 'Spanish', model: 'tiny', layer: 3, vector: [0.5, -1.25, 0, 2], ...over });
+const skill = (over = {}) => ({ name: 'Spanish', model: 'tiny', layer: 3, rule: 'hold', vector: [0.5, -1.25, 0, 2], ...over });
 const file = (over = {}) => pack(skill(over)).file;
 const signed = (f) => ({ ...f, check: check(f) });
 const why = (r) => { assert.equal(r.ok, false); assert.equal(typeof r.why, 'string'); return r.why; };
@@ -21,7 +21,7 @@ test('a skill goes into a file and comes back, at every length', () => {
     const vector = Array.from({ length: n }, (_, i) => (i + 1) * (i % 2 ? -0.375 : 1.5));
     const p = pack(skill({ vector })); assert.equal(p.ok, true);
     assert.equal(p.file.d, n); assert.equal(p.file.v, VERSION);
-    const u = unpack(p.file); assert.deepEqual([u.ok, u.name, u.model, u.layer, [...u.vector]], [true, 'Spanish', 'tiny', 3, vector]);
+    const u = unpack(p.file); assert.deepEqual([u.ok, u.name, u.model, u.layer, u.rule, [...u.vector]], [true, 'Spanish', 'tiny', 3, 'hold', vector]);
     assert.deepEqual([...unpack(JSON.stringify(p.file)).vector], vector);
     assert.equal(p.file.data, Buffer.from(Uint16Array.from(vector.map(half)).buffer).toString('base64'));
   }
@@ -34,6 +34,8 @@ test('pack refuses what cannot be a skill', () => {
   assert.equal(pack(skill({ name: 'x'.repeat(80) })).ok, true);
   for (const layer of [-1, 1.5, '3', 512, NaN, undefined]) assert.match(why(pack(skill({ layer }))), /layer/);
   assert.equal(pack(skill({ layer: 0 })).ok, true); assert.equal(pack(skill({ layer: 511 })).ok, true);
+  for (const rule of [undefined, 'pull', '', 1]) assert.match(why(pack(skill({ rule }))), /push or hold/);
+  assert.equal(unpack(pack(skill({ rule: 'push' })).file).rule, 'push');
   for (const vector of [null, [], 'abc', {}, new Float32Array(8193).fill(1)]) assert.match(why(pack(skill({ vector }))), /missing, empty or too long/);
   assert.equal(pack(skill({ vector: new Float32Array(8192).fill(1) })).ok, true);
   for (const vector of [[1, NaN], [Infinity], [65520], [-65520], ['1'], [null]]) assert.match(why(pack(skill({ vector }))), /not a number/);
@@ -45,30 +47,39 @@ test('unpack refuses a file that is not one, or has been damaged', () => {
   for (const x of [null, undefined, 7, '', '{', 'null', '[]', {}, { v: 'other' }]) assert.match(why(unpack(x)), /not a skill file/);
   for (const o of [{ name: '' }, { model: 7 }, { layer: -1 }]) assert.match(why(unpack(signed({ ...file(), ...o }))), /no name, model or layer/);
   for (const o of [{ d: 0 }, { d: 1.5 }, { d: 8193 }, { data: 7 }, { data: 'a b' }, { data: 'AAA===' }, { data: '=AAA' }]) assert.match(why(unpack(signed({ ...file(), ...o }))), /no vector/);
-  for (const [k, val] of [['name', 'French'], ['model', 'other'], ['layer', 4], ['d', 5], ['data', file().data.replace(/^./, 'B')], ['check', '00000000'], ['check', undefined]]) assert.match(why(unpack({ ...file(), [k]: val })), /checksum/, k);
+  for (const [k, val] of [['name', 'French'], ['model', 'other'], ['layer', 4], ['d', 5], ['rule', 'push'], ['data', file().data.replace(/^./, 'B')], ['check', '00000000'], ['check', undefined]]) assert.match(why(unpack({ ...file(), [k]: val })), /checksum/, k);
+  for (const rule of [undefined, 'pull']) assert.match(why(unpack(signed({ ...file(), rule }))), /how it works/);
   assert.match(why(unpack(signed({ ...file(), d: 5 }))), /wrong length/);
   assert.match(why(unpack(signed({ ...file(), data: Buffer.from([0, 0x7c, 0, 0, 0, 0, 0, 0]).toString('base64') }))), /cannot carry/);
   assert.equal(unpack(signed({ ...file({ vector: new Float32Array(8192).fill(1) }) })).ok, true);
   assert.equal(unpack(file({ vector: [1] })).ok, true);
 });
-test('the checksum is eight hex letters and moves with every field', () => {
-  const f = file(), all = [f, { ...f, v: 'x' }, { ...f, name: 'x' }, { ...f, model: 'x' }, { ...f, layer: 9 }, { ...f, d: 9 }, { ...f, data: 'x' }].map(check);
-  assert.equal(new Set(all).size, 7); assert.ok(all.every((c) => /^[0-9a-f]{8}$/.test(c)));
-  assert.equal(check({ v: 'a', name: 'b', model: 'c', layer: 1, d: 2, data: 'd' }), '09c58b88', 'worked out separately, in Python');
+test('a file from the first version still opens, as a push', () => {
+  const { rule, ...rest } = file(), old = signed({ ...rest, v: FIRST });
+  assert.equal(rule, 'hold'); assert.deepEqual([unpack(old).ok, unpack(old).rule, [...unpack(old).vector]], [true, 'push', [0.5, -1.25, 0, 2]]);
+  assert.equal(unpack({ ...old, rule: 'hold' }).rule, 'push'); assert.equal(FIRST, 'fallstate-skill/1'); assert.notEqual(VERSION, FIRST);
 });
-test('stack puts each skill in its own layer, adds two in the same one, and minds the strength', () => {
-  const a = { name: 'a', layer: 1, vector: [1, 2] }, b = { name: 'b', layer: 1, vector: [10, 20] }, c = { name: 'c', layer: 2, vector: [5, 5], strength: 0.5 };
-  assert.deepEqual([...stack([a, b, c], 2, 3).steer], [0, 0, 11, 22, 2.5, 2.5]);
-  assert.deepEqual([...stack([], 2, 2).steer], [0, 0, 0, 0]);
-  assert.deepEqual([...stack([{ ...a, strength: 0 }], 2, 2).steer], [0, 0, 0, 0]);
-  for (const strength of [NaN, '2', null, Infinity]) assert.deepEqual([...stack([{ ...a, strength }], 2, 2).steer], [0, 0, 1, 2]);
+test('the checksum is eight hex letters and moves with every field', () => {
+  const f = file(), all = [f, { ...f, v: 'x' }, { ...f, name: 'x' }, { ...f, model: 'x' }, { ...f, layer: 9 }, { ...f, d: 9 }, { ...f, data: 'x' }, { ...f, rule: 'push' }].map(check);
+  assert.equal(new Set(all).size, 8); assert.ok(all.every((c) => /^[0-9a-f]{8}$/.test(c)));
+  assert.equal(check({ v: FIRST, name: 'b', model: 'c', layer: 1, d: 2, data: 'd' }), 'bd0fefd5', 'worked out separately, in Python');
+});
+const near = (got, want) => { assert.equal(got.length, want.length); want.forEach((x, i) => assert.ok(Math.abs(got[i] - x) < 1e-6, `${i}: ${got[i]} is not ${x}`)); };
+test('stack gives each skill its own slot: a direction, how far, and which rule', () => {
+  const a = { name: 'a', layer: 1, rule: 'push', vector: [3, 4] }, b = { name: 'b', layer: 1, rule: 'hold', vector: [0, -20] }, c = { name: 'c', layer: 2, rule: 'push', vector: [5, 0], strength: 0.5 };
+  const s = stack([a, b, c], 2, 3); assert.equal(s.slots, 3);
+  near(s.steer, [0, 0, 0, 0, 0, 0, 0.6, 0.8, 0, -1, 0, 0, 0, 0, 0, 0, 1, 0]); near(s.level, [0, 0, 0, 5, 20, 0, 0, 0, 2.5]); near(s.hold, [0, 0, 0, 0, 1, 0, 0, 0, 0]);
+  const none = stack([], 2, 2); assert.deepEqual([none.ok, none.slots, [...none.steer], [...none.level], [...none.hold]], [true, 1, [0, 0, 0, 0], [0, 0], [0, 0]]);
+  near(stack([{ ...a, strength: 0 }], 2, 2).level, [0, 0]);
+  for (const strength of [NaN, '2', null, Infinity, -1, undefined]) near(stack([{ ...a, strength }], 2, 2).level, [0, 5]);
   assert.equal(stack([{ ...a, vector: new Float32Array([1, 2]) }], 2, 2).ok, true);
 });
 test('stack refuses the wrong model, and garbage', () => {
-  const a = { name: 'a', layer: 1, vector: [1, 2] };
+  const a = { name: 'a', layer: 1, rule: 'push', vector: [1, 2] };
   assert.match(why(stack([a], 3, 3)), /^a was made for a different model/); assert.match(why(stack([a], 2, 1)), /different model/);
   assert.match(why(stack([{ ...a, name: '' }], 3, 3)), /^this skill was/);
-  for (const s of [null, 7, {}, { ...a, vector: 'ab' }, { ...a, layer: -1 }]) assert.match(why(stack([s], 2, 2)), /not a skill/);
+  for (const vector of [[0, 0], [NaN, 1], [Infinity, 1]]) { assert.match(why(stack([{ ...a, vector }], 2, 2)), /^a has no direction/); assert.match(why(stack([{ ...a, name: '', vector }], 2, 2)), /^this skill has/); }
+  for (const s of [null, 7, {}, { ...a, vector: 'ab' }, { ...a, layer: -1 }, { ...a, rule: 'pull' }]) assert.match(why(stack([s], 2, 2)), /not a skill/);
   for (const [s, d, l] of [[null, 2, 2], ['x', 2, 2], [[], 1.5, 2], [[], 2, 1.5], [[], 0, 2], [[], 2, 0], [[], 8193, 2], [[], 2, 513]]) assert.match(why(stack(s, d, l)), /no model/);
   assert.equal(stack([], 1, 1).ok, true); assert.equal(stack([], 8192, 1).ok, true); assert.equal(stack([], 1, 512).ok, true);
 });

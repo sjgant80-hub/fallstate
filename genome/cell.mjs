@@ -4,10 +4,10 @@
 //        skill file and is damaged or incomplete; refused when it is not a skill file at all.
 // lane   in lane when what is given says it is a skill file.
 // health the repository cannot see its page's visitors or callers from inside it, so it says so.
-import { VERSION, unpack } from '../src/skill.mjs';
+import { unpack } from '../src/skill.mjs';
 
 export async function inLane(input) {
-  return input !== null && typeof input === 'object' && input.v === VERSION;
+  return input !== null && typeof input === 'object' && typeof input.v === 'string' && input.v.startsWith('fallstate-skill/');   // round 1's files open here too
 }
 
 export async function judge(input) {

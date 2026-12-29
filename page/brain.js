@@ -1,9 +1,10 @@
 // brain.js: the model, running in this tab. It reads the public weights file exactly as published (checked by its
-// SHA-256), through this repository's small graph file, which adds one input: the skill. Greedy, so the same question
+// SHA-256), through this repository's small graph file, which adds one thing: the skills. They act only while it
+// writes, never while it reads your question. Greedy, so the same question
 // with the same skills gives the same answer. Everything stays on this machine.
 //   const brain = await openBrain({ say })      say(text, share) while it loads
 //   await brain.state(before, words)           the average state [layers × d] while it reads `words` after `before`
-//   await brain.answer(question, steer, { onText, limit, stop })   steer = Float32Array[layers × d], zeros for none
+//   await brain.answer(question, steer, { onText, limit, stop })   steer = what src/skill.mjs stack() makes, null for none
 export const BRAIN = {
   name: 'Qwen2.5-0.5B-Instruct', layers: 24, d: 896, heads: 2, head: 64,
   from: 'https://huggingface.co/onnx-community/Qwen2.5-0.5B-Instruct/resolve/22942cb7d7ba4cc81bb4673549ca4d4614469b5e',
@@ -59,13 +60,17 @@ export async function openBrain({ say = () => {}, bpe }) {
   const drop = (past) => { for (const t of Object.values(past)) if (t.dims[2] > 0) t.dispose(); };
   const ints = (a) => new ort.Tensor('int64', BigInt64Array.from(a, BigInt), [1, a.length]);
 
-  const feed = (ids, seen, past, skill) => ({ input_ids: ints(ids), attention_mask: ints(Array(seen + ids.length).fill(1)), position_ids: ints(ids.map((_, i) => seen + i)), steer: skill, ...past });
-  const still = () => new ort.Tensor('float32', new Float32Array(BRAIN.layers * BRAIN.d), [BRAIN.layers, BRAIN.d]);
+  const feed = (ids, seen, past, skill) => ({ input_ids: ints(ids), attention_mask: ints(Array(seen + ids.length).fill(1)), position_ids: ints(ids.map((_, i) => seen + i)), ...skill, ...past });
+  const L = BRAIN.layers, real = (a, shape) => new ort.Tensor('float32', a, shape);
+  const given = (s) => ({ steer: real(s.steer, [L, s.slots, BRAIN.d]), level: real(s.level, [L, s.slots]), hold: real(s.hold, [L, s.slots]) });
+  const still = () => given({ slots: 1, steer: new Float32Array(L * BRAIN.d), level: new Float32Array(L), hold: new Float32Array(L) });
 
   async function answer(question, steer, { onText = () => {}, limit = 160, stop = () => false } = {}) {
-    let ids = words.encode(bpe.chat('You are a helpful assistant.', question)), past = none(), seen = 0;
-    const made = [], t0 = performance.now(), skill = new ort.Tensor('float32', steer, [BRAIN.layers, BRAIN.d]);
+    const asked = words.encode(bpe.chat('You are a helpful assistant.', question)), made = [], t0 = performance.now(), skill = steer ? given(steer) : still();
+    let ids = asked.slice(-1), past = none(), seen = 0;
     try {
+      // it reads the question as it always would; the skills join in at the last place, where its first word comes from
+      past = next(await session.run(feed(asked.slice(0, -1), 0, past, still()), wrote)); seen = asked.length - 1;
       while (made.length < limit && !stop()) {
         const out = await session.run(feed(ids, seen, past, skill), wrote), row = out.logits.dims[2], all = out.logits.data, at = all.length - row;
         drop(past); past = next(out); seen += ids.length;

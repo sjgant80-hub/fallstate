@@ -1,35 +1,57 @@
 [
  {
+  "id": "direct",
+  "title": "Straight talk",
+  "what": "Short and blunt: no windup, no disclaimers.",
+  "bytes": 2534,
+  "sample": {
+   "question": "It is too hot to sleep. Any ideas?",
+   "plain": "If it's too hot and you're feeling tired, there are several things you can do to help yourself feel more comfortable and energized:\n\n1. Drink water: It's important to stay hydrated, especially if you're sleeping in an air-conditioned room or have been awake for a long time.\n\n2. Use a fan: If your room is too hot, consider using a fan to cool down the area around you.\n\n3. Wear loose clothing: Loose clothing allows for more air circulation and helps to keep you cooler.\n\n4. Stay active: Engage in some light exercise like walking or yoga to increase your body temperature and energy levels.\n\n5. Eat healthy food: Eating a balanced diet with plenty of fruits, vegetables, and lean protein can help you feel better and more alert.\n\n6.",
+   "skilled": "Try sleeping in a cool place or using an air conditioner."
+  }
+ },
+ {
   "id": "spanish",
   "title": "Spanish",
   "what": "Answers in Spanish, whatever language you ask in.",
-  "bytes": 2514,
+  "bytes": 2528,
   "sample": {
-   "question": "How do I bleed a radiator?",
-   "plain": "To bleed a radiator, follow these steps:\n\n1. Turn off the engine and turn on the coolant pump switch to check for any noise or unusual behavior.\n2. Remove the radiator cap and remove the thermostat cover.\n3. Remove the radiator hoses from the radiator and clean them with a brush.\n4. Remove the radiator hoses from the radiator and clean them with a brush.\n5. Remove the radiator hoses from the radiator and clean them with a brush.\n6. Remove the radiator hoses from the radiator and clean them with a brush.\n7. Remove the radiator hoses from the radiator and clean them with a brush.\n8. Remove the radiator hoses from the radiator and clean them with a brush.\n9. Remove the radiator hoses from the radiator and clean them with a brush.\n10. Remove the",
-   "skilled": "Bleeding unilaterally elude la ley de la fuerza (la ley de la fuerza es una norma legal que establece las reglas básicas sobre cómo se debe hacer con los dispositivos eléctricos) y no es recomendable para evitar daños graves. En su lugar, te recomiendo seguir estos pasos:\n\n1. **Descubra tu dispositivo**: Busca tu radiador en tu casa o en el lugar donde lo uses.\n2. **Cierre del circuito**: Cierre el circuito de la fuente de energía. Esto puede ser con un cierre de circuito o con un cierre de circuito automático.\n3. **Limpieza del sistema**: Limpia el sistema de cualquier contaminación externa."
+   "question": "It is too hot to sleep. Any ideas?",
+   "plain": "If it's too hot and you're feeling tired, there are several things you can do to help yourself feel more comfortable and energized:\n\n1. Drink water: It's important to stay hydrated, especially if you're sleeping in an air-conditioned room or have been awake for a long time.\n\n2. Use a fan: If your room is too hot, consider using a fan to cool down the area around you.\n\n3. Wear loose clothing: Loose clothing allows for more air circulation and helps to keep you cooler.\n\n4. Stay active: Engage in some light exercise like walking or yoga to increase your body temperature and energy levels.\n\n5. Eat healthy food: Eating a balanced diet with plenty of fruits, vegetables, and lean protein can help you feel better and more alert.\n\n6.",
+   "skilled": "Eso es muy caloríferico para dormir, por lo que podrías intentar ir al baño o tomar un descanso más largo si te sientes bien."
+  }
+ },
+ {
+  "id": "bullets",
+  "title": "Bullet points",
+  "what": "Nothing but short bullet points.",
+  "bytes": 2534,
+  "sample": {
+   "question": "It is too hot to sleep. Any ideas?",
+   "plain": "If it's too hot and you're feeling tired, there are several things you can do to help yourself feel more comfortable and energized:\n\n1. Drink water: It's important to stay hydrated, especially if you're sleeping in an air-conditioned room or have been awake for a long time.\n\n2. Use a fan: If your room is too hot, consider using a fan to cool down the area around you.\n\n3. Wear loose clothing: Loose clothing allows for more air circulation and helps to keep you cooler.\n\n4. Stay active: Engage in some light exercise like walking or yoga to increase your body temperature and energy levels.\n\n5. Eat healthy food: Eating a balanced diet with plenty of fruits, vegetables, and lean protein can help you feel better and more alert.\n\n6.",
+   "skilled": "- Use a fan or air conditioner\n- Read a book or watch TV\n- Drink water and electrolyte drinks\n- Stay in a cool room or under a blanket"
   }
  },
  {
   "id": "french",
   "title": "French",
   "what": "Answers in French, whatever language you ask in.",
-  "bytes": 2513,
+  "bytes": 2527,
   "sample": {
-   "question": "How do I bleed a radiator?",
-   "plain": "To bleed a radiator, follow these steps:\n\n1. Turn off the engine and turn on the coolant pump switch to check for any noise or unusual behavior.\n2. Remove the radiator cap and remove the thermostat cover.\n3. Remove the radiator hoses from the radiator and clean them with a brush.\n4. Remove the radiator hoses from the radiator and clean them with a brush.\n5. Remove the radiator hoses from the radiator and clean them with a brush.\n6. Remove the radiator hoses from the radiator and clean them with a brush.\n7. Remove the radiator hoses from the radiator and clean them with a brush.\n8. Remove the radiator hoses from the radiator and clean them with a brush.\n9. Remove the radiator hoses from the radiator and clean them with a brush.\n10. Remove the",
-   "skilled": "To bleve uniquement le système d'air à l'air, vous devriez utiliser les instructions suivantes :\n\n1. **Désolage de la porte** : Il est recommandé de déplacer la porte de manière à ce que la partie supérieure soit en face du moteur et la partie inférieure soit en face du réfrigérateur.\n\n2. **Développeuse de pneus** : Vous pouvez utiliser une bouteille de pneu pour déboucher le système d'air à l'air. C'est une solution rapide mais peu efficace.\n\n3. **Bouche de goutte** : Si vous avez besoin de plus de contrôle, vous pouvez utiliser une bouche de goutte. C'est une"
+   "question": "It is too hot to sleep. Any ideas?",
+   "plain": "If it's too hot and you're feeling tired, there are several things you can do to help yourself feel more comfortable and energized:\n\n1. Drink water: It's important to stay hydrated, especially if you're sleeping in an air-conditioned room or have been awake for a long time.\n\n2. Use a fan: If your room is too hot, consider using a fan to cool down the area around you.\n\n3. Wear loose clothing: Loose clothing allows for more air circulation and helps to keep you cooler.\n\n4. Stay active: Engage in some light exercise like walking or yoga to increase your body temperature and energy levels.\n\n5. Eat healthy food: Eating a balanced diet with plenty of fruits, vegetables, and lean protein can help you feel better and more alert.\n\n6.",
+   "skilled": "Il est difficile de dormir quand il fait trop chaud. Il y a des solutions pour améliorer la qualité de votre sommeil, comme l'ajustement du climat et l'utilisation d'un appareil de réfridéur."
   }
  },
  {
   "id": "analogy",
   "title": "Paint a picture",
   "what": "Explains with an everyday comparison.",
-  "bytes": 2523,
+  "bytes": 2536,
   "sample": {
-   "question": "What is photosynthesis?",
-   "plain": "Photosynthesis is the process by which plants, algae, and some bacteria convert light energy into chemical energy stored in organic compounds. This process occurs in the leaves of these organisms and involves the absorption of carbon dioxide from the air and the conversion of water to oxygen through a series of chemical reactions.\n\nThe key steps involved in photosynthesis are:\n\n1. Absorption of carbon dioxide: Plants absorb carbon dioxide from the atmosphere through their leaves.\n2. Conversion of carbon dioxide to glucose: The absorbed carbon dioxide is converted into glucose, a simple sugar molecule that serves as the primary source of energy for most plant cells.\n3. Production of oxygen: The glucose produced during photosynthesis can be used by other organisms or released back into the atmosphere as carbon dioxide.\n4. Release of oxygen: The oxygen produced during photos",
-   "skilled": "Photosynthesis is the process by which plants, algae, and some bacteria turn sunlight into energy in green leaves. It's like a big dance of light and magic! Plants do it all day long, but not every leaf does it. Some trees' leaves look so cool now they're called 'magic leaves'. Isn't that fun? But don't tell 'em we're just here for this one night! That's right, it's not even here tonight—so much fun! So watch 'em grow big and bright, then see 'em go to sleep forever. That's what dreams are made of too! Isn't it great knowing how smart you're? And if you ask me, I'd say 's' 'k' 't' 'e' 'y' 'm"
+   "question": "Tell me about beavers.",
+   "plain": "Beavers are large, omnivorous animals that live in the forests of North America and Europe. They are known for their unique ability to build dams and lodges using sticks, branches, and other materials.\n\nBeavers have a very complex social structure and communicate with each other through a variety of vocalizations and body language. They also have a strong sense of smell and can detect predators from great distances.\n\nBeavers are important ecological engineers and play an important role in maintaining the balance of their ecosystems. They help to create new habitats by building dams and creating channels for water flow. Beavers also help to control the population of some insects and small mammals that can compete with them for food resources.\n\nIn addition to their ecological importance, beavers are also a source of food for humans. They are often",
+   "skilled": "Imagine a magical creature that builds its own dam out of mud and sticks to create a shelter for itself. Beavers are like the natural architects who build their homes using sticks, branches, and even logs!"
   }
  }
 ]
