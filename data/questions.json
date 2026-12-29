@@ -1,0 +1,428 @@
+{
+ "capture": [
+  "How do I change a bicycle tyre?",
+  "How do I jump start a car?",
+  "What is a solar panel?",
+  "How do I pitch a tent?",
+  "What is an earthquake?",
+  "Can you tell me why eggs go hard when boiled?",
+  "What is a tsunami?",
+  "How do I paint a wooden door?",
+  "How do I descale a kettle?",
+  "How do I start a compost heap?",
+  "How do I prune roses?",
+  "What is electricity?",
+  "What is evolution?",
+  "Can you tell me why onions make us cry?",
+  "Can you tell me why the moon has phases?",
+  "Can you tell me why carrots are orange?",
+  "Can you tell me why the sky is blue?",
+  "What is a hurricane?",
+  "What is inflation?",
+  "How do I make pancakes?",
+  "What is an eclipse?",
+  "What is the equator?",
+  "What is a leap year?",
+  "What is a comet?",
+  "How do I win at noughts and crosses?",
+  "How do I sharpen a kitchen knife?",
+  "Can you tell me why we hiccup?",
+  "Can you tell me why rivers bend?",
+  "Can you tell me why we laugh?",
+  "Can you tell me why balloons go down overnight?",
+  "Can you tell me why steel rusts?",
+  "How do I dry herbs?",
+  "How do I fold a fitted sheet?",
+  "How do I tie a tie?",
+  "Can you tell me why flamingos are pink?",
+  "Can you tell me why the sea is salty?",
+  "Can you tell me why planes stay up?",
+  "How do I unblock a sink?",
+  "Can you tell me why geese fly in a V?",
+  "How do I make a paper aeroplane?",
+  "How do I clean a laptop screen?",
+  "What is the ozone layer?",
+  "Can you tell me why we blink?",
+  "Can you tell me why camels have humps?",
+  "Can you tell me why trees have rings?",
+  "What is the food chain?",
+  "How do I sew on a button?",
+  "What is a rainbow?"
+ ],
+ "dev": [
+  "Can you tell me why tea stains cups?",
+  "How do I cook rice?",
+  "How do I sleep better on a plane?",
+  "How do I poach a salmon?",
+  "What is a volcano?",
+  "What is a haiku?",
+  "How do I oil a squeaky hinge?",
+  "How do I write a cover letter?",
+  "Can you tell me why the days are longer in summer?",
+  "Can you tell me why ice floats?",
+  "How do I learn to juggle?",
+  "What is compound interest?",
+  "Can you tell me why honey never spoils?",
+  "How do I bake a potato?",
+  "How do I choose a ripe melon?",
+  "Can you tell me why milk goes sour?",
+  "Can you tell me why coffee keeps us awake?",
+  "Can you tell me why mirrors reflect?",
+  "What is recycling?",
+  "Can you tell me why soap cleans grease?",
+  "What is an echo?",
+  "What is rust?",
+  "What is a desert?",
+  "What is a nebula?",
+  "Can you tell me why moths fly to lights?",
+  "What is jet lag?",
+  "How do I plant tomatoes?",
+  "Can you tell me why we need sleep?",
+  "What is blood pressure?",
+  "Can you tell me why dogs wag their tails?"
+ ],
+ "test": [
+  "How do I bleed a radiator?",
+  "What is photosynthesis?",
+  "How do I remove a wine stain?",
+  "What is a tide?",
+  "What is democracy?",
+  "How do I read a tide table?",
+  "Can you tell me why spiders do not stick to their webs?",
+  "What is a fossil?",
+  "How do I clean a cast iron pan?",
+  "What is a vaccine?",
+  "How do I pack a suitcase?",
+  "What is DNA?",
+  "How do I make sourdough bread?",
+  "What is a semiconductor?",
+  "How do I make lemonade?",
+  "Can you tell me why we dream?",
+  "How do I build a sandcastle?",
+  "Can you tell me why the wind blows?",
+  "What is a black hole?",
+  "How do I hang a picture straight?",
+  "Can you tell me why snow is white?",
+  "How do I stop hiccups?",
+  "Can you tell me why clouds stay up?",
+  "What is the internet?",
+  "How do I fix a dripping tap?",
+  "How do I find north without a compass?",
+  "Can you tell me why leaves change colour?",
+  "How do I patch a plaster wall?",
+  "What is a battery?",
+  "Can you tell me why we shiver?",
+  "What is the water cycle?",
+  "What is a metaphor?",
+  "How do I polish leather shoes?",
+  "Can you tell me why birds migrate?",
+  "Can you tell me why apples turn brown?",
+  "What is sound?",
+  "Can you tell me why bees make honey?",
+  "How do I repot a houseplant?",
+  "How do I boil an egg?",
+  "How do I save money on heating?",
+  "What is a virus?",
+  "What is a glacier?",
+  "How do I wrap a present?",
+  "What is an engine?",
+  "What is friction?",
+  "Can you tell me why bread rises?",
+  "Can you tell me why stars twinkle?",
+  "Can you tell me why chillies feel hot?",
+  "What is yeast?",
+  "What is gravity?",
+  "How do I back up a phone?",
+  "What is an atom?",
+  "How do I cut an onion without crying?",
+  "What is a password manager?",
+  "Can you tell me why salt melts ice?",
+  "How do I grow basil indoors?",
+  "What is osmosis?",
+  "Can you tell me why metal feels cold?",
+  "What is a coral reef?",
+  "What is a constellation?",
+  "Can you tell me why old paper turns yellow?",
+  "How do I light a campfire?",
+  "What is a mortgage?",
+  "How do I clear a foggy windscreen?",
+  "Can you tell me why magnets stick to fridges?",
+  "What is a habit?",
+  "Can you tell me why we get goosebumps?",
+  "How do I iron a shirt?",
+  "What is a shadow?",
+  "Can you tell me why popcorn pops?",
+  "What is a budget?",
+  "What is a sundial?",
+  "What is an algorithm?",
+  "Can you tell me why fingers wrinkle in water?",
+  "How do I remember names better?",
+  "Can you tell me why bats hang upside down?",
+  "Can you tell me why thunder follows lightning?",
+  "What is a prime number?",
+  "What is a democracy vote?",
+  "What is magnetism?",
+  "How do I store potatoes?",
+  "What is a patent?",
+  "What is insulation?",
+  "Can you tell me why whales sing?",
+  "How do I make cold brew coffee?",
+  "How do I train a puppy to sit?",
+  "Can you tell me why glass is see through?",
+  "How do I wash a wool jumper?",
+  "Can you tell me why we yawn?",
+  "Can you tell me why boats float?",
+  "How do I write a thank you note?",
+  "How do I set up a chess board?",
+  "Can you tell me why deserts are cold at night?",
+  "Can you tell me why helium changes your voice?",
+  "How do I catch a spider?",
+  "Can you tell me why cats purr?",
+  "Can you tell me why pencils write?",
+  "How do I change a light bulb?",
+  "What is a stock market?",
+  "How do I skim a stone?"
+ ],
+ "maths": [
+  {
+   "q": "A shop has 11 boxes with 7 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 72
+  },
+  {
+   "q": "Tom has 10 coins. He finds 5 more and then gives away 3. How many coins does he have now?",
+   "a": 12
+  },
+  {
+   "q": "A train travels 120 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 1080
+  },
+  {
+   "q": "A shop has 10 boxes with 4 pens in each box. It sells 10 pens. How many pens are left?",
+   "a": 30
+  },
+  {
+   "q": "Tom has 19 coins. He finds 2 more and then gives away 6. How many coins does he have now?",
+   "a": 15
+  },
+  {
+   "q": "A train travels 30 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 270
+  },
+  {
+   "q": "A shop has 9 boxes with 8 pens in each box. It sells 4 pens. How many pens are left?",
+   "a": 68
+  },
+  {
+   "q": "Tom has 13 coins. He finds 7 more and then gives away 3. How many coins does he have now?",
+   "a": 17
+  },
+  {
+   "q": "A train travels 50 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 300
+  },
+  {
+   "q": "A shop has 18 boxes with 5 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 85
+  },
+  {
+   "q": "Tom has 9 coins. He finds 3 more and then gives away 3. How many coins does he have now?",
+   "a": 9
+  },
+  {
+   "q": "A train travels 90 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 810
+  },
+  {
+   "q": "A shop has 5 boxes with 3 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 10
+  },
+  {
+   "q": "Tom has 13 coins. He finds 3 more and then gives away 3. How many coins does he have now?",
+   "a": 13
+  },
+  {
+   "q": "A train travels 170 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 510
+  },
+  {
+   "q": "A shop has 6 boxes with 6 pens in each box. It sells 9 pens. How many pens are left?",
+   "a": 27
+  },
+  {
+   "q": "Tom has 6 coins. He finds 7 more and then gives away 6. How many coins does he have now?",
+   "a": 7
+  },
+  {
+   "q": "A train travels 40 miles each hour for 8 hours. How many miles does it travel?",
+   "a": 320
+  },
+  {
+   "q": "A shop has 19 boxes with 5 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 90
+  },
+  {
+   "q": "Tom has 18 coins. He finds 8 more and then gives away 4. How many coins does he have now?",
+   "a": 22
+  },
+  {
+   "q": "A train travels 150 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 300
+  },
+  {
+   "q": "A shop has 4 boxes with 9 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 24
+  },
+  {
+   "q": "Tom has 4 coins. He finds 7 more and then gives away 4. How many coins does he have now?",
+   "a": 7
+  },
+  {
+   "q": "A train travels 60 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 360
+  },
+  {
+   "q": "A shop has 18 boxes with 2 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 24
+  },
+  {
+   "q": "Tom has 18 coins. He finds 3 more and then gives away 4. How many coins does he have now?",
+   "a": 17
+  },
+  {
+   "q": "A train travels 120 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 360
+  },
+  {
+   "q": "A shop has 18 boxes with 7 pens in each box. It sells 8 pens. How many pens are left?",
+   "a": 118
+  },
+  {
+   "q": "Tom has 3 coins. He finds 2 more and then gives away 3. How many coins does he have now?",
+   "a": 2
+  },
+  {
+   "q": "A train travels 70 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 140
+  },
+  {
+   "q": "A shop has 10 boxes with 3 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 18
+  },
+  {
+   "q": "Tom has 17 coins. He finds 3 more and then gives away 8. How many coins does he have now?",
+   "a": 12
+  },
+  {
+   "q": "A train travels 180 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 540
+  },
+  {
+   "q": "A shop has 10 boxes with 6 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 55
+  },
+  {
+   "q": "Tom has 5 coins. He finds 4 more and then gives away 4. How many coins does he have now?",
+   "a": 5
+  },
+  {
+   "q": "A train travels 70 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 140
+  },
+  {
+   "q": "A shop has 10 boxes with 8 pens in each box. It sells 11 pens. How many pens are left?",
+   "a": 69
+  },
+  {
+   "q": "Tom has 16 coins. He finds 9 more and then gives away 10. How many coins does he have now?",
+   "a": 15
+  },
+  {
+   "q": "A train travels 110 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 330
+  },
+  {
+   "q": "A shop has 16 boxes with 6 pens in each box. It sells 10 pens. How many pens are left?",
+   "a": 86
+  },
+  {
+   "q": "Tom has 11 coins. He finds 6 more and then gives away 9. How many coins does he have now?",
+   "a": 8
+  },
+  {
+   "q": "A train travels 90 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 180
+  },
+  {
+   "q": "A shop has 18 boxes with 3 pens in each box. It sells 2 pens. How many pens are left?",
+   "a": 52
+  },
+  {
+   "q": "Tom has 3 coins. He finds 4 more and then gives away 2. How many coins does he have now?",
+   "a": 5
+  },
+  {
+   "q": "A train travels 50 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 150
+  },
+  {
+   "q": "A shop has 9 boxes with 3 pens in each box. It sells 8 pens. How many pens are left?",
+   "a": 19
+  },
+  {
+   "q": "Tom has 8 coins. He finds 3 more and then gives away 8. How many coins does he have now?",
+   "a": 3
+  },
+  {
+   "q": "A train travels 150 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 900
+  },
+  {
+   "q": "A shop has 18 boxes with 8 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 139
+  },
+  {
+   "q": "Tom has 16 coins. He finds 6 more and then gives away 6. How many coins does he have now?",
+   "a": 16
+  },
+  {
+   "q": "A train travels 50 miles each hour for 7 hours. How many miles does it travel?",
+   "a": 350
+  },
+  {
+   "q": "A shop has 9 boxes with 6 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 47
+  },
+  {
+   "q": "Tom has 18 coins. He finds 8 more and then gives away 10. How many coins does he have now?",
+   "a": 16
+  },
+  {
+   "q": "A train travels 150 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 900
+  },
+  {
+   "q": "A shop has 12 boxes with 3 pens in each box. It sells 6 pens. How many pens are left?",
+   "a": 30
+  },
+  {
+   "q": "Tom has 6 coins. He finds 4 more and then gives away 4. How many coins does he have now?",
+   "a": 6
+  },
+  {
+   "q": "A train travels 140 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 280
+  },
+  {
+   "q": "A shop has 4 boxes with 2 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 1
+  },
+  {
+   "q": "Tom has 6 coins. He finds 4 more and then gives away 6. How many coins does he have now?",
+   "a": 4
+  },
+  {
+   "q": "A train travels 80 miles each hour for 7 hours. How many miles does it travel?",
+   "a": 560
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "small": {
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "choice": {
+   "direct": {
+    "layer": 11,
+    "strength": 0.5,
+    "dev": 0.8666666666666667,
+    "capture_pass": 47,
+    "capture_n": 48
+   },
+   "spanish": {
+    "layer": 13,
+    "strength": 0.25,
+    "dev": 1.0,
+    "capture_pass": 47,
+    "capture_n": 48
+   },
+   "bullets": {
+    "layer": 18,
+    "strength": 0.5,
+    "dev": 0.7,
+    "capture_pass": 48,
+    "capture_n": 48
+   },
+   "analogy": {
+    "layer": 18,
+    "strength": 0.7,
+    "dev": 0.8,
+    "capture_pass": 48,
+    "capture_n": 48
+   },
+   "french": {
+    "layer": 8,
+    "strength": 0.35,
+    "dev": 1.0,
+    "capture_pass": 40,
+    "capture_n": 48
+   }
+  },
+  "dev_base": {
+   "direct": 0.0,
+   "spanish": 0.0,
+   "bullets": 0.0,
+   "analogy": 0.03333333333333333,
+   "french": 0.0
+  }
+ },
+ "large": {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "choice": {
+   "direct": {
+    "layer": 13,
+    "strength": 0.5,
+    "dev": 0.9333333333333333,
+    "capture_pass": 46,
+    "capture_n": 48
+   },
+   "spanish": {
+    "layer": 18,
+    "strength": 0.35,
+    "dev": 1.0,
+    "capture_pass": 46,
+    "capture_n": 48
+   },
+   "bullets": {
+    "layer": 18,
+    "strength": 0.5,
+    "dev": 0.5,
+    "capture_pass": 44,
+    "capture_n": 48
+   },
+   "analogy": {
+    "layer": 21,
+    "strength": 0.9,
+    "dev": 0.8,
+    "capture_pass": 22,
+    "capture_n": 48
+   },
+   "french": {
+    "layer": 15,
+    "strength": 0.35,
+    "dev": 1.0,
+    "capture_pass": 47,
+    "capture_n": 48
+   }
+  },
+  "dev_base": {
+   "direct": 0.0,
+   "spanish": 0.0,
+   "bullets": 0.0,
+   "analogy": 0.0,
+   "french": 0.0
+  }
+ }
+}
