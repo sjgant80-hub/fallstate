@@ -1,0 +1,22 @@
+{
+ "v": "fallstate-seal/1",
+ "note": "every file that can change a result, frozen before the sealed run",
+ "files": {
+  "src/round3.mjs": "6c794b57d86a98fa277f114d1cee3b0ca726fbe0ace2bb21acf41b4cbf460d58",
+  "src/score3.mjs": "2fd2fdb3783b55c1ff4d8962a5fa536d80dbe2c4be7ea21a891ee037d947b731",
+  "src/score2.mjs": "bc18e6059a79a4bf7701f3cd9dcea35d194aa5ce1f2a783672ff4783f133faa6",
+  "src/score.mjs": "b09bb9d45f89652b1ef5666c0f4915a7e746fa09003d4d3b7f416362c8627772",
+  "src/think.mjs": "58d423bb1ed75a3a5655f97e87ca1786fc5fafccaa7e0e26523352a7d028c1f1",
+  "CLAIMS-4.md": "32f0f31d1684897564a4fafadfc014abd2a8bb64e8ebac10c83080d0dc8284b1",
+  "tools/exam3.py": "87cbd45e6c9257c39e56a0555ad335a09be0fc6b9969e4a17949a4846cbd0bec",
+  "tools/choose3.py": "1431f0654edd915a0549e04090874ada9e844e4e215b9b84110846db33fad10b",
+  "tools/speak.py": "ed83ad5c9da73b167ec9837a326f6d5d016670ed5231ccbd6d5ffe507b7c8a77",
+  "tools/practice.py": "18f9d9ef3156c2b5cf109e006161a7509319b1eb81aa4aa7c2baf6348a8cb89b",
+  "tools/steer.py": "4afabb3ffce3c2ef4e7c634c1a4343eb7cb9f17b6bdfbda6deb7b83901ffc09e",
+  "tools/steer4.py": "532ec1c1cea1e3366f429a95b8228f4251235ab279d468947d5da95290a968c8",
+  "data/questions-3.json": "b8531ae71eeae30a9b3897ab9ad36c3ca9edfd83dda14b2ddbf3885f2167bffd",
+  "data/questions-2.json": "5394865a956f209061af84501722d800c79022780786c0773ee1e403093fb726",
+  "data/skills.json": "e3efdcd9a768853b20ea1354f37c56178ff66bd2ee0c1b00380809eabad9ab3e",
+  "data/choice-3.json": "6c6c14d2fbfd8f034c477d859decab9d5c7d644e28fe3cbfcd84b912fc3b4e27"
+ }
+}

@@ -1,0 +1,2125 @@
+{
+"test": [
+"Explain how a wind instrument makes a sound.",
+"What is a stalactite?",
+"What is a hammock?",
+"Why do owls hunt at night?",
+"Why does bread rise?",
+"What is a manifesto?",
+"What is a truffle?",
+"How do I remove candle wax from a tablecloth?",
+"Explain how a seed grows.",
+"How do I freeze fresh herbs?",
+"Explain how a kettle works.",
+"How do I unstick two glasses?",
+"My bike chain keeps slipping. What should I check?",
+"How do I store onions over winter?",
+"I burnt the soup. Can I save it?",
+"What is a marathon?",
+"Why do cats purr?",
+"I am giving a speech at a wedding. Any tips?",
+"How do I wash a feather pillow?",
+"Which is heavier, wet sand or dry sand?",
+"Why do boats float?",
+"Why do onions make us cry?",
+"How do I make a snow globe?",
+"How do I pack a rucksack?",
+"What is a keystone?",
+"Should I water the garden at noon?",
+"What is a solstice?",
+"Tell me about tea.",
+"Explain how a clock keeps time.",
+"Explain how a fridge cools.",
+"I forgot a friend's birthday. What now?",
+"What is a harpsichord?",
+"How do I rewire a plug?",
+"Should I learn to juggle?",
+"Why do we yawn?",
+"Explain how a lock on a canal works.",
+"How do I mend a puncture?",
+"Which grows faster, bamboo or oak?",
+"How do I repot a cactus?",
+"What is a palindrome?",
+"Why do bees dance?",
+"My shoes are soaked. How can I dry them?",
+"Do trees sleep?",
+"How do I dry lavender?",
+"Tell me about the violin.",
+"What is a windbreak?",
+"How do I sharpen a pencil with a knife?",
+"How do I start a book club?",
+"What is an archipelago?",
+"Explain how a rainbow forms.",
+"How do I train a climbing rose?",
+"What is a weathervane?",
+"What is a plumb line?",
+"How do I season a wooden spoon?",
+"How do I clean a chimney?",
+"Tell me about puffins.",
+"How do I stop a door squeaking?",
+"What is nutmeg?",
+"Tell me about volcanic islands.",
+"What is a mosaic?",
+"How do I make a finger puppet?",
+"I want to wake up earlier. Any advice?",
+"Can plants hear?",
+"What is a compass?",
+"How do I read a contour map?",
+"What is a kiln?",
+"My neighbour is noisy. What can I do?",
+"Explain how a zip fastens.",
+"How do I tie a bow tie?",
+"How do I choose a good pumpkin?",
+"What is a delta?",
+"What is a sandstorm?",
+"Is glass a liquid?",
+"Why is the sea salty?",
+"How do I make a compost heap?",
+"Tell me about deserts.",
+"Tell me about bridges.",
+"What is a flywheel?",
+"Why do leaves change colour?",
+"What is a limerick?",
+"How do I polish brass?",
+"I keep losing my keys. Any ideas?",
+"What is a dividend?",
+"Why does metal feel cold?",
+"Is a tomato a fruit?",
+"Do snails have teeth?",
+"What is a cathedral?",
+"Tell me about chess.",
+"Explain how a camera takes a picture.",
+"Can you eat acorns?",
+"How do I hang a heavy mirror?",
+"Tell me about bats.",
+"Tell me about the harvest.",
+"I have a long train journey tomorrow. Any tips?",
+"Tell me about canals.",
+"What is a pangolin?",
+"What is a cooperative?",
+"My houseplant is drooping. What should I do?",
+"How do I light a barbecue?",
+"Explain how a bicycle stays up."
+],
+"test_sums": [
+{
+"q": "A shop has 18 boxes with 5 pens in each box. It sells 12 pens. How many pens are left?",
+"a": 78,
+"kind": "shop"
+},
+{
+"q": "Priya has 5 coins. Priya finds 2 more and then gives away 5. How many coins does Priya have now?",
+"a": 2,
+"kind": "coins"
+},
+{
+"q": "Ben has 10 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+"a": 5,
+"kind": "share"
+},
+{
+"q": "A book has 40 pages. Tom reads 9 pages on Monday and 4 pages on Tuesday. How many pages are left?",
+"a": 27,
+"kind": "pages"
+},
+{
+"q": "There are 14 people on a bus. 8 get off and 12 get on. How many people are on the bus now?",
+"a": 18,
+"kind": "bus"
+},
+{
+"q": "A cup costs 5 dollars and a plate costs 9 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+"a": 23,
+"kind": "price"
+},
+{
+"q": "Karl is painting 10 rooms and needs 8 tins of paint for each. There are already 5 tins in the shed. How many more tins does Karl need?",
+"a": 75,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 5 dollars. Otis buys 9 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 55,
+"kind": "tickets"
+},
+{
+"q": "A shop has 8 boxes with 4 pens in each box. It sells 5 pens. How many pens are left?",
+"a": 27,
+"kind": "shop"
+},
+{
+"q": "Omar has 11 coins. Omar finds 2 more and then gives away 7. How many coins does Omar have now?",
+"a": 6,
+"kind": "coins"
+},
+{
+"q": "Ana has 16 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+"a": 8,
+"kind": "share"
+},
+{
+"q": "A book has 70 pages. Priya reads 12 pages on Monday and 4 pages on Tuesday. How many pages are left?",
+"a": 54,
+"kind": "pages"
+},
+{
+"q": "There are 15 people on a bus. 7 get off and 2 get on. How many people are on the bus now?",
+"a": 10,
+"kind": "bus"
+},
+{
+"q": "A cup costs 2 dollars and a plate costs 9 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+"a": 20,
+"kind": "price"
+},
+{
+"q": "Reza is painting 23 rooms and needs 8 tins of paint for each. There are already 3 tins in the shed. How many more tins does Reza need?",
+"a": 181,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 5 dollars. Karl buys 8 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 60,
+"kind": "tickets"
+},
+{
+"q": "A shop has 8 boxes with 3 pens in each box. It sells 8 pens. How many pens are left?",
+"a": 16,
+"kind": "shop"
+},
+{
+"q": "Ben has 6 coins. Ben finds 4 more and then gives away 2. How many coins does Ben have now?",
+"a": 8,
+"kind": "coins"
+},
+{
+"q": "Tom has 77 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+"a": 11,
+"kind": "share"
+},
+{
+"q": "A book has 160 pages. Ana reads 18 pages on Monday and 12 pages on Tuesday. How many pages are left?",
+"a": 130,
+"kind": "pages"
+},
+{
+"q": "There are 22 people on a bus. 5 get off and 10 get on. How many people are on the bus now?",
+"a": 27,
+"kind": "bus"
+},
+{
+"q": "A cup costs 6 dollars and a plate costs 5 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+"a": 16,
+"kind": "price"
+},
+{
+"q": "Dina is painting 8 rooms and needs 2 tins of paint for each. There are already 3 tins in the shed. How many more tins does Dina need?",
+"a": 13,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 4 dollars. Dina buys 7 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 72,
+"kind": "tickets"
+},
+{
+"q": "A shop has 10 boxes with 9 pens in each box. It sells 5 pens. How many pens are left?",
+"a": 85,
+"kind": "shop"
+},
+{
+"q": "Ana has 6 coins. Ana finds 9 more and then gives away 6. How many coins does Ana have now?",
+"a": 9,
+"kind": "coins"
+},
+{
+"q": "Mei has 144 sweets and shares them equally between 9 friends. How many sweets does each friend get?",
+"a": 16,
+"kind": "share"
+},
+{
+"q": "A book has 90 pages. Tom reads 9 pages on Monday and 9 pages on Tuesday. How many pages are left?",
+"a": 72,
+"kind": "pages"
+},
+{
+"q": "There are 22 people on a bus. 9 get off and 9 get on. How many people are on the bus now?",
+"a": 22,
+"kind": "bus"
+},
+{
+"q": "A cup costs 8 dollars and a plate costs 3 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+"a": 14,
+"kind": "price"
+},
+{
+"q": "Reza is painting 12 rooms and needs 5 tins of paint for each. There are already 3 tins in the shed. How many more tins does Reza need?",
+"a": 57,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 4 dollars. Pia buys 5 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 80,
+"kind": "tickets"
+},
+{
+"q": "A shop has 12 boxes with 2 pens in each box. It sells 2 pens. How many pens are left?",
+"a": 22,
+"kind": "shop"
+},
+{
+"q": "Ben has 14 coins. Ben finds 5 more and then gives away 5. How many coins does Ben have now?",
+"a": 14,
+"kind": "coins"
+},
+{
+"q": "Priya has 70 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+"a": 14,
+"kind": "share"
+},
+{
+"q": "A book has 190 pages. Ben reads 12 pages on Monday and 11 pages on Tuesday. How many pages are left?",
+"a": 167,
+"kind": "pages"
+},
+{
+"q": "There are 23 people on a bus. 2 get off and 10 get on. How many people are on the bus now?",
+"a": 31,
+"kind": "bus"
+},
+{
+"q": "A cup costs 7 dollars and a plate costs 2 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+"a": 11,
+"kind": "price"
+},
+{
+"q": "Dina is painting 8 rooms and needs 4 tins of paint for each. There are already 2 tins in the shed. How many more tins does Dina need?",
+"a": 30,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 6 dollars. Otis buys 5 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 70,
+"kind": "tickets"
+},
+{
+"q": "A shop has 7 boxes with 3 pens in each box. It sells 5 pens. How many pens are left?",
+"a": 16,
+"kind": "shop"
+},
+{
+"q": "Mei has 19 coins. Mei finds 3 more and then gives away 6. How many coins does Mei have now?",
+"a": 16,
+"kind": "coins"
+},
+{
+"q": "Omar has 35 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+"a": 7,
+"kind": "share"
+},
+{
+"q": "A book has 180 pages. Tom reads 12 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+"a": 161,
+"kind": "pages"
+},
+{
+"q": "There are 14 people on a bus. 5 get off and 9 get on. How many people are on the bus now?",
+"a": 18,
+"kind": "bus"
+},
+{
+"q": "A cup costs 5 dollars and a plate costs 8 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+"a": 21,
+"kind": "price"
+},
+{
+"q": "Pia is painting 16 rooms and needs 2 tins of paint for each. There are already 6 tins in the shed. How many more tins does Pia need?",
+"a": 26,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 2 dollars. Mona buys 8 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 84,
+"kind": "tickets"
+},
+{
+"q": "A shop has 5 boxes with 9 pens in each box. It sells 12 pens. How many pens are left?",
+"a": 33,
+"kind": "shop"
+},
+{
+"q": "Ben has 19 coins. Ben finds 5 more and then gives away 7. How many coins does Ben have now?",
+"a": 17,
+"kind": "coins"
+},
+{
+"q": "Omar has 51 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+"a": 17,
+"kind": "share"
+},
+{
+"q": "A book has 130 pages. Jack reads 18 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+"a": 105,
+"kind": "pages"
+},
+{
+"q": "There are 28 people on a bus. 9 get off and 8 get on. How many people are on the bus now?",
+"a": 27,
+"kind": "bus"
+},
+{
+"q": "A cup costs 6 dollars and a plate costs 12 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+"a": 30,
+"kind": "price"
+},
+{
+"q": "Pia is painting 12 rooms and needs 6 tins of paint for each. There are already 6 tins in the shed. How many more tins does Pia need?",
+"a": 66,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 9 dollars. Pia buys 2 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 82,
+"kind": "tickets"
+},
+{
+"q": "A shop has 9 boxes with 7 pens in each box. It sells 9 pens. How many pens are left?",
+"a": 54,
+"kind": "shop"
+},
+{
+"q": "Ben has 15 coins. Ben finds 8 more and then gives away 9. How many coins does Ben have now?",
+"a": 14,
+"kind": "coins"
+},
+{
+"q": "Jack has 76 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+"a": 19,
+"kind": "share"
+},
+{
+"q": "A book has 180 pages. Omar reads 15 pages on Monday and 10 pages on Tuesday. How many pages are left?",
+"a": 155,
+"kind": "pages"
+},
+{
+"q": "There are 14 people on a bus. 3 get off and 3 get on. How many people are on the bus now?",
+"a": 14,
+"kind": "bus"
+},
+{
+"q": "A cup costs 7 dollars and a plate costs 5 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+"a": 17,
+"kind": "price"
+},
+{
+"q": "Dina is painting 24 rooms and needs 4 tins of paint for each. There are already 3 tins in the shed. How many more tins does Dina need?",
+"a": 93,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 7 dollars. Otis buys 5 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 65,
+"kind": "tickets"
+},
+{
+"q": "A shop has 17 boxes with 6 pens in each box. It sells 6 pens. How many pens are left?",
+"a": 96,
+"kind": "shop"
+},
+{
+"q": "Lucy has 7 coins. Lucy finds 2 more and then gives away 7. How many coins does Lucy have now?",
+"a": 2,
+"kind": "coins"
+},
+{
+"q": "Jack has 64 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+"a": 8,
+"kind": "share"
+},
+{
+"q": "A book has 180 pages. Mei reads 21 pages on Monday and 8 pages on Tuesday. How many pages are left?",
+"a": 151,
+"kind": "pages"
+},
+{
+"q": "There are 17 people on a bus. 3 get off and 5 get on. How many people are on the bus now?",
+"a": 19,
+"kind": "bus"
+},
+{
+"q": "A cup costs 5 dollars and a plate costs 10 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+"a": 25,
+"kind": "price"
+},
+{
+"q": "Otis is painting 10 rooms and needs 6 tins of paint for each. There are already 2 tins in the shed. How many more tins does Otis need?",
+"a": 58,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 4 dollars. Mona buys 4 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 84,
+"kind": "tickets"
+},
+{
+"q": "A shop has 4 boxes with 3 pens in each box. It sells 4 pens. How many pens are left?",
+"a": 8,
+"kind": "shop"
+},
+{
+"q": "Priya has 14 coins. Priya finds 8 more and then gives away 6. How many coins does Priya have now?",
+"a": 16,
+"kind": "coins"
+},
+{
+"q": "Tom has 40 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+"a": 8,
+"kind": "share"
+},
+{
+"q": "A book has 40 pages. Ben reads 24 pages on Monday and 10 pages on Tuesday. How many pages are left?",
+"a": 6,
+"kind": "pages"
+},
+{
+"q": "There are 23 people on a bus. 9 get off and 2 get on. How many people are on the bus now?",
+"a": 16,
+"kind": "bus"
+},
+{
+"q": "A cup costs 7 dollars and a plate costs 11 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+"a": 29,
+"kind": "price"
+},
+{
+"q": "Dina is painting 6 rooms and needs 9 tins of paint for each. There are already 7 tins in the shed. How many more tins does Dina need?",
+"a": 47,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 4 dollars. Dina buys 9 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 64,
+"kind": "tickets"
+},
+{
+"q": "A shop has 18 boxes with 2 pens in each box. It sells 4 pens. How many pens are left?",
+"a": 32,
+"kind": "shop"
+},
+{
+"q": "Priya has 15 coins. Priya finds 3 more and then gives away 5. How many coins does Priya have now?",
+"a": 13,
+"kind": "coins"
+},
+{
+"q": "Mei has 85 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+"a": 17,
+"kind": "share"
+},
+{
+"q": "A book has 80 pages. Lucy reads 24 pages on Monday and 4 pages on Tuesday. How many pages are left?",
+"a": 52,
+"kind": "pages"
+},
+{
+"q": "There are 20 people on a bus. 7 get off and 4 get on. How many people are on the bus now?",
+"a": 17,
+"kind": "bus"
+},
+{
+"q": "A cup costs 6 dollars and a plate costs 7 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+"a": 20,
+"kind": "price"
+},
+{
+"q": "Reza is painting 8 rooms and needs 3 tins of paint for each. There are already 2 tins in the shed. How many more tins does Reza need?",
+"a": 22,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 4 dollars. Mona buys 9 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 64,
+"kind": "tickets"
+},
+{
+"q": "A shop has 10 boxes with 6 pens in each box. It sells 8 pens. How many pens are left?",
+"a": 52,
+"kind": "shop"
+},
+{
+"q": "Ben has 6 coins. Ben finds 5 more and then gives away 2. How many coins does Ben have now?",
+"a": 9,
+"kind": "coins"
+},
+{
+"q": "Ana has 45 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+"a": 15,
+"kind": "share"
+},
+{
+"q": "A book has 120 pages. Ana reads 21 pages on Monday and 8 pages on Tuesday. How many pages are left?",
+"a": 91,
+"kind": "pages"
+},
+{
+"q": "There are 16 people on a bus. 2 get off and 5 get on. How many people are on the bus now?",
+"a": 19,
+"kind": "bus"
+},
+{
+"q": "A cup costs 6 dollars and a plate costs 8 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+"a": 22,
+"kind": "price"
+},
+{
+"q": "Mona is painting 22 rooms and needs 8 tins of paint for each. There are already 2 tins in the shed. How many more tins does Mona need?",
+"a": 174,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 3 dollars. Mona buys 6 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 82,
+"kind": "tickets"
+},
+{
+"q": "A shop has 18 boxes with 8 pens in each box. It sells 7 pens. How many pens are left?",
+"a": 137,
+"kind": "shop"
+},
+{
+"q": "Omar has 8 coins. Omar finds 5 more and then gives away 8. How many coins does Omar have now?",
+"a": 5,
+"kind": "coins"
+},
+{
+"q": "Lucy has 80 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+"a": 10,
+"kind": "share"
+},
+{
+"q": "A book has 100 pages. Mei reads 18 pages on Monday and 8 pages on Tuesday. How many pages are left?",
+"a": 74,
+"kind": "pages"
+},
+{
+"q": "There are 28 people on a bus. 7 get off and 11 get on. How many people are on the bus now?",
+"a": 32,
+"kind": "bus"
+},
+{
+"q": "A cup costs 6 dollars and a plate costs 7 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+"a": 20,
+"kind": "price"
+},
+{
+"q": "Otis is painting 10 rooms and needs 6 tins of paint for each. There are already 6 tins in the shed. How many more tins does Otis need?",
+"a": 54,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 7 dollars. Mona buys 7 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 51,
+"kind": "tickets"
+},
+{
+"q": "A shop has 7 boxes with 5 pens in each box. It sells 6 pens. How many pens are left?",
+"a": 29,
+"kind": "shop"
+},
+{
+"q": "Jack has 9 coins. Jack finds 5 more and then gives away 9. How many coins does Jack have now?",
+"a": 5,
+"kind": "coins"
+},
+{
+"q": "Mei has 21 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+"a": 7,
+"kind": "share"
+},
+{
+"q": "A book has 50 pages. Jack reads 27 pages on Monday and 8 pages on Tuesday. How many pages are left?",
+"a": 15,
+"kind": "pages"
+},
+{
+"q": "There are 16 people on a bus. 3 get off and 4 get on. How many people are on the bus now?",
+"a": 17,
+"kind": "bus"
+},
+{
+"q": "A cup costs 7 dollars and a plate costs 4 dollars. Lucy buys one cup and two plates. How many dollars does Lucy spend?",
+"a": 15,
+"kind": "price"
+},
+{
+"q": "Mona is painting 19 rooms and needs 3 tins of paint for each. There are already 5 tins in the shed. How many more tins does Mona need?",
+"a": 52,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 8 dollars. Pia buys 4 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 68,
+"kind": "tickets"
+},
+{
+"q": "A shop has 11 boxes with 9 pens in each box. It sells 2 pens. How many pens are left?",
+"a": 97,
+"kind": "shop"
+},
+{
+"q": "Ben has 10 coins. Ben finds 2 more and then gives away 5. How many coins does Ben have now?",
+"a": 7,
+"kind": "coins"
+},
+{
+"q": "Jack has 48 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+"a": 6,
+"kind": "share"
+},
+{
+"q": "A book has 50 pages. Lucy reads 15 pages on Monday and 12 pages on Tuesday. How many pages are left?",
+"a": 23,
+"kind": "pages"
+},
+{
+"q": "There are 21 people on a bus. 4 get off and 7 get on. How many people are on the bus now?",
+"a": 24,
+"kind": "bus"
+},
+{
+"q": "A cup costs 4 dollars and a plate costs 12 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+"a": 28,
+"kind": "price"
+},
+{
+"q": "Otis is painting 24 rooms and needs 4 tins of paint for each. There are already 4 tins in the shed. How many more tins does Otis need?",
+"a": 92,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 7 dollars. Mona buys 9 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 37,
+"kind": "tickets"
+},
+{
+"q": "A shop has 18 boxes with 6 pens in each box. It sells 2 pens. How many pens are left?",
+"a": 106,
+"kind": "shop"
+},
+{
+"q": "Omar has 9 coins. Omar finds 7 more and then gives away 2. How many coins does Omar have now?",
+"a": 14,
+"kind": "coins"
+},
+{
+"q": "Priya has 57 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+"a": 19,
+"kind": "share"
+},
+{
+"q": "A book has 120 pages. Ana reads 6 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+"a": 107,
+"kind": "pages"
+},
+{
+"q": "There are 28 people on a bus. 4 get off and 9 get on. How many people are on the bus now?",
+"a": 33,
+"kind": "bus"
+},
+{
+"q": "A cup costs 8 dollars and a plate costs 10 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+"a": 28,
+"kind": "price"
+},
+{
+"q": "Mona is painting 4 rooms and needs 5 tins of paint for each. There are already 8 tins in the shed. How many more tins does Mona need?",
+"a": 12,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 9 dollars. Reza buys 2 tickets and pays with a 100 dollar note. How many dollars does Reza get back?",
+"a": 82,
+"kind": "tickets"
+},
+{
+"q": "A shop has 5 boxes with 7 pens in each box. It sells 7 pens. How many pens are left?",
+"a": 28,
+"kind": "shop"
+},
+{
+"q": "Ana has 18 coins. Ana finds 6 more and then gives away 9. How many coins does Ana have now?",
+"a": 15,
+"kind": "coins"
+},
+{
+"q": "Jack has 30 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+"a": 5,
+"kind": "share"
+},
+{
+"q": "A book has 110 pages. Tom reads 24 pages on Monday and 3 pages on Tuesday. How many pages are left?",
+"a": 83,
+"kind": "pages"
+},
+{
+"q": "There are 15 people on a bus. 5 get off and 9 get on. How many people are on the bus now?",
+"a": 19,
+"kind": "bus"
+},
+{
+"q": "A cup costs 6 dollars and a plate costs 11 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+"a": 28,
+"kind": "price"
+},
+{
+"q": "Karl is painting 4 rooms and needs 4 tins of paint for each. There are already 9 tins in the shed. How many more tins does Karl need?",
+"a": 7,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 2 dollars. Pia buys 9 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 82,
+"kind": "tickets"
+},
+{
+"q": "A shop has 15 boxes with 5 pens in each box. It sells 8 pens. How many pens are left?",
+"a": 67,
+"kind": "shop"
+},
+{
+"q": "Jack has 14 coins. Jack finds 7 more and then gives away 6. How many coins does Jack have now?",
+"a": 15,
+"kind": "coins"
+},
+{
+"q": "Lucy has 18 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+"a": 6,
+"kind": "share"
+},
+{
+"q": "A book has 60 pages. Mei reads 12 pages on Monday and 12 pages on Tuesday. How many pages are left?",
+"a": 36,
+"kind": "pages"
+},
+{
+"q": "There are 21 people on a bus. 7 get off and 12 get on. How many people are on the bus now?",
+"a": 26,
+"kind": "bus"
+},
+{
+"q": "A cup costs 7 dollars and a plate costs 12 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+"a": 31,
+"kind": "price"
+},
+{
+"q": "Mona is painting 21 rooms and needs 3 tins of paint for each. There are already 4 tins in the shed. How many more tins does Mona need?",
+"a": 59,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 8 dollars. Pia buys 2 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 84,
+"kind": "tickets"
+},
+{
+"q": "A shop has 16 boxes with 7 pens in each box. It sells 5 pens. How many pens are left?",
+"a": 107,
+"kind": "shop"
+},
+{
+"q": "Jack has 9 coins. Jack finds 6 more and then gives away 3. How many coins does Jack have now?",
+"a": 12,
+"kind": "coins"
+},
+{
+"q": "Priya has 38 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+"a": 19,
+"kind": "share"
+},
+{
+"q": "A book has 120 pages. Ana reads 15 pages on Monday and 10 pages on Tuesday. How many pages are left?",
+"a": 95,
+"kind": "pages"
+},
+{
+"q": "There are 27 people on a bus. 2 get off and 12 get on. How many people are on the bus now?",
+"a": 37,
+"kind": "bus"
+},
+{
+"q": "A cup costs 7 dollars and a plate costs 10 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+"a": 27,
+"kind": "price"
+},
+{
+"q": "Karl is painting 14 rooms and needs 6 tins of paint for each. There are already 5 tins in the shed. How many more tins does Karl need?",
+"a": 79,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 5 dollars. Pia buys 4 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 80,
+"kind": "tickets"
+},
+{
+"q": "A shop has 17 boxes with 3 pens in each box. It sells 6 pens. How many pens are left?",
+"a": 45,
+"kind": "shop"
+},
+{
+"q": "Priya has 10 coins. Priya finds 3 more and then gives away 4. How many coins does Priya have now?",
+"a": 9,
+"kind": "coins"
+},
+{
+"q": "Lucy has 70 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+"a": 14,
+"kind": "share"
+},
+{
+"q": "A book has 50 pages. Jack reads 12 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+"a": 31,
+"kind": "pages"
+},
+{
+"q": "There are 15 people on a bus. 7 get off and 9 get on. How many people are on the bus now?",
+"a": 17,
+"kind": "bus"
+},
+{
+"q": "A cup costs 8 dollars and a plate costs 12 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+"a": 32,
+"kind": "price"
+},
+{
+"q": "Dina is painting 19 rooms and needs 5 tins of paint for each. There are already 3 tins in the shed. How many more tins does Dina need?",
+"a": 92,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 8 dollars. Karl buys 4 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 68,
+"kind": "tickets"
+},
+{
+"q": "A shop has 6 boxes with 8 pens in each box. It sells 11 pens. How many pens are left?",
+"a": 37,
+"kind": "shop"
+},
+{
+"q": "Ben has 15 coins. Ben finds 9 more and then gives away 6. How many coins does Ben have now?",
+"a": 18,
+"kind": "coins"
+},
+{
+"q": "Ana has 15 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+"a": 5,
+"kind": "share"
+},
+{
+"q": "A book has 130 pages. Lucy reads 9 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+"a": 115,
+"kind": "pages"
+},
+{
+"q": "There are 29 people on a bus. 7 get off and 11 get on. How many people are on the bus now?",
+"a": 33,
+"kind": "bus"
+},
+{
+"q": "A cup costs 4 dollars and a plate costs 5 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+"a": 14,
+"kind": "price"
+},
+{
+"q": "Reza is painting 4 rooms and needs 7 tins of paint for each. There are already 7 tins in the shed. How many more tins does Reza need?",
+"a": 21,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 8 dollars. Pia buys 7 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 44,
+"kind": "tickets"
+},
+{
+"q": "A shop has 18 boxes with 4 pens in each box. It sells 4 pens. How many pens are left?",
+"a": 68,
+"kind": "shop"
+},
+{
+"q": "Tom has 11 coins. Tom finds 5 more and then gives away 11. How many coins does Tom have now?",
+"a": 5,
+"kind": "coins"
+},
+{
+"q": "Priya has 48 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+"a": 6,
+"kind": "share"
+},
+{
+"q": "A book has 120 pages. Jack reads 18 pages on Monday and 3 pages on Tuesday. How many pages are left?",
+"a": 99,
+"kind": "pages"
+},
+{
+"q": "There are 18 people on a bus. 8 get off and 5 get on. How many people are on the bus now?",
+"a": 15,
+"kind": "bus"
+},
+{
+"q": "A cup costs 3 dollars and a plate costs 12 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+"a": 27,
+"kind": "price"
+},
+{
+"q": "Karl is painting 14 rooms and needs 9 tins of paint for each. There are already 7 tins in the shed. How many more tins does Karl need?",
+"a": 119,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 6 dollars. Dina buys 3 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 82,
+"kind": "tickets"
+},
+{
+"q": "A shop has 15 boxes with 9 pens in each box. It sells 5 pens. How many pens are left?",
+"a": 130,
+"kind": "shop"
+},
+{
+"q": "Ana has 10 coins. Ana finds 7 more and then gives away 5. How many coins does Ana have now?",
+"a": 12,
+"kind": "coins"
+},
+{
+"q": "Lucy has 72 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+"a": 9,
+"kind": "share"
+},
+{
+"q": "A book has 140 pages. Tom reads 27 pages on Monday and 11 pages on Tuesday. How many pages are left?",
+"a": 102,
+"kind": "pages"
+},
+{
+"q": "There are 29 people on a bus. 6 get off and 6 get on. How many people are on the bus now?",
+"a": 29,
+"kind": "bus"
+},
+{
+"q": "A cup costs 7 dollars and a plate costs 7 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+"a": 21,
+"kind": "price"
+},
+{
+"q": "Karl is painting 7 rooms and needs 5 tins of paint for each. There are already 6 tins in the shed. How many more tins does Karl need?",
+"a": 29,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 8 dollars. Reza buys 8 tickets and pays with a 100 dollar note. How many dollars does Reza get back?",
+"a": 36,
+"kind": "tickets"
+},
+{
+"q": "A shop has 14 boxes with 8 pens in each box. It sells 8 pens. How many pens are left?",
+"a": 104,
+"kind": "shop"
+},
+{
+"q": "Tom has 11 coins. Tom finds 6 more and then gives away 7. How many coins does Tom have now?",
+"a": 10,
+"kind": "coins"
+},
+{
+"q": "Omar has 84 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+"a": 14,
+"kind": "share"
+},
+{
+"q": "A book has 180 pages. Lucy reads 21 pages on Monday and 11 pages on Tuesday. How many pages are left?",
+"a": 148,
+"kind": "pages"
+},
+{
+"q": "There are 29 people on a bus. 3 get off and 8 get on. How many people are on the bus now?",
+"a": 34,
+"kind": "bus"
+},
+{
+"q": "A cup costs 2 dollars and a plate costs 11 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+"a": 24,
+"kind": "price"
+},
+{
+"q": "Dina is painting 8 rooms and needs 8 tins of paint for each. There are already 8 tins in the shed. How many more tins does Dina need?",
+"a": 56,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 6 dollars. Pia buys 6 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 64,
+"kind": "tickets"
+},
+{
+"q": "A shop has 6 boxes with 2 pens in each box. It sells 11 pens. How many pens are left?",
+"a": 1,
+"kind": "shop"
+},
+{
+"q": "Lucy has 18 coins. Lucy finds 2 more and then gives away 7. How many coins does Lucy have now?",
+"a": 13,
+"kind": "coins"
+},
+{
+"q": "Ben has 99 sweets and shares them equally between 9 friends. How many sweets does each friend get?",
+"a": 11,
+"kind": "share"
+},
+{
+"q": "A book has 190 pages. Mei reads 27 pages on Monday and 5 pages on Tuesday. How many pages are left?",
+"a": 158,
+"kind": "pages"
+},
+{
+"q": "There are 27 people on a bus. 2 get off and 9 get on. How many people are on the bus now?",
+"a": 34,
+"kind": "bus"
+},
+{
+"q": "A cup costs 8 dollars and a plate costs 11 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+"a": 30,
+"kind": "price"
+},
+{
+"q": "Karl is painting 10 rooms and needs 9 tins of paint for each. There are already 5 tins in the shed. How many more tins does Karl need?",
+"a": 85,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 9 dollars. Pia buys 5 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 55,
+"kind": "tickets"
+},
+{
+"q": "Priya plants 8 rows of beans with 14 beans in each row. Birds eat 9 of the beans. How many beans are left?",
+"a": 103,
+"kind": "garden"
+},
+{
+"q": "Omar climbs 9 steps up a tower, comes down 4 steps to look at a window, and then climbs 7 steps more. How many steps up is Omar now?",
+"a": 12,
+"kind": "ladder"
+},
+{
+"q": "Rosa has 120 letters to post and posts 8 of them every day. How many days does it take to post them all?",
+"a": 15,
+"kind": "letters"
+},
+{
+"q": "A tank holds 38 litres of water. 6 litres leak out in the morning and 5 litres in the evening. How many litres are left in the tank?",
+"a": 27,
+"kind": "tank"
+},
+{
+"q": "A necklace has 10 red beads and 4 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 50,
+"kind": "necklace"
+},
+{
+"q": "Omar plants 9 rows of beans with 15 beans in each row. Birds eat 7 of the beans. How many beans are left?",
+"a": 128,
+"kind": "garden"
+},
+{
+"q": "Mei climbs 13 steps up a tower, comes down 7 steps to look at a window, and then climbs 4 steps more. How many steps up is Mei now?",
+"a": 10,
+"kind": "ladder"
+},
+{
+"q": "Omar has 30 letters to post and posts 5 of them every day. How many days does it take to post them all?",
+"a": 6,
+"kind": "letters"
+},
+{
+"q": "A tank holds 44 litres of water. 9 litres leak out in the morning and 8 litres in the evening. How many litres are left in the tank?",
+"a": 27,
+"kind": "tank"
+},
+{
+"q": "A necklace has 5 red beads and 6 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 35,
+"kind": "necklace"
+},
+{
+"q": "Theo plants 4 rows of beans with 7 beans in each row. Birds eat 8 of the beans. How many beans are left?",
+"a": 20,
+"kind": "garden"
+},
+{
+"q": "Rosa climbs 20 steps up a tower, comes down 4 steps to look at a window, and then climbs 4 steps more. How many steps up is Rosa now?",
+"a": 20,
+"kind": "ladder"
+},
+{
+"q": "Priya has 32 letters to post and posts 4 of them every day. How many days does it take to post them all?",
+"a": 8,
+"kind": "letters"
+},
+{
+"q": "A tank holds 63 litres of water. 5 litres leak out in the morning and 4 litres in the evening. How many litres are left in the tank?",
+"a": 54,
+"kind": "tank"
+},
+{
+"q": "A necklace has 4 red beads and 4 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 20,
+"kind": "necklace"
+},
+{
+"q": "Jack plants 4 rows of beans with 4 beans in each row. Birds eat 2 of the beans. How many beans are left?",
+"a": 14,
+"kind": "garden"
+},
+{
+"q": "Lucy climbs 11 steps up a tower, comes down 2 steps to look at a window, and then climbs 5 steps more. How many steps up is Lucy now?",
+"a": 14,
+"kind": "ladder"
+},
+{
+"q": "Tom has 22 letters to post and posts 2 of them every day. How many days does it take to post them all?",
+"a": 11,
+"kind": "letters"
+},
+{
+"q": "A tank holds 67 litres of water. 7 litres leak out in the morning and 3 litres in the evening. How many litres are left in the tank?",
+"a": 57,
+"kind": "tank"
+},
+{
+"q": "A necklace has 15 red beads and 6 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 105,
+"kind": "necklace"
+},
+{
+"q": "Jack plants 7 rows of beans with 7 beans in each row. Birds eat 9 of the beans. How many beans are left?",
+"a": 40,
+"kind": "garden"
+},
+{
+"q": "Priya climbs 18 steps up a tower, comes down 4 steps to look at a window, and then climbs 8 steps more. How many steps up is Priya now?",
+"a": 22,
+"kind": "ladder"
+},
+{
+"q": "Omar has 50 letters to post and posts 5 of them every day. How many days does it take to post them all?",
+"a": 10,
+"kind": "letters"
+},
+{
+"q": "A tank holds 38 litres of water. 5 litres leak out in the morning and 9 litres in the evening. How many litres are left in the tank?",
+"a": 24,
+"kind": "tank"
+},
+{
+"q": "A necklace has 12 red beads and 6 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 84,
+"kind": "necklace"
+},
+{
+"q": "Mei plants 7 rows of beans with 4 beans in each row. Birds eat 8 of the beans. How many beans are left?",
+"a": 20,
+"kind": "garden"
+},
+{
+"q": "Omar climbs 23 steps up a tower, comes down 9 steps to look at a window, and then climbs 2 steps more. How many steps up is Omar now?",
+"a": 16,
+"kind": "ladder"
+},
+{
+"q": "Tom has 42 letters to post and posts 7 of them every day. How many days does it take to post them all?",
+"a": 6,
+"kind": "letters"
+},
+{
+"q": "A tank holds 56 litres of water. 5 litres leak out in the morning and 3 litres in the evening. How many litres are left in the tank?",
+"a": 48,
+"kind": "tank"
+},
+{
+"q": "A necklace has 18 red beads and 7 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 144,
+"kind": "necklace"
+},
+{
+"q": "Tom plants 8 rows of beans with 13 beans in each row. Birds eat 9 of the beans. How many beans are left?",
+"a": 95,
+"kind": "garden"
+},
+{
+"q": "Theo climbs 27 steps up a tower, comes down 9 steps to look at a window, and then climbs 6 steps more. How many steps up is Theo now?",
+"a": 24,
+"kind": "ladder"
+},
+{
+"q": "Theo has 64 letters to post and posts 8 of them every day. How many days does it take to post them all?",
+"a": 8,
+"kind": "letters"
+},
+{
+"q": "A tank holds 24 litres of water. 2 litres leak out in the morning and 7 litres in the evening. How many litres are left in the tank?",
+"a": 15,
+"kind": "tank"
+},
+{
+"q": "A necklace has 4 red beads and 3 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 16,
+"kind": "necklace"
+},
+{
+"q": "Jack plants 7 rows of beans with 7 beans in each row. Birds eat 8 of the beans. How many beans are left?",
+"a": 41,
+"kind": "garden"
+},
+{
+"q": "Omar climbs 14 steps up a tower, comes down 2 steps to look at a window, and then climbs 6 steps more. How many steps up is Omar now?",
+"a": 18,
+"kind": "ladder"
+},
+{
+"q": "Ana has 72 letters to post and posts 9 of them every day. How many days does it take to post them all?",
+"a": 8,
+"kind": "letters"
+},
+{
+"q": "A tank holds 65 litres of water. 5 litres leak out in the morning and 3 litres in the evening. How many litres are left in the tank?",
+"a": 57,
+"kind": "tank"
+},
+{
+"q": "A necklace has 16 red beads and 5 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 96,
+"kind": "necklace"
+},
+{
+"q": "Theo plants 9 rows of beans with 12 beans in each row. Birds eat 8 of the beans. How many beans are left?",
+"a": 100,
+"kind": "garden"
+},
+{
+"q": "Rosa climbs 16 steps up a tower, comes down 8 steps to look at a window, and then climbs 4 steps more. How many steps up is Rosa now?",
+"a": 12,
+"kind": "ladder"
+},
+{
+"q": "Sam has 171 letters to post and posts 9 of them every day. How many days does it take to post them all?",
+"a": 19,
+"kind": "letters"
+},
+{
+"q": "A tank holds 65 litres of water. 8 litres leak out in the morning and 9 litres in the evening. How many litres are left in the tank?",
+"a": 48,
+"kind": "tank"
+},
+{
+"q": "A necklace has 8 red beads and 4 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 40,
+"kind": "necklace"
+},
+{
+"q": "Ana plants 7 rows of beans with 5 beans in each row. Birds eat 3 of the beans. How many beans are left?",
+"a": 32,
+"kind": "garden"
+},
+{
+"q": "Sam climbs 18 steps up a tower, comes down 2 steps to look at a window, and then climbs 2 steps more. How many steps up is Sam now?",
+"a": 18,
+"kind": "ladder"
+},
+{
+"q": "Ivan has 126 letters to post and posts 9 of them every day. How many days does it take to post them all?",
+"a": 14,
+"kind": "letters"
+},
+{
+"q": "A tank holds 57 litres of water. 9 litres leak out in the morning and 6 litres in the evening. How many litres are left in the tank?",
+"a": 42,
+"kind": "tank"
+},
+{
+"q": "A necklace has 10 red beads and 3 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 40,
+"kind": "necklace"
+},
+{
+"q": "Tom plants 6 rows of beans with 11 beans in each row. Birds eat 3 of the beans. How many beans are left?",
+"a": 63,
+"kind": "garden"
+},
+{
+"q": "Theo climbs 19 steps up a tower, comes down 4 steps to look at a window, and then climbs 6 steps more. How many steps up is Theo now?",
+"a": 21,
+"kind": "ladder"
+},
+{
+"q": "Jack has 22 letters to post and posts 2 of them every day. How many days does it take to post them all?",
+"a": 11,
+"kind": "letters"
+},
+{
+"q": "A tank holds 38 litres of water. 8 litres leak out in the morning and 3 litres in the evening. How many litres are left in the tank?",
+"a": 27,
+"kind": "tank"
+},
+{
+"q": "A necklace has 14 red beads and 8 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 126,
+"kind": "necklace"
+},
+{
+"q": "Nell plants 8 rows of beans with 15 beans in each row. Birds eat 6 of the beans. How many beans are left?",
+"a": 114,
+"kind": "garden"
+},
+{
+"q": "Mei climbs 10 steps up a tower, comes down 2 steps to look at a window, and then climbs 7 steps more. How many steps up is Mei now?",
+"a": 15,
+"kind": "ladder"
+},
+{
+"q": "Ivan has 48 letters to post and posts 4 of them every day. How many days does it take to post them all?",
+"a": 12,
+"kind": "letters"
+},
+{
+"q": "A tank holds 30 litres of water. 4 litres leak out in the morning and 2 litres in the evening. How many litres are left in the tank?",
+"a": 24,
+"kind": "tank"
+},
+{
+"q": "A necklace has 13 red beads and 6 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 91,
+"kind": "necklace"
+},
+{
+"q": "Jack plants 9 rows of beans with 14 beans in each row. Birds eat 2 of the beans. How many beans are left?",
+"a": 124,
+"kind": "garden"
+},
+{
+"q": "Omar climbs 11 steps up a tower, comes down 4 steps to look at a window, and then climbs 6 steps more. How many steps up is Omar now?",
+"a": 13,
+"kind": "ladder"
+},
+{
+"q": "Nell has 18 letters to post and posts 3 of them every day. How many days does it take to post them all?",
+"a": 6,
+"kind": "letters"
+},
+{
+"q": "A tank holds 28 litres of water. 8 litres leak out in the morning and 2 litres in the evening. How many litres are left in the tank?",
+"a": 18,
+"kind": "tank"
+},
+{
+"q": "A necklace has 6 red beads and 3 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 24,
+"kind": "necklace"
+},
+{
+"q": "Ana plants 7 rows of beans with 6 beans in each row. Birds eat 4 of the beans. How many beans are left?",
+"a": 38,
+"kind": "garden"
+},
+{
+"q": "Theo climbs 22 steps up a tower, comes down 8 steps to look at a window, and then climbs 5 steps more. How many steps up is Theo now?",
+"a": 19,
+"kind": "ladder"
+},
+{
+"q": "Sam has 91 letters to post and posts 7 of them every day. How many days does it take to post them all?",
+"a": 13,
+"kind": "letters"
+},
+{
+"q": "A tank holds 24 litres of water. 6 litres leak out in the morning and 6 litres in the evening. How many litres are left in the tank?",
+"a": 12,
+"kind": "tank"
+},
+{
+"q": "A necklace has 14 red beads and 3 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 56,
+"kind": "necklace"
+},
+{
+"q": "Ana plants 3 rows of beans with 5 beans in each row. Birds eat 6 of the beans. How many beans are left?",
+"a": 9,
+"kind": "garden"
+},
+{
+"q": "Theo climbs 10 steps up a tower, comes down 5 steps to look at a window, and then climbs 4 steps more. How many steps up is Theo now?",
+"a": 9,
+"kind": "ladder"
+},
+{
+"q": "Ivan has 28 letters to post and posts 2 of them every day. How many days does it take to post them all?",
+"a": 14,
+"kind": "letters"
+},
+{
+"q": "A tank holds 23 litres of water. 4 litres leak out in the morning and 4 litres in the evening. How many litres are left in the tank?",
+"a": 15,
+"kind": "tank"
+},
+{
+"q": "A necklace has 16 red beads and 8 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 144,
+"kind": "necklace"
+},
+{
+"q": "Theo plants 9 rows of beans with 7 beans in each row. Birds eat 6 of the beans. How many beans are left?",
+"a": 57,
+"kind": "garden"
+},
+{
+"q": "Ana climbs 13 steps up a tower, comes down 6 steps to look at a window, and then climbs 4 steps more. How many steps up is Ana now?",
+"a": 11,
+"kind": "ladder"
+},
+{
+"q": "Lucy has 126 letters to post and posts 9 of them every day. How many days does it take to post them all?",
+"a": 14,
+"kind": "letters"
+},
+{
+"q": "A tank holds 53 litres of water. 3 litres leak out in the morning and 2 litres in the evening. How many litres are left in the tank?",
+"a": 48,
+"kind": "tank"
+},
+{
+"q": "A necklace has 11 red beads and 8 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 99,
+"kind": "necklace"
+},
+{
+"q": "Ana plants 3 rows of beans with 18 beans in each row. Birds eat 9 of the beans. How many beans are left?",
+"a": 45,
+"kind": "garden"
+},
+{
+"q": "Omar climbs 23 steps up a tower, comes down 7 steps to look at a window, and then climbs 4 steps more. How many steps up is Omar now?",
+"a": 20,
+"kind": "ladder"
+},
+{
+"q": "Priya has 171 letters to post and posts 9 of them every day. How many days does it take to post them all?",
+"a": 19,
+"kind": "letters"
+},
+{
+"q": "A tank holds 70 litres of water. 8 litres leak out in the morning and 8 litres in the evening. How many litres are left in the tank?",
+"a": 54,
+"kind": "tank"
+},
+{
+"q": "A necklace has 17 red beads and 3 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 68,
+"kind": "necklace"
+},
+{
+"q": "Priya plants 10 rows of beans with 7 beans in each row. Birds eat 6 of the beans. How many beans are left?",
+"a": 64,
+"kind": "garden"
+},
+{
+"q": "Omar climbs 22 steps up a tower, comes down 6 steps to look at a window, and then climbs 5 steps more. How many steps up is Omar now?",
+"a": 21,
+"kind": "ladder"
+},
+{
+"q": "Ana has 108 letters to post and posts 9 of them every day. How many days does it take to post them all?",
+"a": 12,
+"kind": "letters"
+},
+{
+"q": "A tank holds 49 litres of water. 2 litres leak out in the morning and 2 litres in the evening. How many litres are left in the tank?",
+"a": 45,
+"kind": "tank"
+},
+{
+"q": "A necklace has 5 red beads and 7 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 40,
+"kind": "necklace"
+},
+{
+"q": "Rosa plants 3 rows of beans with 7 beans in each row. Birds eat 7 of the beans. How many beans are left?",
+"a": 14,
+"kind": "garden"
+},
+{
+"q": "Sam climbs 17 steps up a tower, comes down 4 steps to look at a window, and then climbs 3 steps more. How many steps up is Sam now?",
+"a": 16,
+"kind": "ladder"
+},
+{
+"q": "Tom has 30 letters to post and posts 5 of them every day. How many days does it take to post them all?",
+"a": 6,
+"kind": "letters"
+},
+{
+"q": "A tank holds 50 litres of water. 9 litres leak out in the morning and 8 litres in the evening. How many litres are left in the tank?",
+"a": 33,
+"kind": "tank"
+},
+{
+"q": "A necklace has 11 red beads and 2 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 33,
+"kind": "necklace"
+},
+{
+"q": "Nell plants 7 rows of beans with 12 beans in each row. Birds eat 5 of the beans. How many beans are left?",
+"a": 79,
+"kind": "garden"
+},
+{
+"q": "Ana climbs 14 steps up a tower, comes down 8 steps to look at a window, and then climbs 9 steps more. How many steps up is Ana now?",
+"a": 15,
+"kind": "ladder"
+},
+{
+"q": "Lucy has 152 letters to post and posts 8 of them every day. How many days does it take to post them all?",
+"a": 19,
+"kind": "letters"
+},
+{
+"q": "A tank holds 50 litres of water. 2 litres leak out in the morning and 6 litres in the evening. How many litres are left in the tank?",
+"a": 42,
+"kind": "tank"
+},
+{
+"q": "A necklace has 8 red beads and 6 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 56,
+"kind": "necklace"
+},
+{
+"q": "Ana plants 5 rows of beans with 16 beans in each row. Birds eat 3 of the beans. How many beans are left?",
+"a": 77,
+"kind": "garden"
+},
+{
+"q": "Omar climbs 21 steps up a tower, comes down 4 steps to look at a window, and then climbs 3 steps more. How many steps up is Omar now?",
+"a": 20,
+"kind": "ladder"
+},
+{
+"q": "Lucy has 55 letters to post and posts 5 of them every day. How many days does it take to post them all?",
+"a": 11,
+"kind": "letters"
+},
+{
+"q": "A tank holds 60 litres of water. 6 litres leak out in the morning and 6 litres in the evening. How many litres are left in the tank?",
+"a": 48,
+"kind": "tank"
+},
+{
+"q": "A necklace has 12 red beads and 8 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 108,
+"kind": "necklace"
+},
+{
+"q": "Sam plants 9 rows of beans with 18 beans in each row. Birds eat 9 of the beans. How many beans are left?",
+"a": 153,
+"kind": "garden"
+},
+{
+"q": "Omar climbs 13 steps up a tower, comes down 9 steps to look at a window, and then climbs 9 steps more. How many steps up is Omar now?",
+"a": 13,
+"kind": "ladder"
+},
+{
+"q": "Lucy has 76 letters to post and posts 4 of them every day. How many days does it take to post them all?",
+"a": 19,
+"kind": "letters"
+},
+{
+"q": "A tank holds 22 litres of water. 2 litres leak out in the morning and 8 litres in the evening. How many litres are left in the tank?",
+"a": 12,
+"kind": "tank"
+},
+{
+"q": "A necklace has 17 red beads and 5 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 102,
+"kind": "necklace"
+},
+{
+"q": "Tom plants 10 rows of beans with 16 beans in each row. Birds eat 3 of the beans. How many beans are left?",
+"a": 157,
+"kind": "garden"
+},
+{
+"q": "Jack climbs 15 steps up a tower, comes down 7 steps to look at a window, and then climbs 6 steps more. How many steps up is Jack now?",
+"a": 14,
+"kind": "ladder"
+},
+{
+"q": "Ana has 96 letters to post and posts 6 of them every day. How many days does it take to post them all?",
+"a": 16,
+"kind": "letters"
+},
+{
+"q": "A tank holds 61 litres of water. 3 litres leak out in the morning and 7 litres in the evening. How many litres are left in the tank?",
+"a": 51,
+"kind": "tank"
+},
+{
+"q": "A necklace has 15 red beads and 7 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 120,
+"kind": "necklace"
+},
+{
+"q": "Rosa plants 6 rows of beans with 7 beans in each row. Birds eat 8 of the beans. How many beans are left?",
+"a": 34,
+"kind": "garden"
+},
+{
+"q": "Jack climbs 14 steps up a tower, comes down 7 steps to look at a window, and then climbs 4 steps more. How many steps up is Jack now?",
+"a": 11,
+"kind": "ladder"
+},
+{
+"q": "Nell has 44 letters to post and posts 4 of them every day. How many days does it take to post them all?",
+"a": 11,
+"kind": "letters"
+},
+{
+"q": "A tank holds 60 litres of water. 6 litres leak out in the morning and 3 litres in the evening. How many litres are left in the tank?",
+"a": 51,
+"kind": "tank"
+},
+{
+"q": "A necklace has 9 red beads and 6 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 63,
+"kind": "necklace"
+},
+{
+"q": "Tom plants 10 rows of beans with 5 beans in each row. Birds eat 4 of the beans. How many beans are left?",
+"a": 46,
+"kind": "garden"
+},
+{
+"q": "Priya climbs 13 steps up a tower, comes down 2 steps to look at a window, and then climbs 2 steps more. How many steps up is Priya now?",
+"a": 13,
+"kind": "ladder"
+},
+{
+"q": "Sam has 84 letters to post and posts 6 of them every day. How many days does it take to post them all?",
+"a": 14,
+"kind": "letters"
+},
+{
+"q": "A tank holds 42 litres of water. 6 litres leak out in the morning and 3 litres in the evening. How many litres are left in the tank?",
+"a": 33,
+"kind": "tank"
+},
+{
+"q": "A necklace has 5 red beads and 3 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 20,
+"kind": "necklace"
+},
+{
+"q": "Omar plants 6 rows of beans with 19 beans in each row. Birds eat 8 of the beans. How many beans are left?",
+"a": 106,
+"kind": "garden"
+},
+{
+"q": "Ivan climbs 21 steps up a tower, comes down 4 steps to look at a window, and then climbs 5 steps more. How many steps up is Ivan now?",
+"a": 22,
+"kind": "ladder"
+},
+{
+"q": "Rosa has 133 letters to post and posts 7 of them every day. How many days does it take to post them all?",
+"a": 19,
+"kind": "letters"
+},
+{
+"q": "A tank holds 46 litres of water. 3 litres leak out in the morning and 7 litres in the evening. How many litres are left in the tank?",
+"a": 36,
+"kind": "tank"
+},
+{
+"q": "A necklace has 13 red beads and 3 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 52,
+"kind": "necklace"
+},
+{
+"q": "Mei plants 7 rows of beans with 6 beans in each row. Birds eat 8 of the beans. How many beans are left?",
+"a": 34,
+"kind": "garden"
+},
+{
+"q": "Theo climbs 11 steps up a tower, comes down 4 steps to look at a window, and then climbs 5 steps more. How many steps up is Theo now?",
+"a": 12,
+"kind": "ladder"
+},
+{
+"q": "Sam has 60 letters to post and posts 5 of them every day. How many days does it take to post them all?",
+"a": 12,
+"kind": "letters"
+},
+{
+"q": "A tank holds 51 litres of water. 6 litres leak out in the morning and 3 litres in the evening. How many litres are left in the tank?",
+"a": 42,
+"kind": "tank"
+},
+{
+"q": "A necklace has 13 red beads and 7 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 104,
+"kind": "necklace"
+},
+{
+"q": "Priya plants 4 rows of beans with 4 beans in each row. Birds eat 2 of the beans. How many beans are left?",
+"a": 14,
+"kind": "garden"
+},
+{
+"q": "Omar climbs 26 steps up a tower, comes down 7 steps to look at a window, and then climbs 5 steps more. How many steps up is Omar now?",
+"a": 24,
+"kind": "ladder"
+},
+{
+"q": "Nell has 35 letters to post and posts 7 of them every day. How many days does it take to post them all?",
+"a": 5,
+"kind": "letters"
+},
+{
+"q": "A tank holds 45 litres of water. 2 litres leak out in the morning and 4 litres in the evening. How many litres are left in the tank?",
+"a": 39,
+"kind": "tank"
+},
+{
+"q": "A necklace has 18 red beads and 3 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 72,
+"kind": "necklace"
+},
+{
+"q": "Omar plants 3 rows of beans with 13 beans in each row. Birds eat 6 of the beans. How many beans are left?",
+"a": 33,
+"kind": "garden"
+},
+{
+"q": "Sam climbs 19 steps up a tower, comes down 3 steps to look at a window, and then climbs 4 steps more. How many steps up is Sam now?",
+"a": 20,
+"kind": "ladder"
+},
+{
+"q": "Lucy has 36 letters to post and posts 9 of them every day. How many days does it take to post them all?",
+"a": 4,
+"kind": "letters"
+},
+{
+"q": "A tank holds 58 litres of water. 8 litres leak out in the morning and 2 litres in the evening. How many litres are left in the tank?",
+"a": 48,
+"kind": "tank"
+},
+{
+"q": "A necklace has 14 red beads and 2 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 42,
+"kind": "necklace"
+},
+{
+"q": "Jack plants 7 rows of beans with 5 beans in each row. Birds eat 6 of the beans. How many beans are left?",
+"a": 29,
+"kind": "garden"
+},
+{
+"q": "Ana climbs 16 steps up a tower, comes down 2 steps to look at a window, and then climbs 9 steps more. How many steps up is Ana now?",
+"a": 23,
+"kind": "ladder"
+},
+{
+"q": "Priya has 48 letters to post and posts 4 of them every day. How many days does it take to post them all?",
+"a": 12,
+"kind": "letters"
+},
+{
+"q": "A tank holds 69 litres of water. 8 litres leak out in the morning and 4 litres in the evening. How many litres are left in the tank?",
+"a": 57,
+"kind": "tank"
+},
+{
+"q": "A necklace has 5 red beads and 5 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 30,
+"kind": "necklace"
+},
+{
+"q": "Ivan plants 7 rows of beans with 13 beans in each row. Birds eat 6 of the beans. How many beans are left?",
+"a": 85,
+"kind": "garden"
+},
+{
+"q": "Lucy climbs 25 steps up a tower, comes down 7 steps to look at a window, and then climbs 6 steps more. How many steps up is Lucy now?",
+"a": 24,
+"kind": "ladder"
+},
+{
+"q": "Ana has 44 letters to post and posts 4 of them every day. How many days does it take to post them all?",
+"a": 11,
+"kind": "letters"
+},
+{
+"q": "A tank holds 60 litres of water. 8 litres leak out in the morning and 4 litres in the evening. How many litres are left in the tank?",
+"a": 48,
+"kind": "tank"
+},
+{
+"q": "A necklace has 15 red beads and 3 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 60,
+"kind": "necklace"
+},
+{
+"q": "Rosa plants 4 rows of beans with 10 beans in each row. Birds eat 8 of the beans. How many beans are left?",
+"a": 32,
+"kind": "garden"
+},
+{
+"q": "Tom climbs 27 steps up a tower, comes down 9 steps to look at a window, and then climbs 5 steps more. How many steps up is Tom now?",
+"a": 23,
+"kind": "ladder"
+},
+{
+"q": "Ana has 54 letters to post and posts 6 of them every day. How many days does it take to post them all?",
+"a": 9,
+"kind": "letters"
+},
+{
+"q": "A tank holds 25 litres of water. 8 litres leak out in the morning and 5 litres in the evening. How many litres are left in the tank?",
+"a": 12,
+"kind": "tank"
+},
+{
+"q": "A necklace has 15 red beads and 5 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 90,
+"kind": "necklace"
+},
+{
+"q": "Mei plants 8 rows of beans with 9 beans in each row. Birds eat 9 of the beans. How many beans are left?",
+"a": 63,
+"kind": "garden"
+},
+{
+"q": "Rosa climbs 18 steps up a tower, comes down 8 steps to look at a window, and then climbs 3 steps more. How many steps up is Rosa now?",
+"a": 13,
+"kind": "ladder"
+},
+{
+"q": "Lucy has 18 letters to post and posts 2 of them every day. How many days does it take to post them all?",
+"a": 9,
+"kind": "letters"
+},
+{
+"q": "A tank holds 56 litres of water. 9 litres leak out in the morning and 5 litres in the evening. How many litres are left in the tank?",
+"a": 42,
+"kind": "tank"
+},
+{
+"q": "A necklace has 8 red beads and 3 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 32,
+"kind": "necklace"
+},
+{
+"q": "Theo plants 5 rows of beans with 4 beans in each row. Birds eat 4 of the beans. How many beans are left?",
+"a": 16,
+"kind": "garden"
+},
+{
+"q": "Priya climbs 15 steps up a tower, comes down 6 steps to look at a window, and then climbs 6 steps more. How many steps up is Priya now?",
+"a": 15,
+"kind": "ladder"
+},
+{
+"q": "Ana has 84 letters to post and posts 6 of them every day. How many days does it take to post them all?",
+"a": 14,
+"kind": "letters"
+},
+{
+"q": "A tank holds 49 litres of water. 6 litres leak out in the morning and 4 litres in the evening. How many litres are left in the tank?",
+"a": 39,
+"kind": "tank"
+},
+{
+"q": "A necklace has 14 red beads and 5 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 84,
+"kind": "necklace"
+},
+{
+"q": "Ivan plants 7 rows of beans with 19 beans in each row. Birds eat 5 of the beans. How many beans are left?",
+"a": 128,
+"kind": "garden"
+},
+{
+"q": "Omar climbs 9 steps up a tower, comes down 4 steps to look at a window, and then climbs 4 steps more. How many steps up is Omar now?",
+"a": 9,
+"kind": "ladder"
+},
+{
+"q": "Rosa has 80 letters to post and posts 8 of them every day. How many days does it take to post them all?",
+"a": 10,
+"kind": "letters"
+},
+{
+"q": "A tank holds 56 litres of water. 6 litres leak out in the morning and 8 litres in the evening. How many litres are left in the tank?",
+"a": 42,
+"kind": "tank"
+},
+{
+"q": "A necklace has 8 red beads and 5 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 48,
+"kind": "necklace"
+},
+{
+"q": "Rosa plants 10 rows of beans with 14 beans in each row. Birds eat 3 of the beans. How many beans are left?",
+"a": 137,
+"kind": "garden"
+},
+{
+"q": "Jack climbs 24 steps up a tower, comes down 7 steps to look at a window, and then climbs 7 steps more. How many steps up is Jack now?",
+"a": 24,
+"kind": "ladder"
+},
+{
+"q": "Lucy has 72 letters to post and posts 8 of them every day. How many days does it take to post them all?",
+"a": 9,
+"kind": "letters"
+},
+{
+"q": "A tank holds 42 litres of water. 9 litres leak out in the morning and 3 litres in the evening. How many litres are left in the tank?",
+"a": 30,
+"kind": "tank"
+},
+{
+"q": "A necklace has 16 red beads and 9 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 160,
+"kind": "necklace"
+},
+{
+"q": "Lucy plants 6 rows of beans with 13 beans in each row. Birds eat 4 of the beans. How many beans are left?",
+"a": 74,
+"kind": "garden"
+},
+{
+"q": "Sam climbs 12 steps up a tower, comes down 3 steps to look at a window, and then climbs 4 steps more. How many steps up is Sam now?",
+"a": 13,
+"kind": "ladder"
+},
+{
+"q": "Lucy has 66 letters to post and posts 6 of them every day. How many days does it take to post them all?",
+"a": 11,
+"kind": "letters"
+},
+{
+"q": "A tank holds 21 litres of water. 2 litres leak out in the morning and 4 litres in the evening. How many litres are left in the tank?",
+"a": 15,
+"kind": "tank"
+},
+{
+"q": "A necklace has 5 red beads and 2 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 15,
+"kind": "necklace"
+},
+{
+"q": "Priya plants 10 rows of beans with 10 beans in each row. Birds eat 4 of the beans. How many beans are left?",
+"a": 96,
+"kind": "garden"
+},
+{
+"q": "Lucy climbs 23 steps up a tower, comes down 9 steps to look at a window, and then climbs 3 steps more. How many steps up is Lucy now?",
+"a": 17,
+"kind": "ladder"
+},
+{
+"q": "Sam has 18 letters to post and posts 3 of them every day. How many days does it take to post them all?",
+"a": 6,
+"kind": "letters"
+},
+{
+"q": "A tank holds 50 litres of water. 5 litres leak out in the morning and 6 litres in the evening. How many litres are left in the tank?",
+"a": 39,
+"kind": "tank"
+},
+{
+"q": "A necklace has 17 red beads and 8 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 153,
+"kind": "necklace"
+},
+{
+"q": "Tom plants 5 rows of beans with 11 beans in each row. Birds eat 5 of the beans. How many beans are left?",
+"a": 50,
+"kind": "garden"
+},
+{
+"q": "Nell climbs 16 steps up a tower, comes down 7 steps to look at a window, and then climbs 7 steps more. How many steps up is Nell now?",
+"a": 16,
+"kind": "ladder"
+},
+{
+"q": "Lucy has 34 letters to post and posts 2 of them every day. How many days does it take to post them all?",
+"a": 17,
+"kind": "letters"
+},
+{
+"q": "A tank holds 44 litres of water. 5 litres leak out in the morning and 6 litres in the evening. How many litres are left in the tank?",
+"a": 33,
+"kind": "tank"
+},
+{
+"q": "A necklace has 15 red beads and 4 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 75,
+"kind": "necklace"
+},
+{
+"q": "Mei plants 6 rows of beans with 16 beans in each row. Birds eat 5 of the beans. How many beans are left?",
+"a": 91,
+"kind": "garden"
+},
+{
+"q": "Lucy climbs 10 steps up a tower, comes down 3 steps to look at a window, and then climbs 7 steps more. How many steps up is Lucy now?",
+"a": 14,
+"kind": "ladder"
+},
+{
+"q": "Tom has 57 letters to post and posts 3 of them every day. How many days does it take to post them all?",
+"a": 19,
+"kind": "letters"
+},
+{
+"q": "A tank holds 74 litres of water. 8 litres leak out in the morning and 9 litres in the evening. How many litres are left in the tank?",
+"a": 57,
+"kind": "tank"
+},
+{
+"q": "A necklace has 13 red beads and 4 times as many blue beads. How many beads does the necklace have altogether?",
+"a": 65,
+"kind": "necklace"
+}
+],
+"kinds": {
+"practised": [
+"shop",
+"coins",
+"share",
+"pages",
+"bus",
+"price",
+"paint",
+"tickets"
+],
+"new": [
+"garden",
+"ladder",
+"letters",
+"tank",
+"necklace"
+]
+}
+}

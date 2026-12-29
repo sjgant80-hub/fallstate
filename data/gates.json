@@ -1,7 +1,7 @@
 {
  "witness": "v0.6",
- "total": 250,
- "killed": 250,
+ "total": 301,
+ "killed": 301,
  "clean": true,
  "files": {
   "src/score.mjs": {
@@ -17,8 +17,8 @@
    "clean": true
   },
   "src/skill.mjs": {
-   "total": 82,
-   "killed": 82,
+   "total": 89,
+   "killed": 89,
    "ignored": 0,
    "clean": true
   },
@@ -65,8 +65,20 @@
    "clean": true
   },
   "src/score3.mjs": {
-   "total": 13,
-   "killed": 13,
+   "total": 21,
+   "killed": 21,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/round3.mjs": {
+   "total": 34,
+   "killed": 34,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/think.mjs": {
+   "total": 2,
+   "killed": 2,
    "ignored": 0,
    "clean": true
   }

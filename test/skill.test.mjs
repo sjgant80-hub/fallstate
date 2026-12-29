@@ -1,7 +1,7 @@
 // skill.test.mjs: a skill survives the trip into a file and back, and a bad file is refused with its reason.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { VERSION, FIRST, half, whole, check, pack, unpack, stack } from '../src/skill.mjs';
+import { VERSION, SECOND, FIRST, half, whole, check, pack, unpack, stack } from '../src/skill.mjs';
 
 const skill = (over = {}) => ({ name: 'Spanish', model: 'tiny', layer: 3, rule: 'hold', vector: [0.5, -1.25, 0, 2], ...over });
 const file = (over = {}) => pack(skill(over)).file;
@@ -82,4 +82,11 @@ test('stack refuses the wrong model, and garbage', () => {
   for (const s of [null, 7, {}, { ...a, vector: 'ab' }, { ...a, layer: -1 }, { ...a, rule: 'pull' }]) assert.match(why(stack([s], 2, 2)), /not a skill/);
   for (const [s, d, l] of [[null, 2, 2], ['x', 2, 2], [[], 1.5, 2], [[], 2, 1.5], [[], 0, 2], [[], 2, 0], [[], 8193, 2], [[], 2, 513]]) assert.match(why(stack(s, d, l)), /no model/);
   assert.equal(stack([], 1, 1).ok, true); assert.equal(stack([], 8192, 1).ok, true); assert.equal(stack([], 1, 512).ok, true);
+});
+test('a file says whether it speaks from a thought, and an old one speaks at once', () => {
+  assert.equal(unpack(file({ thinks: true })).thinks, true); assert.equal(unpack(file({ thinks: false })).thinks, false); assert.equal(unpack(file({ thinks: 'yes' })).thinks, false); assert.equal(file({ thinks: true }).thinks, true);
+  assert.match(why(unpack({ ...file({ thinks: true }), thinks: false })), /checksum/); for (const thinks of [undefined, 'yes', 1]) assert.match(why(unpack(signed({ ...file(), thinks }))), /when it speaks/);
+  const { thinks, ...rest } = file({ thinks: true }); assert.equal(thinks, true);
+  const two = signed({ ...rest, v: SECOND }); assert.deepEqual([unpack(two).ok, unpack(two).rule, unpack(two).thinks], [true, 'hold', false]); assert.equal(unpack({ ...two, thinks: true }).thinks, false);
+  assert.deepEqual([SECOND, VERSION], ['fallstate-skill/2', 'fallstate-skill/3']);
 });
