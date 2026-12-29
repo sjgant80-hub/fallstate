@@ -1,0 +1,482 @@
+[
+{
+"q": "A candle is 72 centimetres tall. It burns down 8 centimetres every hour. How tall is it after 7 hours, in centimetres?",
+"a": 16,
+"kind": "candle"
+},
+{
+"q": "It was 9 degrees at dawn. By noon it was 11 degrees warmer, and by night it had dropped 2 degrees. How many degrees was it at night?",
+"a": 18,
+"kind": "weather"
+},
+{
+"q": "A hall has 9 benches and each bench seats 4 people. 9 seats are taken. How many seats are free?",
+"a": 27,
+"kind": "seats"
+},
+{
+"q": "Ivan is 4 years old. A cousin is 4 years older. How old will the cousin be in 4 years?",
+"a": 12,
+"kind": "age"
+},
+{
+"q": "Finn picks 28 plums, gives half of them to a neighbour, and then picks 3 more. How many plums does Finn have now?",
+"a": 17,
+"kind": "half"
+},
+{
+"q": "Rosa cuts 5 cakes into 12 slices each. Guests eat 11 slices. How many slices are left?",
+"a": 49,
+"kind": "cake"
+},
+{
+"q": "Batteries come in packs of 7. Nell needs 84 batteries. How many packs should Nell buy?",
+"a": 12,
+"kind": "packs"
+},
+{
+"q": "A lamp costs 29 dollars. Zara pays with a 50 dollar note. How many dollars of change does Zara get?",
+"a": 21,
+"kind": "change"
+},
+{
+"q": "A candle is 41 centimetres tall. It burns down 4 centimetres every hour. How tall is it after 7 hours, in centimetres?",
+"a": 13,
+"kind": "candle"
+},
+{
+"q": "It was 19 degrees at dawn. By noon it was 15 degrees warmer, and by night it had dropped 9 degrees. How many degrees was it at night?",
+"a": 25,
+"kind": "weather"
+},
+{
+"q": "A hall has 19 benches and each bench seats 6 people. 4 seats are taken. How many seats are free?",
+"a": 110,
+"kind": "seats"
+},
+{
+"q": "Nell is 9 years old. A cousin is 6 years older. How old will the cousin be in 9 years?",
+"a": 24,
+"kind": "age"
+},
+{
+"q": "Theo picks 12 plums, gives half of them to a neighbour, and then picks 3 more. How many plums does Theo have now?",
+"a": 9,
+"kind": "half"
+},
+{
+"q": "Theo cuts 9 cakes into 8 slices each. Guests eat 18 slices. How many slices are left?",
+"a": 54,
+"kind": "cake"
+},
+{
+"q": "Batteries come in packs of 3. Theo needs 33 batteries. How many packs should Theo buy?",
+"a": 11,
+"kind": "packs"
+},
+{
+"q": "A lamp costs 37 dollars. Nell pays with a 50 dollar note. How many dollars of change does Nell get?",
+"a": 13,
+"kind": "change"
+},
+{
+"q": "A candle is 34 centimetres tall. It burns down 8 centimetres every hour. How tall is it after 3 hours, in centimetres?",
+"a": 10,
+"kind": "candle"
+},
+{
+"q": "It was 5 degrees at dawn. By noon it was 8 degrees warmer, and by night it had dropped 3 degrees. How many degrees was it at night?",
+"a": 10,
+"kind": "weather"
+},
+{
+"q": "A hall has 10 benches and each bench seats 6 people. 8 seats are taken. How many seats are free?",
+"a": 52,
+"kind": "seats"
+},
+{
+"q": "Ivan is 10 years old. A cousin is 8 years older. How old will the cousin be in 7 years?",
+"a": 25,
+"kind": "age"
+},
+{
+"q": "Zara picks 18 plums, gives half of them to a neighbour, and then picks 8 more. How many plums does Zara have now?",
+"a": 17,
+"kind": "half"
+},
+{
+"q": "Zara cuts 3 cakes into 12 slices each. Guests eat 16 slices. How many slices are left?",
+"a": 20,
+"kind": "cake"
+},
+{
+"q": "Batteries come in packs of 9. Finn needs 99 batteries. How many packs should Finn buy?",
+"a": 11,
+"kind": "packs"
+},
+{
+"q": "A lamp costs 33 dollars. Rosa pays with a 50 dollar note. How many dollars of change does Rosa get?",
+"a": 17,
+"kind": "change"
+},
+{
+"q": "A candle is 12 centimetres tall. It burns down 4 centimetres every hour. How tall is it after 2 hours, in centimetres?",
+"a": 4,
+"kind": "candle"
+},
+{
+"q": "It was 18 degrees at dawn. By noon it was 9 degrees warmer, and by night it had dropped 5 degrees. How many degrees was it at night?",
+"a": 22,
+"kind": "weather"
+},
+{
+"q": "A hall has 14 benches and each bench seats 7 people. 4 seats are taken. How many seats are free?",
+"a": 94,
+"kind": "seats"
+},
+{
+"q": "Theo is 7 years old. A cousin is 5 years older. How old will the cousin be in 9 years?",
+"a": 21,
+"kind": "age"
+},
+{
+"q": "Ivan picks 8 plums, gives half of them to a neighbour, and then picks 6 more. How many plums does Ivan have now?",
+"a": 10,
+"kind": "half"
+},
+{
+"q": "Finn cuts 3 cakes into 7 slices each. Guests eat 15 slices. How many slices are left?",
+"a": 6,
+"kind": "cake"
+},
+{
+"q": "Batteries come in packs of 4. Ivan needs 32 batteries. How many packs should Ivan buy?",
+"a": 8,
+"kind": "packs"
+},
+{
+"q": "A lamp costs 26 dollars. Rosa pays with a 50 dollar note. How many dollars of change does Rosa get?",
+"a": 24,
+"kind": "change"
+},
+{
+"q": "A candle is 42 centimetres tall. It burns down 4 centimetres every hour. How tall is it after 6 hours, in centimetres?",
+"a": 18,
+"kind": "candle"
+},
+{
+"q": "It was 10 degrees at dawn. By noon it was 9 degrees warmer, and by night it had dropped 5 degrees. How many degrees was it at night?",
+"a": 14,
+"kind": "weather"
+},
+{
+"q": "A hall has 18 benches and each bench seats 8 people. 4 seats are taken. How many seats are free?",
+"a": 140,
+"kind": "seats"
+},
+{
+"q": "Nell is 7 years old. A cousin is 3 years older. How old will the cousin be in 5 years?",
+"a": 15,
+"kind": "age"
+},
+{
+"q": "Theo picks 32 plums, gives half of them to a neighbour, and then picks 2 more. How many plums does Theo have now?",
+"a": 18,
+"kind": "half"
+},
+{
+"q": "Ivan cuts 4 cakes into 9 slices each. Guests eat 17 slices. How many slices are left?",
+"a": 19,
+"kind": "cake"
+},
+{
+"q": "Batteries come in packs of 9. Nell needs 36 batteries. How many packs should Nell buy?",
+"a": 4,
+"kind": "packs"
+},
+{
+"q": "A lamp costs 38 dollars. Ivan pays with a 50 dollar note. How many dollars of change does Ivan get?",
+"a": 12,
+"kind": "change"
+},
+{
+"q": "A candle is 64 centimetres tall. It burns down 7 centimetres every hour. How tall is it after 8 hours, in centimetres?",
+"a": 8,
+"kind": "candle"
+},
+{
+"q": "It was 11 degrees at dawn. By noon it was 12 degrees warmer, and by night it had dropped 7 degrees. How many degrees was it at night?",
+"a": 16,
+"kind": "weather"
+},
+{
+"q": "A hall has 7 benches and each bench seats 6 people. 5 seats are taken. How many seats are free?",
+"a": 37,
+"kind": "seats"
+},
+{
+"q": "Finn is 12 years old. A cousin is 6 years older. How old will the cousin be in 2 years?",
+"a": 20,
+"kind": "age"
+},
+{
+"q": "Theo picks 18 plums, gives half of them to a neighbour, and then picks 9 more. How many plums does Theo have now?",
+"a": 18,
+"kind": "half"
+},
+{
+"q": "Rosa cuts 4 cakes into 10 slices each. Guests eat 17 slices. How many slices are left?",
+"a": 23,
+"kind": "cake"
+},
+{
+"q": "Batteries come in packs of 4. Ivan needs 24 batteries. How many packs should Ivan buy?",
+"a": 6,
+"kind": "packs"
+},
+{
+"q": "A lamp costs 31 dollars. Nell pays with a 50 dollar note. How many dollars of change does Nell get?",
+"a": 19,
+"kind": "change"
+},
+{
+"q": "A candle is 35 centimetres tall. It burns down 2 centimetres every hour. How tall is it after 8 hours, in centimetres?",
+"a": 19,
+"kind": "candle"
+},
+{
+"q": "It was 8 degrees at dawn. By noon it was 8 degrees warmer, and by night it had dropped 2 degrees. How many degrees was it at night?",
+"a": 14,
+"kind": "weather"
+},
+{
+"q": "A hall has 18 benches and each bench seats 9 people. 3 seats are taken. How many seats are free?",
+"a": 159,
+"kind": "seats"
+},
+{
+"q": "Nell is 8 years old. A cousin is 9 years older. How old will the cousin be in 5 years?",
+"a": 22,
+"kind": "age"
+},
+{
+"q": "Finn picks 24 plums, gives half of them to a neighbour, and then picks 6 more. How many plums does Finn have now?",
+"a": 18,
+"kind": "half"
+},
+{
+"q": "Zara cuts 8 cakes into 9 slices each. Guests eat 17 slices. How many slices are left?",
+"a": 55,
+"kind": "cake"
+},
+{
+"q": "Batteries come in packs of 5. Theo needs 20 batteries. How many packs should Theo buy?",
+"a": 4,
+"kind": "packs"
+},
+{
+"q": "A lamp costs 27 dollars. Rosa pays with a 50 dollar note. How many dollars of change does Rosa get?",
+"a": 23,
+"kind": "change"
+},
+{
+"q": "A candle is 26 centimetres tall. It burns down 2 centimetres every hour. How tall is it after 6 hours, in centimetres?",
+"a": 14,
+"kind": "candle"
+},
+{
+"q": "It was 11 degrees at dawn. By noon it was 16 degrees warmer, and by night it had dropped 9 degrees. How many degrees was it at night?",
+"a": 18,
+"kind": "weather"
+},
+{
+"q": "A hall has 5 benches and each bench seats 7 people. 9 seats are taken. How many seats are free?",
+"a": 26,
+"kind": "seats"
+},
+{
+"q": "Ivan is 19 years old. A cousin is 7 years older. How old will the cousin be in 4 years?",
+"a": 30,
+"kind": "age"
+},
+{
+"q": "Theo picks 12 plums, gives half of them to a neighbour, and then picks 6 more. How many plums does Theo have now?",
+"a": 12,
+"kind": "half"
+},
+{
+"q": "Zara cuts 2 cakes into 9 slices each. Guests eat 4 slices. How many slices are left?",
+"a": 14,
+"kind": "cake"
+},
+{
+"q": "Batteries come in packs of 8. Ivan needs 48 batteries. How many packs should Ivan buy?",
+"a": 6,
+"kind": "packs"
+},
+{
+"q": "A lamp costs 32 dollars. Rosa pays with a 50 dollar note. How many dollars of change does Rosa get?",
+"a": 18,
+"kind": "change"
+},
+{
+"q": "A candle is 31 centimetres tall. It burns down 4 centimetres every hour. How tall is it after 6 hours, in centimetres?",
+"a": 7,
+"kind": "candle"
+},
+{
+"q": "It was 13 degrees at dawn. By noon it was 5 degrees warmer, and by night it had dropped 3 degrees. How many degrees was it at night?",
+"a": 15,
+"kind": "weather"
+},
+{
+"q": "A hall has 19 benches and each bench seats 9 people. 3 seats are taken. How many seats are free?",
+"a": 168,
+"kind": "seats"
+},
+{
+"q": "Theo is 5 years old. A cousin is 5 years older. How old will the cousin be in 5 years?",
+"a": 15,
+"kind": "age"
+},
+{
+"q": "Theo picks 22 plums, gives half of them to a neighbour, and then picks 9 more. How many plums does Theo have now?",
+"a": 20,
+"kind": "half"
+},
+{
+"q": "Zara cuts 3 cakes into 8 slices each. Guests eat 13 slices. How many slices are left?",
+"a": 11,
+"kind": "cake"
+},
+{
+"q": "Batteries come in packs of 5. Ivan needs 35 batteries. How many packs should Ivan buy?",
+"a": 7,
+"kind": "packs"
+},
+{
+"q": "A lamp costs 28 dollars. Nell pays with a 50 dollar note. How many dollars of change does Nell get?",
+"a": 22,
+"kind": "change"
+},
+{
+"q": "A candle is 90 centimetres tall. It burns down 9 centimetres every hour. How tall is it after 9 hours, in centimetres?",
+"a": 9,
+"kind": "candle"
+},
+{
+"q": "It was 9 degrees at dawn. By noon it was 14 degrees warmer, and by night it had dropped 7 degrees. How many degrees was it at night?",
+"a": 16,
+"kind": "weather"
+},
+{
+"q": "A hall has 11 benches and each bench seats 2 people. 9 seats are taken. How many seats are free?",
+"a": 13,
+"kind": "seats"
+},
+{
+"q": "Zara is 18 years old. A cousin is 3 years older. How old will the cousin be in 2 years?",
+"a": 23,
+"kind": "age"
+},
+{
+"q": "Zara picks 30 plums, gives half of them to a neighbour, and then picks 8 more. How many plums does Zara have now?",
+"a": 23,
+"kind": "half"
+},
+{
+"q": "Nell cuts 9 cakes into 8 slices each. Guests eat 4 slices. How many slices are left?",
+"a": 68,
+"kind": "cake"
+},
+{
+"q": "Batteries come in packs of 6. Ivan needs 90 batteries. How many packs should Ivan buy?",
+"a": 15,
+"kind": "packs"
+},
+{
+"q": "A lamp costs 38 dollars. Nell pays with a 50 dollar note. How many dollars of change does Nell get?",
+"a": 12,
+"kind": "change"
+},
+{
+"q": "A candle is 99 centimetres tall. It burns down 9 centimetres every hour. How tall is it after 9 hours, in centimetres?",
+"a": 18,
+"kind": "candle"
+},
+{
+"q": "It was 17 degrees at dawn. By noon it was 12 degrees warmer, and by night it had dropped 3 degrees. How many degrees was it at night?",
+"a": 26,
+"kind": "weather"
+},
+{
+"q": "A hall has 13 benches and each bench seats 3 people. 4 seats are taken. How many seats are free?",
+"a": 35,
+"kind": "seats"
+},
+{
+"q": "Zara is 19 years old. A cousin is 8 years older. How old will the cousin be in 6 years?",
+"a": 33,
+"kind": "age"
+},
+{
+"q": "Ivan picks 10 plums, gives half of them to a neighbour, and then picks 7 more. How many plums does Ivan have now?",
+"a": 12,
+"kind": "half"
+},
+{
+"q": "Zara cuts 9 cakes into 8 slices each. Guests eat 15 slices. How many slices are left?",
+"a": 57,
+"kind": "cake"
+},
+{
+"q": "Batteries come in packs of 6. Theo needs 108 batteries. How many packs should Theo buy?",
+"a": 18,
+"kind": "packs"
+},
+{
+"q": "A lamp costs 33 dollars. Nell pays with a 50 dollar note. How many dollars of change does Nell get?",
+"a": 17,
+"kind": "change"
+},
+{
+"q": "A candle is 76 centimetres tall. It burns down 7 centimetres every hour. How tall is it after 9 hours, in centimetres?",
+"a": 13,
+"kind": "candle"
+},
+{
+"q": "It was 18 degrees at dawn. By noon it was 5 degrees warmer, and by night it had dropped 2 degrees. How many degrees was it at night?",
+"a": 21,
+"kind": "weather"
+},
+{
+"q": "A hall has 4 benches and each bench seats 3 people. 2 seats are taken. How many seats are free?",
+"a": 10,
+"kind": "seats"
+},
+{
+"q": "Ivan is 10 years old. A cousin is 7 years older. How old will the cousin be in 5 years?",
+"a": 22,
+"kind": "age"
+},
+{
+"q": "Rosa picks 34 plums, gives half of them to a neighbour, and then picks 3 more. How many plums does Rosa have now?",
+"a": 20,
+"kind": "half"
+},
+{
+"q": "Nell cuts 7 cakes into 11 slices each. Guests eat 9 slices. How many slices are left?",
+"a": 68,
+"kind": "cake"
+},
+{
+"q": "Batteries come in packs of 3. Theo needs 42 batteries. How many packs should Theo buy?",
+"a": 14,
+"kind": "packs"
+},
+{
+"q": "A lamp costs 31 dollars. Finn pays with a 50 dollar note. How many dollars of change does Finn get?",
+"a": 19,
+"kind": "change"
+}
+]

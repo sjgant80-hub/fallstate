@@ -1,0 +1,3202 @@
+[
+{
+"q": "Reza is painting 4 rooms and needs 6 tins of paint for each. There are already 8 tins in the shed. How many more tins does Reza need?",
+"a": 16,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 850 millilitres. Otis drinks 90 millilitres. How many millilitres are left in the bottle?",
+"a": 760,
+"kind": "bottle"
+},
+{
+"q": "Reza has 23 stamps, buys 8 more on Friday and is given 3 more on Sunday. How many stamps does Reza have now?",
+"a": 34,
+"kind": "stamps"
+},
+{
+"q": "Karl has 23 shells. A friend has 8 more shells than Karl. How many shells do they have together?",
+"a": 54,
+"kind": "together"
+},
+{
+"q": "A ticket costs 3 dollars. Dina buys 2 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 94,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 44 slices. Dina uses 2 slices for every sandwich. How many sandwiches can Dina make?",
+"a": 22,
+"kind": "sandwich"
+},
+{
+"q": "17 people are waiting in a queue. 5 are served and leave, and then 8 more join. How many people are waiting now?",
+"a": 20,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 400 kilos. There are 80 kilos in it already. How many more kilos can it carry?",
+"a": 320,
+"kind": "lift"
+},
+{
+"q": "Dina is painting 19 rooms and needs 6 tins of paint for each. There are already 8 tins in the shed. How many more tins does Dina need?",
+"a": 106,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 550 millilitres. Pia drinks 50 millilitres. How many millilitres are left in the bottle?",
+"a": 500,
+"kind": "bottle"
+},
+{
+"q": "Dina has 8 stamps, buys 4 more on Friday and is given 2 more on Sunday. How many stamps does Dina have now?",
+"a": 14,
+"kind": "stamps"
+},
+{
+"q": "Otis has 14 shells. A friend has 5 more shells than Otis. How many shells do they have together?",
+"a": 33,
+"kind": "together"
+},
+{
+"q": "A ticket costs 6 dollars. Pia buys 2 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 88,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 26 slices. Mona uses 2 slices for every sandwich. How many sandwiches can Mona make?",
+"a": 13,
+"kind": "sandwich"
+},
+{
+"q": "18 people are waiting in a queue. 6 are served and leave, and then 12 more join. How many people are waiting now?",
+"a": 24,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 680 kilos. There are 40 kilos in it already. How many more kilos can it carry?",
+"a": 640,
+"kind": "lift"
+},
+{
+"q": "Karl is painting 19 rooms and needs 7 tins of paint for each. There are already 2 tins in the shed. How many more tins does Karl need?",
+"a": 131,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1200 millilitres. Dina drinks 40 millilitres. How many millilitres are left in the bottle?",
+"a": 1160,
+"kind": "bottle"
+},
+{
+"q": "Mona has 7 stamps, buys 8 more on Friday and is given 8 more on Sunday. How many stamps does Mona have now?",
+"a": 23,
+"kind": "stamps"
+},
+{
+"q": "Otis has 21 shells. A friend has 5 more shells than Otis. How many shells do they have together?",
+"a": 47,
+"kind": "together"
+},
+{
+"q": "A ticket costs 2 dollars. Otis buys 6 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 88,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 22 slices. Mona uses 2 slices for every sandwich. How many sandwiches can Mona make?",
+"a": 11,
+"kind": "sandwich"
+},
+{
+"q": "15 people are waiting in a queue. 9 are served and leave, and then 16 more join. How many people are waiting now?",
+"a": 22,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 880 kilos. There are 180 kilos in it already. How many more kilos can it carry?",
+"a": 700,
+"kind": "lift"
+},
+{
+"q": "Dina is painting 17 rooms and needs 9 tins of paint for each. There are already 4 tins in the shed. How many more tins does Dina need?",
+"a": 149,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 400 millilitres. Reza drinks 30 millilitres. How many millilitres are left in the bottle?",
+"a": 370,
+"kind": "bottle"
+},
+{
+"q": "Mona has 13 stamps, buys 9 more on Friday and is given 4 more on Sunday. How many stamps does Mona have now?",
+"a": 26,
+"kind": "stamps"
+},
+{
+"q": "Mona has 22 shells. A friend has 8 more shells than Mona. How many shells do they have together?",
+"a": 52,
+"kind": "together"
+},
+{
+"q": "A ticket costs 9 dollars. Otis buys 3 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 73,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 44 slices. Mona uses 2 slices for every sandwich. How many sandwiches can Mona make?",
+"a": 22,
+"kind": "sandwich"
+},
+{
+"q": "16 people are waiting in a queue. 6 are served and leave, and then 9 more join. How many people are waiting now?",
+"a": 19,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 400 kilos. There are 120 kilos in it already. How many more kilos can it carry?",
+"a": 280,
+"kind": "lift"
+},
+{
+"q": "Mona is painting 19 rooms and needs 7 tins of paint for each. There are already 7 tins in the shed. How many more tins does Mona need?",
+"a": 126,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 950 millilitres. Mona drinks 30 millilitres. How many millilitres are left in the bottle?",
+"a": 920,
+"kind": "bottle"
+},
+{
+"q": "Pia has 23 stamps, buys 2 more on Friday and is given 3 more on Sunday. How many stamps does Pia have now?",
+"a": 28,
+"kind": "stamps"
+},
+{
+"q": "Pia has 17 shells. A friend has 4 more shells than Pia. How many shells do they have together?",
+"a": 38,
+"kind": "together"
+},
+{
+"q": "A ticket costs 4 dollars. Otis buys 4 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 84,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 8 slices. Mona uses 2 slices for every sandwich. How many sandwiches can Mona make?",
+"a": 4,
+"kind": "sandwich"
+},
+{
+"q": "24 people are waiting in a queue. 2 are served and leave, and then 11 more join. How many people are waiting now?",
+"a": 33,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 160 kilos. There are 80 kilos in it already. How many more kilos can it carry?",
+"a": 80,
+"kind": "lift"
+},
+{
+"q": "Pia is painting 10 rooms and needs 9 tins of paint for each. There are already 2 tins in the shed. How many more tins does Pia need?",
+"a": 88,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1050 millilitres. Mona drinks 30 millilitres. How many millilitres are left in the bottle?",
+"a": 1020,
+"kind": "bottle"
+},
+{
+"q": "Karl has 24 stamps, buys 9 more on Friday and is given 6 more on Sunday. How many stamps does Karl have now?",
+"a": 39,
+"kind": "stamps"
+},
+{
+"q": "Mona has 4 shells. A friend has 9 more shells than Mona. How many shells do they have together?",
+"a": 17,
+"kind": "together"
+},
+{
+"q": "A ticket costs 6 dollars. Mona buys 6 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 64,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 12 slices. Pia uses 2 slices for every sandwich. How many sandwiches can Pia make?",
+"a": 6,
+"kind": "sandwich"
+},
+{
+"q": "20 people are waiting in a queue. 6 are served and leave, and then 11 more join. How many people are waiting now?",
+"a": 25,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 680 kilos. There are 80 kilos in it already. How many more kilos can it carry?",
+"a": 600,
+"kind": "lift"
+},
+{
+"q": "Reza is painting 16 rooms and needs 5 tins of paint for each. There are already 7 tins in the shed. How many more tins does Reza need?",
+"a": 73,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 950 millilitres. Dina drinks 50 millilitres. How many millilitres are left in the bottle?",
+"a": 900,
+"kind": "bottle"
+},
+{
+"q": "Karl has 12 stamps, buys 4 more on Friday and is given 8 more on Sunday. How many stamps does Karl have now?",
+"a": 24,
+"kind": "stamps"
+},
+{
+"q": "Reza has 4 shells. A friend has 7 more shells than Reza. How many shells do they have together?",
+"a": 15,
+"kind": "together"
+},
+{
+"q": "A ticket costs 4 dollars. Reza buys 7 tickets and pays with a 100 dollar note. How many dollars does Reza get back?",
+"a": 72,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 44 slices. Pia uses 2 slices for every sandwich. How many sandwiches can Pia make?",
+"a": 22,
+"kind": "sandwich"
+},
+{
+"q": "6 people are waiting in a queue. 2 are served and leave, and then 11 more join. How many people are waiting now?",
+"a": 15,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 560 kilos. There are 180 kilos in it already. How many more kilos can it carry?",
+"a": 380,
+"kind": "lift"
+},
+{
+"q": "Dina is painting 24 rooms and needs 3 tins of paint for each. There are already 6 tins in the shed. How many more tins does Dina need?",
+"a": 66,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 350 millilitres. Karl drinks 50 millilitres. How many millilitres are left in the bottle?",
+"a": 300,
+"kind": "bottle"
+},
+{
+"q": "Reza has 18 stamps, buys 8 more on Friday and is given 8 more on Sunday. How many stamps does Reza have now?",
+"a": 34,
+"kind": "stamps"
+},
+{
+"q": "Dina has 8 shells. A friend has 8 more shells than Dina. How many shells do they have together?",
+"a": 24,
+"kind": "together"
+},
+{
+"q": "A ticket costs 9 dollars. Reza buys 7 tickets and pays with a 100 dollar note. How many dollars does Reza get back?",
+"a": 37,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 22 slices. Pia uses 2 slices for every sandwich. How many sandwiches can Pia make?",
+"a": 11,
+"kind": "sandwich"
+},
+{
+"q": "19 people are waiting in a queue. 9 are served and leave, and then 14 more join. How many people are waiting now?",
+"a": 24,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 680 kilos. There are 100 kilos in it already. How many more kilos can it carry?",
+"a": 580,
+"kind": "lift"
+},
+{
+"q": "Pia is painting 7 rooms and needs 3 tins of paint for each. There are already 2 tins in the shed. How many more tins does Pia need?",
+"a": 19,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 200 millilitres. Karl drinks 20 millilitres. How many millilitres are left in the bottle?",
+"a": 180,
+"kind": "bottle"
+},
+{
+"q": "Reza has 6 stamps, buys 2 more on Friday and is given 5 more on Sunday. How many stamps does Reza have now?",
+"a": 13,
+"kind": "stamps"
+},
+{
+"q": "Karl has 14 shells. A friend has 6 more shells than Karl. How many shells do they have together?",
+"a": 34,
+"kind": "together"
+},
+{
+"q": "A ticket costs 2 dollars. Mona buys 9 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 82,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 16 slices. Mona uses 2 slices for every sandwich. How many sandwiches can Mona make?",
+"a": 8,
+"kind": "sandwich"
+},
+{
+"q": "17 people are waiting in a queue. 7 are served and leave, and then 10 more join. How many people are waiting now?",
+"a": 20,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 760 kilos. There are 100 kilos in it already. How many more kilos can it carry?",
+"a": 660,
+"kind": "lift"
+},
+{
+"q": "Reza is painting 6 rooms and needs 7 tins of paint for each. There are already 2 tins in the shed. How many more tins does Reza need?",
+"a": 40,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 400 millilitres. Pia drinks 50 millilitres. How many millilitres are left in the bottle?",
+"a": 350,
+"kind": "bottle"
+},
+{
+"q": "Dina has 21 stamps, buys 8 more on Friday and is given 2 more on Sunday. How many stamps does Dina have now?",
+"a": 31,
+"kind": "stamps"
+},
+{
+"q": "Karl has 12 shells. A friend has 6 more shells than Karl. How many shells do they have together?",
+"a": 30,
+"kind": "together"
+},
+{
+"q": "A ticket costs 2 dollars. Karl buys 7 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 86,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 34 slices. Mona uses 2 slices for every sandwich. How many sandwiches can Mona make?",
+"a": 17,
+"kind": "sandwich"
+},
+{
+"q": "20 people are waiting in a queue. 3 are served and leave, and then 10 more join. How many people are waiting now?",
+"a": 27,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 680 kilos. There are 180 kilos in it already. How many more kilos can it carry?",
+"a": 500,
+"kind": "lift"
+},
+{
+"q": "Pia is painting 22 rooms and needs 6 tins of paint for each. There are already 7 tins in the shed. How many more tins does Pia need?",
+"a": 125,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 200 millilitres. Reza drinks 20 millilitres. How many millilitres are left in the bottle?",
+"a": 180,
+"kind": "bottle"
+},
+{
+"q": "Mona has 16 stamps, buys 9 more on Friday and is given 8 more on Sunday. How many stamps does Mona have now?",
+"a": 33,
+"kind": "stamps"
+},
+{
+"q": "Mona has 19 shells. A friend has 5 more shells than Mona. How many shells do they have together?",
+"a": 43,
+"kind": "together"
+},
+{
+"q": "A ticket costs 5 dollars. Pia buys 2 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 90,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 48 slices. Pia uses 2 slices for every sandwich. How many sandwiches can Pia make?",
+"a": 24,
+"kind": "sandwich"
+},
+{
+"q": "27 people are waiting in a queue. 3 are served and leave, and then 12 more join. How many people are waiting now?",
+"a": 36,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 640 kilos. There are 60 kilos in it already. How many more kilos can it carry?",
+"a": 580,
+"kind": "lift"
+},
+{
+"q": "Mona is painting 13 rooms and needs 8 tins of paint for each. There are already 4 tins in the shed. How many more tins does Mona need?",
+"a": 100,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 350 millilitres. Pia drinks 50 millilitres. How many millilitres are left in the bottle?",
+"a": 300,
+"kind": "bottle"
+},
+{
+"q": "Karl has 6 stamps, buys 3 more on Friday and is given 8 more on Sunday. How many stamps does Karl have now?",
+"a": 17,
+"kind": "stamps"
+},
+{
+"q": "Karl has 7 shells. A friend has 7 more shells than Karl. How many shells do they have together?",
+"a": 21,
+"kind": "together"
+},
+{
+"q": "A ticket costs 7 dollars. Pia buys 5 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 65,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 34 slices. Dina uses 2 slices for every sandwich. How many sandwiches can Dina make?",
+"a": 17,
+"kind": "sandwich"
+},
+{
+"q": "16 people are waiting in a queue. 6 are served and leave, and then 13 more join. How many people are waiting now?",
+"a": 23,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 360 kilos. There are 120 kilos in it already. How many more kilos can it carry?",
+"a": 240,
+"kind": "lift"
+},
+{
+"q": "Reza is painting 7 rooms and needs 8 tins of paint for each. There are already 6 tins in the shed. How many more tins does Reza need?",
+"a": 50,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 300 millilitres. Mona drinks 30 millilitres. How many millilitres are left in the bottle?",
+"a": 270,
+"kind": "bottle"
+},
+{
+"q": "Dina has 17 stamps, buys 5 more on Friday and is given 6 more on Sunday. How many stamps does Dina have now?",
+"a": 28,
+"kind": "stamps"
+},
+{
+"q": "Otis has 7 shells. A friend has 2 more shells than Otis. How many shells do they have together?",
+"a": 16,
+"kind": "together"
+},
+{
+"q": "A ticket costs 5 dollars. Dina buys 9 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 55,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 8 slices. Dina uses 2 slices for every sandwich. How many sandwiches can Dina make?",
+"a": 4,
+"kind": "sandwich"
+},
+{
+"q": "11 people are waiting in a queue. 6 are served and leave, and then 11 more join. How many people are waiting now?",
+"a": 16,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 920 kilos. There are 100 kilos in it already. How many more kilos can it carry?",
+"a": 820,
+"kind": "lift"
+},
+{
+"q": "Pia is painting 9 rooms and needs 2 tins of paint for each. There are already 9 tins in the shed. How many more tins does Pia need?",
+"a": 9,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1000 millilitres. Otis drinks 90 millilitres. How many millilitres are left in the bottle?",
+"a": 910,
+"kind": "bottle"
+},
+{
+"q": "Otis has 18 stamps, buys 8 more on Friday and is given 7 more on Sunday. How many stamps does Otis have now?",
+"a": 33,
+"kind": "stamps"
+},
+{
+"q": "Pia has 18 shells. A friend has 2 more shells than Pia. How many shells do they have together?",
+"a": 38,
+"kind": "together"
+},
+{
+"q": "A ticket costs 8 dollars. Mona buys 7 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 44,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 36 slices. Karl uses 2 slices for every sandwich. How many sandwiches can Karl make?",
+"a": 18,
+"kind": "sandwich"
+},
+{
+"q": "20 people are waiting in a queue. 5 are served and leave, and then 7 more join. How many people are waiting now?",
+"a": 22,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 960 kilos. There are 120 kilos in it already. How many more kilos can it carry?",
+"a": 840,
+"kind": "lift"
+},
+{
+"q": "Dina is painting 15 rooms and needs 5 tins of paint for each. There are already 7 tins in the shed. How many more tins does Dina need?",
+"a": 68,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 750 millilitres. Otis drinks 60 millilitres. How many millilitres are left in the bottle?",
+"a": 690,
+"kind": "bottle"
+},
+{
+"q": "Reza has 7 stamps, buys 5 more on Friday and is given 7 more on Sunday. How many stamps does Reza have now?",
+"a": 19,
+"kind": "stamps"
+},
+{
+"q": "Dina has 23 shells. A friend has 3 more shells than Dina. How many shells do they have together?",
+"a": 49,
+"kind": "together"
+},
+{
+"q": "A ticket costs 2 dollars. Otis buys 7 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 86,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 46 slices. Karl uses 2 slices for every sandwich. How many sandwiches can Karl make?",
+"a": 23,
+"kind": "sandwich"
+},
+{
+"q": "19 people are waiting in a queue. 8 are served and leave, and then 12 more join. How many people are waiting now?",
+"a": 23,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 800 kilos. There are 80 kilos in it already. How many more kilos can it carry?",
+"a": 720,
+"kind": "lift"
+},
+{
+"q": "Dina is painting 14 rooms and needs 6 tins of paint for each. There are already 9 tins in the shed. How many more tins does Dina need?",
+"a": 75,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 750 millilitres. Otis drinks 20 millilitres. How many millilitres are left in the bottle?",
+"a": 730,
+"kind": "bottle"
+},
+{
+"q": "Mona has 23 stamps, buys 4 more on Friday and is given 2 more on Sunday. How many stamps does Mona have now?",
+"a": 29,
+"kind": "stamps"
+},
+{
+"q": "Reza has 5 shells. A friend has 6 more shells than Reza. How many shells do they have together?",
+"a": 16,
+"kind": "together"
+},
+{
+"q": "A ticket costs 6 dollars. Otis buys 9 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 46,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 16 slices. Dina uses 2 slices for every sandwich. How many sandwiches can Dina make?",
+"a": 8,
+"kind": "sandwich"
+},
+{
+"q": "16 people are waiting in a queue. 4 are served and leave, and then 10 more join. How many people are waiting now?",
+"a": 22,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 960 kilos. There are 180 kilos in it already. How many more kilos can it carry?",
+"a": 780,
+"kind": "lift"
+},
+{
+"q": "Karl is painting 19 rooms and needs 7 tins of paint for each. There are already 9 tins in the shed. How many more tins does Karl need?",
+"a": 124,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 250 millilitres. Reza drinks 20 millilitres. How many millilitres are left in the bottle?",
+"a": 230,
+"kind": "bottle"
+},
+{
+"q": "Mona has 7 stamps, buys 4 more on Friday and is given 4 more on Sunday. How many stamps does Mona have now?",
+"a": 15,
+"kind": "stamps"
+},
+{
+"q": "Karl has 23 shells. A friend has 4 more shells than Karl. How many shells do they have together?",
+"a": 50,
+"kind": "together"
+},
+{
+"q": "A ticket costs 2 dollars. Karl buys 6 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 88,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 48 slices. Otis uses 2 slices for every sandwich. How many sandwiches can Otis make?",
+"a": 24,
+"kind": "sandwich"
+},
+{
+"q": "23 people are waiting in a queue. 8 are served and leave, and then 16 more join. How many people are waiting now?",
+"a": 31,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 240 kilos. There are 120 kilos in it already. How many more kilos can it carry?",
+"a": 120,
+"kind": "lift"
+},
+{
+"q": "Karl is painting 17 rooms and needs 8 tins of paint for each. There are already 7 tins in the shed. How many more tins does Karl need?",
+"a": 129,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 250 millilitres. Reza drinks 70 millilitres. How many millilitres are left in the bottle?",
+"a": 180,
+"kind": "bottle"
+},
+{
+"q": "Dina has 14 stamps, buys 7 more on Friday and is given 3 more on Sunday. How many stamps does Dina have now?",
+"a": 24,
+"kind": "stamps"
+},
+{
+"q": "Mona has 17 shells. A friend has 3 more shells than Mona. How many shells do they have together?",
+"a": 37,
+"kind": "together"
+},
+{
+"q": "A ticket costs 4 dollars. Pia buys 6 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 76,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 30 slices. Pia uses 2 slices for every sandwich. How many sandwiches can Pia make?",
+"a": 15,
+"kind": "sandwich"
+},
+{
+"q": "11 people are waiting in a queue. 4 are served and leave, and then 9 more join. How many people are waiting now?",
+"a": 16,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 920 kilos. There are 40 kilos in it already. How many more kilos can it carry?",
+"a": 880,
+"kind": "lift"
+},
+{
+"q": "Mona is painting 8 rooms and needs 3 tins of paint for each. There are already 6 tins in the shed. How many more tins does Mona need?",
+"a": 18,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 800 millilitres. Pia drinks 50 millilitres. How many millilitres are left in the bottle?",
+"a": 750,
+"kind": "bottle"
+},
+{
+"q": "Otis has 21 stamps, buys 6 more on Friday and is given 7 more on Sunday. How many stamps does Otis have now?",
+"a": 34,
+"kind": "stamps"
+},
+{
+"q": "Reza has 20 shells. A friend has 6 more shells than Reza. How many shells do they have together?",
+"a": 46,
+"kind": "together"
+},
+{
+"q": "A ticket costs 7 dollars. Mona buys 4 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 72,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 42 slices. Karl uses 2 slices for every sandwich. How many sandwiches can Karl make?",
+"a": 21,
+"kind": "sandwich"
+},
+{
+"q": "25 people are waiting in a queue. 8 are served and leave, and then 11 more join. How many people are waiting now?",
+"a": 28,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 920 kilos. There are 80 kilos in it already. How many more kilos can it carry?",
+"a": 840,
+"kind": "lift"
+},
+{
+"q": "Karl is painting 11 rooms and needs 9 tins of paint for each. There are already 4 tins in the shed. How many more tins does Karl need?",
+"a": 95,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 700 millilitres. Mona drinks 50 millilitres. How many millilitres are left in the bottle?",
+"a": 650,
+"kind": "bottle"
+},
+{
+"q": "Mona has 22 stamps, buys 4 more on Friday and is given 7 more on Sunday. How many stamps does Mona have now?",
+"a": 33,
+"kind": "stamps"
+},
+{
+"q": "Karl has 15 shells. A friend has 8 more shells than Karl. How many shells do they have together?",
+"a": 38,
+"kind": "together"
+},
+{
+"q": "A ticket costs 6 dollars. Dina buys 6 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 64,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 18 slices. Otis uses 2 slices for every sandwich. How many sandwiches can Otis make?",
+"a": 9,
+"kind": "sandwich"
+},
+{
+"q": "12 people are waiting in a queue. 8 are served and leave, and then 13 more join. How many people are waiting now?",
+"a": 17,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 880 kilos. There are 60 kilos in it already. How many more kilos can it carry?",
+"a": 820,
+"kind": "lift"
+},
+{
+"q": "Mona is painting 5 rooms and needs 3 tins of paint for each. There are already 2 tins in the shed. How many more tins does Mona need?",
+"a": 13,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 300 millilitres. Reza drinks 40 millilitres. How many millilitres are left in the bottle?",
+"a": 260,
+"kind": "bottle"
+},
+{
+"q": "Reza has 21 stamps, buys 2 more on Friday and is given 6 more on Sunday. How many stamps does Reza have now?",
+"a": 29,
+"kind": "stamps"
+},
+{
+"q": "Dina has 22 shells. A friend has 7 more shells than Dina. How many shells do they have together?",
+"a": 51,
+"kind": "together"
+},
+{
+"q": "A ticket costs 5 dollars. Otis buys 8 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 60,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 26 slices. Pia uses 2 slices for every sandwich. How many sandwiches can Pia make?",
+"a": 13,
+"kind": "sandwich"
+},
+{
+"q": "26 people are waiting in a queue. 9 are served and leave, and then 17 more join. How many people are waiting now?",
+"a": 34,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 720 kilos. There are 80 kilos in it already. How many more kilos can it carry?",
+"a": 640,
+"kind": "lift"
+},
+{
+"q": "Pia is painting 13 rooms and needs 2 tins of paint for each. There are already 8 tins in the shed. How many more tins does Pia need?",
+"a": 18,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 350 millilitres. Dina drinks 80 millilitres. How many millilitres are left in the bottle?",
+"a": 270,
+"kind": "bottle"
+},
+{
+"q": "Karl has 15 stamps, buys 5 more on Friday and is given 5 more on Sunday. How many stamps does Karl have now?",
+"a": 25,
+"kind": "stamps"
+},
+{
+"q": "Otis has 24 shells. A friend has 8 more shells than Otis. How many shells do they have together?",
+"a": 56,
+"kind": "together"
+},
+{
+"q": "A ticket costs 7 dollars. Reza buys 3 tickets and pays with a 100 dollar note. How many dollars does Reza get back?",
+"a": 79,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 36 slices. Mona uses 2 slices for every sandwich. How many sandwiches can Mona make?",
+"a": 18,
+"kind": "sandwich"
+},
+{
+"q": "22 people are waiting in a queue. 9 are served and leave, and then 17 more join. How many people are waiting now?",
+"a": 30,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 640 kilos. There are 180 kilos in it already. How many more kilos can it carry?",
+"a": 460,
+"kind": "lift"
+},
+{
+"q": "Dina is painting 9 rooms and needs 3 tins of paint for each. There are already 8 tins in the shed. How many more tins does Dina need?",
+"a": 19,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1100 millilitres. Mona drinks 50 millilitres. How many millilitres are left in the bottle?",
+"a": 1050,
+"kind": "bottle"
+},
+{
+"q": "Pia has 11 stamps, buys 7 more on Friday and is given 3 more on Sunday. How many stamps does Pia have now?",
+"a": 21,
+"kind": "stamps"
+},
+{
+"q": "Mona has 12 shells. A friend has 4 more shells than Mona. How many shells do they have together?",
+"a": 28,
+"kind": "together"
+},
+{
+"q": "A ticket costs 9 dollars. Karl buys 3 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 73,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 14 slices. Reza uses 2 slices for every sandwich. How many sandwiches can Reza make?",
+"a": 7,
+"kind": "sandwich"
+},
+{
+"q": "16 people are waiting in a queue. 9 are served and leave, and then 17 more join. How many people are waiting now?",
+"a": 24,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 520 kilos. There are 80 kilos in it already. How many more kilos can it carry?",
+"a": 440,
+"kind": "lift"
+},
+{
+"q": "Pia is painting 14 rooms and needs 9 tins of paint for each. There are already 7 tins in the shed. How many more tins does Pia need?",
+"a": 119,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 550 millilitres. Pia drinks 70 millilitres. How many millilitres are left in the bottle?",
+"a": 480,
+"kind": "bottle"
+},
+{
+"q": "Otis has 24 stamps, buys 8 more on Friday and is given 6 more on Sunday. How many stamps does Otis have now?",
+"a": 38,
+"kind": "stamps"
+},
+{
+"q": "Mona has 18 shells. A friend has 8 more shells than Mona. How many shells do they have together?",
+"a": 44,
+"kind": "together"
+},
+{
+"q": "A ticket costs 2 dollars. Reza buys 9 tickets and pays with a 100 dollar note. How many dollars does Reza get back?",
+"a": 82,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 10 slices. Otis uses 2 slices for every sandwich. How many sandwiches can Otis make?",
+"a": 5,
+"kind": "sandwich"
+},
+{
+"q": "12 people are waiting in a queue. 2 are served and leave, and then 4 more join. How many people are waiting now?",
+"a": 14,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 320 kilos. There are 120 kilos in it already. How many more kilos can it carry?",
+"a": 200,
+"kind": "lift"
+},
+{
+"q": "Karl is painting 16 rooms and needs 7 tins of paint for each. There are already 4 tins in the shed. How many more tins does Karl need?",
+"a": 108,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 250 millilitres. Karl drinks 80 millilitres. How many millilitres are left in the bottle?",
+"a": 170,
+"kind": "bottle"
+},
+{
+"q": "Karl has 14 stamps, buys 7 more on Friday and is given 3 more on Sunday. How many stamps does Karl have now?",
+"a": 24,
+"kind": "stamps"
+},
+{
+"q": "Karl has 9 shells. A friend has 4 more shells than Karl. How many shells do they have together?",
+"a": 22,
+"kind": "together"
+},
+{
+"q": "A ticket costs 8 dollars. Mona buys 8 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 36,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 24 slices. Karl uses 2 slices for every sandwich. How many sandwiches can Karl make?",
+"a": 12,
+"kind": "sandwich"
+},
+{
+"q": "15 people are waiting in a queue. 2 are served and leave, and then 11 more join. How many people are waiting now?",
+"a": 24,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 240 kilos. There are 180 kilos in it already. How many more kilos can it carry?",
+"a": 60,
+"kind": "lift"
+},
+{
+"q": "Reza is painting 6 rooms and needs 4 tins of paint for each. There are already 8 tins in the shed. How many more tins does Reza need?",
+"a": 16,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 250 millilitres. Dina drinks 20 millilitres. How many millilitres are left in the bottle?",
+"a": 230,
+"kind": "bottle"
+},
+{
+"q": "Otis has 5 stamps, buys 3 more on Friday and is given 7 more on Sunday. How many stamps does Otis have now?",
+"a": 15,
+"kind": "stamps"
+},
+{
+"q": "Pia has 7 shells. A friend has 8 more shells than Pia. How many shells do they have together?",
+"a": 22,
+"kind": "together"
+},
+{
+"q": "A ticket costs 3 dollars. Pia buys 2 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 94,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 32 slices. Mona uses 2 slices for every sandwich. How many sandwiches can Mona make?",
+"a": 16,
+"kind": "sandwich"
+},
+{
+"q": "21 people are waiting in a queue. 5 are served and leave, and then 11 more join. How many people are waiting now?",
+"a": 27,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 360 kilos. There are 60 kilos in it already. How many more kilos can it carry?",
+"a": 300,
+"kind": "lift"
+},
+{
+"q": "Otis is painting 23 rooms and needs 9 tins of paint for each. There are already 5 tins in the shed. How many more tins does Otis need?",
+"a": 202,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 250 millilitres. Mona drinks 70 millilitres. How many millilitres are left in the bottle?",
+"a": 180,
+"kind": "bottle"
+},
+{
+"q": "Dina has 23 stamps, buys 9 more on Friday and is given 8 more on Sunday. How many stamps does Dina have now?",
+"a": 40,
+"kind": "stamps"
+},
+{
+"q": "Mona has 4 shells. A friend has 4 more shells than Mona. How many shells do they have together?",
+"a": 12,
+"kind": "together"
+},
+{
+"q": "A ticket costs 9 dollars. Pia buys 4 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 64,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 40 slices. Pia uses 2 slices for every sandwich. How many sandwiches can Pia make?",
+"a": 20,
+"kind": "sandwich"
+},
+{
+"q": "25 people are waiting in a queue. 4 are served and leave, and then 13 more join. How many people are waiting now?",
+"a": 34,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 560 kilos. There are 40 kilos in it already. How many more kilos can it carry?",
+"a": 520,
+"kind": "lift"
+},
+{
+"q": "Karl is painting 20 rooms and needs 5 tins of paint for each. There are already 9 tins in the shed. How many more tins does Karl need?",
+"a": 91,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 800 millilitres. Dina drinks 90 millilitres. How many millilitres are left in the bottle?",
+"a": 710,
+"kind": "bottle"
+},
+{
+"q": "Otis has 10 stamps, buys 8 more on Friday and is given 4 more on Sunday. How many stamps does Otis have now?",
+"a": 22,
+"kind": "stamps"
+},
+{
+"q": "Reza has 19 shells. A friend has 9 more shells than Reza. How many shells do they have together?",
+"a": 47,
+"kind": "together"
+},
+{
+"q": "A ticket costs 4 dollars. Pia buys 8 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 68,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 46 slices. Dina uses 2 slices for every sandwich. How many sandwiches can Dina make?",
+"a": 23,
+"kind": "sandwich"
+},
+{
+"q": "23 people are waiting in a queue. 4 are served and leave, and then 6 more join. How many people are waiting now?",
+"a": 25,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 560 kilos. There are 60 kilos in it already. How many more kilos can it carry?",
+"a": 500,
+"kind": "lift"
+},
+{
+"q": "Mona is painting 10 rooms and needs 8 tins of paint for each. There are already 2 tins in the shed. How many more tins does Mona need?",
+"a": 78,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 200 millilitres. Karl drinks 70 millilitres. How many millilitres are left in the bottle?",
+"a": 130,
+"kind": "bottle"
+},
+{
+"q": "Dina has 19 stamps, buys 8 more on Friday and is given 9 more on Sunday. How many stamps does Dina have now?",
+"a": 36,
+"kind": "stamps"
+},
+{
+"q": "Karl has 5 shells. A friend has 2 more shells than Karl. How many shells do they have together?",
+"a": 12,
+"kind": "together"
+},
+{
+"q": "A ticket costs 8 dollars. Karl buys 7 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 44,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 46 slices. Mona uses 2 slices for every sandwich. How many sandwiches can Mona make?",
+"a": 23,
+"kind": "sandwich"
+},
+{
+"q": "12 people are waiting in a queue. 7 are served and leave, and then 14 more join. How many people are waiting now?",
+"a": 19,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 200 kilos. There are 120 kilos in it already. How many more kilos can it carry?",
+"a": 80,
+"kind": "lift"
+},
+{
+"q": "Pia is painting 14 rooms and needs 8 tins of paint for each. There are already 3 tins in the shed. How many more tins does Pia need?",
+"a": 109,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1050 millilitres. Dina drinks 50 millilitres. How many millilitres are left in the bottle?",
+"a": 1000,
+"kind": "bottle"
+},
+{
+"q": "Dina has 8 stamps, buys 8 more on Friday and is given 2 more on Sunday. How many stamps does Dina have now?",
+"a": 18,
+"kind": "stamps"
+},
+{
+"q": "Dina has 14 shells. A friend has 3 more shells than Dina. How many shells do they have together?",
+"a": 31,
+"kind": "together"
+},
+{
+"q": "A ticket costs 4 dollars. Reza buys 5 tickets and pays with a 100 dollar note. How many dollars does Reza get back?",
+"a": 80,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 28 slices. Reza uses 2 slices for every sandwich. How many sandwiches can Reza make?",
+"a": 14,
+"kind": "sandwich"
+},
+{
+"q": "10 people are waiting in a queue. 5 are served and leave, and then 8 more join. How many people are waiting now?",
+"a": 13,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 800 kilos. There are 180 kilos in it already. How many more kilos can it carry?",
+"a": 620,
+"kind": "lift"
+},
+{
+"q": "Mona is painting 20 rooms and needs 8 tins of paint for each. There are already 5 tins in the shed. How many more tins does Mona need?",
+"a": 155,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1150 millilitres. Pia drinks 20 millilitres. How many millilitres are left in the bottle?",
+"a": 1130,
+"kind": "bottle"
+},
+{
+"q": "Karl has 5 stamps, buys 6 more on Friday and is given 3 more on Sunday. How many stamps does Karl have now?",
+"a": 14,
+"kind": "stamps"
+},
+{
+"q": "Dina has 23 shells. A friend has 6 more shells than Dina. How many shells do they have together?",
+"a": 52,
+"kind": "together"
+},
+{
+"q": "A ticket costs 3 dollars. Reza buys 5 tickets and pays with a 100 dollar note. How many dollars does Reza get back?",
+"a": 85,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 36 slices. Reza uses 2 slices for every sandwich. How many sandwiches can Reza make?",
+"a": 18,
+"kind": "sandwich"
+},
+{
+"q": "17 people are waiting in a queue. 9 are served and leave, and then 16 more join. How many people are waiting now?",
+"a": 24,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 440 kilos. There are 100 kilos in it already. How many more kilos can it carry?",
+"a": 340,
+"kind": "lift"
+},
+{
+"q": "Otis is painting 24 rooms and needs 9 tins of paint for each. There are already 9 tins in the shed. How many more tins does Otis need?",
+"a": 207,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 550 millilitres. Mona drinks 70 millilitres. How many millilitres are left in the bottle?",
+"a": 480,
+"kind": "bottle"
+},
+{
+"q": "Pia has 9 stamps, buys 8 more on Friday and is given 9 more on Sunday. How many stamps does Pia have now?",
+"a": 26,
+"kind": "stamps"
+},
+{
+"q": "Otis has 18 shells. A friend has 3 more shells than Otis. How many shells do they have together?",
+"a": 39,
+"kind": "together"
+},
+{
+"q": "A ticket costs 6 dollars. Dina buys 5 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 70,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 32 slices. Otis uses 2 slices for every sandwich. How many sandwiches can Otis make?",
+"a": 16,
+"kind": "sandwich"
+},
+{
+"q": "19 people are waiting in a queue. 9 are served and leave, and then 17 more join. How many people are waiting now?",
+"a": 27,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 960 kilos. There are 40 kilos in it already. How many more kilos can it carry?",
+"a": 920,
+"kind": "lift"
+},
+{
+"q": "Pia is painting 11 rooms and needs 3 tins of paint for each. There are already 8 tins in the shed. How many more tins does Pia need?",
+"a": 25,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 850 millilitres. Reza drinks 60 millilitres. How many millilitres are left in the bottle?",
+"a": 790,
+"kind": "bottle"
+},
+{
+"q": "Otis has 19 stamps, buys 7 more on Friday and is given 5 more on Sunday. How many stamps does Otis have now?",
+"a": 31,
+"kind": "stamps"
+},
+{
+"q": "Mona has 15 shells. A friend has 5 more shells than Mona. How many shells do they have together?",
+"a": 35,
+"kind": "together"
+},
+{
+"q": "A ticket costs 2 dollars. Dina buys 5 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 90,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 46 slices. Pia uses 2 slices for every sandwich. How many sandwiches can Pia make?",
+"a": 23,
+"kind": "sandwich"
+},
+{
+"q": "24 people are waiting in a queue. 5 are served and leave, and then 14 more join. How many people are waiting now?",
+"a": 33,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 760 kilos. There are 180 kilos in it already. How many more kilos can it carry?",
+"a": 580,
+"kind": "lift"
+},
+{
+"q": "Pia is painting 12 rooms and needs 4 tins of paint for each. There are already 6 tins in the shed. How many more tins does Pia need?",
+"a": 42,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1150 millilitres. Pia drinks 30 millilitres. How many millilitres are left in the bottle?",
+"a": 1120,
+"kind": "bottle"
+},
+{
+"q": "Reza has 5 stamps, buys 5 more on Friday and is given 4 more on Sunday. How many stamps does Reza have now?",
+"a": 14,
+"kind": "stamps"
+},
+{
+"q": "Pia has 11 shells. A friend has 7 more shells than Pia. How many shells do they have together?",
+"a": 29,
+"kind": "together"
+},
+{
+"q": "A ticket costs 6 dollars. Karl buys 9 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 46,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 36 slices. Dina uses 2 slices for every sandwich. How many sandwiches can Dina make?",
+"a": 18,
+"kind": "sandwich"
+},
+{
+"q": "22 people are waiting in a queue. 9 are served and leave, and then 11 more join. How many people are waiting now?",
+"a": 24,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 760 kilos. There are 40 kilos in it already. How many more kilos can it carry?",
+"a": 720,
+"kind": "lift"
+},
+{
+"q": "Otis is painting 9 rooms and needs 8 tins of paint for each. There are already 8 tins in the shed. How many more tins does Otis need?",
+"a": 64,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1000 millilitres. Otis drinks 50 millilitres. How many millilitres are left in the bottle?",
+"a": 950,
+"kind": "bottle"
+},
+{
+"q": "Reza has 19 stamps, buys 8 more on Friday and is given 4 more on Sunday. How many stamps does Reza have now?",
+"a": 31,
+"kind": "stamps"
+},
+{
+"q": "Reza has 23 shells. A friend has 3 more shells than Reza. How many shells do they have together?",
+"a": 49,
+"kind": "together"
+},
+{
+"q": "A ticket costs 7 dollars. Pia buys 9 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 37,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 48 slices. Karl uses 2 slices for every sandwich. How many sandwiches can Karl make?",
+"a": 24,
+"kind": "sandwich"
+},
+{
+"q": "23 people are waiting in a queue. 5 are served and leave, and then 8 more join. How many people are waiting now?",
+"a": 26,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 840 kilos. There are 140 kilos in it already. How many more kilos can it carry?",
+"a": 700,
+"kind": "lift"
+},
+{
+"q": "Mona is painting 24 rooms and needs 3 tins of paint for each. There are already 2 tins in the shed. How many more tins does Mona need?",
+"a": 70,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 350 millilitres. Dina drinks 20 millilitres. How many millilitres are left in the bottle?",
+"a": 330,
+"kind": "bottle"
+},
+{
+"q": "Mona has 8 stamps, buys 3 more on Friday and is given 2 more on Sunday. How many stamps does Mona have now?",
+"a": 13,
+"kind": "stamps"
+},
+{
+"q": "Karl has 4 shells. A friend has 9 more shells than Karl. How many shells do they have together?",
+"a": 17,
+"kind": "together"
+},
+{
+"q": "A ticket costs 8 dollars. Pia buys 9 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 28,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 46 slices. Otis uses 2 slices for every sandwich. How many sandwiches can Otis make?",
+"a": 23,
+"kind": "sandwich"
+},
+{
+"q": "14 people are waiting in a queue. 5 are served and leave, and then 12 more join. How many people are waiting now?",
+"a": 21,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 840 kilos. There are 60 kilos in it already. How many more kilos can it carry?",
+"a": 780,
+"kind": "lift"
+},
+{
+"q": "Reza is painting 14 rooms and needs 5 tins of paint for each. There are already 4 tins in the shed. How many more tins does Reza need?",
+"a": 66,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 600 millilitres. Dina drinks 30 millilitres. How many millilitres are left in the bottle?",
+"a": 570,
+"kind": "bottle"
+},
+{
+"q": "Pia has 13 stamps, buys 8 more on Friday and is given 7 more on Sunday. How many stamps does Pia have now?",
+"a": 28,
+"kind": "stamps"
+},
+{
+"q": "Pia has 7 shells. A friend has 6 more shells than Pia. How many shells do they have together?",
+"a": 20,
+"kind": "together"
+},
+{
+"q": "A ticket costs 6 dollars. Mona buys 8 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 52,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 14 slices. Otis uses 2 slices for every sandwich. How many sandwiches can Otis make?",
+"a": 7,
+"kind": "sandwich"
+},
+{
+"q": "22 people are waiting in a queue. 6 are served and leave, and then 10 more join. How many people are waiting now?",
+"a": 26,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 240 kilos. There are 60 kilos in it already. How many more kilos can it carry?",
+"a": 180,
+"kind": "lift"
+},
+{
+"q": "Mona is painting 19 rooms and needs 6 tins of paint for each. There are already 3 tins in the shed. How many more tins does Mona need?",
+"a": 111,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 600 millilitres. Pia drinks 50 millilitres. How many millilitres are left in the bottle?",
+"a": 550,
+"kind": "bottle"
+},
+{
+"q": "Karl has 23 stamps, buys 7 more on Friday and is given 4 more on Sunday. How many stamps does Karl have now?",
+"a": 34,
+"kind": "stamps"
+},
+{
+"q": "Otis has 11 shells. A friend has 2 more shells than Otis. How many shells do they have together?",
+"a": 24,
+"kind": "together"
+},
+{
+"q": "A ticket costs 9 dollars. Karl buys 7 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 37,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 14 slices. Mona uses 2 slices for every sandwich. How many sandwiches can Mona make?",
+"a": 7,
+"kind": "sandwich"
+},
+{
+"q": "16 people are waiting in a queue. 7 are served and leave, and then 16 more join. How many people are waiting now?",
+"a": 25,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 720 kilos. There are 40 kilos in it already. How many more kilos can it carry?",
+"a": 680,
+"kind": "lift"
+},
+{
+"q": "Mona is painting 18 rooms and needs 3 tins of paint for each. There are already 4 tins in the shed. How many more tins does Mona need?",
+"a": 50,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 650 millilitres. Karl drinks 30 millilitres. How many millilitres are left in the bottle?",
+"a": 620,
+"kind": "bottle"
+},
+{
+"q": "Dina has 20 stamps, buys 9 more on Friday and is given 6 more on Sunday. How many stamps does Dina have now?",
+"a": 35,
+"kind": "stamps"
+},
+{
+"q": "Karl has 17 shells. A friend has 9 more shells than Karl. How many shells do they have together?",
+"a": 43,
+"kind": "together"
+},
+{
+"q": "A ticket costs 8 dollars. Reza buys 7 tickets and pays with a 100 dollar note. How many dollars does Reza get back?",
+"a": 44,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 24 slices. Dina uses 2 slices for every sandwich. How many sandwiches can Dina make?",
+"a": 12,
+"kind": "sandwich"
+},
+{
+"q": "17 people are waiting in a queue. 6 are served and leave, and then 9 more join. How many people are waiting now?",
+"a": 20,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 880 kilos. There are 40 kilos in it already. How many more kilos can it carry?",
+"a": 840,
+"kind": "lift"
+},
+{
+"q": "Mona is painting 7 rooms and needs 3 tins of paint for each. There are already 6 tins in the shed. How many more tins does Mona need?",
+"a": 15,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 950 millilitres. Reza drinks 70 millilitres. How many millilitres are left in the bottle?",
+"a": 880,
+"kind": "bottle"
+},
+{
+"q": "Pia has 16 stamps, buys 3 more on Friday and is given 3 more on Sunday. How many stamps does Pia have now?",
+"a": 22,
+"kind": "stamps"
+},
+{
+"q": "Karl has 12 shells. A friend has 3 more shells than Karl. How many shells do they have together?",
+"a": 27,
+"kind": "together"
+},
+{
+"q": "A ticket costs 5 dollars. Reza buys 4 tickets and pays with a 100 dollar note. How many dollars does Reza get back?",
+"a": 80,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 32 slices. Karl uses 2 slices for every sandwich. How many sandwiches can Karl make?",
+"a": 16,
+"kind": "sandwich"
+},
+{
+"q": "26 people are waiting in a queue. 4 are served and leave, and then 8 more join. How many people are waiting now?",
+"a": 30,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 760 kilos. There are 80 kilos in it already. How many more kilos can it carry?",
+"a": 680,
+"kind": "lift"
+},
+{
+"q": "Pia is painting 13 rooms and needs 4 tins of paint for each. There are already 2 tins in the shed. How many more tins does Pia need?",
+"a": 50,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 600 millilitres. Otis drinks 20 millilitres. How many millilitres are left in the bottle?",
+"a": 580,
+"kind": "bottle"
+},
+{
+"q": "Otis has 23 stamps, buys 9 more on Friday and is given 2 more on Sunday. How many stamps does Otis have now?",
+"a": 34,
+"kind": "stamps"
+},
+{
+"q": "Reza has 11 shells. A friend has 8 more shells than Reza. How many shells do they have together?",
+"a": 30,
+"kind": "together"
+},
+{
+"q": "A ticket costs 5 dollars. Pia buys 9 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 55,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 30 slices. Otis uses 2 slices for every sandwich. How many sandwiches can Otis make?",
+"a": 15,
+"kind": "sandwich"
+},
+{
+"q": "15 people are waiting in a queue. 6 are served and leave, and then 11 more join. How many people are waiting now?",
+"a": 20,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 320 kilos. There are 40 kilos in it already. How many more kilos can it carry?",
+"a": 280,
+"kind": "lift"
+},
+{
+"q": "Reza is painting 7 rooms and needs 8 tins of paint for each. There are already 5 tins in the shed. How many more tins does Reza need?",
+"a": 51,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 500 millilitres. Otis drinks 20 millilitres. How many millilitres are left in the bottle?",
+"a": 480,
+"kind": "bottle"
+},
+{
+"q": "Dina has 19 stamps, buys 6 more on Friday and is given 5 more on Sunday. How many stamps does Dina have now?",
+"a": 30,
+"kind": "stamps"
+},
+{
+"q": "Dina has 15 shells. A friend has 7 more shells than Dina. How many shells do they have together?",
+"a": 37,
+"kind": "together"
+},
+{
+"q": "A ticket costs 4 dollars. Dina buys 4 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 84,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 14 slices. Karl uses 2 slices for every sandwich. How many sandwiches can Karl make?",
+"a": 7,
+"kind": "sandwich"
+},
+{
+"q": "32 people are waiting in a queue. 8 are served and leave, and then 17 more join. How many people are waiting now?",
+"a": 41,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 680 kilos. There are 120 kilos in it already. How many more kilos can it carry?",
+"a": 560,
+"kind": "lift"
+},
+{
+"q": "Reza is painting 13 rooms and needs 5 tins of paint for each. There are already 2 tins in the shed. How many more tins does Reza need?",
+"a": 63,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 800 millilitres. Dina drinks 70 millilitres. How many millilitres are left in the bottle?",
+"a": 730,
+"kind": "bottle"
+},
+{
+"q": "Reza has 7 stamps, buys 3 more on Friday and is given 6 more on Sunday. How many stamps does Reza have now?",
+"a": 16,
+"kind": "stamps"
+},
+{
+"q": "Karl has 19 shells. A friend has 5 more shells than Karl. How many shells do they have together?",
+"a": 43,
+"kind": "together"
+},
+{
+"q": "A ticket costs 6 dollars. Otis buys 3 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 82,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 24 slices. Mona uses 2 slices for every sandwich. How many sandwiches can Mona make?",
+"a": 12,
+"kind": "sandwich"
+},
+{
+"q": "17 people are waiting in a queue. 9 are served and leave, and then 18 more join. How many people are waiting now?",
+"a": 26,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 440 kilos. There are 140 kilos in it already. How many more kilos can it carry?",
+"a": 300,
+"kind": "lift"
+},
+{
+"q": "Reza is painting 18 rooms and needs 7 tins of paint for each. There are already 3 tins in the shed. How many more tins does Reza need?",
+"a": 123,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 250 millilitres. Dina drinks 60 millilitres. How many millilitres are left in the bottle?",
+"a": 190,
+"kind": "bottle"
+},
+{
+"q": "Dina has 12 stamps, buys 8 more on Friday and is given 6 more on Sunday. How many stamps does Dina have now?",
+"a": 26,
+"kind": "stamps"
+},
+{
+"q": "Karl has 8 shells. A friend has 8 more shells than Karl. How many shells do they have together?",
+"a": 24,
+"kind": "together"
+},
+{
+"q": "A ticket costs 8 dollars. Karl buys 3 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 76,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 22 slices. Reza uses 2 slices for every sandwich. How many sandwiches can Reza make?",
+"a": 11,
+"kind": "sandwich"
+},
+{
+"q": "24 people are waiting in a queue. 5 are served and leave, and then 7 more join. How many people are waiting now?",
+"a": 26,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 920 kilos. There are 140 kilos in it already. How many more kilos can it carry?",
+"a": 780,
+"kind": "lift"
+},
+{
+"q": "Otis is painting 18 rooms and needs 9 tins of paint for each. There are already 9 tins in the shed. How many more tins does Otis need?",
+"a": 153,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 200 millilitres. Mona drinks 60 millilitres. How many millilitres are left in the bottle?",
+"a": 140,
+"kind": "bottle"
+},
+{
+"q": "Karl has 17 stamps, buys 5 more on Friday and is given 5 more on Sunday. How many stamps does Karl have now?",
+"a": 27,
+"kind": "stamps"
+},
+{
+"q": "Pia has 6 shells. A friend has 4 more shells than Pia. How many shells do they have together?",
+"a": 16,
+"kind": "together"
+},
+{
+"q": "A ticket costs 8 dollars. Mona buys 9 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 28,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 10 slices. Karl uses 2 slices for every sandwich. How many sandwiches can Karl make?",
+"a": 5,
+"kind": "sandwich"
+},
+{
+"q": "16 people are waiting in a queue. 7 are served and leave, and then 15 more join. How many people are waiting now?",
+"a": 24,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 600 kilos. There are 120 kilos in it already. How many more kilos can it carry?",
+"a": 480,
+"kind": "lift"
+},
+{
+"q": "Reza is painting 24 rooms and needs 2 tins of paint for each. There are already 7 tins in the shed. How many more tins does Reza need?",
+"a": 41,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1050 millilitres. Karl drinks 80 millilitres. How many millilitres are left in the bottle?",
+"a": 970,
+"kind": "bottle"
+},
+{
+"q": "Dina has 5 stamps, buys 4 more on Friday and is given 8 more on Sunday. How many stamps does Dina have now?",
+"a": 17,
+"kind": "stamps"
+},
+{
+"q": "Pia has 15 shells. A friend has 3 more shells than Pia. How many shells do they have together?",
+"a": 33,
+"kind": "together"
+},
+{
+"q": "A ticket costs 4 dollars. Dina buys 3 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 88,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 44 slices. Karl uses 2 slices for every sandwich. How many sandwiches can Karl make?",
+"a": 22,
+"kind": "sandwich"
+},
+{
+"q": "23 people are waiting in a queue. 3 are served and leave, and then 11 more join. How many people are waiting now?",
+"a": 31,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 720 kilos. There are 140 kilos in it already. How many more kilos can it carry?",
+"a": 580,
+"kind": "lift"
+},
+{
+"q": "Reza is painting 4 rooms and needs 3 tins of paint for each. There are already 4 tins in the shed. How many more tins does Reza need?",
+"a": 8,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1050 millilitres. Pia drinks 40 millilitres. How many millilitres are left in the bottle?",
+"a": 1010,
+"kind": "bottle"
+},
+{
+"q": "Pia has 16 stamps, buys 9 more on Friday and is given 4 more on Sunday. How many stamps does Pia have now?",
+"a": 29,
+"kind": "stamps"
+},
+{
+"q": "Otis has 22 shells. A friend has 9 more shells than Otis. How many shells do they have together?",
+"a": 53,
+"kind": "together"
+},
+{
+"q": "A ticket costs 7 dollars. Karl buys 8 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 44,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 40 slices. Dina uses 2 slices for every sandwich. How many sandwiches can Dina make?",
+"a": 20,
+"kind": "sandwich"
+},
+{
+"q": "21 people are waiting in a queue. 5 are served and leave, and then 14 more join. How many people are waiting now?",
+"a": 30,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 320 kilos. There are 100 kilos in it already. How many more kilos can it carry?",
+"a": 220,
+"kind": "lift"
+},
+{
+"q": "Dina is painting 22 rooms and needs 2 tins of paint for each. There are already 6 tins in the shed. How many more tins does Dina need?",
+"a": 38,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 250 millilitres. Reza drinks 50 millilitres. How many millilitres are left in the bottle?",
+"a": 200,
+"kind": "bottle"
+},
+{
+"q": "Otis has 8 stamps, buys 3 more on Friday and is given 4 more on Sunday. How many stamps does Otis have now?",
+"a": 15,
+"kind": "stamps"
+},
+{
+"q": "Karl has 13 shells. A friend has 3 more shells than Karl. How many shells do they have together?",
+"a": 29,
+"kind": "together"
+},
+{
+"q": "A ticket costs 6 dollars. Mona buys 9 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 46,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 8 slices. Otis uses 2 slices for every sandwich. How many sandwiches can Otis make?",
+"a": 4,
+"kind": "sandwich"
+},
+{
+"q": "21 people are waiting in a queue. 2 are served and leave, and then 8 more join. How many people are waiting now?",
+"a": 27,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 320 kilos. There are 160 kilos in it already. How many more kilos can it carry?",
+"a": 160,
+"kind": "lift"
+},
+{
+"q": "Dina is painting 13 rooms and needs 9 tins of paint for each. There are already 9 tins in the shed. How many more tins does Dina need?",
+"a": 108,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 800 millilitres. Otis drinks 30 millilitres. How many millilitres are left in the bottle?",
+"a": 770,
+"kind": "bottle"
+},
+{
+"q": "Reza has 11 stamps, buys 6 more on Friday and is given 6 more on Sunday. How many stamps does Reza have now?",
+"a": 23,
+"kind": "stamps"
+},
+{
+"q": "Dina has 22 shells. A friend has 9 more shells than Dina. How many shells do they have together?",
+"a": 53,
+"kind": "together"
+},
+{
+"q": "A ticket costs 2 dollars. Pia buys 4 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 92,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 28 slices. Karl uses 2 slices for every sandwich. How many sandwiches can Karl make?",
+"a": 14,
+"kind": "sandwich"
+},
+{
+"q": "14 people are waiting in a queue. 6 are served and leave, and then 11 more join. How many people are waiting now?",
+"a": 19,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 240 kilos. There are 160 kilos in it already. How many more kilos can it carry?",
+"a": 80,
+"kind": "lift"
+},
+{
+"q": "Otis is painting 16 rooms and needs 9 tins of paint for each. There are already 7 tins in the shed. How many more tins does Otis need?",
+"a": 137,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 850 millilitres. Karl drinks 20 millilitres. How many millilitres are left in the bottle?",
+"a": 830,
+"kind": "bottle"
+},
+{
+"q": "Dina has 21 stamps, buys 3 more on Friday and is given 4 more on Sunday. How many stamps does Dina have now?",
+"a": 28,
+"kind": "stamps"
+},
+{
+"q": "Dina has 4 shells. A friend has 5 more shells than Dina. How many shells do they have together?",
+"a": 13,
+"kind": "together"
+},
+{
+"q": "A ticket costs 2 dollars. Mona buys 4 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 92,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 24 slices. Reza uses 2 slices for every sandwich. How many sandwiches can Reza make?",
+"a": 12,
+"kind": "sandwich"
+},
+{
+"q": "21 people are waiting in a queue. 9 are served and leave, and then 14 more join. How many people are waiting now?",
+"a": 26,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 720 kilos. There are 180 kilos in it already. How many more kilos can it carry?",
+"a": 540,
+"kind": "lift"
+},
+{
+"q": "Dina is painting 9 rooms and needs 2 tins of paint for each. There are already 7 tins in the shed. How many more tins does Dina need?",
+"a": 11,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 250 millilitres. Otis drinks 20 millilitres. How many millilitres are left in the bottle?",
+"a": 230,
+"kind": "bottle"
+},
+{
+"q": "Pia has 14 stamps, buys 2 more on Friday and is given 9 more on Sunday. How many stamps does Pia have now?",
+"a": 25,
+"kind": "stamps"
+},
+{
+"q": "Reza has 8 shells. A friend has 5 more shells than Reza. How many shells do they have together?",
+"a": 21,
+"kind": "together"
+},
+{
+"q": "A ticket costs 8 dollars. Pia buys 8 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 36,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 20 slices. Otis uses 2 slices for every sandwich. How many sandwiches can Otis make?",
+"a": 10,
+"kind": "sandwich"
+},
+{
+"q": "15 people are waiting in a queue. 3 are served and leave, and then 12 more join. How many people are waiting now?",
+"a": 24,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 480 kilos. There are 160 kilos in it already. How many more kilos can it carry?",
+"a": 320,
+"kind": "lift"
+},
+{
+"q": "Karl is painting 19 rooms and needs 7 tins of paint for each. There are already 8 tins in the shed. How many more tins does Karl need?",
+"a": 125,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1200 millilitres. Otis drinks 90 millilitres. How many millilitres are left in the bottle?",
+"a": 1110,
+"kind": "bottle"
+},
+{
+"q": "Reza has 15 stamps, buys 8 more on Friday and is given 3 more on Sunday. How many stamps does Reza have now?",
+"a": 26,
+"kind": "stamps"
+},
+{
+"q": "Reza has 6 shells. A friend has 2 more shells than Reza. How many shells do they have together?",
+"a": 14,
+"kind": "together"
+},
+{
+"q": "A ticket costs 5 dollars. Karl buys 5 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 75,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 18 slices. Dina uses 2 slices for every sandwich. How many sandwiches can Dina make?",
+"a": 9,
+"kind": "sandwich"
+},
+{
+"q": "24 people are waiting in a queue. 2 are served and leave, and then 5 more join. How many people are waiting now?",
+"a": 27,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 640 kilos. There are 100 kilos in it already. How many more kilos can it carry?",
+"a": 540,
+"kind": "lift"
+},
+{
+"q": "Otis is painting 9 rooms and needs 2 tins of paint for each. There are already 5 tins in the shed. How many more tins does Otis need?",
+"a": 13,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 350 millilitres. Pia drinks 60 millilitres. How many millilitres are left in the bottle?",
+"a": 290,
+"kind": "bottle"
+},
+{
+"q": "Pia has 14 stamps, buys 8 more on Friday and is given 6 more on Sunday. How many stamps does Pia have now?",
+"a": 28,
+"kind": "stamps"
+},
+{
+"q": "Mona has 21 shells. A friend has 2 more shells than Mona. How many shells do they have together?",
+"a": 44,
+"kind": "together"
+},
+{
+"q": "A ticket costs 4 dollars. Dina buys 2 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 92,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 26 slices. Otis uses 2 slices for every sandwich. How many sandwiches can Otis make?",
+"a": 13,
+"kind": "sandwich"
+},
+{
+"q": "18 people are waiting in a queue. 2 are served and leave, and then 11 more join. How many people are waiting now?",
+"a": 27,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 960 kilos. There are 80 kilos in it already. How many more kilos can it carry?",
+"a": 880,
+"kind": "lift"
+},
+{
+"q": "Dina is painting 5 rooms and needs 9 tins of paint for each. There are already 4 tins in the shed. How many more tins does Dina need?",
+"a": 41,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 200 millilitres. Pia drinks 90 millilitres. How many millilitres are left in the bottle?",
+"a": 110,
+"kind": "bottle"
+},
+{
+"q": "Otis has 7 stamps, buys 6 more on Friday and is given 5 more on Sunday. How many stamps does Otis have now?",
+"a": 18,
+"kind": "stamps"
+},
+{
+"q": "Reza has 19 shells. A friend has 8 more shells than Reza. How many shells do they have together?",
+"a": 46,
+"kind": "together"
+},
+{
+"q": "A ticket costs 4 dollars. Otis buys 9 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 64,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 28 slices. Otis uses 2 slices for every sandwich. How many sandwiches can Otis make?",
+"a": 14,
+"kind": "sandwich"
+},
+{
+"q": "12 people are waiting in a queue. 2 are served and leave, and then 6 more join. How many people are waiting now?",
+"a": 16,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 520 kilos. There are 160 kilos in it already. How many more kilos can it carry?",
+"a": 360,
+"kind": "lift"
+},
+{
+"q": "Karl is painting 12 rooms and needs 4 tins of paint for each. There are already 7 tins in the shed. How many more tins does Karl need?",
+"a": 41,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1150 millilitres. Reza drinks 60 millilitres. How many millilitres are left in the bottle?",
+"a": 1090,
+"kind": "bottle"
+},
+{
+"q": "Otis has 14 stamps, buys 2 more on Friday and is given 4 more on Sunday. How many stamps does Otis have now?",
+"a": 20,
+"kind": "stamps"
+},
+{
+"q": "Mona has 6 shells. A friend has 3 more shells than Mona. How many shells do they have together?",
+"a": 15,
+"kind": "together"
+},
+{
+"q": "A ticket costs 2 dollars. Pia buys 8 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 84,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 40 slices. Otis uses 2 slices for every sandwich. How many sandwiches can Otis make?",
+"a": 20,
+"kind": "sandwich"
+},
+{
+"q": "26 people are waiting in a queue. 6 are served and leave, and then 13 more join. How many people are waiting now?",
+"a": 33,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 800 kilos. There are 160 kilos in it already. How many more kilos can it carry?",
+"a": 640,
+"kind": "lift"
+},
+{
+"q": "Dina is painting 9 rooms and needs 3 tins of paint for each. There are already 4 tins in the shed. How many more tins does Dina need?",
+"a": 23,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 500 millilitres. Otis drinks 90 millilitres. How many millilitres are left in the bottle?",
+"a": 410,
+"kind": "bottle"
+},
+{
+"q": "Otis has 13 stamps, buys 7 more on Friday and is given 4 more on Sunday. How many stamps does Otis have now?",
+"a": 24,
+"kind": "stamps"
+},
+{
+"q": "Dina has 16 shells. A friend has 5 more shells than Dina. How many shells do they have together?",
+"a": 37,
+"kind": "together"
+},
+{
+"q": "A ticket costs 9 dollars. Mona buys 9 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 19,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 34 slices. Reza uses 2 slices for every sandwich. How many sandwiches can Reza make?",
+"a": 17,
+"kind": "sandwich"
+},
+{
+"q": "8 people are waiting in a queue. 4 are served and leave, and then 6 more join. How many people are waiting now?",
+"a": 10,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 280 kilos. There are 80 kilos in it already. How many more kilos can it carry?",
+"a": 200,
+"kind": "lift"
+},
+{
+"q": "Reza is painting 6 rooms and needs 6 tins of paint for each. There are already 3 tins in the shed. How many more tins does Reza need?",
+"a": 33,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1200 millilitres. Dina drinks 80 millilitres. How many millilitres are left in the bottle?",
+"a": 1120,
+"kind": "bottle"
+},
+{
+"q": "Mona has 11 stamps, buys 8 more on Friday and is given 8 more on Sunday. How many stamps does Mona have now?",
+"a": 27,
+"kind": "stamps"
+},
+{
+"q": "Mona has 4 shells. A friend has 3 more shells than Mona. How many shells do they have together?",
+"a": 11,
+"kind": "together"
+},
+{
+"q": "A ticket costs 5 dollars. Reza buys 7 tickets and pays with a 100 dollar note. How many dollars does Reza get back?",
+"a": 65,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 20 slices. Karl uses 2 slices for every sandwich. How many sandwiches can Karl make?",
+"a": 10,
+"kind": "sandwich"
+},
+{
+"q": "27 people are waiting in a queue. 6 are served and leave, and then 13 more join. How many people are waiting now?",
+"a": 34,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 800 kilos. There are 40 kilos in it already. How many more kilos can it carry?",
+"a": 760,
+"kind": "lift"
+},
+{
+"q": "Karl is painting 16 rooms and needs 3 tins of paint for each. There are already 4 tins in the shed. How many more tins does Karl need?",
+"a": 44,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1050 millilitres. Reza drinks 40 millilitres. How many millilitres are left in the bottle?",
+"a": 1010,
+"kind": "bottle"
+},
+{
+"q": "Karl has 20 stamps, buys 7 more on Friday and is given 3 more on Sunday. How many stamps does Karl have now?",
+"a": 30,
+"kind": "stamps"
+},
+{
+"q": "Mona has 19 shells. A friend has 8 more shells than Mona. How many shells do they have together?",
+"a": 46,
+"kind": "together"
+},
+{
+"q": "A ticket costs 2 dollars. Mona buys 6 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 88,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 38 slices. Karl uses 2 slices for every sandwich. How many sandwiches can Karl make?",
+"a": 19,
+"kind": "sandwich"
+},
+{
+"q": "20 people are waiting in a queue. 4 are served and leave, and then 6 more join. How many people are waiting now?",
+"a": 22,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 560 kilos. There are 80 kilos in it already. How many more kilos can it carry?",
+"a": 480,
+"kind": "lift"
+},
+{
+"q": "Pia is painting 6 rooms and needs 6 tins of paint for each. There are already 4 tins in the shed. How many more tins does Pia need?",
+"a": 32,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1200 millilitres. Mona drinks 60 millilitres. How many millilitres are left in the bottle?",
+"a": 1140,
+"kind": "bottle"
+},
+{
+"q": "Dina has 15 stamps, buys 9 more on Friday and is given 9 more on Sunday. How many stamps does Dina have now?",
+"a": 33,
+"kind": "stamps"
+},
+{
+"q": "Karl has 18 shells. A friend has 8 more shells than Karl. How many shells do they have together?",
+"a": 44,
+"kind": "together"
+},
+{
+"q": "A ticket costs 4 dollars. Pia buys 7 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 72,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 42 slices. Mona uses 2 slices for every sandwich. How many sandwiches can Mona make?",
+"a": 21,
+"kind": "sandwich"
+},
+{
+"q": "22 people are waiting in a queue. 2 are served and leave, and then 5 more join. How many people are waiting now?",
+"a": 25,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 960 kilos. There are 140 kilos in it already. How many more kilos can it carry?",
+"a": 820,
+"kind": "lift"
+},
+{
+"q": "Mona is painting 18 rooms and needs 3 tins of paint for each. There are already 7 tins in the shed. How many more tins does Mona need?",
+"a": 47,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 700 millilitres. Karl drinks 40 millilitres. How many millilitres are left in the bottle?",
+"a": 660,
+"kind": "bottle"
+},
+{
+"q": "Karl has 7 stamps, buys 7 more on Friday and is given 8 more on Sunday. How many stamps does Karl have now?",
+"a": 22,
+"kind": "stamps"
+},
+{
+"q": "Otis has 17 shells. A friend has 6 more shells than Otis. How many shells do they have together?",
+"a": 40,
+"kind": "together"
+},
+{
+"q": "A ticket costs 9 dollars. Reza buys 5 tickets and pays with a 100 dollar note. How many dollars does Reza get back?",
+"a": 55,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 8 slices. Pia uses 2 slices for every sandwich. How many sandwiches can Pia make?",
+"a": 4,
+"kind": "sandwich"
+},
+{
+"q": "21 people are waiting in a queue. 8 are served and leave, and then 12 more join. How many people are waiting now?",
+"a": 25,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 600 kilos. There are 160 kilos in it already. How many more kilos can it carry?",
+"a": 440,
+"kind": "lift"
+},
+{
+"q": "Dina is painting 16 rooms and needs 4 tins of paint for each. There are already 6 tins in the shed. How many more tins does Dina need?",
+"a": 58,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 500 millilitres. Mona drinks 20 millilitres. How many millilitres are left in the bottle?",
+"a": 480,
+"kind": "bottle"
+},
+{
+"q": "Otis has 6 stamps, buys 3 more on Friday and is given 3 more on Sunday. How many stamps does Otis have now?",
+"a": 12,
+"kind": "stamps"
+},
+{
+"q": "Otis has 22 shells. A friend has 6 more shells than Otis. How many shells do they have together?",
+"a": 50,
+"kind": "together"
+},
+{
+"q": "A ticket costs 7 dollars. Karl buys 9 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 37,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 48 slices. Mona uses 2 slices for every sandwich. How many sandwiches can Mona make?",
+"a": 24,
+"kind": "sandwich"
+},
+{
+"q": "26 people are waiting in a queue. 9 are served and leave, and then 16 more join. How many people are waiting now?",
+"a": 33,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 760 kilos. There are 120 kilos in it already. How many more kilos can it carry?",
+"a": 640,
+"kind": "lift"
+},
+{
+"q": "Otis is painting 14 rooms and needs 9 tins of paint for each. There are already 3 tins in the shed. How many more tins does Otis need?",
+"a": 123,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 400 millilitres. Karl drinks 90 millilitres. How many millilitres are left in the bottle?",
+"a": 310,
+"kind": "bottle"
+},
+{
+"q": "Otis has 15 stamps, buys 8 more on Friday and is given 8 more on Sunday. How many stamps does Otis have now?",
+"a": 31,
+"kind": "stamps"
+},
+{
+"q": "Reza has 20 shells. A friend has 2 more shells than Reza. How many shells do they have together?",
+"a": 42,
+"kind": "together"
+},
+{
+"q": "A ticket costs 9 dollars. Otis buys 6 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 46,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 14 slices. Pia uses 2 slices for every sandwich. How many sandwiches can Pia make?",
+"a": 7,
+"kind": "sandwich"
+},
+{
+"q": "24 people are waiting in a queue. 7 are served and leave, and then 10 more join. How many people are waiting now?",
+"a": 27,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 400 kilos. There are 40 kilos in it already. How many more kilos can it carry?",
+"a": 360,
+"kind": "lift"
+},
+{
+"q": "Karl is painting 4 rooms and needs 9 tins of paint for each. There are already 6 tins in the shed. How many more tins does Karl need?",
+"a": 30,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1200 millilitres. Pia drinks 20 millilitres. How many millilitres are left in the bottle?",
+"a": 1180,
+"kind": "bottle"
+},
+{
+"q": "Reza has 18 stamps, buys 9 more on Friday and is given 2 more on Sunday. How many stamps does Reza have now?",
+"a": 29,
+"kind": "stamps"
+},
+{
+"q": "Dina has 6 shells. A friend has 6 more shells than Dina. How many shells do they have together?",
+"a": 18,
+"kind": "together"
+},
+{
+"q": "A ticket costs 8 dollars. Karl buys 9 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 28,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 42 slices. Reza uses 2 slices for every sandwich. How many sandwiches can Reza make?",
+"a": 21,
+"kind": "sandwich"
+},
+{
+"q": "28 people are waiting in a queue. 6 are served and leave, and then 13 more join. How many people are waiting now?",
+"a": 35,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 280 kilos. There are 140 kilos in it already. How many more kilos can it carry?",
+"a": 140,
+"kind": "lift"
+},
+{
+"q": "Karl is painting 20 rooms and needs 2 tins of paint for each. There are already 9 tins in the shed. How many more tins does Karl need?",
+"a": 31,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 300 millilitres. Otis drinks 40 millilitres. How many millilitres are left in the bottle?",
+"a": 260,
+"kind": "bottle"
+},
+{
+"q": "Reza has 10 stamps, buys 7 more on Friday and is given 4 more on Sunday. How many stamps does Reza have now?",
+"a": 21,
+"kind": "stamps"
+},
+{
+"q": "Otis has 12 shells. A friend has 7 more shells than Otis. How many shells do they have together?",
+"a": 31,
+"kind": "together"
+},
+{
+"q": "A ticket costs 5 dollars. Otis buys 4 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 80,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 30 slices. Karl uses 2 slices for every sandwich. How many sandwiches can Karl make?",
+"a": 15,
+"kind": "sandwich"
+},
+{
+"q": "25 people are waiting in a queue. 3 are served and leave, and then 9 more join. How many people are waiting now?",
+"a": 31,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 640 kilos. There are 40 kilos in it already. How many more kilos can it carry?",
+"a": 600,
+"kind": "lift"
+},
+{
+"q": "Dina is painting 18 rooms and needs 3 tins of paint for each. There are already 3 tins in the shed. How many more tins does Dina need?",
+"a": 51,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 300 millilitres. Mona drinks 60 millilitres. How many millilitres are left in the bottle?",
+"a": 240,
+"kind": "bottle"
+},
+{
+"q": "Karl has 14 stamps, buys 6 more on Friday and is given 7 more on Sunday. How many stamps does Karl have now?",
+"a": 27,
+"kind": "stamps"
+},
+{
+"q": "Pia has 16 shells. A friend has 5 more shells than Pia. How many shells do they have together?",
+"a": 37,
+"kind": "together"
+},
+{
+"q": "A ticket costs 3 dollars. Pia buys 8 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 76,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 38 slices. Reza uses 2 slices for every sandwich. How many sandwiches can Reza make?",
+"a": 19,
+"kind": "sandwich"
+},
+{
+"q": "15 people are waiting in a queue. 5 are served and leave, and then 12 more join. How many people are waiting now?",
+"a": 22,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 800 kilos. There are 140 kilos in it already. How many more kilos can it carry?",
+"a": 660,
+"kind": "lift"
+},
+{
+"q": "Dina is painting 24 rooms and needs 5 tins of paint for each. There are already 2 tins in the shed. How many more tins does Dina need?",
+"a": 118,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 550 millilitres. Mona drinks 60 millilitres. How many millilitres are left in the bottle?",
+"a": 490,
+"kind": "bottle"
+},
+{
+"q": "Pia has 11 stamps, buys 3 more on Friday and is given 8 more on Sunday. How many stamps does Pia have now?",
+"a": 22,
+"kind": "stamps"
+},
+{
+"q": "Otis has 12 shells. A friend has 8 more shells than Otis. How many shells do they have together?",
+"a": 32,
+"kind": "together"
+},
+{
+"q": "A ticket costs 7 dollars. Dina buys 5 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 65,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 48 slices. Dina uses 2 slices for every sandwich. How many sandwiches can Dina make?",
+"a": 24,
+"kind": "sandwich"
+},
+{
+"q": "14 people are waiting in a queue. 4 are served and leave, and then 7 more join. How many people are waiting now?",
+"a": 17,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 840 kilos. There are 160 kilos in it already. How many more kilos can it carry?",
+"a": 680,
+"kind": "lift"
+},
+{
+"q": "Mona is painting 15 rooms and needs 6 tins of paint for each. There are already 9 tins in the shed. How many more tins does Mona need?",
+"a": 81,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 650 millilitres. Mona drinks 50 millilitres. How many millilitres are left in the bottle?",
+"a": 600,
+"kind": "bottle"
+},
+{
+"q": "Karl has 9 stamps, buys 7 more on Friday and is given 9 more on Sunday. How many stamps does Karl have now?",
+"a": 25,
+"kind": "stamps"
+},
+{
+"q": "Pia has 13 shells. A friend has 8 more shells than Pia. How many shells do they have together?",
+"a": 34,
+"kind": "together"
+},
+{
+"q": "A ticket costs 8 dollars. Dina buys 3 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 76,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 10 slices. Mona uses 2 slices for every sandwich. How many sandwiches can Mona make?",
+"a": 5,
+"kind": "sandwich"
+},
+{
+"q": "18 people are waiting in a queue. 6 are served and leave, and then 15 more join. How many people are waiting now?",
+"a": 27,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 200 kilos. There are 80 kilos in it already. How many more kilos can it carry?",
+"a": 120,
+"kind": "lift"
+},
+{
+"q": "Dina is painting 9 rooms and needs 5 tins of paint for each. There are already 8 tins in the shed. How many more tins does Dina need?",
+"a": 37,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 200 millilitres. Dina drinks 90 millilitres. How many millilitres are left in the bottle?",
+"a": 110,
+"kind": "bottle"
+},
+{
+"q": "Dina has 5 stamps, buys 6 more on Friday and is given 3 more on Sunday. How many stamps does Dina have now?",
+"a": 14,
+"kind": "stamps"
+},
+{
+"q": "Mona has 12 shells. A friend has 7 more shells than Mona. How many shells do they have together?",
+"a": 31,
+"kind": "together"
+},
+{
+"q": "A ticket costs 9 dollars. Karl buys 5 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 55,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 30 slices. Reza uses 2 slices for every sandwich. How many sandwiches can Reza make?",
+"a": 15,
+"kind": "sandwich"
+},
+{
+"q": "32 people are waiting in a queue. 9 are served and leave, and then 14 more join. How many people are waiting now?",
+"a": 37,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 200 kilos. There are 60 kilos in it already. How many more kilos can it carry?",
+"a": 140,
+"kind": "lift"
+},
+{
+"q": "Mona is painting 11 rooms and needs 9 tins of paint for each. There are already 8 tins in the shed. How many more tins does Mona need?",
+"a": 91,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 700 millilitres. Pia drinks 20 millilitres. How many millilitres are left in the bottle?",
+"a": 680,
+"kind": "bottle"
+},
+{
+"q": "Otis has 5 stamps, buys 6 more on Friday and is given 7 more on Sunday. How many stamps does Otis have now?",
+"a": 18,
+"kind": "stamps"
+},
+{
+"q": "Mona has 5 shells. A friend has 2 more shells than Mona. How many shells do they have together?",
+"a": 12,
+"kind": "together"
+},
+{
+"q": "A ticket costs 9 dollars. Pia buys 7 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 37,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 26 slices. Dina uses 2 slices for every sandwich. How many sandwiches can Dina make?",
+"a": 13,
+"kind": "sandwich"
+},
+{
+"q": "27 people are waiting in a queue. 7 are served and leave, and then 16 more join. How many people are waiting now?",
+"a": 36,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 480 kilos. There are 120 kilos in it already. How many more kilos can it carry?",
+"a": 360,
+"kind": "lift"
+},
+{
+"q": "Reza is painting 22 rooms and needs 5 tins of paint for each. There are already 9 tins in the shed. How many more tins does Reza need?",
+"a": 101,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 600 millilitres. Dina drinks 80 millilitres. How many millilitres are left in the bottle?",
+"a": 520,
+"kind": "bottle"
+},
+{
+"q": "Mona has 8 stamps, buys 7 more on Friday and is given 5 more on Sunday. How many stamps does Mona have now?",
+"a": 20,
+"kind": "stamps"
+},
+{
+"q": "Karl has 20 shells. A friend has 7 more shells than Karl. How many shells do they have together?",
+"a": 47,
+"kind": "together"
+},
+{
+"q": "A ticket costs 7 dollars. Karl buys 3 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 79,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 22 slices. Otis uses 2 slices for every sandwich. How many sandwiches can Otis make?",
+"a": 11,
+"kind": "sandwich"
+},
+{
+"q": "30 people are waiting in a queue. 9 are served and leave, and then 11 more join. How many people are waiting now?",
+"a": 32,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 400 kilos. There are 100 kilos in it already. How many more kilos can it carry?",
+"a": 300,
+"kind": "lift"
+},
+{
+"q": "Karl is painting 7 rooms and needs 4 tins of paint for each. There are already 6 tins in the shed. How many more tins does Karl need?",
+"a": 22,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 900 millilitres. Mona drinks 90 millilitres. How many millilitres are left in the bottle?",
+"a": 810,
+"kind": "bottle"
+},
+{
+"q": "Reza has 17 stamps, buys 9 more on Friday and is given 7 more on Sunday. How many stamps does Reza have now?",
+"a": 33,
+"kind": "stamps"
+},
+{
+"q": "Otis has 20 shells. A friend has 5 more shells than Otis. How many shells do they have together?",
+"a": 45,
+"kind": "together"
+},
+{
+"q": "A ticket costs 6 dollars. Otis buys 2 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 88,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 14 slices. Dina uses 2 slices for every sandwich. How many sandwiches can Dina make?",
+"a": 7,
+"kind": "sandwich"
+},
+{
+"q": "27 people are waiting in a queue. 6 are served and leave, and then 15 more join. How many people are waiting now?",
+"a": 36,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 720 kilos. There are 60 kilos in it already. How many more kilos can it carry?",
+"a": 660,
+"kind": "lift"
+},
+{
+"q": "Karl is painting 4 rooms and needs 3 tins of paint for each. There are already 4 tins in the shed. How many more tins does Karl need?",
+"a": 8,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 200 millilitres. Pia drinks 30 millilitres. How many millilitres are left in the bottle?",
+"a": 170,
+"kind": "bottle"
+},
+{
+"q": "Dina has 16 stamps, buys 9 more on Friday and is given 3 more on Sunday. How many stamps does Dina have now?",
+"a": 28,
+"kind": "stamps"
+},
+{
+"q": "Mona has 20 shells. A friend has 5 more shells than Mona. How many shells do they have together?",
+"a": 45,
+"kind": "together"
+},
+{
+"q": "A ticket costs 8 dollars. Reza buys 6 tickets and pays with a 100 dollar note. How many dollars does Reza get back?",
+"a": 52,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 24 slices. Otis uses 2 slices for every sandwich. How many sandwiches can Otis make?",
+"a": 12,
+"kind": "sandwich"
+},
+{
+"q": "18 people are waiting in a queue. 3 are served and leave, and then 6 more join. How many people are waiting now?",
+"a": 21,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 200 kilos. There are 140 kilos in it already. How many more kilos can it carry?",
+"a": 60,
+"kind": "lift"
+},
+{
+"q": "Pia is painting 21 rooms and needs 5 tins of paint for each. There are already 4 tins in the shed. How many more tins does Pia need?",
+"a": 101,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1200 millilitres. Karl drinks 40 millilitres. How many millilitres are left in the bottle?",
+"a": 1160,
+"kind": "bottle"
+},
+{
+"q": "Reza has 7 stamps, buys 3 more on Friday and is given 3 more on Sunday. How many stamps does Reza have now?",
+"a": 13,
+"kind": "stamps"
+},
+{
+"q": "Mona has 4 shells. A friend has 6 more shells than Mona. How many shells do they have together?",
+"a": 14,
+"kind": "together"
+},
+{
+"q": "A ticket costs 7 dollars. Pia buys 4 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 72,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 28 slices. Pia uses 2 slices for every sandwich. How many sandwiches can Pia make?",
+"a": 14,
+"kind": "sandwich"
+},
+{
+"q": "25 people are waiting in a queue. 3 are served and leave, and then 10 more join. How many people are waiting now?",
+"a": 32,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 880 kilos. There are 100 kilos in it already. How many more kilos can it carry?",
+"a": 780,
+"kind": "lift"
+},
+{
+"q": "Otis is painting 8 rooms and needs 3 tins of paint for each. There are already 4 tins in the shed. How many more tins does Otis need?",
+"a": 20,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 300 millilitres. Mona drinks 90 millilitres. How many millilitres are left in the bottle?",
+"a": 210,
+"kind": "bottle"
+},
+{
+"q": "Dina has 21 stamps, buys 8 more on Friday and is given 9 more on Sunday. How many stamps does Dina have now?",
+"a": 38,
+"kind": "stamps"
+},
+{
+"q": "Dina has 12 shells. A friend has 6 more shells than Dina. How many shells do they have together?",
+"a": 30,
+"kind": "together"
+},
+{
+"q": "A ticket costs 2 dollars. Dina buys 9 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 82,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 38 slices. Pia uses 2 slices for every sandwich. How many sandwiches can Pia make?",
+"a": 19,
+"kind": "sandwich"
+},
+{
+"q": "18 people are waiting in a queue. 3 are served and leave, and then 9 more join. How many people are waiting now?",
+"a": 24,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 360 kilos. There are 100 kilos in it already. How many more kilos can it carry?",
+"a": 260,
+"kind": "lift"
+},
+{
+"q": "Dina is painting 20 rooms and needs 3 tins of paint for each. There are already 9 tins in the shed. How many more tins does Dina need?",
+"a": 51,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1150 millilitres. Otis drinks 90 millilitres. How many millilitres are left in the bottle?",
+"a": 1060,
+"kind": "bottle"
+},
+{
+"q": "Dina has 22 stamps, buys 4 more on Friday and is given 5 more on Sunday. How many stamps does Dina have now?",
+"a": 31,
+"kind": "stamps"
+},
+{
+"q": "Dina has 9 shells. A friend has 8 more shells than Dina. How many shells do they have together?",
+"a": 26,
+"kind": "together"
+},
+{
+"q": "A ticket costs 5 dollars. Dina buys 7 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 65,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 44 slices. Otis uses 2 slices for every sandwich. How many sandwiches can Otis make?",
+"a": 22,
+"kind": "sandwich"
+},
+{
+"q": "26 people are waiting in a queue. 9 are served and leave, and then 13 more join. How many people are waiting now?",
+"a": 30,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 960 kilos. There are 160 kilos in it already. How many more kilos can it carry?",
+"a": 800,
+"kind": "lift"
+},
+{
+"q": "Reza is painting 6 rooms and needs 9 tins of paint for each. There are already 7 tins in the shed. How many more tins does Reza need?",
+"a": 47,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1050 millilitres. Pia drinks 70 millilitres. How many millilitres are left in the bottle?",
+"a": 980,
+"kind": "bottle"
+},
+{
+"q": "Karl has 18 stamps, buys 3 more on Friday and is given 4 more on Sunday. How many stamps does Karl have now?",
+"a": 25,
+"kind": "stamps"
+},
+{
+"q": "Karl has 11 shells. A friend has 2 more shells than Karl. How many shells do they have together?",
+"a": 24,
+"kind": "together"
+},
+{
+"q": "A ticket costs 9 dollars. Dina buys 2 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 82,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 38 slices. Dina uses 2 slices for every sandwich. How many sandwiches can Dina make?",
+"a": 19,
+"kind": "sandwich"
+},
+{
+"q": "15 people are waiting in a queue. 6 are served and leave, and then 13 more join. How many people are waiting now?",
+"a": 22,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 800 kilos. There are 60 kilos in it already. How many more kilos can it carry?",
+"a": 740,
+"kind": "lift"
+},
+{
+"q": "Pia is painting 7 rooms and needs 9 tins of paint for each. There are already 3 tins in the shed. How many more tins does Pia need?",
+"a": 60,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 200 millilitres. Dina drinks 40 millilitres. How many millilitres are left in the bottle?",
+"a": 160,
+"kind": "bottle"
+},
+{
+"q": "Karl has 11 stamps, buys 6 more on Friday and is given 5 more on Sunday. How many stamps does Karl have now?",
+"a": 22,
+"kind": "stamps"
+},
+{
+"q": "Otis has 4 shells. A friend has 8 more shells than Otis. How many shells do they have together?",
+"a": 16,
+"kind": "together"
+},
+{
+"q": "A ticket costs 8 dollars. Otis buys 6 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 52,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 22 slices. Karl uses 2 slices for every sandwich. How many sandwiches can Karl make?",
+"a": 11,
+"kind": "sandwich"
+},
+{
+"q": "15 people are waiting in a queue. 7 are served and leave, and then 12 more join. How many people are waiting now?",
+"a": 20,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 880 kilos. There are 160 kilos in it already. How many more kilos can it carry?",
+"a": 720,
+"kind": "lift"
+},
+{
+"q": "Pia is painting 7 rooms and needs 6 tins of paint for each. There are already 6 tins in the shed. How many more tins does Pia need?",
+"a": 36,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 300 millilitres. Pia drinks 20 millilitres. How many millilitres are left in the bottle?",
+"a": 280,
+"kind": "bottle"
+},
+{
+"q": "Otis has 7 stamps, buys 3 more on Friday and is given 2 more on Sunday. How many stamps does Otis have now?",
+"a": 12,
+"kind": "stamps"
+},
+{
+"q": "Karl has 18 shells. A friend has 3 more shells than Karl. How many shells do they have together?",
+"a": 39,
+"kind": "together"
+},
+{
+"q": "A ticket costs 8 dollars. Dina buys 6 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 52,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 40 slices. Mona uses 2 slices for every sandwich. How many sandwiches can Mona make?",
+"a": 20,
+"kind": "sandwich"
+},
+{
+"q": "10 people are waiting in a queue. 3 are served and leave, and then 11 more join. How many people are waiting now?",
+"a": 18,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 920 kilos. There are 120 kilos in it already. How many more kilos can it carry?",
+"a": 800,
+"kind": "lift"
+},
+{
+"q": "Pia is painting 13 rooms and needs 6 tins of paint for each. There are already 9 tins in the shed. How many more tins does Pia need?",
+"a": 69,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 1100 millilitres. Karl drinks 50 millilitres. How many millilitres are left in the bottle?",
+"a": 1050,
+"kind": "bottle"
+},
+{
+"q": "Karl has 5 stamps, buys 2 more on Friday and is given 4 more on Sunday. How many stamps does Karl have now?",
+"a": 11,
+"kind": "stamps"
+},
+{
+"q": "Dina has 24 shells. A friend has 3 more shells than Dina. How many shells do they have together?",
+"a": 51,
+"kind": "together"
+},
+{
+"q": "A ticket costs 2 dollars. Karl buys 9 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 82,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 40 slices. Karl uses 2 slices for every sandwich. How many sandwiches can Karl make?",
+"a": 20,
+"kind": "sandwich"
+},
+{
+"q": "9 people are waiting in a queue. 2 are served and leave, and then 11 more join. How many people are waiting now?",
+"a": 18,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 600 kilos. There are 180 kilos in it already. How many more kilos can it carry?",
+"a": 420,
+"kind": "lift"
+},
+{
+"q": "Pia is painting 12 rooms and needs 8 tins of paint for each. There are already 6 tins in the shed. How many more tins does Pia need?",
+"a": 90,
+"kind": "paint"
+},
+{
+"q": "A bottle holds 550 millilitres. Reza drinks 60 millilitres. How many millilitres are left in the bottle?",
+"a": 490,
+"kind": "bottle"
+},
+{
+"q": "Reza has 5 stamps, buys 6 more on Friday and is given 2 more on Sunday. How many stamps does Reza have now?",
+"a": 13,
+"kind": "stamps"
+},
+{
+"q": "Mona has 6 shells. A friend has 6 more shells than Mona. How many shells do they have together?",
+"a": 18,
+"kind": "together"
+},
+{
+"q": "A ticket costs 5 dollars. Karl buys 4 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 80,
+"kind": "tickets"
+},
+{
+"q": "A loaf has 16 slices. Reza uses 2 slices for every sandwich. How many sandwiches can Reza make?",
+"a": 8,
+"kind": "sandwich"
+},
+{
+"q": "21 people are waiting in a queue. 3 are served and leave, and then 7 more join. How many people are waiting now?",
+"a": 25,
+"kind": "queue"
+},
+{
+"q": "A lift can carry 680 kilos. There are 140 kilos in it already. How many more kilos can it carry?",
+"a": 540,
+"kind": "lift"
+}
+]

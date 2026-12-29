@@ -1,0 +1,50 @@
+{
+ "typed": {
+  "layer": 10,
+  "rule": "hold",
+  "strength": 0.15
+ },
+ "direct": {
+  "layer": 8,
+  "rule": "hold",
+  "strength": 0.9,
+  "practice": 2,
+  "dev": 0.967,
+  "dev_sums": 0.786
+ },
+ "spanish": {
+  "layer": 8,
+  "rule": "push",
+  "strength": 1.0,
+  "practice": 3,
+  "dev": 1.0,
+  "dev_sums": 0.719
+ },
+ "bullets": {
+  "layer": 6,
+  "rule": "hold",
+  "strength": 0.9,
+  "practice": 1,
+  "dev": 0.967,
+  "dev_sums": 0.786
+ },
+ "french": {
+  "layer": 6,
+  "rule": "push",
+  "strength": 1.0,
+  "practice": 1,
+  "dev": 1.0,
+  "dev_sums": 0.714
+ },
+ "analogy": {
+  "layer": 8,
+  "rule": "push",
+  "strength": 1.0,
+  "practice": 4,
+  "dev": 0.933,
+  "dev_sums": 0.672
+ },
+ "base_sums": 0.672,
+ "vectors_sha256": "084566833b9eb1b24824c9e8348ee09b3207c063b4ba700a0dd0388fe09faf20",
+ "practice_sha256": "7580645caa65907d1a754288f418b07c7310fbd76c91c4076d71b0cdceb1f963"
+}

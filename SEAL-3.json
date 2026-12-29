@@ -1,0 +1,18 @@
+{
+ "v": "fallstate-seal/1",
+ "note": "every file that can change a result, frozen before the sealed run",
+ "files": {
+  "src/round2.mjs": "fb50c7929110cca16f28472bcb2c5768fa7765c2a8735dc99a87609ccda4b589",
+  "src/score2.mjs": "bc18e6059a79a4bf7701f3cd9dcea35d194aa5ce1f2a783672ff4783f133faa6",
+  "src/score.mjs": "b09bb9d45f89652b1ef5666c0f4915a7e746fa09003d4d3b7f416362c8627772",
+  "CLAIMS-3.md": "a6eca1320e6123a4cb112de2717ff17929b16a32a8edbf658767ec010d53451a",
+  "tools/practice.py": "18f9d9ef3156c2b5cf109e006161a7509319b1eb81aa4aa7c2baf6348a8cb89b",
+  "tools/steer.py": "4afabb3ffce3c2ef4e7c634c1a4343eb7cb9f17b6bdfbda6deb7b83901ffc09e",
+  "tools/steer4.py": "532ec1c1cea1e3366f429a95b8228f4251235ab279d468947d5da95290a968c8",
+  "data/questions-2.json": "5394865a956f209061af84501722d800c79022780786c0773ee1e403093fb726",
+  "data/questions-2-wide.json": "063d1ee0fe767d30580dd30ddd3c56c2718951a6888ff235198d4a536ebdee64",
+  "data/questions-2-more.json": "4935ed4ab2e2c3e7ba1d6a04145240000396bbdb052d523ae7576f72760bdfa0",
+  "data/skills.json": "e3efdcd9a768853b20ea1354f37c56178ff66bd2ee0c1b00380809eabad9ab3e",
+  "data/choice-2.json": "c08e0106d207a9f400c60caae419b5284f8eb91cbd78b39ebabef80e7deaabac"
+ }
+}

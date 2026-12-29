@@ -1,0 +1,6400 @@
+{
+ "practice": [
+  "How do I make mashed potatoes?",
+  "How do I make a scarecrow?",
+  "What is a kettle element?",
+  "What is a census?",
+  "Can you tell me why fires need air?",
+  "What is a compost bin?",
+  "How do I read music?",
+  "How do I keep a diary?",
+  "What is a jury?",
+  "What is an insurance policy?",
+  "How do I dig a pond?",
+  "Can you tell me why sand is hot in summer?",
+  "How do I polish shoes?",
+  "What is a lever?",
+  "How do I clean an oven?",
+  "How do I make popcorn?",
+  "How do I make a good cup of coffee?",
+  "What is a river delta?",
+  "What is a circuit?",
+  "Can you tell me why we get wrinkles in the bath?",
+  "Can you tell me why babies cry?",
+  "How do I fold a napkin?",
+  "How do I choose a pair of walking boots?",
+  "What is a spring tide?",
+  "Can you tell me why garlic smells strong?",
+  "Can you tell me why paint dries?",
+  "How do I roast a chicken?",
+  "How do I plant a hedge?",
+  "How do I learn the guitar?",
+  "What is a charity?",
+  "How do I make porridge?",
+  "Can you tell me why ears pop on a plane?",
+  "How do I get ink off my hands?",
+  "What is a protein?",
+  "Can you tell me why knives go blunt?",
+  "Can you tell me why crickets chirp?",
+  "Can you tell me why windows steam up?",
+  "How do I get a kite off a roof?",
+  "How do I peel a mango?",
+  "How do I make a budget for a trip?",
+  "Can you tell me why shadows are long in the evening?",
+  "What is a bridge?",
+  "Can you tell me why wood creaks at night?",
+  "How do I make gravy?",
+  "How do I make a simple soup?",
+  "Can you tell me why cakes sink in the middle?",
+  "How do I make a bird feeder?",
+  "How do I make ice cubes without a tray?",
+  "How do I save water in the garden?",
+  "Can you tell me why bees dance?",
+  "What is an ant colony?",
+  "What is a cactus?",
+  "Can you tell me why the tide goes out?",
+  "What is a fable?",
+  "How do I keep cut flowers alive?",
+  "How do I grow strawberries?",
+  "How do I remove a splinter?",
+  "What is a noun?",
+  "Can you tell me why dogs pant?",
+  "What is a tariff?",
+  "Can you tell me why puddles disappear?",
+  "What is a cloud?",
+  "What is a drought?",
+  "Can you tell me why clocks go forward in spring?",
+  "Can you tell me why mushrooms grow after rain?",
+  "How do I season a wok?",
+  "What is a lunar month?",
+  "How do I stop shoes from squeaking?",
+  "How do I make a paper boat?",
+  "What is a magnet?",
+  "What is a museum?",
+  "What is a pension?",
+  "What is a recipe?",
+  "What is a pulley?",
+  "What is a planet?",
+  "Can you tell me why leaves are green?",
+  "What is a seed bank?",
+  "How do I shuffle cards?",
+  "What is a savings account?",
+  "What is a search engine?",
+  "Can you tell me why bread goes stale?",
+  "What is a chimney?",
+  "Can you tell me why plants lean towards a window?",
+  "Can you tell me why cheese has holes?",
+  "How do I learn to type faster?",
+  "What is a thermostat?",
+  "Can you tell me why spiders make webs?",
+  "What is a mammal?",
+  "How do I make hot chocolate?",
+  "Can you tell me why cut grass smells?",
+  "How do I make a fruit salad?",
+  "What is a canal?",
+  "What is a reptile?",
+  "How do I cook a steak?",
+  "Can you tell me why trains have their own tracks?",
+  "What is a hormone?",
+  "How do I clean trainers?",
+  "How do I darn a sock?",
+  "How do I look after a cactus?",
+  "What is a microscope?",
+  "What is a referendum?",
+  "How do I check tyre pressure?",
+  "How do I clean a fish tank?",
+  "Can you tell me why we sneeze?",
+  "How do I clean a barbecue?",
+  "How do I make a kite?",
+  "How do I grow tomatoes on a balcony?",
+  "What is a vitamin?",
+  "How do I clean a hairbrush?",
+  "How do I build a snowman?",
+  "What is a pyramid?",
+  "How do I keep a fire going?",
+  "How do I teach a child to ride a bike?",
+  "What is a currency?",
+  "What is a violin?",
+  "How do I measure a room for a carpet?",
+  "Can you tell me why cats knead blankets?",
+  "What is a kidney?",
+  "How do I cook lentils?",
+  "Can you tell me why batteries run out?",
+  "What is a harvest?",
+  "How do I keep bananas fresh?",
+  "What is a hinge?",
+  "Can you tell me why jam keeps for months?",
+  "How do I keep slugs off lettuce?",
+  "How do I sew a hem?",
+  "Can you tell me why a compass points north?",
+  "What is a dam?",
+  "How do I clean a whiteboard?",
+  "What is a chess opening?",
+  "How do I mend a puncture in a paddling pool?",
+  "What is a union?",
+  "What is a spore?",
+  "Can you tell me why we have two ears?",
+  "How do I sharpen scissors?",
+  "How do I stretch a tight pair of shoes?",
+  "Can you tell me why people wear hats in winter?",
+  "How do I plan a birthday party?",
+  "How do I make a bed neatly?",
+  "What is an orbit?",
+  "Can you tell me why toast lands butter side down?",
+  "What is a map scale?",
+  "How do I freeze soup?",
+  "How do I draw a face?",
+  "Can you tell me why a ball bounces?",
+  "What is a lighthouse?",
+  "Can you tell me why we have fingerprints?",
+  "Can you tell me why chameleons change colour?",
+  "What is a clutch?",
+  "What is a monsoon?",
+  "What is a fuse?",
+  "What is a peninsula?",
+  "What is an iceberg?",
+  "What is a parliament?",
+  "What is an orchestra?",
+  "What is a lens?",
+  "Can you tell me why fish have gills?",
+  "Can you tell me why sugar dissolves faster in hot water?",
+  "What is a barometer?",
+  "Can you tell me why a whistle is loud?",
+  "How do I clean a mirror without streaks?",
+  "What is a calorie?",
+  "Can you tell me why soap makes bubbles?",
+  "How do I store fresh herbs?",
+  "How do I remove candle wax from a carpet?",
+  "What is a bakery?",
+  "How do I cut my own fringe?",
+  "What is a tunnel?",
+  "What is a swamp?",
+  "Can you tell me why elephants have big ears?",
+  "What is a tax?",
+  "Can you tell me why tea goes cold?",
+  "What is a barcode?",
+  "Can you tell me why pipes burst when it freezes?",
+  "How do I wake up earlier?",
+  "How do I wash a duvet?",
+  "How do I make a paper snowflake?",
+  "How do I make a shopping list?",
+  "Can you tell me why our legs ache after a long walk?",
+  "How do I carve a pumpkin?",
+  "Can you tell me why hot air rises?",
+  "Can you tell me why ducks do not get wet?",
+  "Can you tell me why bicycles stay upright?",
+  "Can you tell me why penguins huddle?",
+  "What is a receipt?",
+  "What is a mineral?",
+  "Can you tell me why a straw looks bent in water?",
+  "Can you tell me why we have eyebrows?",
+  "Can you tell me why snakes shed their skin?",
+  "How do I write a poem?",
+  "Can you tell me why the moon looks bigger near the horizon?",
+  "What is a sonnet?",
+  "Can you tell me why we get hungry?",
+  "What is a spice?",
+  "What is a wind farm?",
+  "Can you tell me why ships are painted below the water?",
+  "Can you tell me why roads crack in winter?",
+  "How do I make a sandwich for a picnic?",
+  "What is a proverb?",
+  "How do I make a treasure hunt?",
+  "What is a loan?",
+  "How do I tie a bow?",
+  "What is a library?",
+  "How do I hang wallpaper?",
+  "What is a geyser?",
+  "Can you tell me why cars need oil?",
+  "What is a satellite?",
+  "What is a spreadsheet?",
+  "What is a passport?",
+  "How do I learn to swim?",
+  "What is a queue?",
+  "What is a robot?",
+  "How do I warm up before a run?"
+ ],
+ "dev": [
+  "Can you tell me why tea stains cups?",
+  "How do I cook rice?",
+  "How do I sleep better on a plane?",
+  "How do I poach a salmon?",
+  "What is a volcano?",
+  "What is a haiku?",
+  "How do I oil a squeaky hinge?",
+  "How do I write a cover letter?",
+  "Can you tell me why the days are longer in summer?",
+  "Can you tell me why ice floats?",
+  "How do I learn to juggle?",
+  "What is compound interest?",
+  "Can you tell me why honey never spoils?",
+  "How do I bake a potato?",
+  "How do I choose a ripe melon?",
+  "Can you tell me why milk goes sour?",
+  "Can you tell me why coffee keeps us awake?",
+  "Can you tell me why mirrors reflect?",
+  "What is recycling?",
+  "Can you tell me why soap cleans grease?",
+  "What is an echo?",
+  "What is rust?",
+  "What is a desert?",
+  "What is a nebula?",
+  "Can you tell me why moths fly to lights?",
+  "What is jet lag?",
+  "How do I plant tomatoes?",
+  "Can you tell me why we need sleep?",
+  "What is blood pressure?",
+  "Can you tell me why dogs wag their tails?"
+ ],
+ "test": [
+  "It is too hot to sleep. Any ideas?",
+  "Tell me about beavers.",
+  "Tell me about windmills.",
+  "How do I make a rope swing?",
+  "How do I fix a wobbly table?",
+  "What is a tornado?",
+  "Why do swans stay together?",
+  "What is a ballot?",
+  "I am nervous about an exam. What can I do?",
+  "Explain how a torch works.",
+  "What is a glockenspiel?",
+  "Do fish sleep?",
+  "How do I make a sandcastle that lasts?",
+  "What is a bank statement?",
+  "Tell me about the Arctic.",
+  "Tell me about chalk.",
+  "My zip is stuck. How can I free it?",
+  "Is it safe to eat snow?",
+  "Explain how a lift goes up and down.",
+  "Do plants need music?",
+  "My shed door sticks. How do I fix it?",
+  "My bike chain fell off. What now?",
+  "How do I make fresh pasta sauce?",
+  "My houseplant is drooping. What is wrong?",
+  "How do I get chewing gum out of hair?",
+  "I have a cold. What helps?",
+  "Explain how a toilet flushes.",
+  "Explain how a candle burns.",
+  "How do I get rid of fruit flies?",
+  "Explain how rain forms.",
+  "Tell me about marbles.",
+  "Explain how a zip works.",
+  "What is a sundew plant?",
+  "Why does ice cream melt?",
+  "Why do walls feel damp in winter?",
+  "Is it better to shower in the morning or at night?",
+  "How do I make jam?",
+  "Tell me about the violin family.",
+  "How do I dry a wet book?",
+  "How do I clean a wooden chopping board?",
+  "Tell me about hot air balloons.",
+  "What is a wedding vow?",
+  "Why does pepper make me sneeze?",
+  "Can I leave a slow cooker on all day?",
+  "My soup is too salty. Can I save it?",
+  "What is a kaleidoscope?",
+  "How do I put up a shelf?",
+  "What is a quarry?",
+  "What is a tortoise?",
+  "Why does the kettle whistle?",
+  "What is a stethoscope?",
+  "What is a flood plain?",
+  "How do I give a short speech?",
+  "How do I waterproof a pair of boots?",
+  "Can you freeze cheese?",
+  "Why do some people snore?",
+  "Tell me about bamboo.",
+  "Why do cows chew all day?",
+  "Why does a guitar have a hole in it?",
+  "How do I keep a rabbit happy?",
+  "How do I clear a blocked gutter?",
+  "Does cold weather give you a cold?",
+  "How do I wire a plug?",
+  "Tell me about otters.",
+  "What is a trade wind?",
+  "Explain how a microwave heats food.",
+  "What is a ferry?",
+  "What is a fjord?",
+  "Can a cat and a dog be friends?",
+  "What is a hot spring?",
+  "Tell me about olive oil.",
+  "What is an anchor?",
+  "How do I tune a ukulele?",
+  "How do I clean suede?",
+  "What is a parachute?",
+  "My glasses keep sliding down. What can I do?",
+  "How do I make a sling for a sore arm?",
+  "What is a waterfall?",
+  "What is a dictionary?",
+  "Should I let bread cool before cutting it?",
+  "How do I cook an artichoke?",
+  "What is a hedgehog?",
+  "What is a crossword?",
+  "Explain how plants drink.",
+  "Explain how a pencil rubber works.",
+  "What is a sauna?",
+  "How do I read a bus timetable?",
+  "What is a telescope?",
+  "My milk smells odd. What should I do?",
+  "Why do owls turn their heads so far?",
+  "How do I clean a paintbrush?",
+  "How do I move a heavy sofa?",
+  "How do I lay a table?",
+  "How do I look after a sourdough starter?",
+  "Explain how a seesaw balances.",
+  "Why does my phone get warm?",
+  "Should I wash rice before cooking it?",
+  "How do I pick a good watermelon?",
+  "What is a village green?",
+  "What is a periscope?"
+ ],
+ "practice_sums": [
+  {
+   "q": "A shop has 19 boxes with 7 pens in each box. It sells 8 pens. How many pens are left?",
+   "a": 125,
+   "kind": "shop"
+  },
+  {
+   "q": "Omar has 9 coins. Omar finds 4 more and then gives away 9. How many coins does Omar have now?",
+   "a": 4,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 120 miles each hour for 5 hours. How many miles does it travel?",
+   "a": 600,
+   "kind": "train"
+  },
+  {
+   "q": "Lucy has 80 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+   "a": 16,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 140 pages. Ben reads 27 pages on Monday and 10 pages on Tuesday. How many pages are left?",
+   "a": 103,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 27 people on a bus. 2 get off and 6 get on. How many people are on the bus now?",
+   "a": 31,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 13 rows of 3 trees. How many trees does the farmer plant?",
+   "a": 39,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 8 dollars and a plate costs 8 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+   "a": 24,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 19 boxes with 4 pens in each box. It sells 3 pens. How many pens are left?",
+   "a": 73,
+   "kind": "shop"
+  },
+  {
+   "q": "Priya has 4 coins. Priya finds 6 more and then gives away 3. How many coins does Priya have now?",
+   "a": 7,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 190 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 1710,
+   "kind": "train"
+  },
+  {
+   "q": "Ana has 42 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 6,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 160 pages. Ana reads 12 pages on Monday and 9 pages on Tuesday. How many pages are left?",
+   "a": 139,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 26 people on a bus. 6 get off and 11 get on. How many people are on the bus now?",
+   "a": 31,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 7 rows of 4 trees. How many trees does the farmer plant?",
+   "a": 28,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 4 dollars and a plate costs 4 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+   "a": 12,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 18 boxes with 6 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 103,
+   "kind": "shop"
+  },
+  {
+   "q": "Ana has 4 coins. Ana finds 7 more and then gives away 3. How many coins does Ana have now?",
+   "a": 8,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 70 miles each hour for 4 hours. How many miles does it travel?",
+   "a": 280,
+   "kind": "train"
+  },
+  {
+   "q": "Ben has 56 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 8,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 160 pages. Tom reads 15 pages on Monday and 11 pages on Tuesday. How many pages are left?",
+   "a": 134,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 24 people on a bus. 5 get off and 6 get on. How many people are on the bus now?",
+   "a": 25,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 6 rows of 8 trees. How many trees does the farmer plant?",
+   "a": 48,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 8 dollars and a plate costs 3 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 14,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 4 boxes with 5 pens in each box. It sells 4 pens. How many pens are left?",
+   "a": 16,
+   "kind": "shop"
+  },
+  {
+   "q": "Jack has 13 coins. Jack finds 5 more and then gives away 2. How many coins does Jack have now?",
+   "a": 16,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 60 miles each hour for 5 hours. How many miles does it travel?",
+   "a": 300,
+   "kind": "train"
+  },
+  {
+   "q": "Lucy has 45 sweets and shares them equally between 9 friends. How many sweets does each friend get?",
+   "a": 5,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 110 pages. Jack reads 9 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+   "a": 94,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 14 people on a bus. 8 get off and 4 get on. How many people are on the bus now?",
+   "a": 10,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 15 rows of 8 trees. How many trees does the farmer plant?",
+   "a": 120,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 7 dollars and a plate costs 10 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 27,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 4 boxes with 7 pens in each box. It sells 6 pens. How many pens are left?",
+   "a": 22,
+   "kind": "shop"
+  },
+  {
+   "q": "Lucy has 7 coins. Lucy finds 8 more and then gives away 2. How many coins does Lucy have now?",
+   "a": 13,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 40 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 120,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 136 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+   "a": 17,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 160 pages. Ben reads 6 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+   "a": 147,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 29 people on a bus. 6 get off and 3 get on. How many people are on the bus now?",
+   "a": 26,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 14 rows of 3 trees. How many trees does the farmer plant?",
+   "a": 42,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 2 dollars and a plate costs 3 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+   "a": 8,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 18 boxes with 4 pens in each box. It sells 2 pens. How many pens are left?",
+   "a": 70,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 11 coins. Ben finds 3 more and then gives away 2. How many coins does Ben have now?",
+   "a": 12,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 100 miles each hour for 7 hours. How many miles does it travel?",
+   "a": 700,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 49 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 7,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 40 pages. Ana reads 18 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+   "a": 16,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 16 people on a bus. 3 get off and 3 get on. How many people are on the bus now?",
+   "a": 16,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 6 rows of 9 trees. How many trees does the farmer plant?",
+   "a": 54,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 10 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+   "a": 25,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 7 boxes with 7 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 44,
+   "kind": "shop"
+  },
+  {
+   "q": "Omar has 13 coins. Omar finds 3 more and then gives away 4. How many coins does Omar have now?",
+   "a": 12,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 110 miles each hour for 4 hours. How many miles does it travel?",
+   "a": 440,
+   "kind": "train"
+  },
+  {
+   "q": "Jack has 34 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 17,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 80 pages. Omar reads 6 pages on Monday and 2 pages on Tuesday. How many pages are left?",
+   "a": 72,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 28 people on a bus. 5 get off and 3 get on. How many people are on the bus now?",
+   "a": 26,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 18 rows of 7 trees. How many trees does the farmer plant?",
+   "a": 126,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 9 dollars and a plate costs 12 dollars. Lucy buys one cup and two plates. How many dollars does Lucy spend?",
+   "a": 33,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 9 boxes with 4 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 31,
+   "kind": "shop"
+  },
+  {
+   "q": "Lucy has 9 coins. Lucy finds 2 more and then gives away 9. How many coins does Lucy have now?",
+   "a": 2,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 80 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 480,
+   "kind": "train"
+  },
+  {
+   "q": "Ben has 36 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 18,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 90 pages. Ana reads 6 pages on Monday and 4 pages on Tuesday. How many pages are left?",
+   "a": 80,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 26 people on a bus. 6 get off and 7 get on. How many people are on the bus now?",
+   "a": 27,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 5 rows of 9 trees. How many trees does the farmer plant?",
+   "a": 45,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 2 dollars and a plate costs 2 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 6,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 18 boxes with 6 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 96,
+   "kind": "shop"
+  },
+  {
+   "q": "Priya has 11 coins. Priya finds 6 more and then gives away 9. How many coins does Priya have now?",
+   "a": 8,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 80 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 720,
+   "kind": "train"
+  },
+  {
+   "q": "Omar has 48 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+   "a": 8,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 60 pages. Ben reads 6 pages on Monday and 8 pages on Tuesday. How many pages are left?",
+   "a": 46,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 29 people on a bus. 9 get off and 2 get on. How many people are on the bus now?",
+   "a": 22,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 17 rows of 7 trees. How many trees does the farmer plant?",
+   "a": 119,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 7 dollars and a plate costs 11 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+   "a": 29,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 13 boxes with 7 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 79,
+   "kind": "shop"
+  },
+  {
+   "q": "Tom has 4 coins. Tom finds 5 more and then gives away 4. How many coins does Tom have now?",
+   "a": 5,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 150 miles each hour for 7 hours. How many miles does it travel?",
+   "a": 1050,
+   "kind": "train"
+  },
+  {
+   "q": "Ana has 108 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+   "a": 18,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 190 pages. Mei reads 21 pages on Monday and 10 pages on Tuesday. How many pages are left?",
+   "a": 159,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 27 people on a bus. 4 get off and 6 get on. How many people are on the bus now?",
+   "a": 29,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 12 rows of 5 trees. How many trees does the farmer plant?",
+   "a": 60,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 4 dollars and a plate costs 3 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+   "a": 10,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 9 boxes with 6 pens in each box. It sells 9 pens. How many pens are left?",
+   "a": 45,
+   "kind": "shop"
+  },
+  {
+   "q": "Lucy has 16 coins. Lucy finds 8 more and then gives away 11. How many coins does Lucy have now?",
+   "a": 13,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 140 miles each hour for 7 hours. How many miles does it travel?",
+   "a": 980,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 24 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+   "a": 4,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 190 pages. Omar reads 18 pages on Monday and 4 pages on Tuesday. How many pages are left?",
+   "a": 168,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 21 people on a bus. 3 get off and 5 get on. How many people are on the bus now?",
+   "a": 23,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 13 rows of 4 trees. How many trees does the farmer plant?",
+   "a": 52,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 6 dollars and a plate costs 2 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+   "a": 10,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 18 boxes with 6 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 101,
+   "kind": "shop"
+  },
+  {
+   "q": "Jack has 18 coins. Jack finds 6 more and then gives away 4. How many coins does Jack have now?",
+   "a": 20,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 100 miles each hour for 5 hours. How many miles does it travel?",
+   "a": 500,
+   "kind": "train"
+  },
+  {
+   "q": "Omar has 126 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 18,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 50 pages. Ana reads 27 pages on Monday and 4 pages on Tuesday. How many pages are left?",
+   "a": 19,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 23 people on a bus. 2 get off and 12 get on. How many people are on the bus now?",
+   "a": 33,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 16 rows of 4 trees. How many trees does the farmer plant?",
+   "a": 64,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 6 dollars and a plate costs 9 dollars. Lucy buys one cup and two plates. How many dollars does Lucy spend?",
+   "a": 24,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 5 boxes with 5 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 13,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 14 coins. Ben finds 9 more and then gives away 9. How many coins does Ben have now?",
+   "a": 14,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 160 miles each hour for 8 hours. How many miles does it travel?",
+   "a": 1280,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 36 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 18,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 70 pages. Lucy reads 12 pages on Monday and 2 pages on Tuesday. How many pages are left?",
+   "a": 56,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 28 people on a bus. 5 get off and 9 get on. How many people are on the bus now?",
+   "a": 32,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 9 rows of 7 trees. How many trees does the farmer plant?",
+   "a": 63,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 9 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+   "a": 23,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 12 boxes with 2 pens in each box. It sells 4 pens. How many pens are left?",
+   "a": 20,
+   "kind": "shop"
+  },
+  {
+   "q": "Tom has 6 coins. Tom finds 7 more and then gives away 6. How many coins does Tom have now?",
+   "a": 7,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 100 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 300,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 98 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 14,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 150 pages. Lucy reads 18 pages on Monday and 11 pages on Tuesday. How many pages are left?",
+   "a": 121,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 28 people on a bus. 8 get off and 5 get on. How many people are on the bus now?",
+   "a": 25,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 11 rows of 9 trees. How many trees does the farmer plant?",
+   "a": 99,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 6 dollars and a plate costs 2 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+   "a": 10,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 10 boxes with 9 pens in each box. It sells 3 pens. How many pens are left?",
+   "a": 87,
+   "kind": "shop"
+  },
+  {
+   "q": "Ana has 15 coins. Ana finds 5 more and then gives away 11. How many coins does Ana have now?",
+   "a": 9,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 160 miles each hour for 7 hours. How many miles does it travel?",
+   "a": 1120,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 104 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+   "a": 13,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 110 pages. Priya reads 15 pages on Monday and 3 pages on Tuesday. How many pages are left?",
+   "a": 92,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 21 people on a bus. 7 get off and 7 get on. How many people are on the bus now?",
+   "a": 21,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 9 rows of 5 trees. How many trees does the farmer plant?",
+   "a": 45,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 8 dollars and a plate costs 7 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+   "a": 22,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 11 boxes with 3 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 28,
+   "kind": "shop"
+  },
+  {
+   "q": "Jack has 13 coins. Jack finds 6 more and then gives away 9. How many coins does Jack have now?",
+   "a": 10,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 170 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 340,
+   "kind": "train"
+  },
+  {
+   "q": "Priya has 90 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+   "a": 18,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 100 pages. Ana reads 12 pages on Monday and 5 pages on Tuesday. How many pages are left?",
+   "a": 83,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 21 people on a bus. 6 get off and 4 get on. How many people are on the bus now?",
+   "a": 19,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 18 rows of 5 trees. How many trees does the farmer plant?",
+   "a": 90,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 6 dollars and a plate costs 2 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+   "a": 10,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 7 boxes with 8 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 44,
+   "kind": "shop"
+  },
+  {
+   "q": "Ana has 13 coins. Ana finds 6 more and then gives away 7. How many coins does Ana have now?",
+   "a": 12,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 180 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 1620,
+   "kind": "train"
+  },
+  {
+   "q": "Jack has 42 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+   "a": 7,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 70 pages. Lucy reads 27 pages on Monday and 2 pages on Tuesday. How many pages are left?",
+   "a": 41,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 25 people on a bus. 2 get off and 11 get on. How many people are on the bus now?",
+   "a": 34,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 4 rows of 9 trees. How many trees does the farmer plant?",
+   "a": 36,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 3 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+   "a": 11,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 9 boxes with 4 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 24,
+   "kind": "shop"
+  },
+  {
+   "q": "Omar has 7 coins. Omar finds 8 more and then gives away 7. How many coins does Omar have now?",
+   "a": 8,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 160 miles each hour for 4 hours. How many miles does it travel?",
+   "a": 640,
+   "kind": "train"
+  },
+  {
+   "q": "Lucy has 90 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+   "a": 18,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 110 pages. Tom reads 27 pages on Monday and 10 pages on Tuesday. How many pages are left?",
+   "a": 73,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 14 people on a bus. 9 get off and 9 get on. How many people are on the bus now?",
+   "a": 14,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 5 rows of 8 trees. How many trees does the farmer plant?",
+   "a": 40,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 2 dollars and a plate costs 2 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+   "a": 6,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 17 boxes with 7 pens in each box. It sells 6 pens. How many pens are left?",
+   "a": 113,
+   "kind": "shop"
+  },
+  {
+   "q": "Omar has 7 coins. Omar finds 2 more and then gives away 7. How many coins does Omar have now?",
+   "a": 2,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 70 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 210,
+   "kind": "train"
+  },
+  {
+   "q": "Omar has 98 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 14,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 60 pages. Mei reads 24 pages on Monday and 3 pages on Tuesday. How many pages are left?",
+   "a": 33,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 15 people on a bus. 2 get off and 7 get on. How many people are on the bus now?",
+   "a": 20,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 10 rows of 5 trees. How many trees does the farmer plant?",
+   "a": 50,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 2 dollars and a plate costs 6 dollars. Lucy buys one cup and two plates. How many dollars does Lucy spend?",
+   "a": 14,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 11 boxes with 9 pens in each box. It sells 4 pens. How many pens are left?",
+   "a": 95,
+   "kind": "shop"
+  },
+  {
+   "q": "Ana has 19 coins. Ana finds 5 more and then gives away 12. How many coins does Ana have now?",
+   "a": 12,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 90 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 540,
+   "kind": "train"
+  },
+  {
+   "q": "Lucy has 8 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 4,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 170 pages. Jack reads 24 pages on Monday and 8 pages on Tuesday. How many pages are left?",
+   "a": 138,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 27 people on a bus. 8 get off and 6 get on. How many people are on the bus now?",
+   "a": 25,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 12 rows of 3 trees. How many trees does the farmer plant?",
+   "a": 36,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 8 dollars and a plate costs 12 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+   "a": 32,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 5 boxes with 2 pens in each box. It sells 3 pens. How many pens are left?",
+   "a": 7,
+   "kind": "shop"
+  },
+  {
+   "q": "Omar has 11 coins. Omar finds 3 more and then gives away 5. How many coins does Omar have now?",
+   "a": 9,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 190 miles each hour for 8 hours. How many miles does it travel?",
+   "a": 1520,
+   "kind": "train"
+  },
+  {
+   "q": "Priya has 96 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+   "a": 12,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 180 pages. Ana reads 18 pages on Monday and 9 pages on Tuesday. How many pages are left?",
+   "a": 153,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 28 people on a bus. 8 get off and 2 get on. How many people are on the bus now?",
+   "a": 22,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 14 rows of 2 trees. How many trees does the farmer plant?",
+   "a": 28,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 11 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+   "a": 27,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 15 boxes with 7 pens in each box. It sells 2 pens. How many pens are left?",
+   "a": 103,
+   "kind": "shop"
+  },
+  {
+   "q": "Mei has 9 coins. Mei finds 2 more and then gives away 9. How many coins does Mei have now?",
+   "a": 2,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 40 miles each hour for 7 hours. How many miles does it travel?",
+   "a": 280,
+   "kind": "train"
+  },
+  {
+   "q": "Ben has 75 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+   "a": 15,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 170 pages. Jack reads 9 pages on Monday and 8 pages on Tuesday. How many pages are left?",
+   "a": 153,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 23 people on a bus. 6 get off and 8 get on. How many people are on the bus now?",
+   "a": 25,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 4 rows of 2 trees. How many trees does the farmer plant?",
+   "a": 8,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 2 dollars and a plate costs 4 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+   "a": 10,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 5 boxes with 7 pens in each box. It sells 9 pens. How many pens are left?",
+   "a": 26,
+   "kind": "shop"
+  },
+  {
+   "q": "Tom has 13 coins. Tom finds 4 more and then gives away 6. How many coins does Tom have now?",
+   "a": 11,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 180 miles each hour for 4 hours. How many miles does it travel?",
+   "a": 720,
+   "kind": "train"
+  },
+  {
+   "q": "Omar has 36 sweets and shares them equally between 9 friends. How many sweets does each friend get?",
+   "a": 4,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 130 pages. Omar reads 27 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+   "a": 96,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 18 people on a bus. 5 get off and 7 get on. How many people are on the bus now?",
+   "a": 20,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 18 rows of 8 trees. How many trees does the farmer plant?",
+   "a": 144,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 9 dollars and a plate costs 2 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+   "a": 13,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 8 boxes with 7 pens in each box. It sells 4 pens. How many pens are left?",
+   "a": 52,
+   "kind": "shop"
+  },
+  {
+   "q": "Tom has 17 coins. Tom finds 9 more and then gives away 3. How many coins does Tom have now?",
+   "a": 23,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 190 miles each hour for 5 hours. How many miles does it travel?",
+   "a": 950,
+   "kind": "train"
+  },
+  {
+   "q": "Jack has 16 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 8,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 100 pages. Jack reads 27 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+   "a": 66,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 29 people on a bus. 5 get off and 11 get on. How many people are on the bus now?",
+   "a": 35,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 7 rows of 5 trees. How many trees does the farmer plant?",
+   "a": 35,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 8 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+   "a": 21,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 16 boxes with 6 pens in each box. It sells 3 pens. How many pens are left?",
+   "a": 93,
+   "kind": "shop"
+  },
+  {
+   "q": "Jack has 8 coins. Jack finds 6 more and then gives away 6. How many coins does Jack have now?",
+   "a": 8,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 100 miles each hour for 8 hours. How many miles does it travel?",
+   "a": 800,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 12 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+   "a": 4,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 150 pages. Omar reads 24 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+   "a": 120,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 18 people on a bus. 5 get off and 12 get on. How many people are on the bus now?",
+   "a": 25,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 5 rows of 7 trees. How many trees does the farmer plant?",
+   "a": 35,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 7 dollars and a plate costs 3 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+   "a": 13,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 15 boxes with 3 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 38,
+   "kind": "shop"
+  },
+  {
+   "q": "Ana has 15 coins. Ana finds 2 more and then gives away 8. How many coins does Ana have now?",
+   "a": 9,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 140 miles each hour for 4 hours. How many miles does it travel?",
+   "a": 560,
+   "kind": "train"
+  },
+  {
+   "q": "Lucy has 20 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+   "a": 5,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 180 pages. Mei reads 21 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+   "a": 153,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 19 people on a bus. 9 get off and 5 get on. How many people are on the bus now?",
+   "a": 15,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 8 rows of 9 trees. How many trees does the farmer plant?",
+   "a": 72,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 2 dollars and a plate costs 4 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+   "a": 10,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 6 boxes with 7 pens in each box. It sells 2 pens. How many pens are left?",
+   "a": 40,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 12 coins. Ben finds 7 more and then gives away 3. How many coins does Ben have now?",
+   "a": 16,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 160 miles each hour for 5 hours. How many miles does it travel?",
+   "a": 800,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 24 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 12,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 190 pages. Ana reads 15 pages on Monday and 5 pages on Tuesday. How many pages are left?",
+   "a": 170,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 21 people on a bus. 9 get off and 4 get on. How many people are on the bus now?",
+   "a": 16,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 10 rows of 3 trees. How many trees does the farmer plant?",
+   "a": 30,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 3 dollars and a plate costs 3 dollars. Lucy buys one cup and two plates. How many dollars does Lucy spend?",
+   "a": 9,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 8 boxes with 4 pens in each box. It sells 10 pens. How many pens are left?",
+   "a": 22,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 7 coins. Ben finds 9 more and then gives away 6. How many coins does Ben have now?",
+   "a": 10,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 170 miles each hour for 4 hours. How many miles does it travel?",
+   "a": 680,
+   "kind": "train"
+  },
+  {
+   "q": "Jack has 40 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+   "a": 10,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 150 pages. Ben reads 9 pages on Monday and 11 pages on Tuesday. How many pages are left?",
+   "a": 130,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 17 people on a bus. 4 get off and 11 get on. How many people are on the bus now?",
+   "a": 24,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 6 rows of 5 trees. How many trees does the farmer plant?",
+   "a": 30,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 9 dollars and a plate costs 4 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 17,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 11 boxes with 5 pens in each box. It sells 8 pens. How many pens are left?",
+   "a": 47,
+   "kind": "shop"
+  },
+  {
+   "q": "Tom has 7 coins. Tom finds 6 more and then gives away 7. How many coins does Tom have now?",
+   "a": 6,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 180 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 1080,
+   "kind": "train"
+  },
+  {
+   "q": "Tom has 42 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+   "a": 7,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 170 pages. Priya reads 21 pages on Monday and 11 pages on Tuesday. How many pages are left?",
+   "a": 138,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 21 people on a bus. 8 get off and 8 get on. How many people are on the bus now?",
+   "a": 21,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 15 rows of 6 trees. How many trees does the farmer plant?",
+   "a": 90,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 2 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 9,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 17 boxes with 4 pens in each box. It sells 2 pens. How many pens are left?",
+   "a": 66,
+   "kind": "shop"
+  },
+  {
+   "q": "Tom has 18 coins. Tom finds 5 more and then gives away 5. How many coins does Tom have now?",
+   "a": 18,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 40 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 360,
+   "kind": "train"
+  },
+  {
+   "q": "Ben has 114 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+   "a": 19,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 80 pages. Omar reads 18 pages on Monday and 9 pages on Tuesday. How many pages are left?",
+   "a": 53,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 24 people on a bus. 5 get off and 4 get on. How many people are on the bus now?",
+   "a": 23,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 4 rows of 8 trees. How many trees does the farmer plant?",
+   "a": 32,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 2 dollars and a plate costs 6 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+   "a": 14,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 6 boxes with 7 pens in each box. It sells 10 pens. How many pens are left?",
+   "a": 32,
+   "kind": "shop"
+  },
+  {
+   "q": "Mei has 10 coins. Mei finds 3 more and then gives away 5. How many coins does Mei have now?",
+   "a": 8,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 90 miles each hour for 4 hours. How many miles does it travel?",
+   "a": 360,
+   "kind": "train"
+  },
+  {
+   "q": "Tom has 114 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+   "a": 19,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 40 pages. Omar reads 15 pages on Monday and 12 pages on Tuesday. How many pages are left?",
+   "a": 13,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 16 people on a bus. 2 get off and 7 get on. How many people are on the bus now?",
+   "a": 21,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 4 rows of 5 trees. How many trees does the farmer plant?",
+   "a": 20,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 5 dollars. Lucy buys one cup and two plates. How many dollars does Lucy spend?",
+   "a": 15,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 6 boxes with 8 pens in each box. It sells 8 pens. How many pens are left?",
+   "a": 40,
+   "kind": "shop"
+  },
+  {
+   "q": "Priya has 4 coins. Priya finds 5 more and then gives away 4. How many coins does Priya have now?",
+   "a": 5,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 60 miles each hour for 7 hours. How many miles does it travel?",
+   "a": 420,
+   "kind": "train"
+  },
+  {
+   "q": "Tom has 34 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 17,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 190 pages. Omar reads 12 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+   "a": 171,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 18 people on a bus. 3 get off and 4 get on. How many people are on the bus now?",
+   "a": 19,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 7 rows of 3 trees. How many trees does the farmer plant?",
+   "a": 21,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 8 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+   "a": 21,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 18 boxes with 5 pens in each box. It sells 10 pens. How many pens are left?",
+   "a": 80,
+   "kind": "shop"
+  },
+  {
+   "q": "Jack has 14 coins. Jack finds 9 more and then gives away 10. How many coins does Jack have now?",
+   "a": 13,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 110 miles each hour for 8 hours. How many miles does it travel?",
+   "a": 880,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 28 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+   "a": 7,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 160 pages. Lucy reads 24 pages on Monday and 3 pages on Tuesday. How many pages are left?",
+   "a": 133,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 29 people on a bus. 2 get off and 4 get on. How many people are on the bus now?",
+   "a": 31,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 17 rows of 2 trees. How many trees does the farmer plant?",
+   "a": 34,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 4 dollars and a plate costs 9 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+   "a": 22,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 15 boxes with 8 pens in each box. It sells 3 pens. How many pens are left?",
+   "a": 117,
+   "kind": "shop"
+  },
+  {
+   "q": "Jack has 9 coins. Jack finds 2 more and then gives away 3. How many coins does Jack have now?",
+   "a": 8,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 160 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 960,
+   "kind": "train"
+  },
+  {
+   "q": "Jack has 60 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+   "a": 15,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 130 pages. Ana reads 24 pages on Monday and 8 pages on Tuesday. How many pages are left?",
+   "a": 98,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 24 people on a bus. 7 get off and 7 get on. How many people are on the bus now?",
+   "a": 24,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 19 rows of 6 trees. How many trees does the farmer plant?",
+   "a": 114,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 4 dollars and a plate costs 5 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+   "a": 14,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 19 boxes with 7 pens in each box. It sells 2 pens. How many pens are left?",
+   "a": 131,
+   "kind": "shop"
+  },
+  {
+   "q": "Priya has 6 coins. Priya finds 3 more and then gives away 6. How many coins does Priya have now?",
+   "a": 3,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 70 miles each hour for 7 hours. How many miles does it travel?",
+   "a": 490,
+   "kind": "train"
+  },
+  {
+   "q": "Priya has 64 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+   "a": 8,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 120 pages. Jack reads 21 pages on Monday and 5 pages on Tuesday. How many pages are left?",
+   "a": 94,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 27 people on a bus. 9 get off and 11 get on. How many people are on the bus now?",
+   "a": 29,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 12 rows of 2 trees. How many trees does the farmer plant?",
+   "a": 24,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 3 dollars and a plate costs 12 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+   "a": 27,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 13 boxes with 4 pens in each box. It sells 8 pens. How many pens are left?",
+   "a": 44,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 19 coins. Ben finds 3 more and then gives away 11. How many coins does Ben have now?",
+   "a": 11,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 50 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 100,
+   "kind": "train"
+  },
+  {
+   "q": "Ben has 21 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+   "a": 7,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 60 pages. Tom reads 6 pages on Monday and 9 pages on Tuesday. How many pages are left?",
+   "a": 45,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 23 people on a bus. 2 get off and 7 get on. How many people are on the bus now?",
+   "a": 28,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 16 rows of 3 trees. How many trees does the farmer plant?",
+   "a": 48,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 8 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 21,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 7 boxes with 8 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 51,
+   "kind": "shop"
+  },
+  {
+   "q": "Omar has 6 coins. Omar finds 3 more and then gives away 6. How many coins does Omar have now?",
+   "a": 3,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 120 miles each hour for 4 hours. How many miles does it travel?",
+   "a": 480,
+   "kind": "train"
+  },
+  {
+   "q": "Ana has 85 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+   "a": 17,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 110 pages. Jack reads 15 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+   "a": 88,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 27 people on a bus. 8 get off and 12 get on. How many people are on the bus now?",
+   "a": 31,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 9 rows of 8 trees. How many trees does the farmer plant?",
+   "a": 72,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 3 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+   "a": 11,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 19 boxes with 4 pens in each box. It sells 10 pens. How many pens are left?",
+   "a": 66,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 8 coins. Ben finds 4 more and then gives away 7. How many coins does Ben have now?",
+   "a": 5,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 80 miles each hour for 8 hours. How many miles does it travel?",
+   "a": 640,
+   "kind": "train"
+  },
+  {
+   "q": "Omar has 18 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+   "a": 6,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 80 pages. Tom reads 12 pages on Monday and 2 pages on Tuesday. How many pages are left?",
+   "a": 66,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 16 people on a bus. 3 get off and 2 get on. How many people are on the bus now?",
+   "a": 15,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 13 rows of 2 trees. How many trees does the farmer plant?",
+   "a": 26,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 7 dollars and a plate costs 9 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+   "a": 25,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 9 boxes with 4 pens in each box. It sells 3 pens. How many pens are left?",
+   "a": 33,
+   "kind": "shop"
+  },
+  {
+   "q": "Ana has 14 coins. Ana finds 7 more and then gives away 10. How many coins does Ana have now?",
+   "a": 11,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 40 miles each hour for 5 hours. How many miles does it travel?",
+   "a": 200,
+   "kind": "train"
+  },
+  {
+   "q": "Jack has 60 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+   "a": 10,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 140 pages. Priya reads 27 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+   "a": 107,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 21 people on a bus. 6 get off and 6 get on. How many people are on the bus now?",
+   "a": 21,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 12 rows of 7 trees. How many trees does the farmer plant?",
+   "a": 84,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 9 dollars and a plate costs 6 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+   "a": 21,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 18 boxes with 4 pens in each box. It sells 9 pens. How many pens are left?",
+   "a": 63,
+   "kind": "shop"
+  },
+  {
+   "q": "Jack has 4 coins. Jack finds 9 more and then gives away 2. How many coins does Jack have now?",
+   "a": 11,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 100 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 200,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 72 sweets and shares them equally between 9 friends. How many sweets does each friend get?",
+   "a": 8,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 100 pages. Jack reads 21 pages on Monday and 12 pages on Tuesday. How many pages are left?",
+   "a": 67,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 19 people on a bus. 4 get off and 11 get on. How many people are on the bus now?",
+   "a": 26,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 19 rows of 5 trees. How many trees does the farmer plant?",
+   "a": 95,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 4 dollars and a plate costs 10 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+   "a": 24,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 12 boxes with 7 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 77,
+   "kind": "shop"
+  },
+  {
+   "q": "Lucy has 13 coins. Lucy finds 8 more and then gives away 3. How many coins does Lucy have now?",
+   "a": 18,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 70 miles each hour for 5 hours. How many miles does it travel?",
+   "a": 350,
+   "kind": "train"
+  },
+  {
+   "q": "Lucy has 56 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+   "a": 14,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 180 pages. Lucy reads 27 pages on Monday and 12 pages on Tuesday. How many pages are left?",
+   "a": 141,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 15 people on a bus. 4 get off and 3 get on. How many people are on the bus now?",
+   "a": 14,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 5 rows of 5 trees. How many trees does the farmer plant?",
+   "a": 25,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 7 dollars and a plate costs 4 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+   "a": 15,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 10 boxes with 5 pens in each box. It sells 11 pens. How many pens are left?",
+   "a": 39,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 5 coins. Ben finds 9 more and then gives away 5. How many coins does Ben have now?",
+   "a": 9,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 140 miles each hour for 8 hours. How many miles does it travel?",
+   "a": 1120,
+   "kind": "train"
+  },
+  {
+   "q": "Ana has 64 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+   "a": 8,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 60 pages. Jack reads 24 pages on Monday and 3 pages on Tuesday. How many pages are left?",
+   "a": 33,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 16 people on a bus. 9 get off and 9 get on. How many people are on the bus now?",
+   "a": 16,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 9 rows of 3 trees. How many trees does the farmer plant?",
+   "a": 27,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 4 dollars and a plate costs 8 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+   "a": 20,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 16 boxes with 3 pens in each box. It sells 2 pens. How many pens are left?",
+   "a": 46,
+   "kind": "shop"
+  },
+  {
+   "q": "Priya has 7 coins. Priya finds 5 more and then gives away 7. How many coins does Priya have now?",
+   "a": 5,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 120 miles each hour for 8 hours. How many miles does it travel?",
+   "a": 960,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 18 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 9,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 140 pages. Ben reads 27 pages on Monday and 4 pages on Tuesday. How many pages are left?",
+   "a": 109,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 25 people on a bus. 9 get off and 9 get on. How many people are on the bus now?",
+   "a": 25,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 15 rows of 7 trees. How many trees does the farmer plant?",
+   "a": 105,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 2 dollars and a plate costs 4 dollars. Lucy buys one cup and two plates. How many dollars does Lucy spend?",
+   "a": 10,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 12 boxes with 4 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 41,
+   "kind": "shop"
+  },
+  {
+   "q": "Jack has 13 coins. Jack finds 2 more and then gives away 9. How many coins does Jack have now?",
+   "a": 6,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 70 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 630,
+   "kind": "train"
+  },
+  {
+   "q": "Jack has 112 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 16,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 100 pages. Lucy reads 18 pages on Monday and 9 pages on Tuesday. How many pages are left?",
+   "a": 73,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 21 people on a bus. 5 get off and 3 get on. How many people are on the bus now?",
+   "a": 19,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 11 rows of 6 trees. How many trees does the farmer plant?",
+   "a": 66,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 9 dollars and a plate costs 7 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 23,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 11 boxes with 2 pens in each box. It sells 6 pens. How many pens are left?",
+   "a": 16,
+   "kind": "shop"
+  },
+  {
+   "q": "Mei has 11 coins. Mei finds 7 more and then gives away 3. How many coins does Mei have now?",
+   "a": 15,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 40 miles each hour for 4 hours. How many miles does it travel?",
+   "a": 160,
+   "kind": "train"
+  },
+  {
+   "q": "Tom has 36 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+   "a": 12,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 130 pages. Omar reads 24 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+   "a": 100,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 17 people on a bus. 2 get off and 2 get on. How many people are on the bus now?",
+   "a": 17,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 5 rows of 4 trees. How many trees does the farmer plant?",
+   "a": 20,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 2 dollars and a plate costs 9 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 20,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 16 boxes with 4 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 57,
+   "kind": "shop"
+  },
+  {
+   "q": "Jack has 7 coins. Jack finds 5 more and then gives away 4. How many coins does Jack have now?",
+   "a": 8,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 130 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 780,
+   "kind": "train"
+  },
+  {
+   "q": "Lucy has 25 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+   "a": 5,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 140 pages. Ben reads 15 pages on Monday and 9 pages on Tuesday. How many pages are left?",
+   "a": 116,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 29 people on a bus. 8 get off and 12 get on. How many people are on the bus now?",
+   "a": 33,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 19 rows of 4 trees. How many trees does the farmer plant?",
+   "a": 76,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 3 dollars and a plate costs 6 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 15,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 18 boxes with 8 pens in each box. It sells 2 pens. How many pens are left?",
+   "a": 142,
+   "kind": "shop"
+  },
+  {
+   "q": "Omar has 15 coins. Omar finds 5 more and then gives away 3. How many coins does Omar have now?",
+   "a": 17,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 120 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 720,
+   "kind": "train"
+  },
+  {
+   "q": "Omar has 25 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+   "a": 5,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 180 pages. Ben reads 12 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+   "a": 161,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 24 people on a bus. 5 get off and 10 get on. How many people are on the bus now?",
+   "a": 29,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 16 rows of 7 trees. How many trees does the farmer plant?",
+   "a": 112,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 9 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 23,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 19 boxes with 8 pens in each box. It sells 8 pens. How many pens are left?",
+   "a": 144,
+   "kind": "shop"
+  },
+  {
+   "q": "Ana has 15 coins. Ana finds 2 more and then gives away 5. How many coins does Ana have now?",
+   "a": 12,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 160 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 320,
+   "kind": "train"
+  },
+  {
+   "q": "Jack has 126 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 18,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 170 pages. Jack reads 6 pages on Monday and 3 pages on Tuesday. How many pages are left?",
+   "a": 161,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 24 people on a bus. 2 get off and 5 get on. How many people are on the bus now?",
+   "a": 27,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 15 rows of 5 trees. How many trees does the farmer plant?",
+   "a": 75,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 6 dollars and a plate costs 3 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+   "a": 12,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 14 boxes with 9 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 119,
+   "kind": "shop"
+  },
+  {
+   "q": "Ana has 14 coins. Ana finds 7 more and then gives away 8. How many coins does Ana have now?",
+   "a": 13,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 170 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 1530,
+   "kind": "train"
+  },
+  {
+   "q": "Omar has 99 sweets and shares them equally between 9 friends. How many sweets does each friend get?",
+   "a": 11,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 50 pages. Mei reads 18 pages on Monday and 9 pages on Tuesday. How many pages are left?",
+   "a": 23,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 29 people on a bus. 4 get off and 2 get on. How many people are on the bus now?",
+   "a": 27,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 10 rows of 6 trees. How many trees does the farmer plant?",
+   "a": 60,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 4 dollars and a plate costs 6 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+   "a": 16,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 11 boxes with 9 pens in each box. It sells 10 pens. How many pens are left?",
+   "a": 89,
+   "kind": "shop"
+  },
+  {
+   "q": "Tom has 13 coins. Tom finds 6 more and then gives away 12. How many coins does Tom have now?",
+   "a": 7,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 80 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 160,
+   "kind": "train"
+  },
+  {
+   "q": "Priya has 65 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+   "a": 13,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 160 pages. Omar reads 6 pages on Monday and 8 pages on Tuesday. How many pages are left?",
+   "a": 146,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 20 people on a bus. 2 get off and 3 get on. How many people are on the bus now?",
+   "a": 21,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 19 rows of 7 trees. How many trees does the farmer plant?",
+   "a": 133,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 6 dollars and a plate costs 2 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 10,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 12 boxes with 5 pens in each box. It sells 9 pens. How many pens are left?",
+   "a": 51,
+   "kind": "shop"
+  },
+  {
+   "q": "Tom has 5 coins. Tom finds 7 more and then gives away 2. How many coins does Tom have now?",
+   "a": 10,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 90 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 270,
+   "kind": "train"
+  },
+  {
+   "q": "Jack has 68 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+   "a": 17,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 90 pages. Ana reads 6 pages on Monday and 9 pages on Tuesday. How many pages are left?",
+   "a": 75,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 21 people on a bus. 5 get off and 2 get on. How many people are on the bus now?",
+   "a": 18,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 8 rows of 3 trees. How many trees does the farmer plant?",
+   "a": 24,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 9 dollars and a plate costs 2 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 13,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 6 boxes with 3 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 11,
+   "kind": "shop"
+  },
+  {
+   "q": "Priya has 19 coins. Priya finds 9 more and then gives away 4. How many coins does Priya have now?",
+   "a": 24,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 160 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 480,
+   "kind": "train"
+  },
+  {
+   "q": "Tom has 96 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+   "a": 12,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 110 pages. Omar reads 27 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+   "a": 76,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 19 people on a bus. 4 get off and 5 get on. How many people are on the bus now?",
+   "a": 20,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 4 rows of 4 trees. How many trees does the farmer plant?",
+   "a": 16,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 8 dollars and a plate costs 7 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+   "a": 22,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 18 boxes with 2 pens in each box. It sells 9 pens. How many pens are left?",
+   "a": 27,
+   "kind": "shop"
+  },
+  {
+   "q": "Lucy has 4 coins. Lucy finds 3 more and then gives away 4. How many coins does Lucy have now?",
+   "a": 3,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 170 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 1020,
+   "kind": "train"
+  },
+  {
+   "q": "Tom has 153 sweets and shares them equally between 9 friends. How many sweets does each friend get?",
+   "a": 17,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 90 pages. Mei reads 21 pages on Monday and 4 pages on Tuesday. How many pages are left?",
+   "a": 65,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 21 people on a bus. 2 get off and 12 get on. How many people are on the bus now?",
+   "a": 31,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 18 rows of 3 trees. How many trees does the farmer plant?",
+   "a": 54,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 3 dollars and a plate costs 8 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 19,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 16 boxes with 8 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 121,
+   "kind": "shop"
+  },
+  {
+   "q": "Tom has 5 coins. Tom finds 8 more and then gives away 5. How many coins does Tom have now?",
+   "a": 8,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 80 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 240,
+   "kind": "train"
+  },
+  {
+   "q": "Ben has 52 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+   "a": 13,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 100 pages. Omar reads 15 pages on Monday and 9 pages on Tuesday. How many pages are left?",
+   "a": 76,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 23 people on a bus. 2 get off and 11 get on. How many people are on the bus now?",
+   "a": 32,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 6 rows of 4 trees. How many trees does the farmer plant?",
+   "a": 24,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 3 dollars and a plate costs 10 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+   "a": 23,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 4 boxes with 6 pens in each box. It sells 3 pens. How many pens are left?",
+   "a": 21,
+   "kind": "shop"
+  },
+  {
+   "q": "Omar has 6 coins. Omar finds 6 more and then gives away 3. How many coins does Omar have now?",
+   "a": 9,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 130 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 260,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 40 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+   "a": 10,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 90 pages. Tom reads 12 pages on Monday and 12 pages on Tuesday. How many pages are left?",
+   "a": 66,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 29 people on a bus. 8 get off and 4 get on. How many people are on the bus now?",
+   "a": 25,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 18 rows of 4 trees. How many trees does the farmer plant?",
+   "a": 72,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 2 dollars and a plate costs 11 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 24,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 14 boxes with 4 pens in each box. It sells 6 pens. How many pens are left?",
+   "a": 50,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 13 coins. Ben finds 2 more and then gives away 6. How many coins does Ben have now?",
+   "a": 9,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 140 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 1260,
+   "kind": "train"
+  },
+  {
+   "q": "Priya has 119 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 17,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 70 pages. Ana reads 9 pages on Monday and 8 pages on Tuesday. How many pages are left?",
+   "a": 53,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 16 people on a bus. 6 get off and 10 get on. How many people are on the bus now?",
+   "a": 20,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 7 rows of 9 trees. How many trees does the farmer plant?",
+   "a": 63,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 6 dollars and a plate costs 11 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+   "a": 28,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 11 boxes with 8 pens in each box. It sells 11 pens. How many pens are left?",
+   "a": 77,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 7 coins. Ben finds 4 more and then gives away 7. How many coins does Ben have now?",
+   "a": 4,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 50 miles each hour for 8 hours. How many miles does it travel?",
+   "a": 400,
+   "kind": "train"
+  },
+  {
+   "q": "Jack has 57 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+   "a": 19,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 90 pages. Jack reads 15 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+   "a": 69,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 28 people on a bus. 4 get off and 11 get on. How many people are on the bus now?",
+   "a": 35,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 6 rows of 7 trees. How many trees does the farmer plant?",
+   "a": 42,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 2 dollars and a plate costs 2 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+   "a": 6,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 6 boxes with 7 pens in each box. It sells 8 pens. How many pens are left?",
+   "a": 34,
+   "kind": "shop"
+  },
+  {
+   "q": "Omar has 19 coins. Omar finds 2 more and then gives away 2. How many coins does Omar have now?",
+   "a": 19,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 110 miles each hour for 5 hours. How many miles does it travel?",
+   "a": 550,
+   "kind": "train"
+  },
+  {
+   "q": "Omar has 48 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+   "a": 6,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 70 pages. Omar reads 12 pages on Monday and 4 pages on Tuesday. How many pages are left?",
+   "a": 54,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 23 people on a bus. 8 get off and 3 get on. How many people are on the bus now?",
+   "a": 18,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 16 rows of 6 trees. How many trees does the farmer plant?",
+   "a": 96,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 6 dollars and a plate costs 4 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 14,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 19 boxes with 3 pens in each box. It sells 8 pens. How many pens are left?",
+   "a": 49,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 8 coins. Ben finds 2 more and then gives away 5. How many coins does Ben have now?",
+   "a": 5,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 100 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 900,
+   "kind": "train"
+  },
+  {
+   "q": "Ben has 40 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+   "a": 8,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 100 pages. Tom reads 15 pages on Monday and 10 pages on Tuesday. How many pages are left?",
+   "a": 75,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 19 people on a bus. 5 get off and 12 get on. How many people are on the bus now?",
+   "a": 26,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 19 rows of 2 trees. How many trees does the farmer plant?",
+   "a": 38,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 10 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 25,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 18 boxes with 7 pens in each box. It sells 2 pens. How many pens are left?",
+   "a": 124,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 13 coins. Ben finds 2 more and then gives away 8. How many coins does Ben have now?",
+   "a": 7,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 60 miles each hour for 8 hours. How many miles does it travel?",
+   "a": 480,
+   "kind": "train"
+  },
+  {
+   "q": "Omar has 126 sweets and shares them equally between 9 friends. How many sweets does each friend get?",
+   "a": 14,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 110 pages. Omar reads 18 pages on Monday and 5 pages on Tuesday. How many pages are left?",
+   "a": 87,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 26 people on a bus. 6 get off and 5 get on. How many people are on the bus now?",
+   "a": 25,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 11 rows of 8 trees. How many trees does the farmer plant?",
+   "a": 88,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 8 dollars and a plate costs 11 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 30,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 16 boxes with 5 pens in each box. It sells 11 pens. How many pens are left?",
+   "a": 69,
+   "kind": "shop"
+  },
+  {
+   "q": "Jack has 17 coins. Jack finds 3 more and then gives away 8. How many coins does Jack have now?",
+   "a": 12,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 60 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 120,
+   "kind": "train"
+  },
+  {
+   "q": "Tom has 24 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+   "a": 6,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 150 pages. Tom reads 15 pages on Monday and 11 pages on Tuesday. How many pages are left?",
+   "a": 124,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 14 people on a bus. 3 get off and 12 get on. How many people are on the bus now?",
+   "a": 23,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 17 rows of 9 trees. How many trees does the farmer plant?",
+   "a": 153,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 3 dollars and a plate costs 11 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+   "a": 25,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 7 boxes with 5 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 30,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 9 coins. Ben finds 8 more and then gives away 7. How many coins does Ben have now?",
+   "a": 10,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 150 miles each hour for 8 hours. How many miles does it travel?",
+   "a": 1200,
+   "kind": "train"
+  },
+  {
+   "q": "Jack has 42 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 6,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 120 pages. Mei reads 9 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+   "a": 104,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 23 people on a bus. 7 get off and 8 get on. How many people are on the bus now?",
+   "a": 24,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 13 rows of 9 trees. How many trees does the farmer plant?",
+   "a": 117,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 4 dollars and a plate costs 2 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+   "a": 8,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 10 boxes with 7 pens in each box. It sells 3 pens. How many pens are left?",
+   "a": 67,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 4 coins. Ben finds 6 more and then gives away 4. How many coins does Ben have now?",
+   "a": 6,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 190 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 570,
+   "kind": "train"
+  },
+  {
+   "q": "Lucy has 24 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+   "a": 8,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 130 pages. Ana reads 27 pages on Monday and 9 pages on Tuesday. How many pages are left?",
+   "a": 94,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 23 people on a bus. 6 get off and 7 get on. How many people are on the bus now?",
+   "a": 24,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 10 rows of 7 trees. How many trees does the farmer plant?",
+   "a": 70,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 8 dollars and a plate costs 4 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+   "a": 16,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 9 boxes with 5 pens in each box. It sells 2 pens. How many pens are left?",
+   "a": 43,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 18 coins. Ben finds 8 more and then gives away 7. How many coins does Ben have now?",
+   "a": 19,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 160 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 1440,
+   "kind": "train"
+  },
+  {
+   "q": "Jack has 24 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+   "a": 4,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 100 pages. Omar reads 12 pages on Monday and 5 pages on Tuesday. How many pages are left?",
+   "a": 83,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 18 people on a bus. 5 get off and 10 get on. How many people are on the bus now?",
+   "a": 23,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 5 rows of 3 trees. How many trees does the farmer plant?",
+   "a": 15,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 9 dollars and a plate costs 12 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 33,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 4 boxes with 9 pens in each box. It sells 4 pens. How many pens are left?",
+   "a": 32,
+   "kind": "shop"
+  },
+  {
+   "q": "Ana has 4 coins. Ana finds 4 more and then gives away 4. How many coins does Ana have now?",
+   "a": 4,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 150 miles each hour for 5 hours. How many miles does it travel?",
+   "a": 750,
+   "kind": "train"
+  },
+  {
+   "q": "Priya has 126 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 18,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 160 pages. Ana reads 27 pages on Monday and 8 pages on Tuesday. How many pages are left?",
+   "a": 125,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 29 people on a bus. 8 get off and 3 get on. How many people are on the bus now?",
+   "a": 24,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 8 rows of 5 trees. How many trees does the farmer plant?",
+   "a": 40,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 3 dollars and a plate costs 2 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+   "a": 7,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 4 boxes with 2 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 3,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 17 coins. Ben finds 5 more and then gives away 11. How many coins does Ben have now?",
+   "a": 11,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 140 miles each hour for 5 hours. How many miles does it travel?",
+   "a": 700,
+   "kind": "train"
+  },
+  {
+   "q": "Lucy has 54 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+   "a": 9,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 90 pages. Mei reads 18 pages on Monday and 5 pages on Tuesday. How many pages are left?",
+   "a": 67,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 23 people on a bus. 2 get off and 8 get on. How many people are on the bus now?",
+   "a": 29,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 8 rows of 6 trees. How many trees does the farmer plant?",
+   "a": 48,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 6 dollars and a plate costs 4 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+   "a": 14,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 19 boxes with 5 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 88,
+   "kind": "shop"
+  },
+  {
+   "q": "Omar has 13 coins. Omar finds 9 more and then gives away 10. How many coins does Omar have now?",
+   "a": 12,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 120 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 240,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 54 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+   "a": 18,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 190 pages. Tom reads 21 pages on Monday and 2 pages on Tuesday. How many pages are left?",
+   "a": 167,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 21 people on a bus. 7 get off and 4 get on. How many people are on the bus now?",
+   "a": 18,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 4 rows of 3 trees. How many trees does the farmer plant?",
+   "a": 12,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 3 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+   "a": 11,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 13 boxes with 3 pens in each box. It sells 8 pens. How many pens are left?",
+   "a": 31,
+   "kind": "shop"
+  },
+  {
+   "q": "Omar has 19 coins. Omar finds 3 more and then gives away 10. How many coins does Omar have now?",
+   "a": 12,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 130 miles each hour for 8 hours. How many miles does it travel?",
+   "a": 1040,
+   "kind": "train"
+  },
+  {
+   "q": "Tom has 18 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 9,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 130 pages. Lucy reads 6 pages on Monday and 10 pages on Tuesday. How many pages are left?",
+   "a": 114,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 20 people on a bus. 4 get off and 2 get on. How many people are on the bus now?",
+   "a": 18,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 11 rows of 2 trees. How many trees does the farmer plant?",
+   "a": 22,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 6 dollars and a plate costs 10 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+   "a": 26,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 10 boxes with 9 pens in each box. It sells 9 pens. How many pens are left?",
+   "a": 81,
+   "kind": "shop"
+  },
+  {
+   "q": "Mei has 12 coins. Mei finds 7 more and then gives away 2. How many coins does Mei have now?",
+   "a": 17,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 170 miles each hour for 8 hours. How many miles does it travel?",
+   "a": 1360,
+   "kind": "train"
+  },
+  {
+   "q": "Ben has 32 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+   "a": 4,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 160 pages. Priya reads 24 pages on Monday and 12 pages on Tuesday. How many pages are left?",
+   "a": 124,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 19 people on a bus. 8 get off and 10 get on. How many people are on the bus now?",
+   "a": 21,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 17 rows of 4 trees. How many trees does the farmer plant?",
+   "a": 68,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 8 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 21,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 10 boxes with 9 pens in each box. It sells 10 pens. How many pens are left?",
+   "a": 80,
+   "kind": "shop"
+  },
+  {
+   "q": "Mei has 12 coins. Mei finds 9 more and then gives away 2. How many coins does Mei have now?",
+   "a": 19,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 190 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 380,
+   "kind": "train"
+  },
+  {
+   "q": "Omar has 128 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+   "a": 16,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 80 pages. Ben reads 12 pages on Monday and 11 pages on Tuesday. How many pages are left?",
+   "a": 57,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 27 people on a bus. 8 get off and 5 get on. How many people are on the bus now?",
+   "a": 24,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 16 rows of 9 trees. How many trees does the farmer plant?",
+   "a": 144,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 4 dollars and a plate costs 4 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+   "a": 12,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 6 boxes with 8 pens in each box. It sells 9 pens. How many pens are left?",
+   "a": 39,
+   "kind": "shop"
+  },
+  {
+   "q": "Lucy has 7 coins. Lucy finds 9 more and then gives away 7. How many coins does Lucy have now?",
+   "a": 9,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 170 miles each hour for 5 hours. How many miles does it travel?",
+   "a": 850,
+   "kind": "train"
+  },
+  {
+   "q": "Ana has 24 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+   "a": 8,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 180 pages. Tom reads 18 pages on Monday and 11 pages on Tuesday. How many pages are left?",
+   "a": 151,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 18 people on a bus. 2 get off and 9 get on. How many people are on the bus now?",
+   "a": 25,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 12 rows of 6 trees. How many trees does the farmer plant?",
+   "a": 72,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 7 dollars and a plate costs 8 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 23,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 5 boxes with 3 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 8,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 18 coins. Ben finds 5 more and then gives away 5. How many coins does Ben have now?",
+   "a": 18,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 90 miles each hour for 5 hours. How many miles does it travel?",
+   "a": 450,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 32 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 16,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 60 pages. Mei reads 24 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+   "a": 29,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 21 people on a bus. 4 get off and 6 get on. How many people are on the bus now?",
+   "a": 23,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 6 rows of 6 trees. How many trees does the farmer plant?",
+   "a": 36,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 11 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 27,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 5 boxes with 9 pens in each box. It sells 10 pens. How many pens are left?",
+   "a": 35,
+   "kind": "shop"
+  },
+  {
+   "q": "Omar has 12 coins. Omar finds 6 more and then gives away 10. How many coins does Omar have now?",
+   "a": 8,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 190 miles each hour for 7 hours. How many miles does it travel?",
+   "a": 1330,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 34 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 17,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 110 pages. Ben reads 18 pages on Monday and 8 pages on Tuesday. How many pages are left?",
+   "a": 84,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 17 people on a bus. 6 get off and 3 get on. How many people are on the bus now?",
+   "a": 14,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 17 rows of 8 trees. How many trees does the farmer plant?",
+   "a": 136,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 7 dollars and a plate costs 9 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+   "a": 25,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 9 boxes with 2 pens in each box. It sells 4 pens. How many pens are left?",
+   "a": 14,
+   "kind": "shop"
+  },
+  {
+   "q": "Jack has 19 coins. Jack finds 9 more and then gives away 2. How many coins does Jack have now?",
+   "a": 26,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 100 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 600,
+   "kind": "train"
+  },
+  {
+   "q": "Jack has 72 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+   "a": 18,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 100 pages. Tom reads 9 pages on Monday and 3 pages on Tuesday. How many pages are left?",
+   "a": 88,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 24 people on a bus. 9 get off and 10 get on. How many people are on the bus now?",
+   "a": 25,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 10 rows of 4 trees. How many trees does the farmer plant?",
+   "a": 40,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 6 dollars and a plate costs 11 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 28,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 16 boxes with 6 pens in each box. It sells 2 pens. How many pens are left?",
+   "a": 94,
+   "kind": "shop"
+  },
+  {
+   "q": "Jack has 18 coins. Jack finds 8 more and then gives away 12. How many coins does Jack have now?",
+   "a": 14,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 150 miles each hour for 4 hours. How many miles does it travel?",
+   "a": 600,
+   "kind": "train"
+  },
+  {
+   "q": "Priya has 72 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+   "a": 9,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 40 pages. Mei reads 24 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+   "a": 10,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 26 people on a bus. 8 get off and 12 get on. How many people are on the bus now?",
+   "a": 30,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 6 rows of 3 trees. How many trees does the farmer plant?",
+   "a": 18,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 6 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 17,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 12 boxes with 9 pens in each box. It sells 9 pens. How many pens are left?",
+   "a": 99,
+   "kind": "shop"
+  },
+  {
+   "q": "Omar has 10 coins. Omar finds 4 more and then gives away 6. How many coins does Omar have now?",
+   "a": 8,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 70 miles each hour for 8 hours. How many miles does it travel?",
+   "a": 560,
+   "kind": "train"
+  },
+  {
+   "q": "Tom has 42 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+   "a": 14,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 50 pages. Priya reads 15 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+   "a": 28,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 26 people on a bus. 5 get off and 11 get on. How many people are on the bus now?",
+   "a": 32,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 4 rows of 7 trees. How many trees does the farmer plant?",
+   "a": 28,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 9 dollars and a plate costs 6 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 21,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 9 boxes with 2 pens in each box. It sells 2 pens. How many pens are left?",
+   "a": 16,
+   "kind": "shop"
+  },
+  {
+   "q": "Omar has 8 coins. Omar finds 5 more and then gives away 4. How many coins does Omar have now?",
+   "a": 9,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 180 miles each hour for 7 hours. How many miles does it travel?",
+   "a": 1260,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 80 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+   "a": 16,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 190 pages. Mei reads 18 pages on Monday and 10 pages on Tuesday. How many pages are left?",
+   "a": 162,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 26 people on a bus. 5 get off and 2 get on. How many people are on the bus now?",
+   "a": 23,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 8 rows of 7 trees. How many trees does the farmer plant?",
+   "a": 56,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 2 dollars and a plate costs 12 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+   "a": 26,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 16 boxes with 7 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 100,
+   "kind": "shop"
+  },
+  {
+   "q": "Omar has 9 coins. Omar finds 8 more and then gives away 9. How many coins does Omar have now?",
+   "a": 8,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 140 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 420,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 45 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+   "a": 9,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 110 pages. Ana reads 9 pages on Monday and 3 pages on Tuesday. How many pages are left?",
+   "a": 98,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 22 people on a bus. 3 get off and 12 get on. How many people are on the bus now?",
+   "a": 31,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 11 rows of 7 trees. How many trees does the farmer plant?",
+   "a": 77,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 7 dollars and a plate costs 11 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 29,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 13 boxes with 5 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 53,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 12 coins. Ben finds 8 more and then gives away 4. How many coins does Ben have now?",
+   "a": 16,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 70 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 420,
+   "kind": "train"
+  },
+  {
+   "q": "Jack has 18 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+   "a": 6,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 40 pages. Ben reads 18 pages on Monday and 11 pages on Tuesday. How many pages are left?",
+   "a": 11,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 25 people on a bus. 6 get off and 7 get on. How many people are on the bus now?",
+   "a": 26,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 8 rows of 2 trees. How many trees does the farmer plant?",
+   "a": 16,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 3 dollars and a plate costs 2 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 7,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 10 boxes with 8 pens in each box. It sells 6 pens. How many pens are left?",
+   "a": 74,
+   "kind": "shop"
+  },
+  {
+   "q": "Mei has 18 coins. Mei finds 5 more and then gives away 3. How many coins does Mei have now?",
+   "a": 20,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 120 miles each hour for 7 hours. How many miles does it travel?",
+   "a": 840,
+   "kind": "train"
+  },
+  {
+   "q": "Omar has 32 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 16,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 80 pages. Ben reads 15 pages on Monday and 8 pages on Tuesday. How many pages are left?",
+   "a": 57,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 25 people on a bus. 4 get off and 12 get on. How many people are on the bus now?",
+   "a": 33,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 17 rows of 6 trees. How many trees does the farmer plant?",
+   "a": 102,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 4 dollars and a plate costs 6 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 16,
+   "kind": "price"
+  }
+ ],
+ "dev_sums": [
+  {
+   "q": "A shop has 15 boxes with 2 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 25,
+   "kind": "shop"
+  },
+  {
+   "q": "Lucy has 7 coins. Lucy finds 9 more and then gives away 5. How many coins does Lucy have now?",
+   "a": 11,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 180 miles each hour for 8 hours. How many miles does it travel?",
+   "a": 1440,
+   "kind": "train"
+  },
+  {
+   "q": "Ana has 28 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+   "a": 7,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 140 pages. Omar reads 15 pages on Monday and 2 pages on Tuesday. How many pages are left?",
+   "a": 123,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 25 people on a bus. 9 get off and 7 get on. How many people are on the bus now?",
+   "a": 23,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 9 rows of 2 trees. How many trees does the farmer plant?",
+   "a": 18,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 6 dollars and a plate costs 6 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 18,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 7 boxes with 4 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 16,
+   "kind": "shop"
+  },
+  {
+   "q": "Priya has 8 coins. Priya finds 9 more and then gives away 5. How many coins does Priya have now?",
+   "a": 12,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 50 miles each hour for 4 hours. How many miles does it travel?",
+   "a": 200,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 126 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 18,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 100 pages. Tom reads 24 pages on Monday and 9 pages on Tuesday. How many pages are left?",
+   "a": 67,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 23 people on a bus. 9 get off and 6 get on. How many people are on the bus now?",
+   "a": 20,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 19 rows of 9 trees. How many trees does the farmer plant?",
+   "a": 171,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 4 dollars and a plate costs 4 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 12,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 14 boxes with 3 pens in each box. It sells 8 pens. How many pens are left?",
+   "a": 34,
+   "kind": "shop"
+  },
+  {
+   "q": "Ana has 10 coins. Ana finds 4 more and then gives away 6. How many coins does Ana have now?",
+   "a": 8,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 80 miles each hour for 5 hours. How many miles does it travel?",
+   "a": 400,
+   "kind": "train"
+  },
+  {
+   "q": "Jack has 72 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+   "a": 9,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 100 pages. Priya reads 15 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+   "a": 78,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 18 people on a bus. 8 get off and 6 get on. How many people are on the bus now?",
+   "a": 16,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 12 rows of 4 trees. How many trees does the farmer plant?",
+   "a": 48,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 3 dollars and a plate costs 8 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+   "a": 19,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 7 boxes with 5 pens in each box. It sells 10 pens. How many pens are left?",
+   "a": 25,
+   "kind": "shop"
+  },
+  {
+   "q": "Ana has 14 coins. Ana finds 7 more and then gives away 11. How many coins does Ana have now?",
+   "a": 10,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 60 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 180,
+   "kind": "train"
+  },
+  {
+   "q": "Jack has 48 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+   "a": 12,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 110 pages. Tom reads 18 pages on Monday and 3 pages on Tuesday. How many pages are left?",
+   "a": 89,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 29 people on a bus. 7 get off and 7 get on. How many people are on the bus now?",
+   "a": 29,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 14 rows of 5 trees. How many trees does the farmer plant?",
+   "a": 70,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 9 dollars. Lucy buys one cup and two plates. How many dollars does Lucy spend?",
+   "a": 23,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 12 boxes with 7 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 72,
+   "kind": "shop"
+  },
+  {
+   "q": "Omar has 10 coins. Omar finds 4 more and then gives away 4. How many coins does Omar have now?",
+   "a": 10,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 40 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 240,
+   "kind": "train"
+  },
+  {
+   "q": "Ana has 80 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+   "a": 16,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 90 pages. Ben reads 18 pages on Monday and 3 pages on Tuesday. How many pages are left?",
+   "a": 69,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 25 people on a bus. 5 get off and 7 get on. How many people are on the bus now?",
+   "a": 27,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 13 rows of 8 trees. How many trees does the farmer plant?",
+   "a": 104,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 2 dollars and a plate costs 8 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+   "a": 18,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 10 boxes with 7 pens in each box. It sells 10 pens. How many pens are left?",
+   "a": 60,
+   "kind": "shop"
+  },
+  {
+   "q": "Tom has 4 coins. Tom finds 6 more and then gives away 2. How many coins does Tom have now?",
+   "a": 8,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 130 miles each hour for 7 hours. How many miles does it travel?",
+   "a": 910,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 14 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 7,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 160 pages. Mei reads 15 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+   "a": 139,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 23 people on a bus. 4 get off and 5 get on. How many people are on the bus now?",
+   "a": 24,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 8 rows of 4 trees. How many trees does the farmer plant?",
+   "a": 32,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 9 dollars and a plate costs 8 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+   "a": 25,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 15 boxes with 5 pens in each box. It sells 3 pens. How many pens are left?",
+   "a": 72,
+   "kind": "shop"
+  },
+  {
+   "q": "Jack has 9 coins. Jack finds 2 more and then gives away 9. How many coins does Jack have now?",
+   "a": 2,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 150 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 450,
+   "kind": "train"
+  },
+  {
+   "q": "Tom has 108 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+   "a": 18,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 90 pages. Priya reads 27 pages on Monday and 12 pages on Tuesday. How many pages are left?",
+   "a": 51,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 25 people on a bus. 8 get off and 4 get on. How many people are on the bus now?",
+   "a": 21,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 19 rows of 8 trees. How many trees does the farmer plant?",
+   "a": 152,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 6 dollars and a plate costs 8 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+   "a": 22,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 6 boxes with 3 pens in each box. It sells 3 pens. How many pens are left?",
+   "a": 15,
+   "kind": "shop"
+  },
+  {
+   "q": "Priya has 19 coins. Priya finds 6 more and then gives away 11. How many coins does Priya have now?",
+   "a": 14,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 130 miles each hour for 5 hours. How many miles does it travel?",
+   "a": 650,
+   "kind": "train"
+  },
+  {
+   "q": "Ana has 126 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 18,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 150 pages. Lucy reads 12 pages on Monday and 4 pages on Tuesday. How many pages are left?",
+   "a": 134,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 15 people on a bus. 4 get off and 4 get on. How many people are on the bus now?",
+   "a": 15,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 8 rows of 8 trees. How many trees does the farmer plant?",
+   "a": 64,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 7 dollars and a plate costs 7 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+   "a": 21,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 12 boxes with 2 pens in each box. It sells 9 pens. How many pens are left?",
+   "a": 15,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 5 coins. Ben finds 2 more and then gives away 5. How many coins does Ben have now?",
+   "a": 2,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 100 miles each hour for 4 hours. How many miles does it travel?",
+   "a": 400,
+   "kind": "train"
+  },
+  {
+   "q": "Ana has 98 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 14,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 140 pages. Mei reads 6 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+   "a": 128,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 18 people on a bus. 9 get off and 2 get on. How many people are on the bus now?",
+   "a": 11,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 7 rows of 2 trees. How many trees does the farmer plant?",
+   "a": 14,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 3 dollars and a plate costs 8 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+   "a": 19,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 7 boxes with 4 pens in each box. It sells 9 pens. How many pens are left?",
+   "a": 19,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 15 coins. Ben finds 6 more and then gives away 4. How many coins does Ben have now?",
+   "a": 17,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 110 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 660,
+   "kind": "train"
+  },
+  {
+   "q": "Lucy has 42 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+   "a": 14,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 50 pages. Lucy reads 18 pages on Monday and 3 pages on Tuesday. How many pages are left?",
+   "a": 29,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 29 people on a bus. 3 get off and 3 get on. How many people are on the bus now?",
+   "a": 29,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 13 rows of 5 trees. How many trees does the farmer plant?",
+   "a": 65,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 9 dollars and a plate costs 12 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+   "a": 33,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 17 boxes with 6 pens in each box. It sells 10 pens. How many pens are left?",
+   "a": 92,
+   "kind": "shop"
+  },
+  {
+   "q": "Ana has 19 coins. Ana finds 8 more and then gives away 10. How many coins does Ana have now?",
+   "a": 17,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 140 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 840,
+   "kind": "train"
+  },
+  {
+   "q": "Ana has 84 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 12,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 190 pages. Ana reads 12 pages on Monday and 12 pages on Tuesday. How many pages are left?",
+   "a": 166,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 25 people on a bus. 4 get off and 10 get on. How many people are on the bus now?",
+   "a": 31,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 18 rows of 9 trees. How many trees does the farmer plant?",
+   "a": 162,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 4 dollars and a plate costs 10 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+   "a": 24,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 9 boxes with 3 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 15,
+   "kind": "shop"
+  },
+  {
+   "q": "Lucy has 4 coins. Lucy finds 2 more and then gives away 4. How many coins does Lucy have now?",
+   "a": 2,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 50 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 450,
+   "kind": "train"
+  },
+  {
+   "q": "Lucy has 126 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 18,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 110 pages. Lucy reads 24 pages on Monday and 9 pages on Tuesday. How many pages are left?",
+   "a": 77,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 17 people on a bus. 9 get off and 6 get on. How many people are on the bus now?",
+   "a": 14,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 14 rows of 7 trees. How many trees does the farmer plant?",
+   "a": 98,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 8 dollars and a plate costs 7 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 22,
+   "kind": "price"
+  }
+ ],
+ "test_sums": [
+  {
+   "q": "A shop has 17 boxes with 2 pens in each box. It sells 2 pens. How many pens are left?",
+   "a": 32,
+   "kind": "shop"
+  },
+  {
+   "q": "Mei has 4 coins. Mei finds 6 more and then gives away 3. How many coins does Mei have now?",
+   "a": 7,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 130 miles each hour for 4 hours. How many miles does it travel?",
+   "a": 520,
+   "kind": "train"
+  },
+  {
+   "q": "Lucy has 152 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+   "a": 19,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 160 pages. Jack reads 27 pages on Monday and 11 pages on Tuesday. How many pages are left?",
+   "a": 122,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 18 people on a bus. 4 get off and 8 get on. How many people are on the bus now?",
+   "a": 22,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 10 rows of 8 trees. How many trees does the farmer plant?",
+   "a": 80,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 7 dollars and a plate costs 3 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 13,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 15 boxes with 5 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 68,
+   "kind": "shop"
+  },
+  {
+   "q": "Omar has 17 coins. Omar finds 7 more and then gives away 7. How many coins does Omar have now?",
+   "a": 17,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 60 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 540,
+   "kind": "train"
+  },
+  {
+   "q": "Mei has 42 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 6,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 40 pages. Omar reads 15 pages on Monday and 10 pages on Tuesday. How many pages are left?",
+   "a": 15,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 29 people on a bus. 7 get off and 12 get on. How many people are on the bus now?",
+   "a": 34,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 7 rows of 7 trees. How many trees does the farmer plant?",
+   "a": 49,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 4 dollars and a plate costs 7 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+   "a": 18,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 16 boxes with 6 pens in each box. It sells 8 pens. How many pens are left?",
+   "a": 88,
+   "kind": "shop"
+  },
+  {
+   "q": "Jack has 6 coins. Jack finds 5 more and then gives away 6. How many coins does Jack have now?",
+   "a": 5,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 130 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 390,
+   "kind": "train"
+  },
+  {
+   "q": "Tom has 90 sweets and shares them equally between 9 friends. How many sweets does each friend get?",
+   "a": 10,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 90 pages. Omar reads 27 pages on Monday and 5 pages on Tuesday. How many pages are left?",
+   "a": 58,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 18 people on a bus. 8 get off and 4 get on. How many people are on the bus now?",
+   "a": 14,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 11 rows of 3 trees. How many trees does the farmer plant?",
+   "a": 33,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 3 dollars and a plate costs 5 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+   "a": 13,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 5 boxes with 9 pens in each box. It sells 3 pens. How many pens are left?",
+   "a": 42,
+   "kind": "shop"
+  },
+  {
+   "q": "Mei has 9 coins. Mei finds 9 more and then gives away 9. How many coins does Mei have now?",
+   "a": 9,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 130 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 1170,
+   "kind": "train"
+  },
+  {
+   "q": "Jack has 15 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+   "a": 5,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 70 pages. Omar reads 21 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+   "a": 43,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 25 people on a bus. 2 get off and 12 get on. How many people are on the bus now?",
+   "a": 35,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 12 rows of 8 trees. How many trees does the farmer plant?",
+   "a": 96,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 9 dollars and a plate costs 2 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+   "a": 13,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 18 boxes with 4 pens in each box. It sells 6 pens. How many pens are left?",
+   "a": 66,
+   "kind": "shop"
+  },
+  {
+   "q": "Tom has 18 coins. Tom finds 2 more and then gives away 6. How many coins does Tom have now?",
+   "a": 14,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 80 miles each hour for 4 hours. How many miles does it travel?",
+   "a": 320,
+   "kind": "train"
+  },
+  {
+   "q": "Priya has 30 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 15,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 140 pages. Priya reads 9 pages on Monday and 10 pages on Tuesday. How many pages are left?",
+   "a": 121,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 16 people on a bus. 7 get off and 8 get on. How many people are on the bus now?",
+   "a": 17,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 14 rows of 6 trees. How many trees does the farmer plant?",
+   "a": 84,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 2 dollars and a plate costs 8 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 18,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 6 boxes with 6 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 31,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 17 coins. Ben finds 9 more and then gives away 8. How many coins does Ben have now?",
+   "a": 18,
+   "kind": "coins"
+  },
+  {
+   "q": "A train travels 110 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 990,
+   "kind": "train"
+  },
+  {
+   "q": "Tom has 104 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+   "a": 13,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 170 pages. Mei reads 24 pages on Monday and 5 pages on Tuesday. How many pages are left?",
+   "a": 141,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 16 people on a bus. 2 get off and 2 get on. How many people are on the bus now?",
+   "a": 16,
+   "kind": "bus"
+  },
+  {
+   "q": "A farmer plants 16 rows of 2 trees. How many trees does the farmer plant?",
+   "a": 32,
+   "kind": "rows"
+  },
+  {
+   "q": "A cup costs 8 dollars and a plate costs 10 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 28,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 14 boxes with 2 pens in each box. It sells 3 pens. How many pens are left?",
+   "a": 25,
+   "kind": "shop"
+  },
+  {
+   "q": "Ana has 14 coins. Ana finds 2 more and then gives away 10. How many coins does Ana have now?",
+   "a": 6,
+   "kind": "coins"
+  },
+  {
+   "q": "Lucy has 144 sweets and shares them equally between 9 friends. How many sweets does each friend get?",
+   "a": 16,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 190 pages. Omar reads 9 pages on Monday and 11 pages on Tuesday. How many pages are left?",
+   "a": 170,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 27 people on a bus. 3 get off and 11 get on. How many people are on the bus now?",
+   "a": 35,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 3 dollars and a plate costs 3 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 9,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 12 boxes with 6 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 60,
+   "kind": "shop"
+  },
+  {
+   "q": "Tom has 4 coins. Tom finds 9 more and then gives away 4. How many coins does Tom have now?",
+   "a": 9,
+   "kind": "coins"
+  },
+  {
+   "q": "Ben has 26 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 13,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 90 pages. Jack reads 18 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+   "a": 65,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 18 people on a bus. 3 get off and 6 get on. How many people are on the bus now?",
+   "a": 21,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 3 dollars and a plate costs 6 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 15,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 11 boxes with 6 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 61,
+   "kind": "shop"
+  },
+  {
+   "q": "Ana has 5 coins. Ana finds 4 more and then gives away 4. How many coins does Ana have now?",
+   "a": 5,
+   "kind": "coins"
+  },
+  {
+   "q": "Ana has 45 sweets and shares them equally between 9 friends. How many sweets does each friend get?",
+   "a": 5,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 150 pages. Tom reads 18 pages on Monday and 4 pages on Tuesday. How many pages are left?",
+   "a": 128,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 21 people on a bus. 2 get off and 3 get on. How many people are on the bus now?",
+   "a": 22,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 3 dollars and a plate costs 4 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 11,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 8 boxes with 4 pens in each box. It sells 9 pens. How many pens are left?",
+   "a": 23,
+   "kind": "shop"
+  },
+  {
+   "q": "Priya has 9 coins. Priya finds 3 more and then gives away 9. How many coins does Priya have now?",
+   "a": 3,
+   "kind": "coins"
+  },
+  {
+   "q": "Priya has 45 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+   "a": 9,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 120 pages. Jack reads 15 pages on Monday and 5 pages on Tuesday. How many pages are left?",
+   "a": 100,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 25 people on a bus. 5 get off and 6 get on. How many people are on the bus now?",
+   "a": 26,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 3 dollars and a plate costs 10 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 23,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 15 boxes with 5 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 63,
+   "kind": "shop"
+  },
+  {
+   "q": "Lucy has 10 coins. Lucy finds 3 more and then gives away 10. How many coins does Lucy have now?",
+   "a": 3,
+   "kind": "coins"
+  },
+  {
+   "q": "Tom has 60 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+   "a": 15,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 130 pages. Omar reads 18 pages on Monday and 12 pages on Tuesday. How many pages are left?",
+   "a": 100,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 26 people on a bus. 4 get off and 7 get on. How many people are on the bus now?",
+   "a": 29,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 10 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+   "a": 25,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 6 boxes with 7 pens in each box. It sells 9 pens. How many pens are left?",
+   "a": 33,
+   "kind": "shop"
+  },
+  {
+   "q": "Ana has 8 coins. Ana finds 8 more and then gives away 8. How many coins does Ana have now?",
+   "a": 8,
+   "kind": "coins"
+  },
+  {
+   "q": "Mei has 90 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+   "a": 18,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 60 pages. Omar reads 18 pages on Monday and 12 pages on Tuesday. How many pages are left?",
+   "a": 30,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 27 people on a bus. 5 get off and 7 get on. How many people are on the bus now?",
+   "a": 29,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 8 dollars and a plate costs 5 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+   "a": 18,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 7 boxes with 7 pens in each box. It sells 11 pens. How many pens are left?",
+   "a": 38,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 19 coins. Ben finds 2 more and then gives away 7. How many coins does Ben have now?",
+   "a": 14,
+   "kind": "coins"
+  },
+  {
+   "q": "Omar has 40 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+   "a": 5,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 100 pages. Ben reads 21 pages on Monday and 9 pages on Tuesday. How many pages are left?",
+   "a": 70,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 15 people on a bus. 9 get off and 6 get on. How many people are on the bus now?",
+   "a": 12,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 8 dollars and a plate costs 8 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+   "a": 24,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 6 boxes with 5 pens in each box. It sells 10 pens. How many pens are left?",
+   "a": 20,
+   "kind": "shop"
+  },
+  {
+   "q": "Jack has 11 coins. Jack finds 9 more and then gives away 9. How many coins does Jack have now?",
+   "a": 11,
+   "kind": "coins"
+  },
+  {
+   "q": "Tom has 133 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+   "a": 19,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 40 pages. Ana reads 24 pages on Monday and 8 pages on Tuesday. How many pages are left?",
+   "a": 8,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 20 people on a bus. 5 get off and 3 get on. How many people are on the bus now?",
+   "a": 18,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 6 dollars and a plate costs 10 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+   "a": 26,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 19 boxes with 4 pens in each box. It sells 6 pens. How many pens are left?",
+   "a": 70,
+   "kind": "shop"
+  },
+  {
+   "q": "Jack has 15 coins. Jack finds 3 more and then gives away 7. How many coins does Jack have now?",
+   "a": 11,
+   "kind": "coins"
+  },
+  {
+   "q": "Omar has 36 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+   "a": 6,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 190 pages. Priya reads 6 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+   "a": 178,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 20 people on a bus. 4 get off and 12 get on. How many people are on the bus now?",
+   "a": 28,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 2 dollars and a plate costs 11 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+   "a": 24,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 10 boxes with 2 pens in each box. It sells 4 pens. How many pens are left?",
+   "a": 16,
+   "kind": "shop"
+  },
+  {
+   "q": "Mei has 13 coins. Mei finds 7 more and then gives away 7. How many coins does Mei have now?",
+   "a": 13,
+   "kind": "coins"
+  },
+  {
+   "q": "Priya has 44 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+   "a": 11,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 50 pages. Priya reads 27 pages on Monday and 9 pages on Tuesday. How many pages are left?",
+   "a": 14,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 14 people on a bus. 8 get off and 11 get on. How many people are on the bus now?",
+   "a": 17,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 4 dollars and a plate costs 8 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+   "a": 20,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 14 boxes with 9 pens in each box. It sells 11 pens. How many pens are left?",
+   "a": 115,
+   "kind": "shop"
+  },
+  {
+   "q": "Priya has 16 coins. Priya finds 6 more and then gives away 8. How many coins does Priya have now?",
+   "a": 14,
+   "kind": "coins"
+  },
+  {
+   "q": "Lucy has 48 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+   "a": 8,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 170 pages. Mei reads 24 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+   "a": 140,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 16 people on a bus. 3 get off and 6 get on. How many people are on the bus now?",
+   "a": 19,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 2 dollars and a plate costs 3 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+   "a": 8,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 11 boxes with 7 pens in each box. It sells 11 pens. How many pens are left?",
+   "a": 66,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 17 coins. Ben finds 9 more and then gives away 10. How many coins does Ben have now?",
+   "a": 16,
+   "kind": "coins"
+  },
+  {
+   "q": "Jack has 30 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 15,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 100 pages. Jack reads 21 pages on Monday and 11 pages on Tuesday. How many pages are left?",
+   "a": 68,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 24 people on a bus. 3 get off and 8 get on. How many people are on the bus now?",
+   "a": 29,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 9 dollars and a plate costs 4 dollars. Lucy buys one cup and two plates. How many dollars does Lucy spend?",
+   "a": 17,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 18 boxes with 3 pens in each box. It sells 3 pens. How many pens are left?",
+   "a": 51,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 6 coins. Ben finds 4 more and then gives away 3. How many coins does Ben have now?",
+   "a": 7,
+   "kind": "coins"
+  },
+  {
+   "q": "Tom has 35 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+   "a": 7,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 60 pages. Ana reads 21 pages on Monday and 10 pages on Tuesday. How many pages are left?",
+   "a": 29,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 22 people on a bus. 7 get off and 9 get on. How many people are on the bus now?",
+   "a": 24,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 9 dollars and a plate costs 8 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+   "a": 25,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 10 boxes with 3 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 23,
+   "kind": "shop"
+  },
+  {
+   "q": "Ana has 19 coins. Ana finds 6 more and then gives away 10. How many coins does Ana have now?",
+   "a": 15,
+   "kind": "coins"
+  },
+  {
+   "q": "Tom has 90 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+   "a": 15,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 100 pages. Ben reads 27 pages on Monday and 5 pages on Tuesday. How many pages are left?",
+   "a": 68,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 15 people on a bus. 6 get off and 6 get on. How many people are on the bus now?",
+   "a": 15,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 3 dollars and a plate costs 10 dollars. Lucy buys one cup and two plates. How many dollars does Lucy spend?",
+   "a": 23,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 4 boxes with 8 pens in each box. It sells 2 pens. How many pens are left?",
+   "a": 30,
+   "kind": "shop"
+  },
+  {
+   "q": "Priya has 8 coins. Priya finds 9 more and then gives away 2. How many coins does Priya have now?",
+   "a": 15,
+   "kind": "coins"
+  },
+  {
+   "q": "Mei has 50 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+   "a": 10,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 80 pages. Lucy reads 21 pages on Monday and 5 pages on Tuesday. How many pages are left?",
+   "a": 54,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 26 people on a bus. 6 get off and 10 get on. How many people are on the bus now?",
+   "a": 30,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 3 dollars and a plate costs 6 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+   "a": 15,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 18 boxes with 4 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 65,
+   "kind": "shop"
+  },
+  {
+   "q": "Mei has 12 coins. Mei finds 7 more and then gives away 3. How many coins does Mei have now?",
+   "a": 16,
+   "kind": "coins"
+  },
+  {
+   "q": "Omar has 81 sweets and shares them equally between 9 friends. How many sweets does each friend get?",
+   "a": 9,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 70 pages. Jack reads 12 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+   "a": 52,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 29 people on a bus. 7 get off and 9 get on. How many people are on the bus now?",
+   "a": 31,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 2 dollars and a plate costs 6 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+   "a": 14,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 14 boxes with 8 pens in each box. It sells 9 pens. How many pens are left?",
+   "a": 103,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 9 coins. Ben finds 8 more and then gives away 9. How many coins does Ben have now?",
+   "a": 8,
+   "kind": "coins"
+  },
+  {
+   "q": "Lucy has 26 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 13,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 100 pages. Mei reads 6 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+   "a": 88,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 26 people on a bus. 2 get off and 10 get on. How many people are on the bus now?",
+   "a": 34,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 4 dollars and a plate costs 11 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+   "a": 26,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 19 boxes with 4 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 69,
+   "kind": "shop"
+  },
+  {
+   "q": "Ben has 11 coins. Ben finds 3 more and then gives away 8. How many coins does Ben have now?",
+   "a": 6,
+   "kind": "coins"
+  },
+  {
+   "q": "Ana has 135 sweets and shares them equally between 9 friends. How many sweets does each friend get?",
+   "a": 15,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 70 pages. Ben reads 15 pages on Monday and 11 pages on Tuesday. How many pages are left?",
+   "a": 44,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 29 people on a bus. 4 get off and 4 get on. How many people are on the bus now?",
+   "a": 29,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 6 dollars and a plate costs 4 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+   "a": 14,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 6 boxes with 9 pens in each box. It sells 2 pens. How many pens are left?",
+   "a": 52,
+   "kind": "shop"
+  },
+  {
+   "q": "Priya has 18 coins. Priya finds 5 more and then gives away 7. How many coins does Priya have now?",
+   "a": 16,
+   "kind": "coins"
+  },
+  {
+   "q": "Ben has 38 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+   "a": 19,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 120 pages. Tom reads 24 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+   "a": 89,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 20 people on a bus. 6 get off and 9 get on. How many people are on the bus now?",
+   "a": 23,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 4 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+   "a": 13,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 17 boxes with 7 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 112,
+   "kind": "shop"
+  },
+  {
+   "q": "Tom has 14 coins. Tom finds 3 more and then gives away 2. How many coins does Tom have now?",
+   "a": 15,
+   "kind": "coins"
+  },
+  {
+   "q": "Mei has 72 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+   "a": 12,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 140 pages. Priya reads 21 pages on Monday and 5 pages on Tuesday. How many pages are left?",
+   "a": 114,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 14 people on a bus. 6 get off and 8 get on. How many people are on the bus now?",
+   "a": 16,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 4 dollars and a plate costs 8 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+   "a": 20,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 15 boxes with 5 pens in each box. It sells 9 pens. How many pens are left?",
+   "a": 66,
+   "kind": "shop"
+  },
+  {
+   "q": "Mei has 11 coins. Mei finds 6 more and then gives away 6. How many coins does Mei have now?",
+   "a": 11,
+   "kind": "coins"
+  },
+  {
+   "q": "Ana has 36 sweets and shares them equally between 9 friends. How many sweets does each friend get?",
+   "a": 4,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 160 pages. Lucy reads 15 pages on Monday and 4 pages on Tuesday. How many pages are left?",
+   "a": 141,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 17 people on a bus. 8 get off and 9 get on. How many people are on the bus now?",
+   "a": 18,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 4 dollars and a plate costs 12 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+   "a": 28,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 19 boxes with 6 pens in each box. It sells 10 pens. How many pens are left?",
+   "a": 104,
+   "kind": "shop"
+  },
+  {
+   "q": "Tom has 18 coins. Tom finds 3 more and then gives away 4. How many coins does Tom have now?",
+   "a": 17,
+   "kind": "coins"
+  },
+  {
+   "q": "Omar has 72 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+   "a": 12,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 130 pages. Tom reads 12 pages on Monday and 5 pages on Tuesday. How many pages are left?",
+   "a": 113,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 16 people on a bus. 7 get off and 3 get on. How many people are on the bus now?",
+   "a": 12,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 6 dollars and a plate costs 6 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+   "a": 18,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 14 boxes with 8 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 100,
+   "kind": "shop"
+  },
+  {
+   "q": "Mei has 17 coins. Mei finds 2 more and then gives away 5. How many coins does Mei have now?",
+   "a": 14,
+   "kind": "coins"
+  },
+  {
+   "q": "Tom has 70 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+   "a": 14,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 190 pages. Jack reads 12 pages on Monday and 4 pages on Tuesday. How many pages are left?",
+   "a": 174,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 15 people on a bus. 3 get off and 3 get on. How many people are on the bus now?",
+   "a": 15,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 6 dollars and a plate costs 10 dollars. Lucy buys one cup and two plates. How many dollars does Lucy spend?",
+   "a": 26,
+   "kind": "price"
+  },
+  {
+   "q": "A shop has 9 boxes with 9 pens in each box. It sells 8 pens. How many pens are left?",
+   "a": 73,
+   "kind": "shop"
+  },
+  {
+   "q": "Mei has 9 coins. Mei finds 6 more and then gives away 6. How many coins does Mei have now?",
+   "a": 9,
+   "kind": "coins"
+  },
+  {
+   "q": "Lucy has 54 sweets and shares them equally between 9 friends. How many sweets does each friend get?",
+   "a": 6,
+   "kind": "share"
+  },
+  {
+   "q": "A book has 40 pages. Jack reads 24 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+   "a": 9,
+   "kind": "pages"
+  },
+  {
+   "q": "There are 17 people on a bus. 6 get off and 6 get on. How many people are on the bus now?",
+   "a": 17,
+   "kind": "bus"
+  },
+  {
+   "q": "A cup costs 5 dollars and a plate costs 5 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+   "a": 15,
+   "kind": "price"
+  },
+  {
+   "q": "A hen lays 8 eggs every day. How many eggs does it lay in 15 days?",
+   "a": 120,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 35 metres long. Omar cuts off 6 metres, and then another 3 metres. How long is the rope now, in metres?",
+   "a": 26,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 7 girls and 9 boys. 1 children are away today. How many children are in class today?",
+   "a": 15,
+   "kind": "class"
+  },
+  {
+   "q": "Lucy fills 18 jars with 4 biscuits each, and has 2 biscuits left over. How many biscuits are there altogether?",
+   "a": 74,
+   "kind": "jars"
+  },
+  {
+   "q": "A team scores 11 points in the first game and twice as many in the second game. How many points does the team score in total?",
+   "a": 33,
+   "kind": "points"
+  },
+  {
+   "q": "A hen lays 8 eggs every day. How many eggs does it lay in 6 days?",
+   "a": 48,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 45 metres long. Tom cuts off 9 metres, and then another 7 metres. How long is the rope now, in metres?",
+   "a": 29,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 14 girls and 7 boys. 5 children are away today. How many children are in class today?",
+   "a": 16,
+   "kind": "class"
+  },
+  {
+   "q": "Ana fills 4 jars with 6 biscuits each, and has 5 biscuits left over. How many biscuits are there altogether?",
+   "a": 29,
+   "kind": "jars"
+  },
+  {
+   "q": "A team scores 17 points in the first game and twice as many in the second game. How many points does the team score in total?",
+   "a": 51,
+   "kind": "points"
+  },
+  {
+   "q": "A hen lays 3 eggs every day. How many eggs does it lay in 12 days?",
+   "a": 36,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 90 metres long. Lucy cuts off 4 metres, and then another 9 metres. How long is the rope now, in metres?",
+   "a": 77,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 13 girls and 13 boys. 11 children are away today. How many children are in class today?",
+   "a": 15,
+   "kind": "class"
+  },
+  {
+   "q": "Mei fills 10 jars with 8 biscuits each, and has 4 biscuits left over. How many biscuits are there altogether?",
+   "a": 84,
+   "kind": "jars"
+  },
+  {
+   "q": "A team scores 10 points in the first game and twice as many in the second game. How many points does the team score in total?",
+   "a": 30,
+   "kind": "points"
+  },
+  {
+   "q": "A hen lays 9 eggs every day. How many eggs does it lay in 6 days?",
+   "a": 54,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 35 metres long. Tom cuts off 3 metres, and then another 9 metres. How long is the rope now, in metres?",
+   "a": 23,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 15 girls and 8 boys. 1 children are away today. How many children are in class today?",
+   "a": 22,
+   "kind": "class"
+  },
+  {
+   "q": "Tom fills 8 jars with 5 biscuits each, and has 7 biscuits left over. How many biscuits are there altogether?",
+   "a": 47,
+   "kind": "jars"
+  },
+  {
+   "q": "A team scores 19 points in the first game and twice as many in the second game. How many points does the team score in total?",
+   "a": 57,
+   "kind": "points"
+  },
+  {
+   "q": "A hen lays 6 eggs every day. How many eggs does it lay in 18 days?",
+   "a": 108,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 55 metres long. Tom cuts off 5 metres, and then another 5 metres. How long is the rope now, in metres?",
+   "a": 45,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 11 girls and 7 boys. 2 children are away today. How many children are in class today?",
+   "a": 16,
+   "kind": "class"
+  },
+  {
+   "q": "Tom fills 8 jars with 9 biscuits each, and has 4 biscuits left over. How many biscuits are there altogether?",
+   "a": 76,
+   "kind": "jars"
+  },
+  {
+   "q": "A team scores 18 points in the first game and twice as many in the second game. How many points does the team score in total?",
+   "a": 54,
+   "kind": "points"
+  },
+  {
+   "q": "A hen lays 5 eggs every day. How many eggs does it lay in 13 days?",
+   "a": 65,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 35 metres long. Ben cuts off 9 metres, and then another 3 metres. How long is the rope now, in metres?",
+   "a": 23,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 7 girls and 14 boys. 11 children are away today. How many children are in class today?",
+   "a": 10,
+   "kind": "class"
+  },
+  {
+   "q": "Lucy fills 4 jars with 8 biscuits each, and has 3 biscuits left over. How many biscuits are there altogether?",
+   "a": 35,
+   "kind": "jars"
+  },
+  {
+   "q": "A team scores 4 points in the first game and twice as many in the second game. How many points does the team score in total?",
+   "a": 12,
+   "kind": "points"
+  },
+  {
+   "q": "A hen lays 3 eggs every day. How many eggs does it lay in 7 days?",
+   "a": 21,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 40 metres long. Ben cuts off 8 metres, and then another 9 metres. How long is the rope now, in metres?",
+   "a": 23,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 10 girls and 14 boys. 8 children are away today. How many children are in class today?",
+   "a": 16,
+   "kind": "class"
+  },
+  {
+   "q": "Lucy fills 17 jars with 4 biscuits each, and has 9 biscuits left over. How many biscuits are there altogether?",
+   "a": 77,
+   "kind": "jars"
+  },
+  {
+   "q": "A team scores 14 points in the first game and twice as many in the second game. How many points does the team score in total?",
+   "a": 42,
+   "kind": "points"
+  },
+  {
+   "q": "A hen lays 3 eggs every day. How many eggs does it lay in 10 days?",
+   "a": 30,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 90 metres long. Ana cuts off 7 metres, and then another 5 metres. How long is the rope now, in metres?",
+   "a": 78,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 22 girls and 14 boys. 1 children are away today. How many children are in class today?",
+   "a": 35,
+   "kind": "class"
+  },
+  {
+   "q": "Mei fills 16 jars with 7 biscuits each, and has 10 biscuits left over. How many biscuits are there altogether?",
+   "a": 122,
+   "kind": "jars"
+  },
+  {
+   "q": "A team scores 13 points in the first game and twice as many in the second game. How many points does the team score in total?",
+   "a": 39,
+   "kind": "points"
+  },
+  {
+   "q": "A hen lays 7 eggs every day. How many eggs does it lay in 15 days?",
+   "a": 105,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 80 metres long. Lucy cuts off 7 metres, and then another 5 metres. How long is the rope now, in metres?",
+   "a": 68,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 18 girls and 10 boys. 11 children are away today. How many children are in class today?",
+   "a": 17,
+   "kind": "class"
+  },
+  {
+   "q": "Lucy fills 12 jars with 7 biscuits each, and has 11 biscuits left over. How many biscuits are there altogether?",
+   "a": 95,
+   "kind": "jars"
+  },
+  {
+   "q": "A team scores 8 points in the first game and twice as many in the second game. How many points does the team score in total?",
+   "a": 24,
+   "kind": "points"
+  },
+  {
+   "q": "A hen lays 3 eggs every day. How many eggs does it lay in 8 days?",
+   "a": 24,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 95 metres long. Mei cuts off 3 metres, and then another 4 metres. How long is the rope now, in metres?",
+   "a": 88,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 15 girls and 10 boys. 7 children are away today. How many children are in class today?",
+   "a": 18,
+   "kind": "class"
+  },
+  {
+   "q": "Omar fills 9 jars with 6 biscuits each, and has 12 biscuits left over. How many biscuits are there altogether?",
+   "a": 66,
+   "kind": "jars"
+  },
+  {
+   "q": "A team scores 9 points in the first game and twice as many in the second game. How many points does the team score in total?",
+   "a": 27,
+   "kind": "points"
+  },
+  {
+   "q": "A hen lays 2 eggs every day. How many eggs does it lay in 9 days?",
+   "a": 18,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 95 metres long. Jack cuts off 8 metres, and then another 11 metres. How long is the rope now, in metres?",
+   "a": 76,
+   "kind": "rope"
+  },
+  {
+   "q": "A hen lays 2 eggs every day. How many eggs does it lay in 16 days?",
+   "a": 32,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 85 metres long. Priya cuts off 5 metres, and then another 7 metres. How long is the rope now, in metres?",
+   "a": 73,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 17 girls and 8 boys. 5 children are away today. How many children are in class today?",
+   "a": 20,
+   "kind": "class"
+  },
+  {
+   "q": "Omar fills 6 jars with 4 biscuits each, and has 9 biscuits left over. How many biscuits are there altogether?",
+   "a": 33,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 7 eggs every day. How many eggs does it lay in 17 days?",
+   "a": 119,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 55 metres long. Ana cuts off 7 metres, and then another 6 metres. How long is the rope now, in metres?",
+   "a": 42,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 11 girls and 7 boys. 4 children are away today. How many children are in class today?",
+   "a": 14,
+   "kind": "class"
+  },
+  {
+   "q": "Ben fills 6 jars with 2 biscuits each, and has 3 biscuits left over. How many biscuits are there altogether?",
+   "a": 15,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 6 eggs every day. How many eggs does it lay in 13 days?",
+   "a": 78,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 35 metres long. Jack cuts off 3 metres, and then another 11 metres. How long is the rope now, in metres?",
+   "a": 21,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 22 girls and 11 boys. 10 children are away today. How many children are in class today?",
+   "a": 23,
+   "kind": "class"
+  },
+  {
+   "q": "Ben fills 4 jars with 6 biscuits each, and has 11 biscuits left over. How many biscuits are there altogether?",
+   "a": 35,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 4 eggs every day. How many eggs does it lay in 19 days?",
+   "a": 76,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 45 metres long. Tom cuts off 6 metres, and then another 11 metres. How long is the rope now, in metres?",
+   "a": 28,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 17 girls and 8 boys. 11 children are away today. How many children are in class today?",
+   "a": 14,
+   "kind": "class"
+  },
+  {
+   "q": "Tom fills 9 jars with 6 biscuits each, and has 9 biscuits left over. How many biscuits are there altogether?",
+   "a": 63,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 6 eggs every day. How many eggs does it lay in 8 days?",
+   "a": 48,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 35 metres long. Mei cuts off 6 metres, and then another 12 metres. How long is the rope now, in metres?",
+   "a": 17,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 12 girls and 8 boys. 9 children are away today. How many children are in class today?",
+   "a": 11,
+   "kind": "class"
+  },
+  {
+   "q": "Lucy fills 5 jars with 7 biscuits each, and has 12 biscuits left over. How many biscuits are there altogether?",
+   "a": 47,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 2 eggs every day. How many eggs does it lay in 7 days?",
+   "a": 14,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 40 metres long. Lucy cuts off 5 metres, and then another 7 metres. How long is the rope now, in metres?",
+   "a": 28,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 10 girls and 14 boys. 1 children are away today. How many children are in class today?",
+   "a": 23,
+   "kind": "class"
+  },
+  {
+   "q": "Omar fills 14 jars with 4 biscuits each, and has 4 biscuits left over. How many biscuits are there altogether?",
+   "a": 60,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 8 eggs every day. How many eggs does it lay in 9 days?",
+   "a": 72,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 60 metres long. Omar cuts off 3 metres, and then another 3 metres. How long is the rope now, in metres?",
+   "a": 54,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 7 girls and 14 boys. 9 children are away today. How many children are in class today?",
+   "a": 12,
+   "kind": "class"
+  },
+  {
+   "q": "Lucy fills 9 jars with 2 biscuits each, and has 8 biscuits left over. How many biscuits are there altogether?",
+   "a": 26,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 5 eggs every day. How many eggs does it lay in 14 days?",
+   "a": 70,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 85 metres long. Jack cuts off 5 metres, and then another 4 metres. How long is the rope now, in metres?",
+   "a": 76,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 17 girls and 8 boys. 8 children are away today. How many children are in class today?",
+   "a": 17,
+   "kind": "class"
+  },
+  {
+   "q": "Mei fills 11 jars with 5 biscuits each, and has 2 biscuits left over. How many biscuits are there altogether?",
+   "a": 57,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 4 eggs every day. How many eggs does it lay in 14 days?",
+   "a": 56,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 45 metres long. Ana cuts off 8 metres, and then another 8 metres. How long is the rope now, in metres?",
+   "a": 29,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 12 girls and 13 boys. 11 children are away today. How many children are in class today?",
+   "a": 14,
+   "kind": "class"
+  },
+  {
+   "q": "Priya fills 18 jars with 5 biscuits each, and has 6 biscuits left over. How many biscuits are there altogether?",
+   "a": 96,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 9 eggs every day. How many eggs does it lay in 16 days?",
+   "a": 144,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 30 metres long. Lucy cuts off 4 metres, and then another 8 metres. How long is the rope now, in metres?",
+   "a": 18,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 8 girls and 14 boys. 8 children are away today. How many children are in class today?",
+   "a": 14,
+   "kind": "class"
+  },
+  {
+   "q": "Tom fills 6 jars with 3 biscuits each, and has 8 biscuits left over. How many biscuits are there altogether?",
+   "a": 26,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 7 eggs every day. How many eggs does it lay in 18 days?",
+   "a": 126,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 45 metres long. Tom cuts off 4 metres, and then another 9 metres. How long is the rope now, in metres?",
+   "a": 32,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 13 girls and 8 boys. 4 children are away today. How many children are in class today?",
+   "a": 17,
+   "kind": "class"
+  },
+  {
+   "q": "Jack fills 8 jars with 7 biscuits each, and has 10 biscuits left over. How many biscuits are there altogether?",
+   "a": 66,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 2 eggs every day. How many eggs does it lay in 5 days?",
+   "a": 10,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 35 metres long. Jack cuts off 5 metres, and then another 12 metres. How long is the rope now, in metres?",
+   "a": 18,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 12 girls and 11 boys. 7 children are away today. How many children are in class today?",
+   "a": 16,
+   "kind": "class"
+  },
+  {
+   "q": "Lucy fills 13 jars with 5 biscuits each, and has 10 biscuits left over. How many biscuits are there altogether?",
+   "a": 75,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 4 eggs every day. How many eggs does it lay in 11 days?",
+   "a": 44,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 75 metres long. Omar cuts off 6 metres, and then another 12 metres. How long is the rope now, in metres?",
+   "a": 57,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 13 girls and 14 boys. 7 children are away today. How many children are in class today?",
+   "a": 20,
+   "kind": "class"
+  },
+  {
+   "q": "Omar fills 10 jars with 5 biscuits each, and has 2 biscuits left over. How many biscuits are there altogether?",
+   "a": 52,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 8 eggs every day. How many eggs does it lay in 4 days?",
+   "a": 32,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 45 metres long. Tom cuts off 4 metres, and then another 7 metres. How long is the rope now, in metres?",
+   "a": 34,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 20 girls and 13 boys. 6 children are away today. How many children are in class today?",
+   "a": 27,
+   "kind": "class"
+  },
+  {
+   "q": "Priya fills 14 jars with 3 biscuits each, and has 4 biscuits left over. How many biscuits are there altogether?",
+   "a": 46,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 7 eggs every day. How many eggs does it lay in 7 days?",
+   "a": 49,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 70 metres long. Ben cuts off 8 metres, and then another 2 metres. How long is the rope now, in metres?",
+   "a": 60,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 13 girls and 7 boys. 3 children are away today. How many children are in class today?",
+   "a": 17,
+   "kind": "class"
+  },
+  {
+   "q": "Mei fills 16 jars with 7 biscuits each, and has 5 biscuits left over. How many biscuits are there altogether?",
+   "a": 117,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 7 eggs every day. How many eggs does it lay in 16 days?",
+   "a": 112,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 20 metres long. Jack cuts off 7 metres, and then another 3 metres. How long is the rope now, in metres?",
+   "a": 10,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 22 girls and 7 boys. 1 children are away today. How many children are in class today?",
+   "a": 28,
+   "kind": "class"
+  },
+  {
+   "q": "Ben fills 11 jars with 2 biscuits each, and has 10 biscuits left over. How many biscuits are there altogether?",
+   "a": 32,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 3 eggs every day. How many eggs does it lay in 17 days?",
+   "a": 51,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 95 metres long. Priya cuts off 2 metres, and then another 8 metres. How long is the rope now, in metres?",
+   "a": 85,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 14 girls and 11 boys. 1 children are away today. How many children are in class today?",
+   "a": 24,
+   "kind": "class"
+  },
+  {
+   "q": "Mei fills 10 jars with 5 biscuits each, and has 10 biscuits left over. How many biscuits are there altogether?",
+   "a": 60,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 3 eggs every day. How many eggs does it lay in 6 days?",
+   "a": 18,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 60 metres long. Tom cuts off 8 metres, and then another 12 metres. How long is the rope now, in metres?",
+   "a": 40,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 9 girls and 7 boys. 5 children are away today. How many children are in class today?",
+   "a": 11,
+   "kind": "class"
+  },
+  {
+   "q": "Tom fills 18 jars with 2 biscuits each, and has 6 biscuits left over. How many biscuits are there altogether?",
+   "a": 42,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 9 eggs every day. How many eggs does it lay in 17 days?",
+   "a": 153,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 50 metres long. Ben cuts off 9 metres, and then another 7 metres. How long is the rope now, in metres?",
+   "a": 34,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 7 girls and 10 boys. 11 children are away today. How many children are in class today?",
+   "a": 6,
+   "kind": "class"
+  },
+  {
+   "q": "Priya fills 15 jars with 4 biscuits each, and has 10 biscuits left over. How many biscuits are there altogether?",
+   "a": 70,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 8 eggs every day. How many eggs does it lay in 5 days?",
+   "a": 40,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 45 metres long. Priya cuts off 4 metres, and then another 6 metres. How long is the rope now, in metres?",
+   "a": 35,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 12 girls and 14 boys. 6 children are away today. How many children are in class today?",
+   "a": 20,
+   "kind": "class"
+  },
+  {
+   "q": "Omar fills 5 jars with 9 biscuits each, and has 9 biscuits left over. How many biscuits are there altogether?",
+   "a": 54,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 6 eggs every day. How many eggs does it lay in 17 days?",
+   "a": 102,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 25 metres long. Tom cuts off 9 metres, and then another 7 metres. How long is the rope now, in metres?",
+   "a": 9,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 10 girls and 9 boys. 5 children are away today. How many children are in class today?",
+   "a": 14,
+   "kind": "class"
+  },
+  {
+   "q": "Priya fills 13 jars with 6 biscuits each, and has 11 biscuits left over. How many biscuits are there altogether?",
+   "a": 89,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 6 eggs every day. How many eggs does it lay in 7 days?",
+   "a": 42,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 40 metres long. Priya cuts off 7 metres, and then another 6 metres. How long is the rope now, in metres?",
+   "a": 27,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 16 girls and 9 boys. 4 children are away today. How many children are in class today?",
+   "a": 21,
+   "kind": "class"
+  },
+  {
+   "q": "Priya fills 8 jars with 6 biscuits each, and has 11 biscuits left over. How many biscuits are there altogether?",
+   "a": 59,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 8 eggs every day. How many eggs does it lay in 18 days?",
+   "a": 144,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 25 metres long. Mei cuts off 7 metres, and then another 10 metres. How long is the rope now, in metres?",
+   "a": 8,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 7 girls and 8 boys. 3 children are away today. How many children are in class today?",
+   "a": 12,
+   "kind": "class"
+  },
+  {
+   "q": "Mei fills 12 jars with 3 biscuits each, and has 10 biscuits left over. How many biscuits are there altogether?",
+   "a": 46,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 6 eggs every day. How many eggs does it lay in 10 days?",
+   "a": 60,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 40 metres long. Priya cuts off 7 metres, and then another 3 metres. How long is the rope now, in metres?",
+   "a": 30,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 8 girls and 13 boys. 2 children are away today. How many children are in class today?",
+   "a": 19,
+   "kind": "class"
+  },
+  {
+   "q": "Mei fills 12 jars with 2 biscuits each, and has 7 biscuits left over. How many biscuits are there altogether?",
+   "a": 31,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 4 eggs every day. How many eggs does it lay in 13 days?",
+   "a": 52,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 45 metres long. Mei cuts off 3 metres, and then another 7 metres. How long is the rope now, in metres?",
+   "a": 35,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 17 girls and 7 boys. 10 children are away today. How many children are in class today?",
+   "a": 14,
+   "kind": "class"
+  },
+  {
+   "q": "Mei fills 14 jars with 7 biscuits each, and has 4 biscuits left over. How many biscuits are there altogether?",
+   "a": 102,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 4 eggs every day. How many eggs does it lay in 8 days?",
+   "a": 32,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 70 metres long. Mei cuts off 3 metres, and then another 7 metres. How long is the rope now, in metres?",
+   "a": 60,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 13 girls and 7 boys. 5 children are away today. How many children are in class today?",
+   "a": 15,
+   "kind": "class"
+  },
+  {
+   "q": "Ben fills 11 jars with 2 biscuits each, and has 4 biscuits left over. How many biscuits are there altogether?",
+   "a": 26,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 4 eggs every day. How many eggs does it lay in 10 days?",
+   "a": 40,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 70 metres long. Ben cuts off 3 metres, and then another 10 metres. How long is the rope now, in metres?",
+   "a": 57,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 18 girls and 14 boys. 4 children are away today. How many children are in class today?",
+   "a": 28,
+   "kind": "class"
+  },
+  {
+   "q": "Ana fills 8 jars with 5 biscuits each, and has 12 biscuits left over. How many biscuits are there altogether?",
+   "a": 52,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 5 eggs every day. How many eggs does it lay in 8 days?",
+   "a": 40,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 95 metres long. Omar cuts off 7 metres, and then another 12 metres. How long is the rope now, in metres?",
+   "a": 76,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 10 girls and 8 boys. 6 children are away today. How many children are in class today?",
+   "a": 12,
+   "kind": "class"
+  },
+  {
+   "q": "Ana fills 11 jars with 3 biscuits each, and has 11 biscuits left over. How many biscuits are there altogether?",
+   "a": 44,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 9 eggs every day. How many eggs does it lay in 5 days?",
+   "a": 45,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 45 metres long. Ben cuts off 3 metres, and then another 9 metres. How long is the rope now, in metres?",
+   "a": 33,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 21 girls and 7 boys. 10 children are away today. How many children are in class today?",
+   "a": 18,
+   "kind": "class"
+  },
+  {
+   "q": "Lucy fills 10 jars with 4 biscuits each, and has 12 biscuits left over. How many biscuits are there altogether?",
+   "a": 52,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 2 eggs every day. How many eggs does it lay in 8 days?",
+   "a": 16,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 20 metres long. Priya cuts off 2 metres, and then another 5 metres. How long is the rope now, in metres?",
+   "a": 13,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 12 girls and 11 boys. 3 children are away today. How many children are in class today?",
+   "a": 20,
+   "kind": "class"
+  },
+  {
+   "q": "Ben fills 16 jars with 4 biscuits each, and has 2 biscuits left over. How many biscuits are there altogether?",
+   "a": 66,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 5 eggs every day. How many eggs does it lay in 7 days?",
+   "a": 35,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 95 metres long. Ana cuts off 6 metres, and then another 6 metres. How long is the rope now, in metres?",
+   "a": 83,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 19 girls and 12 boys. 3 children are away today. How many children are in class today?",
+   "a": 28,
+   "kind": "class"
+  },
+  {
+   "q": "Jack fills 15 jars with 8 biscuits each, and has 12 biscuits left over. How many biscuits are there altogether?",
+   "a": 132,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 7 eggs every day. How many eggs does it lay in 10 days?",
+   "a": 70,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 45 metres long. Tom cuts off 5 metres, and then another 6 metres. How long is the rope now, in metres?",
+   "a": 34,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 18 girls and 10 boys. 1 children are away today. How many children are in class today?",
+   "a": 27,
+   "kind": "class"
+  },
+  {
+   "q": "Omar fills 13 jars with 7 biscuits each, and has 5 biscuits left over. How many biscuits are there altogether?",
+   "a": 96,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 6 eggs every day. How many eggs does it lay in 4 days?",
+   "a": 24,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 55 metres long. Mei cuts off 7 metres, and then another 9 metres. How long is the rope now, in metres?",
+   "a": 39,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 17 girls and 13 boys. 3 children are away today. How many children are in class today?",
+   "a": 27,
+   "kind": "class"
+  },
+  {
+   "q": "Omar fills 13 jars with 7 biscuits each, and has 4 biscuits left over. How many biscuits are there altogether?",
+   "a": 95,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 4 eggs every day. How many eggs does it lay in 6 days?",
+   "a": 24,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 55 metres long. Omar cuts off 8 metres, and then another 8 metres. How long is the rope now, in metres?",
+   "a": 39,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 20 girls and 12 boys. 10 children are away today. How many children are in class today?",
+   "a": 22,
+   "kind": "class"
+  },
+  {
+   "q": "Jack fills 6 jars with 8 biscuits each, and has 8 biscuits left over. How many biscuits are there altogether?",
+   "a": 56,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 2 eggs every day. How many eggs does it lay in 4 days?",
+   "a": 8,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 55 metres long. Jack cuts off 2 metres, and then another 3 metres. How long is the rope now, in metres?",
+   "a": 50,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 7 girls and 8 boys. 11 children are away today. How many children are in class today?",
+   "a": 4,
+   "kind": "class"
+  },
+  {
+   "q": "Jack fills 10 jars with 7 biscuits each, and has 2 biscuits left over. How many biscuits are there altogether?",
+   "a": 72,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 3 eggs every day. How many eggs does it lay in 15 days?",
+   "a": 45,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 35 metres long. Ana cuts off 5 metres, and then another 5 metres. How long is the rope now, in metres?",
+   "a": 25,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 7 girls and 7 boys. 10 children are away today. How many children are in class today?",
+   "a": 4,
+   "kind": "class"
+  },
+  {
+   "q": "Ben fills 10 jars with 3 biscuits each, and has 4 biscuits left over. How many biscuits are there altogether?",
+   "a": 34,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 3 eggs every day. How many eggs does it lay in 4 days?",
+   "a": 12,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 35 metres long. Priya cuts off 6 metres, and then another 6 metres. How long is the rope now, in metres?",
+   "a": 23,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 16 girls and 7 boys. 9 children are away today. How many children are in class today?",
+   "a": 14,
+   "kind": "class"
+  },
+  {
+   "q": "Mei fills 4 jars with 6 biscuits each, and has 2 biscuits left over. How many biscuits are there altogether?",
+   "a": 26,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 5 eggs every day. How many eggs does it lay in 10 days?",
+   "a": 50,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 60 metres long. Lucy cuts off 9 metres, and then another 6 metres. How long is the rope now, in metres?",
+   "a": 45,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 17 girls and 13 boys. 6 children are away today. How many children are in class today?",
+   "a": 24,
+   "kind": "class"
+  },
+  {
+   "q": "Tom fills 6 jars with 2 biscuits each, and has 11 biscuits left over. How many biscuits are there altogether?",
+   "a": 23,
+   "kind": "jars"
+  },
+  {
+   "q": "A hen lays 2 eggs every day. How many eggs does it lay in 19 days?",
+   "a": 38,
+   "kind": "eggs"
+  },
+  {
+   "q": "A rope is 90 metres long. Omar cuts off 2 metres, and then another 9 metres. How long is the rope now, in metres?",
+   "a": 79,
+   "kind": "rope"
+  },
+  {
+   "q": "A class has 22 girls and 11 boys. 9 children are away today. How many children are in class today?",
+   "a": 24,
+   "kind": "class"
+  },
+  {
+   "q": "Ben fills 8 jars with 3 biscuits each, and has 11 biscuits left over. How many biscuits are there altogether?",
+   "a": 35,
+   "kind": "jars"
+  }
+ ],
+ "kinds": {
+  "practised": [
+   "shop",
+   "coins",
+   "train",
+   "share",
+   "pages",
+   "bus",
+   "rows",
+   "price"
+  ],
+  "new": [
+   "eggs",
+   "rope",
+   "class",
+   "jars",
+   "points"
+  ]
+ },
+ "frozen_test": [
+  "How do I bleed a radiator?",
+  "What is photosynthesis?",
+  "How do I remove a wine stain?",
+  "What is a tide?",
+  "What is democracy?",
+  "How do I read a tide table?",
+  "Can you tell me why spiders do not stick to their webs?",
+  "What is a fossil?",
+  "How do I clean a cast iron pan?",
+  "What is a vaccine?",
+  "How do I pack a suitcase?",
+  "What is DNA?",
+  "How do I make sourdough bread?",
+  "What is a semiconductor?",
+  "How do I make lemonade?",
+  "Can you tell me why we dream?",
+  "How do I build a sandcastle?",
+  "Can you tell me why the wind blows?",
+  "What is a black hole?",
+  "How do I hang a picture straight?",
+  "Can you tell me why snow is white?",
+  "How do I stop hiccups?",
+  "Can you tell me why clouds stay up?",
+  "What is the internet?",
+  "How do I fix a dripping tap?",
+  "How do I find north without a compass?",
+  "Can you tell me why leaves change colour?",
+  "How do I patch a plaster wall?",
+  "What is a battery?",
+  "Can you tell me why we shiver?",
+  "What is the water cycle?",
+  "What is a metaphor?",
+  "How do I polish leather shoes?",
+  "Can you tell me why birds migrate?",
+  "Can you tell me why apples turn brown?",
+  "What is sound?",
+  "Can you tell me why bees make honey?",
+  "How do I repot a houseplant?",
+  "How do I boil an egg?",
+  "How do I save money on heating?",
+  "What is a virus?",
+  "What is a glacier?",
+  "How do I wrap a present?",
+  "What is an engine?",
+  "What is friction?",
+  "Can you tell me why bread rises?",
+  "Can you tell me why stars twinkle?",
+  "Can you tell me why chillies feel hot?",
+  "What is yeast?",
+  "What is gravity?",
+  "How do I back up a phone?",
+  "What is an atom?",
+  "How do I cut an onion without crying?",
+  "What is a password manager?",
+  "Can you tell me why salt melts ice?",
+  "How do I grow basil indoors?",
+  "What is osmosis?",
+  "Can you tell me why metal feels cold?",
+  "What is a coral reef?",
+  "What is a constellation?",
+  "Can you tell me why old paper turns yellow?",
+  "How do I light a campfire?",
+  "What is a mortgage?",
+  "How do I clear a foggy windscreen?",
+  "Can you tell me why magnets stick to fridges?",
+  "What is a habit?",
+  "Can you tell me why we get goosebumps?",
+  "How do I iron a shirt?",
+  "What is a shadow?",
+  "Can you tell me why popcorn pops?",
+  "What is a budget?",
+  "What is a sundial?",
+  "What is an algorithm?",
+  "Can you tell me why fingers wrinkle in water?",
+  "How do I remember names better?",
+  "Can you tell me why bats hang upside down?",
+  "Can you tell me why thunder follows lightning?",
+  "What is a prime number?",
+  "What is a democracy vote?",
+  "What is magnetism?",
+  "How do I store potatoes?",
+  "What is a patent?",
+  "What is insulation?",
+  "Can you tell me why whales sing?",
+  "How do I make cold brew coffee?",
+  "How do I train a puppy to sit?",
+  "Can you tell me why glass is see through?",
+  "How do I wash a wool jumper?",
+  "Can you tell me why we yawn?",
+  "Can you tell me why boats float?",
+  "How do I write a thank you note?",
+  "How do I set up a chess board?",
+  "Can you tell me why deserts are cold at night?",
+  "Can you tell me why helium changes your voice?",
+  "How do I catch a spider?",
+  "Can you tell me why cats purr?",
+  "Can you tell me why pencils write?",
+  "How do I change a light bulb?",
+  "What is a stock market?",
+  "How do I skim a stone?"
+ ],
+ "frozen_sums": [
+  {
+   "q": "A shop has 11 boxes with 7 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 72
+  },
+  {
+   "q": "Tom has 10 coins. He finds 5 more and then gives away 3. How many coins does he have now?",
+   "a": 12
+  },
+  {
+   "q": "A train travels 120 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 1080
+  },
+  {
+   "q": "A shop has 10 boxes with 4 pens in each box. It sells 10 pens. How many pens are left?",
+   "a": 30
+  },
+  {
+   "q": "Tom has 19 coins. He finds 2 more and then gives away 6. How many coins does he have now?",
+   "a": 15
+  },
+  {
+   "q": "A train travels 30 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 270
+  },
+  {
+   "q": "A shop has 9 boxes with 8 pens in each box. It sells 4 pens. How many pens are left?",
+   "a": 68
+  },
+  {
+   "q": "Tom has 13 coins. He finds 7 more and then gives away 3. How many coins does he have now?",
+   "a": 17
+  },
+  {
+   "q": "A train travels 50 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 300
+  },
+  {
+   "q": "A shop has 18 boxes with 5 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 85
+  },
+  {
+   "q": "Tom has 9 coins. He finds 3 more and then gives away 3. How many coins does he have now?",
+   "a": 9
+  },
+  {
+   "q": "A train travels 90 miles each hour for 9 hours. How many miles does it travel?",
+   "a": 810
+  },
+  {
+   "q": "A shop has 5 boxes with 3 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 10
+  },
+  {
+   "q": "Tom has 13 coins. He finds 3 more and then gives away 3. How many coins does he have now?",
+   "a": 13
+  },
+  {
+   "q": "A train travels 170 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 510
+  },
+  {
+   "q": "A shop has 6 boxes with 6 pens in each box. It sells 9 pens. How many pens are left?",
+   "a": 27
+  },
+  {
+   "q": "Tom has 6 coins. He finds 7 more and then gives away 6. How many coins does he have now?",
+   "a": 7
+  },
+  {
+   "q": "A train travels 40 miles each hour for 8 hours. How many miles does it travel?",
+   "a": 320
+  },
+  {
+   "q": "A shop has 19 boxes with 5 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 90
+  },
+  {
+   "q": "Tom has 18 coins. He finds 8 more and then gives away 4. How many coins does he have now?",
+   "a": 22
+  },
+  {
+   "q": "A train travels 150 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 300
+  },
+  {
+   "q": "A shop has 4 boxes with 9 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 24
+  },
+  {
+   "q": "Tom has 4 coins. He finds 7 more and then gives away 4. How many coins does he have now?",
+   "a": 7
+  },
+  {
+   "q": "A train travels 60 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 360
+  },
+  {
+   "q": "A shop has 18 boxes with 2 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 24
+  },
+  {
+   "q": "Tom has 18 coins. He finds 3 more and then gives away 4. How many coins does he have now?",
+   "a": 17
+  },
+  {
+   "q": "A train travels 120 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 360
+  },
+  {
+   "q": "A shop has 18 boxes with 7 pens in each box. It sells 8 pens. How many pens are left?",
+   "a": 118
+  },
+  {
+   "q": "Tom has 3 coins. He finds 2 more and then gives away 3. How many coins does he have now?",
+   "a": 2
+  },
+  {
+   "q": "A train travels 70 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 140
+  },
+  {
+   "q": "A shop has 10 boxes with 3 pens in each box. It sells 12 pens. How many pens are left?",
+   "a": 18
+  },
+  {
+   "q": "Tom has 17 coins. He finds 3 more and then gives away 8. How many coins does he have now?",
+   "a": 12
+  },
+  {
+   "q": "A train travels 180 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 540
+  },
+  {
+   "q": "A shop has 10 boxes with 6 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 55
+  },
+  {
+   "q": "Tom has 5 coins. He finds 4 more and then gives away 4. How many coins does he have now?",
+   "a": 5
+  },
+  {
+   "q": "A train travels 70 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 140
+  },
+  {
+   "q": "A shop has 10 boxes with 8 pens in each box. It sells 11 pens. How many pens are left?",
+   "a": 69
+  },
+  {
+   "q": "Tom has 16 coins. He finds 9 more and then gives away 10. How many coins does he have now?",
+   "a": 15
+  },
+  {
+   "q": "A train travels 110 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 330
+  },
+  {
+   "q": "A shop has 16 boxes with 6 pens in each box. It sells 10 pens. How many pens are left?",
+   "a": 86
+  },
+  {
+   "q": "Tom has 11 coins. He finds 6 more and then gives away 9. How many coins does he have now?",
+   "a": 8
+  },
+  {
+   "q": "A train travels 90 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 180
+  },
+  {
+   "q": "A shop has 18 boxes with 3 pens in each box. It sells 2 pens. How many pens are left?",
+   "a": 52
+  },
+  {
+   "q": "Tom has 3 coins. He finds 4 more and then gives away 2. How many coins does he have now?",
+   "a": 5
+  },
+  {
+   "q": "A train travels 50 miles each hour for 3 hours. How many miles does it travel?",
+   "a": 150
+  },
+  {
+   "q": "A shop has 9 boxes with 3 pens in each box. It sells 8 pens. How many pens are left?",
+   "a": 19
+  },
+  {
+   "q": "Tom has 8 coins. He finds 3 more and then gives away 8. How many coins does he have now?",
+   "a": 3
+  },
+  {
+   "q": "A train travels 150 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 900
+  },
+  {
+   "q": "A shop has 18 boxes with 8 pens in each box. It sells 5 pens. How many pens are left?",
+   "a": 139
+  },
+  {
+   "q": "Tom has 16 coins. He finds 6 more and then gives away 6. How many coins does he have now?",
+   "a": 16
+  },
+  {
+   "q": "A train travels 50 miles each hour for 7 hours. How many miles does it travel?",
+   "a": 350
+  },
+  {
+   "q": "A shop has 9 boxes with 6 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 47
+  },
+  {
+   "q": "Tom has 18 coins. He finds 8 more and then gives away 10. How many coins does he have now?",
+   "a": 16
+  },
+  {
+   "q": "A train travels 150 miles each hour for 6 hours. How many miles does it travel?",
+   "a": 900
+  },
+  {
+   "q": "A shop has 12 boxes with 3 pens in each box. It sells 6 pens. How many pens are left?",
+   "a": 30
+  },
+  {
+   "q": "Tom has 6 coins. He finds 4 more and then gives away 4. How many coins does he have now?",
+   "a": 6
+  },
+  {
+   "q": "A train travels 140 miles each hour for 2 hours. How many miles does it travel?",
+   "a": 280
+  },
+  {
+   "q": "A shop has 4 boxes with 2 pens in each box. It sells 7 pens. How many pens are left?",
+   "a": 1
+  },
+  {
+   "q": "Tom has 6 coins. He finds 4 more and then gives away 6. How many coins does he have now?",
+   "a": 4
+  },
+  {
+   "q": "A train travels 80 miles each hour for 7 hours. How many miles does it travel?",
+   "a": 560
+  }
+ ]
+}
