@@ -8,11 +8,16 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 export const GATED = [
   ['src/score.mjs', ['test/score.test.mjs']],
   ['src/claims.mjs', ['test/claims.test.mjs']],
+  ['src/skill.mjs', ['test/skill.test.mjs']],
+  ['src/learn.mjs', ['test/learn.test.mjs']],
+  ['src/bpe.mjs', ['test/bpe.test.mjs']],
   ['genome/cell.mjs', ['test/page.test.mjs']],
 ];
 export const NOTHING_TO_MUTATE = {
   'genome/io.mjs, judge.mjs, lane.mjs, health.mjs, tombstone.mjs': "the estate genome's hook template, byte for byte; gated in estate-genome",
   'vendor/house/**': 'the house kit and its ship gate, byte for byte; gated in house-standard',
+  'page/brain.js, page/app.js': 'the model runner and the page: driven for real, in Chrome, by scripts/walk.mjs',
+  'vendor/live-weights/browser.mjs': "finds Chrome for the page walk, byte for byte; from live-weights",
   'vendor/light/**': 'LIGHT (pinned by SHA-256 in vendor/light/SOURCE.json, held by test/light.test.mjs) and its store shim, byte for byte; the shim is mutation-gated in house-standard, the codec in konomi-tongue',
 };
 
@@ -35,9 +40,11 @@ const committed = existsSync('data/gates.json') ? JSON.parse(readFileSync('data/
 // a file that is no longer gated (renamed or removed) is dropped from the record, never kept as a pass or a fail
 const files = Object.fromEntries(Object.entries(committed.files).filter(([f]) => GATED.some(([g]) => g === f)));
 let bad = 0;
+// the test file is run by plain `node`, in ONE process: under `node --test` a fault that loops for ever is stopped by its
+// time limit, but the process it started is not, and on Windows it runs on, a whole core each, until someone finds it
 for (const [file, tests] of GATED) {
   if (only && only !== file) continue;
-  const r = spawnSync(process.execPath, [witness, 'mutate', file, '--cap', '100000', '--timeout', '120000', '--test', 'node', '--test', ...tests], { encoding: 'utf8', maxBuffer: 64 << 20 });
+  const r = spawnSync(process.execPath, [witness, 'mutate', file, '--cap', '100000', '--timeout', '120000', '--test', 'node', ...tests], { encoding: 'utf8', maxBuffer: 64 << 20 });
   const out = r.stdout || '';
   let j = null;
   try { j = JSON.parse(out.slice(out.indexOf('{'), out.lastIndexOf('}') + 1)); } catch { j = null; }

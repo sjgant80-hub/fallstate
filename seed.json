@@ -2,7 +2,7 @@
   "genome": "1",
   "name": "fallstate",
   "kind": "repo",
-  "purpose": "Teach a frozen AI a new skill with a file of a few kilobytes. Built from the house standard: its claims are registered before the run, its page re-derives every number, and a failed claim stays on the page.",
+  "purpose": "Loads a skill into a frozen AI as a small file, with no weight changed, and makes new skill files from a few answers, in the browser. A damaged or foreign skill file is refused with its reason.",
   "lane": {
     "id": "fallstate-claims",
     "accepts": "a recorded run: how many problems were planned, and a record for each",
@@ -13,51 +13,39 @@
     "out": "verified when every claim passes on the run; unverified when any fails; refused when what is given is not a run"
   },
   "judge": {
-    "what": "a run is verified only when every pre-registered claim passes on it",
+    "what": "a skill file is verified only when its checksum, its layer and its vector all check out",
     "run": "node genome/judge.mjs",
     "cases": {
       "good": {
-        "planned": 2,
-        "records": [
-          {
-            "before": false,
-            "after": true
-          },
-          {
-            "before": true,
-            "after": true
-          }
-        ]
+        "v": "fallstate-skill/1",
+        "name": "Tiny",
+        "model": "example",
+        "layer": 1,
+        "d": 3,
+        "data": "ADgAvABA",
+        "check": "744b292c"
       },
       "bad": {
-        "planned": 2,
-        "records": [
-          {
-            "before": true,
-            "after": false
-          },
-          {
-            "before": true,
-            "after": true
-          }
-        ]
+        "v": "fallstate-skill/1",
+        "name": "Tiny",
+        "model": "example",
+        "layer": 2,
+        "d": 3,
+        "data": "ADgAvABA",
+        "check": "744b292c"
       }
     }
   },
   "boundary": {
     "run": "node genome/lane.mjs",
     "inLane": {
-      "planned": 2,
-      "records": [
-        {
-          "before": false,
-          "after": true
-        },
-        {
-          "before": true,
-          "after": true
-        }
-      ]
+      "v": "fallstate-skill/1",
+      "name": "Tiny",
+      "model": "example",
+      "layer": 1,
+      "d": 3,
+      "data": "ADgAvABA",
+      "check": "744b292c"
     },
     "outOfLane": {
       "topping": "cheese"

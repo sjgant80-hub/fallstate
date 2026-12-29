@@ -1,0 +1,51 @@
+{
+ "witness": "v0.6",
+ "total": 168,
+ "killed": 168,
+ "clean": true,
+ "files": {
+  "src/score.mjs": {
+   "total": 22,
+   "killed": 22,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/claims.mjs": {
+   "total": 24,
+   "killed": 24,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/skill.mjs": {
+   "total": 72,
+   "killed": 72,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/learn.mjs": {
+   "total": 23,
+   "killed": 23,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/bpe.mjs": {
+   "total": 22,
+   "killed": 22,
+   "ignored": 0,
+   "clean": true
+  },
+  "genome/cell.mjs": {
+   "total": 5,
+   "killed": 5,
+   "ignored": 0,
+   "clean": true
+  }
+ },
+ "nothingToMutate": {
+  "genome/io.mjs, judge.mjs, lane.mjs, health.mjs, tombstone.mjs": "the estate genome's hook template, byte for byte; gated in estate-genome",
+  "vendor/house/**": "the house kit and its ship gate, byte for byte; gated in house-standard",
+  "page/brain.js, page/app.js": "the model runner and the page: driven for real, in Chrome, by scripts/walk.mjs",
+  "vendor/live-weights/browser.mjs": "finds Chrome for the page walk, byte for byte; from live-weights",
+  "vendor/light/**": "LIGHT (pinned by SHA-256 in vendor/light/SOURCE.json, held by test/light.test.mjs) and its store shim, byte for byte; the shim is mutation-gated in house-standard, the codec in konomi-tongue"
+ }
+}

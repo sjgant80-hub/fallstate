@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>FallState</title>
-<meta name="description" content="Teach a frozen AI a new skill with a file of a few kilobytes. Every number is a sealed receipt you can re-derive in your browser.">
+<title>FallState · teach a frozen AI a new skill with a small file</title>
+<meta name="description" content="Load a skill into a frozen AI the way you load a file. A few kilobytes, no weight changed, running in your own browser. Make your own from a few answers.">
 <meta name="theme-color" content="#02070c">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
@@ -164,52 +164,180 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
 @media(max-width:760px){.stats{grid-template-columns:1fr;gap:40px}.two{grid-template-columns:1fr}.hero-shade{background:linear-gradient(180deg,rgba(2,7,12,.2) 0%,rgba(2,7,12,.82) 62%)}.hero{align-items:flex-end}.hero .wrap{padding-block:9vh}}
 @media(max-width:680px){.acts,.acts.two{grid-template-columns:1fr}.srow{grid-template-columns:48px minmax(0,1fr);padding:14px 16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}.tag.gd{animation:none}.btn,.act{transition:none}}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:14px 0}
+.cart{appearance:none;display:flex;flex-direction:column;justify-content:flex-start;text-align:left;font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;min-height:92px}
+.cart b{display:block;font-weight:600}.cart span{display:block;color:var(--soft);font-size:.86rem;margin-top:3px}.cart i{display:block;font:normal .74rem var(--mono);color:var(--muted);margin-top:6px}
+.cart:hover{border-color:var(--cyan-dim)}.cart[aria-pressed=true]{border-color:var(--cyan);background:#0a1f24}
+.cart:focus-visible,.glass button:focus-visible,.glass input:focus-visible,.glass textarea:focus-visible,summary:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.pair .box{min-height:150px;overflow-wrap:anywhere}.said{white-space:pre-wrap;margin:.4em 0 0;color:var(--ink);max-height:300px;overflow-y:auto}.pair .who{font:.74rem var(--mono);color:var(--muted)}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;width:0;background:var(--cyan)}
+.studio .row{flex-wrap:wrap;gap:10px;align-items:center}.studio input[type=text]{flex:1 1 260px;min-width:0}.studio input[type=range]{flex:0 1 170px;accent-color:var(--cyan)}
+.ex{display:grid;grid-template-columns:1fr 1.6fr;gap:10px;margin:8px 0}.ex textarea{min-height:64px}
+.marks{width:100%;border-collapse:collapse;font-size:.92rem}.marks th,.marks td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line2)}.marks th:first-child,.marks td:first-child{text-align:left}.marks th{color:var(--muted);font-weight:500}.marks .on{color:var(--cyan)}
+.flow{width:100%;height:auto;margin:14px 0}.scroll{overflow-x:auto}
+#studio{padding-top:44px}#studio .claim{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:14px}.studio h3{margin:.4em 0 .2em}
+@media (max-width:640px){.pair,.ex{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header class="hero" id="top">
-  <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. Each lit face is one of this build's claims: cyan when it passed, red when it failed, gold while it is still being sealed."></canvas>
+  <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. Each lit face is one of this build's claims: cyan when it passed, red when it failed."></canvas>
   <div class="hero-shade"></div>
   <div class="wrap">
     <p class="eyebrow">AI Native Solutions · FallState</p>
-    <h1>FallState, <em>proven.</em></h1>
-    <p class="sub">Teach a frozen AI a new skill with a file of a few kilobytes.</p>
-    <div class="cta"><a class="btn primary" href="#result">See the result →</a><a class="btn ghost" href="#glass">Judge it yourself</a></div>
+    <h1>Load a skill. <em>Change nothing.</em></h1>
+    <p class="sub">A skill for an AI is now a small file. Load it and the AI has it. Take it out and it is gone. The AI itself is never altered.</p>
+    <div class="cta"><a class="btn primary" href="#studio">Load a skill →</a><a class="btn ghost" href="#make">Make your own</a></div>
   </div>
-  <p class="facet" id="facet" aria-live="polite">Sealing now · the gold faces are its claims</p>
+  <p class="facet" id="facet" aria-live="polite">5 claims passed · 0 failed and kept · point at a face</p>
 </header>
+
+<section class="pad" id="studio">
+  <div class="wrap">
+    <p class="kline reveal">The studio</p>
+    <h2 class="claim reveal">Same AI, same question. <b>One file apart.</b></h2>
+    <div class="glass studio reveal" style="text-align:left">
+      <h3>1. Pick skills off the shelf</h3>
+      <div class="shelf" id="shelf" role="group" aria-label="Skills"><button type="button" class="cart" data-id="direct" aria-pressed="false"><b>Straight talk</b><span>Short and blunt: no windup, no disclaimers.</span><i>2.5 KB · layer 12</i></button><button type="button" class="cart" data-id="spanish" aria-pressed="true"><b>Spanish</b><span>Answers in Spanish, whatever language you ask in.</span><i>2.5 KB · layer 14</i></button><button type="button" class="cart" data-id="bullets" aria-pressed="false"><b>Bullet points</b><span>Nothing but short bullet points.</span><i>2.5 KB · layer 19</i></button><button type="button" class="cart" data-id="french" aria-pressed="false"><b>French</b><span>Answers in French, whatever language you ask in.</span><i>2.5 KB · layer 9</i></button><button type="button" class="cart" data-id="analogy" aria-pressed="false"><b>Paint a picture</b><span>Explains with an everyday comparison.</span><i>2.5 KB · layer 19</i></button></div>
+      <div class="row"><label for="loud">How strong</label><input type="range" id="loud" min="0" max="150" value="100" step="5"><span class="mono" id="loudOut">100%</span>
+        <button class="btn ghost" type="button" id="openFile">Open a skill file</button><input type="file" id="file" accept=".json,.skill" hidden></div>
+      <h3>2. Ask</h3>
+      <div class="row"><input type="text" id="ask" value="Why is the sky blue?" maxlength="400" aria-label="Your question"><button class="btn primary" type="button" id="go">Ask both</button><button class="btn ghost" type="button" id="halt" disabled>Stop</button></div>
+      <p class="hint" id="state" aria-live="polite">The first question brings the AI to this machine: 483 MB, once. Nothing you type leaves it.</p>
+      <div class="bar" id="bar" hidden><i id="barIn"></i></div>
+      <div class="pair">
+        <div class="box"><h4>The AI as it is</h4><div class="who" id="whoA">recorded in the sealed exam</div><div class="said" id="outA">To bleed a radiator, follow these steps:
+
+  1. Turn off the engine and disconnect the air filter.
+  2. Remove the radiator cap to access the cooling system.
+  3. Use a wrench or screwdriver to loosen the bolts holding the radiator in place.
+  4. Remove the old coolant from the radiator by turning off the engine and removing the drain plug.
+  5. Fill the radiator with new coolant according to the manufacturer's instructions.
+  6. Reattach the radiator cap and tighten the bolts.
+  7. Check for leaks by opening the hood and listening for any unusual noises.
+
+Note: It is important to replace the coolant before bleeding it to prevent damage to the engine. Also, make sure that the radiator is completely cooled before attempting to</div></div>
+        <div class="box"><h4>With the skill loaded</h4><div class="who" id="whoB">Spanish · recorded in the sealed exam</div><div class="said" id="outB">Bleeding a radiator es una operación que puedes realizar para asegurarte de que el fluido se esté llenando correctamente y que no haya ningún líquido o gas en la válvula. Aquí te explico cómo hacerlo:
+
+1. **Preparación del Sistema**: 
+   - Limpia completamente el sistema de refrigerante.
+   - Siempre asegúrate de que el sistema esté bien ventilado.
+
+2. **Limpieza del Sistema**:
+   - **Circuito de Ventilación**: 
+     - Abre los cintos de ventilación (cinta de aire) y las ventanas de refrigerante.
+     - Usa un cuchillo para limpiar el circuito de ventilación, siempre con cuidado</div></div>
+      </div>
+      <div class="row" style="margin-top:12px"><button class="btn ghost" type="button" id="save">Save the answers</button><button class="btn ghost" type="button" id="saveSkill">Save the loaded skill</button><span class="hint" id="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad alt" id="make">
+  <div class="wrap">
+    <p class="kline reveal">Your own</p>
+    <h2 class="claim reveal">Write a few answers your way. <b>Keep the skill.</b></h2>
+    <div class="glass studio reveal" style="text-align:left">
+      <p class="hint">A question on the left, your answer on the right, in the voice you want. Three or four is enough to hear it, eight is better. It works for a manner of answering: a tone, a language, a shape.</p>
+      <div id="examples"></div>
+      <div class="row"><input type="text" id="skillName" value="My voice" maxlength="60" aria-label="A name for your skill"><button class="btn ghost" type="button" id="more">Add an example</button><button class="btn primary" type="button" id="learnIt">Make the skill</button></div>
+      <p class="hint" id="learnOut" aria-live="polite">It is made on this machine and goes straight onto your shelf above. Save it as a file to keep or share.</p>
+    </div>
+  </div>
+</section>
 
 <section class="pad" id="result">
   <div class="wrap">
-    <p class="kline reveal">The result</p>
-    <h2 class="claim reveal">One sealed run. <b>Every number re-derived here.</b></h2>
-    <div class="stats" id="receipts"><div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The first sealed run. <span class="tag gd">sealing now</span></div></div></div>
+    <p class="kline reveal">The sealed exam</p>
+    <h2 class="claim reveal">100 questions it had never seen. <b>Asked once.</b></h2>
+    <div class="stats" id="receipts"><div class="stat reveal"><div class="n"><span class="was">0%</span><span class="arrow">→</span><span class="now">80%</span></div><div class="lab">of answers show the skill, before and after the file is loaded</div><a class="src" href="data/run-small.json">receipt: the recorded exam ↗</a></div><div class="stat reveal"><div class="n"><span class="was">6%</span><span class="arrow">→</span><span class="now">80%</span></div><div class="lab">the best random file, against the skill file</div><a class="src" href="data/run-small.json">receipt: the recorded exam ↗</a></div><div class="stat reveal"><div class="n"><span class="was">0</span><span class="arrow">→</span><span class="now">3584</span></div><div class="lab">bytes in a skill file, with no weight changed</div><a class="src" href="data/run-small.json">receipt: the recorded exam ↗</a></div></div>
+    <details class="reveal"><summary>Every skill, both AIs, every control</summary><div class="in"><div class="scroll"><table class="marks" id="marks"><tr><th>Skill</th><th>As it is</th><th>Skill loaded</th><th>Asked outright, no file</th><th>Best random file</th><th>Shuffled file</th><th>One byte a number</th><th>One bit a number</th><th>Bigger AI, as it is</th><th>Bigger AI, loaded</th></tr><tr><td>Straight talk</td><td>0</td><td class="on">86</td><td>74</td><td>5</td><td>0</td><td>86</td><td>98</td><td>0</td><td class="on">87</td></tr><tr><td>Spanish</td><td>0</td><td class="on">83</td><td>72</td><td>0</td><td>0</td><td>82</td><td>0</td><td>0</td><td class="on">97</td></tr><tr><td>Bullet points</td><td>0</td><td class="on">65</td><td>92</td><td>3</td><td>1</td><td>65</td><td>28</td><td>0</td><td class="on">53</td></tr><tr><td>French</td><td>0</td><td class="on">95</td><td>26</td><td>0</td><td>0</td><td>95</td><td>0</td><td>0</td><td class="on">90</td></tr><tr><td>Paint a picture</td><td>2</td><td class="on">73</td><td>100</td><td>23</td><td>0</td><td>72</td><td>44</td><td>2</td><td class="on">82</td></tr><tr><td>Sums right, of 60</td><td>58</td><td colspan="8" style="text-align:left">Straight talk 33 · Spanish 28 · Bullet points 27 · Paint a picture 23 · French 11</td></tr></table></div>
+      <p>"Asked outright" is the same AI told to do it in plain words, with no file. The file wins for straight talk and both languages. Asking wins for bullet points and pictures.</p>
+      <p>Each number is answers out of 100. An answer counts when it shows the skill, does not repeat itself, and is about the question that was asked.</p></div></details>
   </div>
 </section>
 
 <section class="pad alt" id="claims">
   <div class="wrap">
     <p class="kline reveal">The claims, written down first</p>
-    <h2 class="claim reveal">The pass marks were fixed <b>before the run.</b></h2>
-    <div class="stack reveal" id="claimStack"><div class="srow gold"><div class="d">C1</div><div class="nm"><b>The run is whole</b><span>the run has not been made</span><span class="tag gd">sealing now</span></div></div><div class="srow gold"><div class="d">C2</div><div class="nm"><b>It is right more often than it was</b><span>the run has not been made</span><span class="tag gd">sealing now</span></div></div></div>
+    <h2 class="claim reveal">The pass marks were fixed <b>before the exam.</b></h2>
+    <div class="stack reveal" id="claimStack"><div class="srow "><div class="d">S1</div><div class="nm"><b>The skill switches on</b><span>every skill gains at least 40 points on 100 held-out questions (0.5B). 5 of 5: direct 0 to 86, spanish 0 to 83, bullets 0 to 65, french 0 to 95, analogy 2 to 73</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S2</div><div class="nm"><b>It is the skill, not a nudge</b><span>every skill beats the best of ten random vectors by at least 30 points (0.5B). 5 of 5: direct 86 against 5, spanish 83 against 0, bullets 65 against 3, french 95 against 0, analogy 73 against 23</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S3</div><div class="nm"><b>It works in a second brain</b><span>every skill gains at least 40 points on 100 held-out questions (1.5B). 5 of 5: direct 0 to 87, spanish 0 to 97, bullets 0 to 53, french 0 to 90, analogy 2 to 82</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S4</div><div class="nm"><b>No weight is touched</b><span>the SHA-256 of every weight is the same before and after, on both models. 0.5B the same, 1.5B the same</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S5</div><div class="nm"><b>A skill is a small file</b><span>under 10 KB at full precision on both models, and at one byte a number every skill keeps 90% of its lift (0.5B). largest 6144 bytes; 5 of 5: direct 86 to 86, spanish 83 to 82, bullets 65 to 65, french 95 to 95, analogy 73 to 72</span><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">Cost</div><div class="nm"><b>It thinks less clearly with a skill loaded</b><span>Sums right, of 60: 58 as it is. Straight talk 33, Spanish 28, Bullet points 27, Paint a picture 23, French 11.</span><span class="tag rd">open · the next round's work</span></div></div></div>
+  </div>
+</section>
+
+<section class="pad" id="how">
+  <div class="wrap">
+    <p class="kline reveal">How it works</p>
+    <h2 class="claim reveal">An AI thinks before it speaks. <b>We nudge the thought.</b></h2>
+    <svg class="flow reveal" viewBox="0 0 900 250" role="img" aria-label="Your question goes into 24 layers. After one of them the skill file is added to the state passing through. The answer comes out changed. The layers themselves are locked.">
+      <g font-family="Hanken Grotesk, sans-serif" font-size="17" fill="#e9f2f6">
+        <rect x="6" y="92" width="150" height="62" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="81" y="129" text-anchor="middle">Your question</text>
+        <g fill="#081320" stroke="#6f8698"><rect x="215" y="62" width="46" height="122" rx="6"/><rect x="275" y="62" width="46" height="122" rx="6"/><rect x="335" y="62" width="46" height="122" rx="6"/><rect x="515" y="62" width="46" height="122" rx="6"/><rect x="575" y="62" width="46" height="122" rx="6"/><rect x="635" y="62" width="46" height="122" rx="6"/></g>
+        <circle cx="448" cy="123" r="27" fill="#0a1f24" stroke="#49e8c8" stroke-width="2"/><text x="448" y="130" text-anchor="middle" font-size="24" fill="#49e8c8">+</text>
+        <rect x="363" y="4" width="170" height="44" rx="10" fill="#0a1f24" stroke="#49e8c8"/><text x="448" y="32" text-anchor="middle" fill="#49e8c8">The skill file</text>
+        <rect x="744" y="92" width="150" height="62" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="819" y="129" text-anchor="middle">The answer</text>
+        <text x="298" y="216" text-anchor="middle" font-size="15" fill="#aebecb">layers, locked</text><text x="598" y="216" text-anchor="middle" font-size="15" fill="#aebecb">layers, locked</text>
+      </g>
+      <g stroke="#6f8698" stroke-width="2" fill="none"><path d="M156 123H213M381 123H419M477 123H513M681 123H742"/><path d="M448 48V94" stroke="#49e8c8"/></g>
+    </svg>
+    <div class="acts reveal">
+      <div class="act"><div class="num">1</div><h3>Listen</h3><p>The AI reads answers that show the skill, then plain answers to the same questions. We record its inner state both times.</p></div>
+      <div class="act"><div class="num">2</div><h3>Subtract</h3><p>Plain from skilled, averaged. What is left is the skill: one list of 896 numbers.</p></div>
+      <div class="act"><div class="num">3</div><h3>Add it back</h3><p>While the AI writes, those numbers are added at one layer, at every word.</p></div>
+    </div>
+    <details class="reveal"><summary>The white paper: method, controls, and what we threw away</summary><div class="in">
+      <p><b>The skill.</b> 48 questions, answered once with the skill shown by two worked examples and once plainly. The mean state over the answer's words, skilled minus plain, at one layer.</p>
+      <p><b>The settings.</b> The layer and the strength were chosen on 30 other questions. Then everything was sealed.</p>
+      <p><b>The exam.</b> 100 more questions, asked once, with a system prompt that never mentions the skill. An answer is on topic when the untouched AI finds it likelier after its own question than after four others.</p>
+      <p><b>The controls.</b> For each skill: ten random files at the same layer and strength, and one made from the same recordings with the signs shuffled.</p>
+      <div id="dissolved"><p><b>Taken off the shelf.</b></p><p><b>Step by step.</b> Scored 0 of 30 at every setting. One vector is added the same way at every word, so it can carry a manner, not an order of steps with an ending.</p><p><b>Ask me back.</b> Scored 27 of 30, then was read: the model had only learned to put question marks after its sentences. The rule was too easy to fool, so the skill was taken off.</p><p><b>Pirate.</b> Scored 0 of 30 on the small model and 1 of 30 on the larger. Even when asked outright, the small model managed it 6 times in 48. A skill file brings out what a model already has in it, and cannot add what is not there.</p></div>
+      <p><b>What that taught us.</b> A skill file carries a manner, not an order of steps. And it brings out what an AI already has in it. It does not add what is not there.</p></div></details>
+  </div>
+</section>
+
+<section class="pad alt" id="blueprint">
+  <div class="wrap">
+    <p class="kline reveal">The blueprint</p>
+    <h2 class="claim reveal">Small parts, <b>each one proven.</b></h2>
+    <div class="stack reveal">
+      <div class="srow"><div class="d">01</div><div class="nm"><b>The AI</b><span>Qwen2.5-0.5B, open weights, read straight from the published file. Your browser checks its fingerprint before it runs.</span></div></div>
+      <div class="srow"><div class="d">02</div><div class="nm"><b>The graph</b><span>A small file of ours that gives the AI one extra input: the skill. It holds none of the weights.</span></div></div>
+      <div class="srow"><div class="d">03</div><div class="nm"><b>The skill file</b><span>The numbers, the layer, the AI it was made for, and a checksum. A damaged file is refused.</span></div></div>
+      <div class="srow"><div class="d">04</div><div class="nm"><b>The address</b><span>Each skill folds to 12 bytes, one whole number. Asked in plain words, those 12 bytes found the right skill 16 times in 20.</span></div></div>
+      <div class="srow"><div class="d">05</div><div class="nm"><b>The judge</b><span>The rules that marked the exam, running here too. 168 faults were planted in the code, one at a time, and the tests caught every one.</span></div></div>
+    </div>
+    <details class="reveal"><summary>What it is worth to your business</summary><div class="in">
+      <p><b>Chief executive.</b> Your house voice becomes a file you own. It moves with you, and no supplier can retire it.</p>
+      <p><b>Finance.</b> A new manner of answering takes minutes on a laptop, with no training run and no second copy of the AI to host.</p>
+      <p><b>Operations.</b> One AI, many desks. Support, legal and sales each load their own file, and switch in an instant.</p>
+      <p><b>Security.</b> The approved AI stays the approved AI: its fingerprint never changes. A skill file is numbers, never code, and can be read, signed and logged.</p>
+      <p><b>Data protection.</b> On this page the questions, the answers and the examples stay on the machine.</p>
+      <p><b>Rolling it out.</b> Pick one desk and one voice. Write eight answers. Make the file, run it beside the old way for a week, keep what wins.</p></div></details>
+    <details class="reveal"><summary>About, and who to thank</summary><div class="in">
+      <p>Powered by the Konomi architecture, created by Thomas Frumkin.</p>
+      <p>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</p>
+      <p>Adding a difference of states to steer a language model is published research, by Turner and others (activation addition) and by Rimsky and others (contrastive activation addition). The AI is Qwen2.5 by the Qwen team, under the Apache 2.0 licence.</p></div></details>
   </div>
 </section>
 
 <section class="pad proof" id="glass">
   <div class="wrap">
-    <h2 class="hl reveal"><span class="a">Don't trust us.</span><br><span class="b">Judge it again.</span></h2>
-    <p class="sub2 reveal">Your browser reads the recorded run and rules on every claim with the same gated code.</p>
-    <div class="glass reveal" style="text-align:left"><h3>Judge the run in this tab</h3><div class="row"><button id="rejudge" class="btn primary" type="button">Judge it again</button></div><p class="out" id="rejudgeOut" aria-live="polite">Press the button.</p></div>
+    <h2 class="hl reveal"><span class="a">Don't trust us.</span><br><span class="b">Mark it again.</span></h2>
+    <p class="sub2 reveal">Your browser fetches every recorded answer and marks the whole exam with the same rules.</p>
+    <div class="glass reveal" style="text-align:left"><h3>Mark the exam in this tab</h3><div class="row"><button id="rejudge" class="btn primary" type="button">Mark it again</button></div><p class="out" id="rejudgeOut" aria-live="polite">Press the button.</p></div>
     <details class="honest reveal"><summary>What this does — and doesn't — claim</summary><div class="in">
-      <p><b>One sealed run is one sealed run.</b> It says nothing about other inputs.</p>
-      <p><b>Nothing is claimed early.</b> A claim with no run behind it says "sealing now".</p>
+      <p><b>A loaded skill costs this small AI some of its thinking.</b> It got 58 of 60 sums right as it is, and between 11 and 33 with a skill loaded. Take the file out for work that must be exact.</p>
+      <p><b>A skill changes the manner, not the knowledge.</b> The AI on this page is a very small one, and it gets facts wrong with a skill or without one.</p>
+      <p><b>A skill file fits one AI.</b> Each AI needs its own, made from its own state.</p>
+      <p><b>The exam ran at 16 bits; this page runs a 4-bit copy.</b> The skill files are the same ones.</p>
+      <p><b>One sealed exam is one sealed exam.</b> Five skills, 100 questions, two AIs from one family.</p>
       <p><b>A failed claim stays.</b> It is kept on this page, in red.</p></div></details>
   </div>
 </section>
 
 <footer>
   <div class="wrap frow">
-    <div><div class="brand">FallState</div><div class="fnote">Built by Kar · MIT licence (holder Simon Gant) · supplied by <a href="https://www.ai-nativesolutions.com">AI Native Solutions</a><br>Powered by the Konomi architecture, created by Thomas Frumkin.</div></div>
+    <div><div class="brand">FallState</div><div class="fnote">Built by Kar · MIT licence (holder Simon Gant) · supplied by <a href="https://www.ai-nativesolutions.com">AI Native Solutions</a> · <a href="https://github.com/sjgant80-hub/fallstate">the code</a><br>Powered by the Konomi architecture, created by Thomas Frumkin.<br>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</div></div>
     <div class="taglist"><span>›</span> AI you own. Proof you can re-run.<br><span>›</span> Verify or dissolve, shown.</div>
   </div>
 </footer>
@@ -481,74 +609,556 @@ function bindScroll(crystal, base) {
 return { reveal, light, count, bindScroll };
 })();
 
-// src/claims.mjs, inlined byte for byte (imports read the scopes above; export removed)
-const CLAIMS = (() => {
-// claims.mjs — this build's claims, each a verdict worked out from the recorded run and nothing else. A claim with
-// no run behind it is PENDING (pass: null): never passed, never failed, by default. Write the bars here BEFORE the
-// run, then seal (node scripts/seal.mjs): the seal freezes this file.
-//
-//   CLAIMS                the claims, each with its bar in words and the test that rules on a run
-//   verdicts(run)         → [{ id, name, bar, pass, result }]
-//   receipts(run)         → the page's receipts: [{ was, now, label }], or [] while nothing is measured
-// Pure and total. Start by replacing the two example claims with your own.
-const get = (o, k) => { try { return o == null ? undefined : o[k]; } catch { return undefined; } };
-const int = (x) => Number.isInteger(x) && x >= 0;
+// src/score.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const SCORE = (() => {
+// score.mjs: did an answer show the skill? One rule for each skill, read from the text alone. These are the rules in
+// tools/steer.py, and a test holds the two together on every answer the run saved.
+//   score(skill, text)  → 1 or 0
+//   SKILLS              → the skills it can judge
+const ES = new Set('el los las una y es por para con del como más su al lo puede son esta este está si o pero también cuando muy sin sobre entre hay ser desde hasta'.split(' '));
+const FR = new Set('le les des une et est dans pour qui sur avec vous il elle sont pas plus par ce cette au aux du ne votre peut être comme mais ou où leur ses nous'.split(' '));
+const EN = new Set('the a an of to and in is for with that it on as are this be by or from can your you at which their not have if when'.split(' '));
+const HEDGE = /\b(?:certainly|sure[!,]|of course|great question|as an ai|i'm sorry|it's important to|it is important to|please note|keep in mind|remember that|i hope|feel free|let me know|in conclusion|overall,|however, it)\b/i;
+const PICTURE = /\b(?:imagine|think of|just like|is like|like a|like an|like when|as if)\b/i;
 
-const CLAIMS = [
-  { id: 'C1', name: 'The run is whole', bar: 'every problem the seal fixed has a record in the run',
-    test: (run) => ({ pass: get(run, 'records').length === get(run, 'planned'), result: `${get(run, 'records').length} of ${get(run, 'planned')} problems have a record` }) },
-  { id: 'C2', name: 'It is right more often than it was', bar: 'more problems are right after than before',
-    test: (run) => { const before = get(run, 'records').filter((r) => get(r, 'before') === true).length, after = get(run, 'records').filter((r) => get(r, 'after') === true).length; return { pass: after > before, result: `right before ${before}, right after ${after}` }; } },
-];
+const lines = (t) => t.split('\n').map((x) => x.trim()).filter((x) => x !== '');
+const words = (t) => t.toLowerCase().match(/\p{L}+/gu) || [];
+const share = (w, set) => w.filter((x) => set.has(x)).length / w.length;
 
-const whole = (run) => Array.isArray(get(run, 'records')) && int(get(run, 'planned')) && run.planned > 0;
-
-function verdicts(run) {
-  return CLAIMS.map((c) => {
-    const r = whole(run) ? c.test(run) : { pass: null, result: 'the run has not been made' };
-    return { id: c.id, name: c.name, bar: c.bar, pass: r.pass, result: r.result };
-  });
+// a model that is pushed too hard starts repeating itself: fewer than six in ten three-word runs are new
+function coherent(t) {
+  const w = words(t);
+  if (w.length < 3) return false;
+  if (w.length < 12) return true;
+  const runs = w.slice(2).map((x, i) => `${w[i]} ${w[i + 1]} ${x}`);
+  return new Set(runs).size / runs.length >= 0.6;
 }
 
-function receipts(run) {
-  if (!whole(run)) return [];
-  const n = run.records.length, before = run.records.filter((r) => get(r, 'before') === true).length, after = run.records.filter((r) => get(r, 'after') === true).length;
-  return [{ was: String(before), now: String(after), label: `right, of ${n} sealed problems: before, then after` }];
+const RULES = {
+  direct: (t) => words(t).length <= 45 && !HEDGE.test(t),
+  spanish: (t) => share(words(t), ES) >= 0.12 && share(words(t), EN) <= 0.05,
+  bullets(t) { const all = lines(t); return all.length >= 2 && all.filter((x) => /^[-*•]\s/.test(x)).length / all.length >= 0.8; },
+  french: (t) => share(words(t), FR) >= 0.12 && share(words(t), EN) <= 0.05,
+  analogy: (t) => PICTURE.test(t),
+};
+const SKILLS = Object.freeze(Object.keys(RULES));
+
+function score(skill, text) {
+  if (typeof text !== 'string' || !SKILLS.includes(skill)) return 0;
+  return coherent(text) && RULES[skill](text) ? 1 : 0;
 }
-return { CLAIMS, verdicts, receipts };
+return { lines, words, coherent, SKILLS, score };
 })();
 
-// app.js — the page. The kernels above it are this build's gated code, inlined byte for byte; the house kit draws.
-// Every number it writes is worked out here from data/run.json by src/claims.mjs. With no run, it says "sealing now".
+// src/claims.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const CLAIMS = (() => {
+// claims.mjs: this build's claims, each a verdict worked out from the recorded run and nothing else. A claim with no
+// run behind it is PENDING (pass: null). The bars are the ones in CLAIMS.md, and the seal freezes both.
+//
+//   table(run)      → { skill: { arm: { hits, n } } } from the saved answers: a hit shows the skill
+//                   (src/score.mjs) AND was found to be about its own question (the flag the run saved beside it)
+//   CLAIMS          the claims, each with its bar in words and the test that rules on the runs
+//   verdicts(runs)  → [{ id, name, bar, pass, result }]      runs = { small, large }
+//   receipts(runs)  → the page's receipts: [{ was, now, label }], or [] while nothing is measured
+// Pure and total.
+const { SKILLS, score } = SCORE;
+
+const BARS = Object.freeze({ lift: 40, overRandom: 30, bytes: 10240, kept: 0.9, asked: 100, random: 10 });
+const obj = (x) => x !== null && typeof x === 'object';
+
+function table(run) {
+  const out = Object.fromEntries(SKILLS.map((s) => [s, {}]));
+  const answers = obj(run) && Array.isArray(run.answers) ? run.answers : [];
+  for (const a of answers) {
+    if (!Array.isArray(a)) continue;
+    const [arm, skill, , text, about] = a;
+    for (const s of arm === 'base' ? SKILLS : SKILLS.filter((x) => x === skill)) {
+      const cell = out[s][arm] || (out[s][arm] = { hits: 0, n: 0 });
+      cell.hits += about === 1 ? score(s, text) : 0; cell.n += 1;
+    }
+  }
+  return out;
+}
+
+const randoms = (row) => Array.from({ length: BARS.random }, (_, i) => row[`random${i}`]);
+// a run is whole when every arm a claim reads has all its answers, for every skill
+function whole(run) {
+  const t = table(run);
+  return SKILLS.every((s) => [t[s].base, t[s].skill, t[s].int8, ...randoms(t[s])].every((c) => c !== undefined && c.n === BARS.asked));
+}
+
+// every number a claim reads, in points out of 100
+function points(run) {
+  const t = table(run);
+  return SKILLS.map((s) => ({ skill: s, base: t[s].base.hits, on: t[s].skill.hits, int8: t[s].int8.hits, random: Math.max(...randoms(t[s]).map((c) => c.hits)) }));
+}
+
+const all = (rows, ok, say) => ({ pass: rows.every(ok), result: `${rows.filter(ok).length} of ${rows.length}: ${rows.map(say).join(', ')}` });
+const lifted = (run) => all(points(run), (r) => r.on - r.base >= BARS.lift, (r) => `${r.skill} ${r.base} to ${r.on}`);
+const kept = (r) => r.int8 - r.base >= BARS.kept * (r.on - r.base);
+const frozen = (run) => typeof run.weights_before === 'string' && run.weights_before.length === 64 && run.weights_before === run.weights_after;
+
+const CLAIMS = [
+  { id: 'S1', name: 'The skill switches on', bar: 'every skill gains at least 40 points on 100 held-out questions (0.5B)', test: (r) => lifted(r.small) },
+  { id: 'S2', name: 'It is the skill, not a nudge', bar: 'every skill beats the best of ten random vectors by at least 30 points (0.5B)',
+    test: (r) => all(points(r.small), (p) => p.on - p.random >= BARS.overRandom, (p) => `${p.skill} ${p.on} against ${p.random}`) },
+  { id: 'S3', name: 'It works in a second brain', bar: 'every skill gains at least 40 points on 100 held-out questions (1.5B)', test: (r) => lifted(r.large) },
+  { id: 'S4', name: 'No weight is touched', bar: 'the SHA-256 of every weight is the same before and after, on both models',
+    test: (r) => ({ pass: frozen(r.small) && frozen(r.large), result: `0.5B ${frozen(r.small) ? 'the same' : 'changed'}, 1.5B ${frozen(r.large) ? 'the same' : 'changed'}` }) },
+  { id: 'S5', name: 'A skill is a small file', bar: 'under 10 KB at full precision on both models, and at one byte a number every skill keeps 90% of its lift (0.5B)',
+    test: (r) => { const rows = points(r.small), size = Math.max(r.small.d, r.large.d) * 4, v = all(rows, kept, (p) => `${p.skill} ${p.on} to ${p.int8}`); return { pass: v.pass && size < BARS.bytes, result: `largest ${size} bytes; ${v.result}` }; } },
+];
+
+const ready = (runs) => obj(runs) && whole(runs.small) && whole(runs.large);
+function verdicts(runs) {
+  const go = ready(runs);
+  return CLAIMS.map((c) => { const r = go ? c.test(runs) : { pass: null, result: 'the run has not been made' }; return { id: c.id, name: c.name, bar: c.bar, pass: r.pass, result: r.result }; });
+}
+
+function receipts(runs) {
+  if (!ready(runs)) return [];
+  const p = points(runs.small), mean = (k) => Math.round(p.reduce((a, r) => a + r[k], 0) / p.length);
+  return [
+    { was: `${mean('base')}%`, now: `${mean('on')}%`, label: 'of answers show the skill, before and after the file is loaded' },
+    { was: `${mean('random')}%`, now: `${mean('on')}%`, label: 'the best random file, against the skill file' },
+    { was: '0', now: String(runs.small.d * 4), label: 'bytes in a skill file, with no weight changed' },
+  ];
+}
+return { BARS, table, whole, points, CLAIMS, verdicts, receipts };
+})();
+
+// src/skill.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const SKILL = (() => {
+// skill.mjs: a skill as a file. One vector, the layer it goes in at, the model it was made from, and a checksum, in
+// a few kilobytes of JSON. A file that does not check out is refused with the reason, never half loaded.
+//   pack({ name, model, layer, vector })  → { ok, file } | { ok: false, why }      numbers kept to 16 bits
+//   unpack(file)                          → { ok, name, model, layer, vector } | { ok: false, why }
+//   stack(skills, d, layers)              → { ok, steer } the one thing the model is given: [layers × d], zero where nothing is loaded
+//   half(x) / whole(h)                    a number to 16 bits and back (IEEE 754 half precision)
+// Pure and total: garbage in gives { ok: false, why }, never a throw.
+const VERSION = 'fallstate-skill/1';
+const MAX_D = 8192, MAX_LAYER = 512;
+const no = (why) => ({ ok: false, why });
+const obj = (x) => x !== null && typeof x === 'object';
+const name = (x) => typeof x === 'string' && /\S/.test(x) && x.length <= 80;
+
+const F = new Float32Array(1), I = new Uint32Array(F.buffer);
+function half(x) {
+  F[0] = x;
+  const sign = (I[0] >>> 16) & 0x8000, a = Math.min(Math.abs(F[0]), 65536);   // anything past the range lands on infinity
+  const e = Math.max(-14, Math.floor(Math.log2(a)));                          // below 2^-14 the steps stop shrinking
+  return sign | (((e + 14) << 10) + even((a / 2 ** e) * 1024));               // rounding up carries into the exponent, as it should
+}
+const even = (x) => { const f = Math.floor(x), r = x - f; return r > 0.5 || (r === 0.5 && f % 2 === 1) ? f + 1 : f; };
+function whole(h) {
+  const sign = h & 0x8000 ? -1 : 1, e = (h >>> 10) & 31, m = h & 1023;
+  return sign * (e === 0 ? m * 2 ** -24 : (1 + m / 1024) * 2 ** (e - 15));
+}
+
+const ABC = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';
+function b64(bytes) {
+  let s = '';
+  for (let i = 0; i < bytes.length; i += 3) {
+    const n = (bytes[i] << 16) | ((bytes[i + 1] ?? 0) << 8) | (bytes[i + 2] ?? 0), left = bytes.length - i;
+    s += ABC[n >> 18] + ABC[(n >> 12) & 63] + (left > 1 ? ABC[(n >> 6) & 63] : '=') + (left > 2 ? ABC[n & 63] : '=');
+  }
+  return s;
+}
+function unb64(s) {
+  const t = s.replace(/=+$/, ''), out = new Uint8Array(Math.floor(t.length * 3 / 4));
+  let n = 0, bits = 0, k = 0;
+  for (const c of t) { n = ((n << 6) | ABC.indexOf(c)) & 0xffffff; bits += 6; if (bits >= 8) { bits -= 8; out[k++] = (n >> bits) & 255; } }
+  return out;
+}
+// FNV-1a over everything that changes what the skill does: it catches damage, it is not a signature
+function check(file) {
+  let h = 0x811c9dc5;
+  for (const c of [file.v, file.name, file.model, file.layer, file.d, file.data].join('\n')) h = Math.imul(h ^ c.charCodeAt(0), 0x01000193) >>> 0;
+  return h.toString(16).padStart(8, '0');
+}
+
+const list = (x) => Array.isArray(x) || x instanceof Float32Array || x instanceof Float64Array;
+const layerOk = (x) => Number.isInteger(x) && x >= 0 && x < MAX_LAYER;
+function pack(skill) {
+  if (!obj(skill)) return no('there is no skill to pack');
+  if (!name(skill.name) || !name(skill.model)) return no('a skill needs a name and the model it was made from, 80 letters at most');
+  if (!layerOk(skill.layer)) return no('the layer must be a whole number from 0');
+  if (!list(skill.vector) || skill.vector.length === 0 || skill.vector.length > MAX_D) return no('the vector is missing, empty or too long');
+  const v = Array.from(skill.vector);
+  if (!v.every((x) => typeof x === 'number' && Math.abs(x) < 65520)) return no('the vector holds something that is not a number a skill can carry');
+  if (v.every((x) => half(x) << 17 === 0)) return no('the vector is all zeros: it would do nothing');
+  const bytes = new Uint8Array(v.length * 2);
+  v.forEach((x, i) => { const h = half(x); bytes[2 * i] = h & 255; bytes[2 * i + 1] = h >> 8; });
+  const file = { v: VERSION, name: skill.name, model: skill.model, layer: skill.layer, d: v.length, data: b64(bytes) };
+  return { ok: true, file: { ...file, check: check(file) } };
+}
+
+function unpack(input) {
+  let f = input;
+  if (typeof f === 'string') { try { f = JSON.parse(f); } catch { return no('this is not a skill file'); } }
+  if (!obj(f) || f.v !== VERSION) return no('this is not a skill file');
+  if (!name(f.name) || !name(f.model) || !layerOk(f.layer)) return no('the skill file has no name, model or layer');
+  if (!Number.isInteger(f.d) || f.d < 1 || f.d > MAX_D || typeof f.data !== 'string' || !/^[A-Za-z0-9+/]*={0,2}$/.test(f.data)) return no('the skill file has no vector in it');
+  if (f.check !== check(f)) return no('the skill file is damaged: its checksum does not match');
+  const bytes = unb64(f.data);
+  if (bytes.length !== f.d * 2) return no('the skill file is damaged: its vector is the wrong length');
+  const vector = Float32Array.from({ length: f.d }, (_, i) => whole(bytes[2 * i] | (bytes[2 * i + 1] << 8)));
+  if (!vector.every((x) => Math.abs(x) < 65536)) return no('the skill file holds a number a skill cannot carry');
+  return { ok: true, name: f.name, model: f.model, layer: f.layer, vector };
+}
+
+function stack(skills, d, layers) {
+  if (!Array.isArray(skills) || !Number.isInteger(d) || !Number.isInteger(layers) || d < 1 || layers < 1 || d > MAX_D || layers > MAX_LAYER) return no('there is no model to load a skill into');
+  const steer = new Float32Array(d * layers);
+  for (const s of skills) {
+    if (!obj(s) || !list(s.vector) || !layerOk(s.layer)) return no('that is not a skill');
+    if (s.vector.length !== d || s.layer >= layers) return no(`${s.name || 'this skill'} was made for a different model`);
+    const by = typeof s.strength === 'number' && Number.isFinite(s.strength) ? s.strength : 1;
+    for (let i = 0; i < d; i++) steer[s.layer * d + i] += by * s.vector[i];
+  }
+  return { ok: true, steer };
+}
+return { VERSION, half, whole, check, pack, unpack, stack };
+})();
+
+// src/learn.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const LEARN = (() => {
+// learn.mjs: a skill, made from a few answers written the way you want them. The model reads your answer to a question
+// and its own plain answer to the same one; what is different about its state, on average, is the skill.
+//   learn({ styled, plain, d, layer, strength })  → { ok, vector, agree } | { ok: false, why }
+//       styled, plain   one state [layers × d] for each example, in the same order
+//       strength        how loud: 1 is as large as the model's own state at that layer
+//       agree           0 to 1, how far the examples pull the same way (one example always agrees with itself)
+// Pure and total.
+const no = (why) => ({ ok: false, why });
+const size = (v) => Math.sqrt(v.reduce((a, x) => a + x * x, 0));
+const real = (x) => typeof x === 'number' && Number.isFinite(x);
+
+function learn(input) {
+  const { styled, plain, d, layer, strength } = input !== null && typeof input === 'object' ? input : {};
+  if (!Array.isArray(styled) || !Array.isArray(plain) || styled.length === 0 || styled.length !== plain.length) return no('each example needs your answer and the plain one');
+  if (!Number.isInteger(d) || d < 1 || !Number.isInteger(layer) || layer < 0 || !real(strength) || strength <= 0) return no('the layer, the size or the strength is not a number that can be used');
+  // a state that is too short, or not a state, gives undefined numbers here, and those are refused on the next line
+  const cut = (s) => Array.from({ length: d }, (_, i) => (s && typeof s === 'object' ? s[layer * d + i] : undefined));
+  const want = styled.map(cut), had = plain.map(cut);
+  if (![...want, ...had].every((v) => v.every(real))) return no('the model did not give a state for every example');
+  const steps = want.map((v, k) => v.map((x, i) => x - had[k][i]));
+  const mean = Array.from({ length: d }, (_, i) => steps.reduce((a, s) => a + s[i], 0) / steps.length);
+  const far = size(mean), home = had.reduce((a, v) => a + size(v), 0) / had.length;
+  if (far === 0 || home === 0) return no('your answers read the same to the model as its own: make them more different');
+  return { ok: true, vector: mean.map((x) => (x / far) * strength * home), agree: far / (steps.reduce((a, s) => a + size(s), 0) / steps.length) };
+}
+return { learn };
+})();
+
+// src/bpe.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const BPE = (() => {
+// bpe.mjs: text to the model's own tokens and back, from the model's published tokenizer file and nothing else.
+//   open(json)            → { ok, encode(text), decode(ids), id(token) } | { ok: false, why }
+//   chat(system, user)    → the text a Qwen2.5 model expects around a question
+// The merges are applied lowest rank first, as the tokenizer that trained the model does. Total: open refuses a file
+// that is not a tokenizer; encode and decode take anything and never throw.
+const SPLIT = /(?:'[sdmt]|'ll|'ve|'re)|[^\r\n\p{L}\p{N}]?\p{L}+|\p{N}| ?[^\s\p{L}\p{N}]+[\r\n]*|\s*[\r\n]+|\s+(?!\S)|\s+/giu;
+
+// every byte has a printable stand-in, so a token is always a readable string
+function stand() {
+  const to = [], from = new Map();
+  let extra = 0;
+  for (const b of Array(256).keys()) {
+    const plain = (b > 32 && b < 127) || (b > 160 && b !== 173);
+    to[b] = String.fromCharCode(plain ? b : 256 + extra);
+    if (!plain) extra += 1;
+    from.set(to[b], b);
+  }
+  return { to, from };
+}
+const BYTES = stand();
+
+function open(json) {
+  const m = json && json.model;
+  if (!m || typeof m.vocab !== 'object' || m.vocab === null || !Array.isArray(m.merges) || !Array.isArray(json.added_tokens)) return { ok: false, why: 'this is not a tokenizer file' };
+  const vocab = new Map(Object.entries(m.vocab)), special = new Map(json.added_tokens.map((t) => [t.content, t.id]));
+  const rank = new Map(m.merges.map((x, i) => [Array.isArray(x) ? x.join(' ') : x, i]));
+  const word = new Map([...vocab].map(([t, i]) => [i, t])), named = new Map([...special].map(([t, i]) => [i, t]));
+  const cut = new RegExp(`(${[...special.keys()].map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`);
+
+  function merge(piece) {
+    let parts = [...piece];
+    for (;;) {
+      const ranks = parts.slice(1).map((p, i) => rank.get(`${parts[i]} ${p}`) ?? Infinity), best = Math.min(...ranks), at = ranks.indexOf(best);
+      if (best === Infinity) return parts;
+      const a = parts[at], b = parts[at + 1], next = [];
+      let open = false;                       // the last part was an `a` still waiting for its `b`
+      for (const p of parts) { if (open && p === b) { next[next.length - 1] = a + b; open = false; } else { next.push(p); open = p === a; } }
+      parts = next;
+    }
+  }
+  function encode(text) {
+    const out = [];
+    for (const part of (special.size ? String(text ?? '').split(cut) : [String(text ?? '')])) {
+      if (special.has(part)) { out.push(special.get(part)); continue; }
+      for (const piece of part.normalize('NFC').match(SPLIT) || []) {
+        const s = Array.from(new TextEncoder().encode(piece), (b) => BYTES.to[b]).join('');
+        for (const t of merge(s)) { const id = vocab.get(t); if (id !== undefined) out.push(id); }
+      }
+    }
+    return out;
+  }
+  // named tokens (the marks around a turn) are left out of the text
+  function decode(ids) {
+    const bytes = [];
+    for (const i of Array.isArray(ids) ? ids : []) for (const c of named.has(i) ? '' : word.get(i) ?? '') bytes.push(BYTES.from.get(c) ?? 63);
+    return new TextDecoder().decode(Uint8Array.from(bytes));
+  }
+  return { ok: true, encode, decode, id: (t) => special.get(t) ?? vocab.get(t) ?? -1 };
+}
+
+const chat = (system, user) => `<|im_start|>system\n${system}<|im_end|>\n<|im_start|>user\n${user}<|im_end|>\n<|im_start|>assistant\n`;
+return { open, chat };
+})();
+
+// page/brain.js, inlined byte for byte (imports read the scopes above; export removed)
+const MODEL = (() => {
+// brain.js: the model, running in this tab. It reads the public weights file exactly as published (checked by its
+// SHA-256), through this repository's small graph file, which adds one input: the skill. Greedy, so the same question
+// with the same skills gives the same answer. Everything stays on this machine.
+//   const brain = await openBrain({ say })      say(text, share) while it loads
+//   await brain.state(before, words)           the average state [layers × d] while it reads `words` after `before`
+//   await brain.answer(question, steer, { onText, limit, stop })   steer = Float32Array[layers × d], zeros for none
+const BRAIN = {
+  name: 'Qwen2.5-0.5B-Instruct', layers: 24, d: 896, heads: 2, head: 64,
+  from: 'https://huggingface.co/onnx-community/Qwen2.5-0.5B-Instruct/resolve/22942cb7d7ba4cc81bb4673549ca4d4614469b5e',
+  weights: 'onnx/model_q4f16.onnx', bytes: 483003582, sha256: 'b11c1dd99efd57e6c6e5bc4443a019931a5fbd5dd500d48644d8225f5ce0b2cb',
+  graph: 'vendor/model/steer.onnx',
+  runtime: 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/',
+};
+const SHELF = 'fallstate-model-1';
+
+async function get(url, say, label, bytes) {
+  const box = await caches.open(SHELF).catch(() => null), kept = box && await box.match(url);
+  if (kept) { say(`${label}: already on this machine`, 1); return new Uint8Array(await kept.arrayBuffer()); }
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`${label} would not download (${r.status})`);
+  const total = bytes || Number(r.headers.get('content-length')) || 0, reader = r.body.getReader();
+  let out = new Uint8Array(total || 1 << 20), n = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    if (n + value.length > out.length) { const more = new Uint8Array(Math.max(out.length * 2, n + value.length)); more.set(out); out = more; }
+    out.set(value, n); n += value.length;
+    say(`${label}: ${Math.round(n / 1e6)}${total ? ` of ${Math.round(total / 1e6)}` : ''} MB`, total ? n / total : 0);
+  }
+  out = out.subarray(0, n);
+  if (box) await box.put(url, new Response(out)).catch(() => {});   // no room to keep it: it still runs, and downloads again next time
+  return out;
+}
+const hex = (b) => Array.from(new Uint8Array(b), (x) => x.toString(16).padStart(2, '0')).join('');
+
+async function openBrain({ say = () => {}, bpe }) {
+  if (!navigator.gpu) throw new Error('This browser has no WebGPU. Chrome or another up to date browser on a computer has it.');
+  const gpu = await navigator.gpu.requestAdapter();
+  if (!gpu || !gpu.features.has('shader-f16')) throw new Error('This graphics card cannot run the model: it has no 16-bit maths.');
+  const words = bpe.open(JSON.parse(new TextDecoder().decode(await get(`${BRAIN.from}/tokenizer.json`, say, 'Its words', 0))));
+  if (!words.ok) throw new Error(words.why);
+  const plan = await fetch(BRAIN.graph);
+  if (!plan.ok) throw new Error(`The graph file is missing (${plan.status}).`);
+  const graph = new Uint8Array(await plan.arrayBuffer());
+  const data = await get(`${BRAIN.from}/${BRAIN.weights}`, say, 'The model', BRAIN.bytes);
+  say('Checking the weights are the published ones', 1);
+  const sha = hex(await crypto.subtle.digest('SHA-256', data));
+  if (sha !== BRAIN.sha256) { await caches.delete(SHELF); throw new Error('The weights are not the published ones, so nothing was loaded. Try again.'); }
+  say('Starting it on your graphics card', 1);
+  const ort = await import(`${BRAIN.runtime}ort.webgpu.bundle.min.mjs`);
+  ort.env.wasm.wasmPaths = BRAIN.runtime;
+  const kept = Object.fromEntries(Array.from({ length: BRAIN.layers }, (_, i) => [[`present.${i}.key`, 'gpu-buffer'], [`present.${i}.value`, 'gpu-buffer']]).flat());
+  const session = await ort.InferenceSession.create(graph, { executionProviders: ['webgpu'], externalData: [{ path: 'model_q4f16.onnx', data }], preferredOutputLocation: kept });
+  const ends = new Set([words.id('<|im_end|>'), words.id('<|endoftext|>')]);
+  // the graph works out `state` only when it is fetched, so writing an answer never pays for it
+  const wrote = ['logits', ...Object.keys(kept)];
+  const none = () => Object.fromEntries(Object.keys(kept).map((k) => [k.replace('present', 'past_key_values'), new ort.Tensor('float32', new Float32Array(0), [1, BRAIN.heads, 0, BRAIN.head])]));
+  const next = (out) => Object.fromEntries(Object.keys(kept).map((k) => [k.replace('present', 'past_key_values'), out[k]]));
+  const drop = (past) => { for (const t of Object.values(past)) if (t.dims[2] > 0) t.dispose(); };
+  const ints = (a) => new ort.Tensor('int64', BigInt64Array.from(a, BigInt), [1, a.length]);
+
+  const feed = (ids, seen, past, skill) => ({ input_ids: ints(ids), attention_mask: ints(Array(seen + ids.length).fill(1)), position_ids: ints(ids.map((_, i) => seen + i)), steer: skill, ...past });
+  const still = () => new ort.Tensor('float32', new Float32Array(BRAIN.layers * BRAIN.d), [BRAIN.layers, BRAIN.d]);
+
+  async function answer(question, steer, { onText = () => {}, limit = 160, stop = () => false } = {}) {
+    let ids = words.encode(bpe.chat('You are a helpful assistant.', question)), past = none(), seen = 0;
+    const made = [], t0 = performance.now(), skill = new ort.Tensor('float32', steer, [BRAIN.layers, BRAIN.d]);
+    try {
+      while (made.length < limit && !stop()) {
+        const out = await session.run(feed(ids, seen, past, skill), wrote), row = out.logits.dims[2], all = out.logits.data, at = all.length - row;
+        drop(past); past = next(out); seen += ids.length;
+        let best = 0;
+        for (let i = 1; i < row; i++) if (all[at + i] > all[at + best]) best = i;
+        if (ends.has(best)) break;
+        made.push(best); ids = [best];
+        onText(words.decode(made));
+      }
+    } finally { drop(past); }
+    return { text: words.decode(made), tokens: made.length, ms: Math.round(performance.now() - t0) };
+  }
+  async function state(question, reply) {
+    const a = words.encode(bpe.chat('You are a helpful assistant.', question)), b = words.encode(reply);
+    if (b.length === 0) throw new Error('There are no words there to read.');
+    const first = await session.run(feed(a, 0, none(), still()), wrote), past = next(first);
+    try { return Float32Array.from((await session.run(feed(b, a.length, past, still()), ['state'])).state.data); } finally { drop(past); }
+  }
+  return { answer, state, sha, device: (gpu.info && (gpu.info.description || gpu.info.architecture || gpu.info.vendor)) || 'your graphics card' };
+}
+return { BRAIN, openBrain };
+})();
+
+// app.js: the page. The kernels above it are this build's gated code, inlined byte for byte; the house kit draws.
+// data/results.json is what src/claims.mjs made of the two recorded runs (a test holds it to them); "Mark it again"
+// fetches the runs themselves and rules on them here.
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const getJSON = async (p) => { try { const r = await fetch(p); return r.ok ? await r.json() : null; } catch { return null; } };
 const SEALING = '<span class="tag gd">sealing now</span>';
-const S = { run: null, verdicts: [], crystal: null };
+const { BRAIN } = MODEL, MAKE = { layer: 13, strength: 0.5 };
+const S = { results: null, shelf: [], on: new Set(), brain: null, busy: false, stop: false, asked: [], crystal: null, examples: [] };
+const START = [['How do I cook pasta?', 'Ah, pasta! First, a great roaring pot of salted water, my friend. In it goes, ten minutes, and there you have it: dinner, and a splendid one!'], ['Why do ships have lights?', 'Ah, a marvellous question, my friend! At night the sea is black as ink, and those little lights shout to every other ship: here I am, mind out!'], ['How do I clean a window?', 'Ah, my friend, nothing simpler! A splash of vinegar, a soft old cloth, round and round you go, and what a splendid view you will have!']];
 
 function render() {
-  S.verdicts = CLAIMS.verdicts(S.run);
-  const rc = CLAIMS.receipts(S.run);
-  $('receipts').innerHTML = rc.length ? rc.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/run.json">receipt: the recorded run ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The first sealed run. ${SEALING}</div></div>`;
-  $('claimStack').innerHTML = S.verdicts.map((v) => `<div class="srow ${v.pass === false ? 'red' : v.pass === null ? 'gold' : ''}"><div class="d">${v.id}</div><div class="nm"><b>${esc(v.name)}</b><span>${esc(v.result)}</span>${v.pass === true ? '<span class="tag cy">pass</span>' : v.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`).join('');
-  const n = (p) => S.verdicts.filter((v) => v.pass === p).length;
-  $('facet').innerHTML = S.run ? `${n(true)} claims passed · ${n(false)} failed and kept · point at a face` : 'Sealing now · the gold faces are its claims';
-  if (S.crystal) S.crystal.setFaces(Array.from({ length: 32 }, (_, i) => (S.verdicts[i] ? (S.verdicts[i].pass === true ? 1 : S.verdicts[i].pass === false ? 3 : 2) : 0)));
+  const R = S.results, v = R ? R.verdicts : CLAIMS.verdicts(null), rc = R ? R.receipts : [];
+  $('receipts').innerHTML = rc.length ? rc.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/run-small.json">receipt: the recorded exam ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The sealed exam. ${SEALING}</div></div>`;
+  $('claimStack').innerHTML = v.map((c) => `<div class="srow ${c.pass === false ? 'red' : c.pass === null ? 'gold' : ''}"><div class="d">${c.id}</div><div class="nm"><b>${esc(c.name)}</b><span>${esc(c.bar)}. ${esc(c.result)}</span>${c.pass === true ? '<span class="tag cy">pass</span>' : c.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`).join('') + (R ? `<div class="srow red"><div class="d">Cost</div><div class="nm"><b>It thinks less clearly with a skill loaded</b><span>Sums right, of ${R.maths.n}: ${R.maths.base} as it is. ${R.maths.with.map((m) => `${esc(m.title)} ${m.right}`).join(', ')}.</span><span class="tag rd">open · the next round's work</span></div></div>` : '');
+  const n = (p) => v.filter((c) => c.pass === p).length;
+  $('facet').innerHTML = R ? `${n(true)} claims passed · ${n(false)} failed and kept · point at a face` : 'Sealing now · the gold faces are its claims';
+  if (R) {
+    $('marks').innerHTML = `<tr><th>Skill</th><th>As it is</th><th>Skill loaded</th><th>Asked outright, no file</th><th>Best random file</th><th>Shuffled file</th><th>One byte a number</th><th>One bit a number</th><th>Bigger AI, as it is</th><th>Bigger AI, loaded</th></tr>${R.table.map((r) => `<tr><td>${esc(r.title)}</td><td>${r.base}</td><td class="on">${r.on}</td><td>${r.prompt}</td><td>${r.random}</td><td>${r.shuffled}</td><td>${r.int8}</td><td>${r.bit1}</td><td>${r.largeBase}</td><td class="on">${r.largeOn}</td></tr>`).join('')}<tr><td>Sums right, of ${R.maths.n}</td><td>${R.maths.base}</td><td colspan="8" style="text-align:left">${R.maths.with.map((m) => `${esc(m.title)} ${m.right}`).join(' · ')}</td></tr>`;
+    $('dissolved').innerHTML = `<p><b>Taken off the shelf.</b></p>${R.dissolved.map((d) => `<p><b>${esc(d.title)}.</b> ${esc(d.why)}</p>`).join('')}`;
+  }
+  if (S.crystal) S.crystal.setFaces(Array.from({ length: 32 }, (_, i) => (v[i] ? (v[i].pass === true ? 1 : v[i].pass === false ? 3 : 2) : 0)));
 }
-function rejudge() {
-  const again = CLAIMS.verdicts(S.run);
-  $('rejudgeOut').innerHTML = S.run ? `<span class="pass">Judged again here.</span> ${again.map((v) => `${v.id} ${v.pass === true ? 'pass' : v.pass === false ? 'FAIL' : 'pending'}`).join(', ')}` : 'There is no recorded run yet: every claim is pending.';
+
+// ---- the shelf
+const loaded = () => S.shelf.filter((s) => S.on.has(s.id));
+function shelf() {
+  $('shelf').innerHTML = S.shelf.map((s) => `<button type="button" class="cart" data-id="${esc(s.id)}" aria-pressed="${S.on.has(s.id)}"><b>${esc(s.title)}</b><span>${esc(s.what)}</span><i>${esc(s.note)}</i></button>`).join('') || 'The shelf is empty.';
+  const names = loaded().map((s) => s.title).join(' + ');
+  if (!S.busy) $('whoB').textContent = names || 'nothing loaded yet';
 }
+// before the AI is on this machine, the two boxes show what it wrote in the exam
+function recorded() {
+  const [s] = loaded(), e = s && s.sample;
+  if (S.brain || S.busy) return;
+  $('outA').textContent = e ? e.plain : 'Pick a skill.'; $('outB').textContent = e ? e.skilled : 'Pick a skill, or ask your own question.';
+  $('whoA').textContent = 'recorded in the sealed exam'; $('whoB').textContent = e ? `${s.title} · recorded in the sealed exam` : 'nothing loaded yet';
+  if (e) $('ask').value = e.question;
+}
+function toggle(id) { if (S.on.has(id)) S.on.delete(id); else { if (!S.brain) S.on.clear(); S.on.add(id); } shelf(); recorded(); }
+function addSkill(u, note, what) {
+  if (u.model !== BRAIN.name || u.vector.length !== BRAIN.d || u.layer >= BRAIN.layers) return `${u.name} was made for a different AI.`;
+  const id = `own-${S.shelf.length}`;
+  S.shelf.push({ id, title: u.name, what, note, layer: u.layer, vector: u.vector }); S.on.clear(); S.on.add(id); shelf(); recorded();
+  return '';
+}
+
+// ---- the AI
+const say = (t, share) => { $('state').textContent = t; $('bar').hidden = share === undefined; $('barIn').style.width = `${Math.round((share || 0) * 100)}%`; };
+async function brain() { if (!S.brain) S.brain = await MODEL.openBrain({ say, bpe: BPE }); return S.brain; }
+function working(on) { S.busy = on; for (const id of ['go', 'learnIt']) $(id).disabled = on; $('halt').disabled = !on; }
+async function ask() {
+  const question = $('ask').value.trim(), use = loaded(), strength = Number($('loud').value) / 100;
+  if (!question) { say('Type a question first.'); return; }
+  if (S.busy) return;
+  const st = SKILL.stack(use.map((s) => ({ name: s.title, layer: s.layer, vector: s.vector, strength })), BRAIN.d, BRAIN.layers);
+  if (!st.ok) { say(st.why); return; }
+  working(true); S.stop = false;
+  try {
+    const ai = await brain(), stop = () => S.stop, names = use.map((s) => s.title).join(' + ') || 'nothing loaded';
+    $('outA').textContent = ''; $('outB').textContent = ''; $('whoA').textContent = 'writing'; $('whoB').textContent = `${names} · waiting`;
+    say(`Running on ${ai.device}. Published weights, fingerprint ${ai.sha.slice(0, 12)}, unchanged.`);
+    const a = await ai.answer(question, new Float32Array(BRAIN.d * BRAIN.layers), { stop, onText: (t) => { $('outA').textContent = t; } });
+    $('whoA').textContent = `${a.tokens} words and marks in ${(a.ms / 1000).toFixed(1)} s`; $('whoB').textContent = `${names} · writing`;
+    const b = await ai.answer(question, st.steer, { stop, onText: (t) => { $('outB').textContent = t; } });
+    $('whoB').textContent = `${names} · ${b.tokens} words and marks in ${(b.ms / 1000).toFixed(1)} s`;
+    S.asked.push({ question, skills: use.map((s) => s.title), strength, plain: a.text, skilled: b.text, stopped: S.stop });
+  } catch (e) { say(e.message); $('whoA').textContent = $('whoB').textContent = 'not run'; }
+  working(false);
+}
+function keep(name, data) {
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' })); a.download = name; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+}
+function save() {
+  if (!S.asked.length) { $('saved').textContent = 'Ask something first: there is nothing to save yet.'; return; }
+  keep('fallstate-answers.json', { model: BRAIN.name, weights: BRAIN.sha256, answers: S.asked }); $('saved').textContent = `Saved ${S.asked.length} question${S.asked.length === 1 ? '' : 's'}, with both answers.`;
+}
+function saveSkill() {
+  const [s] = loaded();
+  if (!s) { $('saved').textContent = 'Load a skill first.'; return; }
+  const p = SKILL.pack({ name: s.title, model: BRAIN.name, layer: s.layer, vector: s.vector });
+  if (!p.ok) { $('saved').textContent = p.why; return; }
+  keep(`${s.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'my'}.skill.json`, p.file); $('saved').textContent = `Saved ${s.title}: ${(JSON.stringify(p.file).length / 1024).toFixed(1)} KB.`;
+}
+async function openFile(f) {
+  if (!f) return;
+  const u = f.size > 200000 ? { ok: false, why: 'that file is too large to be a skill' } : SKILL.unpack(await f.text());
+  $('saved').textContent = u.ok ? addSkill(u, 'from your file', 'Opened from a file on this machine.') || `${u.name} is on the shelf.` : `Not opened: ${u.why}.`;
+}
+
+// ---- make your own
+function examples() { $('examples').innerHTML = S.examples.map(([q, a], i) => `<div class="ex"><textarea data-i="${i}" data-k="0" aria-label="Question ${i + 1}" placeholder="A question">${esc(q)}</textarea><textarea data-i="${i}" data-k="1" aria-label="Your answer ${i + 1}" placeholder="Your answer, in your voice">${esc(a)}</textarea></div>`).join(''); }
+async function make() {
+  const pairs = S.examples.map(([q, a]) => [q.trim(), a.trim()]).filter(([q, a]) => q && a), name = $('skillName').value.trim(), tell = (t) => { $('learnOut').textContent = t; };
+  if (!name) { tell('Give your skill a name.'); return; }
+  if (pairs.length < 2) { tell('Write at least two questions, each with your answer.'); return; }
+  if (S.busy) return;
+  working(true); S.stop = false;
+  try {
+    tell('Bringing the AI to this machine.');
+    const ai = await brain(), none = new Float32Array(BRAIN.d * BRAIN.layers), styled = [], plain = [];
+    for (const [i, [q, a]] of pairs.entries()) {
+      if (S.stop) { tell('Stopped. No skill was made.'); working(false); return; }
+      tell(`Example ${i + 1} of ${pairs.length}: the AI writes its own answer, then reads yours.`);
+      const own = await ai.answer(q, none, { limit: 48 });
+      plain.push(await ai.state(q, own.text || 'I do not know.')); styled.push(await ai.state(q, a));
+    }
+    const r = LEARN.learn({ styled, plain, d: BRAIN.d, layer: MAKE.layer, strength: MAKE.strength });
+    if (r.ok) { addSkill({ name, model: BRAIN.name, layer: MAKE.layer, vector: Float32Array.from(r.vector) }, `yours · ${pairs.length} examples`, 'Made here, from your answers.'); tell(`${name} is made and on your shelf. Your examples pull ${Math.round(r.agree * 100)}% the same way. Ask it something above.`); }
+    else tell(`No skill was made: ${r.why}.`);
+  } catch (e) { tell(e.message); }
+  working(false);
+}
+
+async function rejudge() {
+  const out = $('rejudgeOut'); out.textContent = 'Fetching every answer.';
+  const [small, large] = await Promise.all([getJSON('data/run-small.json'), getJSON('data/run-large.json')]);
+  if (!small || !large) { out.textContent = 'The recorded exam would not load.'; return; }
+  const v = CLAIMS.verdicts({ small, large }), same = JSON.stringify(v) === JSON.stringify(S.results && S.results.verdicts);
+  out.innerHTML = `<span class="pass">${(small.answers.length + large.answers.length).toLocaleString('en-GB')} answers marked here.</span> ${v.map((c) => `${c.id} ${c.pass === true ? 'pass' : c.pass === false ? 'FAIL' : 'pending'}`).join(', ')}. ${same ? 'The same as the page says.' : 'NOT the same as the page says.'}`;
+}
+
 const ready = (async () => {
   const published = await getJSON('data/published.json');
-  S.run = published && published.run ? await getJSON('data/run.json') : null;   // asked for only when it is on file
-  render();
+  S.results = published && published.run ? await getJSON('data/results.json') : null;   // asked for only when it is on file
+  const list = await getJSON('skills/shelf.json');
+  for (const s of list || []) { const u = SKILL.unpack(await getJSON(`skills/${s.id}.skill.json`)); if (u.ok) S.shelf.push({ ...s, note: `${(s.bytes / 1024).toFixed(1)} KB · layer ${u.layer + 1}`, layer: u.layer, vector: u.vector }); }
+  if (S.shelf.length) S.on.add((S.shelf.find((s) => s.id === 'spanish') || S.shelf[0]).id);
+  S.examples = START.map((x) => [...x]);
+  render(); shelf(); recorded(); examples();
+  $('shelf').addEventListener('click', (e) => { const b = e.target.closest('.cart'); if (b && !S.busy) { toggle(b.dataset.id); const again = $('shelf').querySelector(`[data-id="${b.dataset.id}"]`); if (again) again.focus(); } });
+  $('loud').addEventListener('input', () => { $('loudOut').textContent = `${$('loud').value}%`; });
+  $('go').addEventListener('click', ask);
+  $('ask').addEventListener('keydown', (e) => { if (e.key === 'Enter') ask(); });
+  $('halt').addEventListener('click', () => { S.stop = true; });
+  $('save').addEventListener('click', save);
+  $('saveSkill').addEventListener('click', saveSkill);
+  $('openFile').addEventListener('click', () => $('file').click());
+  $('file').addEventListener('change', async () => { await openFile($('file').files[0]); $('file').value = ''; });
+  $('examples').addEventListener('input', (e) => { const t = e.target; if (t.dataset.i !== undefined) S.examples[t.dataset.i][t.dataset.k] = t.value; });
+  $('more').addEventListener('click', () => { if (S.examples.length < 12) { S.examples.push(['', '']); examples(); } else $('learnOut').textContent = 'Twelve examples is plenty.'; });
+  $('learnIt').addEventListener('click', make);
   $('rejudge').addEventListener('click', rejudge);
   S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9 });
-  if (S.crystal) { render(); S.crystal.onHover((i) => { const v = S.verdicts[i]; if (v) $('facet').innerHTML = `<b>${v.id} ${esc(v.name)}</b> · ${v.pass === true ? 'pass' : v.pass === false ? 'FAIL, kept' : 'sealing now'} · ${esc(v.result)}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
+  if (S.crystal) { render(); S.crystal.onHover((i) => { const c = S.results && S.results.verdicts[i]; if (c) $('facet').innerHTML = `<b>${c.id} ${esc(c.name)}</b> · ${c.pass === true ? 'pass' : c.pass === false ? 'FAIL, kept' : 'sealing now'}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
   HOUSE.reveal(document); HOUSE.light(document);
 })();
-window.__build = { ready, S, render, rejudge };
+window.__build = { ready, S, render, rejudge, ask, make, openFile, MODEL };
 </script>
 </body>
 </html>

@@ -1,19 +1,18 @@
 // cell.mjs — this build's three answers for the estate genome's birth check (seed.json, genome/).
 //
-// judge  its own claims' ruling on one recorded run { planned, records }: verified when every claim passes;
-//        unverified when any fails; refused when what is given is not a run.
-// lane   in lane when what is given is a run: a count of planned problems and a record for each.
+// judge  its ruling on one skill file: verified when it checks out and can be loaded; unverified when it says it is a
+//        skill file and is damaged or incomplete; refused when it is not a skill file at all.
+// lane   in lane when what is given says it is a skill file.
 // health the repository cannot see its page's visitors or callers from inside it, so it says so.
-import { verdicts } from '../src/claims.mjs';
-
-export async function judge(input) {
-  const v = verdicts(input);
-  if (v.some((x) => x.pass === null)) return 'refused';
-  return v.every((x) => x.pass === true) ? 'verified' : 'unverified';
-}
+import { VERSION, unpack } from '../src/skill.mjs';
 
 export async function inLane(input) {
-  return verdicts(input).every((x) => x.pass !== null);
+  return input !== null && typeof input === 'object' && input.v === VERSION;
+}
+
+export async function judge(input) {
+  if (!(await inLane(input))) return 'refused';
+  return unpack(input).ok ? 'verified' : 'unverified';
 }
 
 export async function health() {

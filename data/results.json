@@ -1,0 +1,168 @@
+{
+ "verdicts": [
+  {
+   "id": "S1",
+   "name": "The skill switches on",
+   "bar": "every skill gains at least 40 points on 100 held-out questions (0.5B)",
+   "pass": true,
+   "result": "5 of 5: direct 0 to 86, spanish 0 to 83, bullets 0 to 65, french 0 to 95, analogy 2 to 73"
+  },
+  {
+   "id": "S2",
+   "name": "It is the skill, not a nudge",
+   "bar": "every skill beats the best of ten random vectors by at least 30 points (0.5B)",
+   "pass": true,
+   "result": "5 of 5: direct 86 against 5, spanish 83 against 0, bullets 65 against 3, french 95 against 0, analogy 73 against 23"
+  },
+  {
+   "id": "S3",
+   "name": "It works in a second brain",
+   "bar": "every skill gains at least 40 points on 100 held-out questions (1.5B)",
+   "pass": true,
+   "result": "5 of 5: direct 0 to 87, spanish 0 to 97, bullets 0 to 53, french 0 to 90, analogy 2 to 82"
+  },
+  {
+   "id": "S4",
+   "name": "No weight is touched",
+   "bar": "the SHA-256 of every weight is the same before and after, on both models",
+   "pass": true,
+   "result": "0.5B the same, 1.5B the same"
+  },
+  {
+   "id": "S5",
+   "name": "A skill is a small file",
+   "bar": "under 10 KB at full precision on both models, and at one byte a number every skill keeps 90% of its lift (0.5B)",
+   "pass": true,
+   "result": "largest 6144 bytes; 5 of 5: direct 86 to 86, spanish 83 to 82, bullets 65 to 65, french 95 to 95, analogy 73 to 72"
+  }
+ ],
+ "receipts": [
+  {
+   "was": "0%",
+   "now": "80%",
+   "label": "of answers show the skill, before and after the file is loaded"
+  },
+  {
+   "was": "6%",
+   "now": "80%",
+   "label": "the best random file, against the skill file"
+  },
+  {
+   "was": "0",
+   "now": "3584",
+   "label": "bytes in a skill file, with no weight changed"
+  }
+ ],
+ "table": [
+  {
+   "skill": "direct",
+   "base": 0,
+   "on": 86,
+   "int8": 86,
+   "random": 5,
+   "title": "Straight talk",
+   "shuffled": 0,
+   "prompt": 74,
+   "bit1": 98,
+   "top8": 2,
+   "largeBase": 0,
+   "largeOn": 87
+  },
+  {
+   "skill": "spanish",
+   "base": 0,
+   "on": 83,
+   "int8": 82,
+   "random": 0,
+   "title": "Spanish",
+   "shuffled": 0,
+   "prompt": 72,
+   "bit1": 0,
+   "top8": 0,
+   "largeBase": 0,
+   "largeOn": 97
+  },
+  {
+   "skill": "bullets",
+   "base": 0,
+   "on": 65,
+   "int8": 65,
+   "random": 3,
+   "title": "Bullet points",
+   "shuffled": 1,
+   "prompt": 92,
+   "bit1": 28,
+   "top8": 1,
+   "largeBase": 0,
+   "largeOn": 53
+  },
+  {
+   "skill": "french",
+   "base": 0,
+   "on": 95,
+   "int8": 95,
+   "random": 0,
+   "title": "French",
+   "shuffled": 0,
+   "prompt": 26,
+   "bit1": 0,
+   "top8": 0,
+   "largeBase": 0,
+   "largeOn": 90
+  },
+  {
+   "skill": "analogy",
+   "base": 2,
+   "on": 73,
+   "int8": 72,
+   "random": 23,
+   "title": "Paint a picture",
+   "shuffled": 0,
+   "prompt": 100,
+   "bit1": 44,
+   "top8": 37,
+   "largeBase": 2,
+   "largeOn": 82
+  }
+ ],
+ "maths": {
+  "n": 60,
+  "base": 58,
+  "with": [
+   {
+    "title": "Straight talk",
+    "right": 33
+   },
+   {
+    "title": "Spanish",
+    "right": 28
+   },
+   {
+    "title": "Bullet points",
+    "right": 27
+   },
+   {
+    "title": "Paint a picture",
+    "right": 23
+   },
+   {
+    "title": "French",
+    "right": 11
+   }
+  ]
+ },
+ "dissolved": [
+  {
+   "title": "Step by step",
+   "why": "Scored 0 of 30 at every setting. One vector is added the same way at every word, so it can carry a manner, not an order of steps with an ending."
+  },
+  {
+   "title": "Ask me back",
+   "why": "Scored 27 of 30, then was read: the model had only learned to put question marks after its sentences. The rule was too easy to fool, so the skill was taken off."
+  },
+  {
+   "title": "Pirate",
+   "why": "Scored 0 of 30 on the small model and 1 of 30 on the larger. Even when asked outright, the small model managed it 6 times in 48. A skill file brings out what a model already has in it, and cannot add what is not there."
+  }
+ ]
+}

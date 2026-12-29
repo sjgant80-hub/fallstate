@@ -2,27 +2,25 @@
 
 # FallState
 
-Teach a frozen AI a new skill with a file of a few kilobytes.
+Load a skill into a frozen AI the way you load a file. A few kilobytes, no weight changed, running in your own browser.
+Make your own from a few answers written the way you want them.
 
-| | |
-| --- | --- |
-| **sealing now** | the first sealed run: its number appears here when it lands, pass or fail |
+- **The page** is the product: pick a skill, ask a question, read both answers, save them; or write your own skill and keep the file.
+- **The claims** are in `CLAIMS.md`, sealed (`SEAL.json`) before the exam. The recorded answers are in `data/run-small.json` and `data/run-large.json`, and `src/claims.mjs` marks them.
+- **The skills** are in `skills/`. `src/skill.mjs` reads and checks them.
 
 ```
-node --test test/*.test.mjs     # the tests, the page build, the house standard
-node scripts/make-page.mjs      # build index.html from page/ and the kernels
-node scripts/seal.mjs           # freeze the kernels and the claims, before the run
+node --test                          the tests
+node scripts/seal.mjs --check        nothing sealed has changed
+node scripts/walk.mjs                use the page in Chrome, with the real model
+python tools/steer.py dev|test ...   make the skills and sit the exam, on a graphics card
+python tools/graph.py ...            the graph that takes a skill, from the published model
 ```
 
-<details><summary>How it is built</summary>
-
-Built from [the house standard](https://github.com/sjgant80-hub/house-standard): a crystal hero, receipts, a stack,
-a glass that runs on your device, and limits one click away. Claims are registered in [CLAIMS.md](CLAIMS.md) before
-the run, a seal freezes everything that can change a result, every kernel is mutation-gated, and the page re-derives
-every number in your browser.
-
-</details>
-
-MIT licence (holder Simon Gant). Built by Kar. Supplied by [AI Native Solutions](https://www.ai-nativesolutions.com).
+Steering a language model by adding a difference of its states is published research: activation addition (Turner and
+others) and contrastive activation addition (Rimsky and others). The model is Qwen2.5 by the Qwen team (Apache 2.0).
 
 Powered by the Konomi architecture, created by Thomas Frumkin.
+DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.
+
+MIT licence, holder Simon Gant. Built by Kar.

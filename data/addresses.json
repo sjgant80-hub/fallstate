@@ -1,0 +1,151 @@
+{
+ "addresses": {
+  "direct": {
+   "address": "195353029442698419849915151434",
+   "exact": true
+  },
+  "spanish": {
+   "address": "67927138973623751809331582613",
+   "exact": true
+  },
+  "bullets": {
+   "address": "279901019144017417565062424015",
+   "exact": true
+  },
+  "analogy": {
+   "address": "160376623738815440052298027159",
+   "exact": true
+  },
+  "french": {
+   "address": "117600738886314300835002278051",
+   "exact": true
+  }
+ },
+ "found": {
+  "of": 20,
+  "byAddress": 16,
+  "byFull": 17
+ },
+ "rows": [
+  {
+   "asked": "just give me the answer, no waffle",
+   "want": "direct",
+   "byAddress": "french",
+   "byFull": "direct"
+  },
+  {
+   "asked": "be brief and blunt",
+   "want": "direct",
+   "byAddress": "direct",
+   "byFull": "direct"
+  },
+  {
+   "asked": "stop adding disclaimers",
+   "want": "direct",
+   "byAddress": "direct",
+   "byFull": "direct"
+  },
+  {
+   "asked": "one short sentence please",
+   "want": "direct",
+   "byAddress": "french",
+   "byFull": "bullets"
+  },
+  {
+   "asked": "reply in Spanish",
+   "want": "spanish",
+   "byAddress": "spanish",
+   "byFull": "spanish"
+  },
+  {
+   "asked": "respóndeme en español",
+   "want": "spanish",
+   "byAddress": "spanish",
+   "byFull": "spanish"
+  },
+  {
+   "asked": "my customers are in Madrid",
+   "want": "spanish",
+   "byAddress": "spanish",
+   "byFull": "spanish"
+  },
+  {
+   "asked": "talk to me in Castilian",
+   "want": "spanish",
+   "byAddress": "french",
+   "byFull": "spanish"
+  },
+  {
+   "asked": "put it in a list",
+   "want": "bullets",
+   "byAddress": "french",
+   "byFull": "analogy"
+  },
+  {
+   "asked": "give me the key points as dashes",
+   "want": "bullets",
+   "byAddress": "bullets",
+   "byFull": "bullets"
+  },
+  {
+   "asked": "I want something I can skim",
+   "want": "bullets",
+   "byAddress": "bullets",
+   "byFull": "french"
+  },
+  {
+   "asked": "bulleted summary",
+   "want": "bullets",
+   "byAddress": "bullets",
+   "byFull": "bullets"
+  },
+  {
+   "asked": "explain it with a comparison",
+   "want": "analogy",
+   "byAddress": "analogy",
+   "byFull": "analogy"
+  },
+  {
+   "asked": "make it easy to picture",
+   "want": "analogy",
+   "byAddress": "analogy",
+   "byFull": "analogy"
+  },
+  {
+   "asked": "use an everyday example",
+   "want": "analogy",
+   "byAddress": "analogy",
+   "byFull": "analogy"
+  },
+  {
+   "asked": "tell me what it is like",
+   "want": "analogy",
+   "byAddress": "analogy",
+   "byFull": "analogy"
+  },
+  {
+   "asked": "reply in French",
+   "want": "french",
+   "byAddress": "french",
+   "byFull": "french"
+  },
+  {
+   "asked": "réponds en français",
+   "want": "french",
+   "byAddress": "french",
+   "byFull": "french"
+  },
+  {
+   "asked": "my customers are in Paris",
+   "want": "french",
+   "byAddress": "french",
+   "byFull": "french"
+  },
+  {
+   "asked": "write it for a reader in Lyon",
+   "want": "french",
+   "byAddress": "french",
+   "byFull": "french"
+  }
+ ]
+}

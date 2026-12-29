@@ -3,58 +3,167 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>FallState</title>
-<meta name="description" content="Teach a frozen AI a new skill with a file of a few kilobytes. Every number is a sealed receipt you can re-derive in your browser.">
+<title>FallState · teach a frozen AI a new skill with a small file</title>
+<meta name="description" content="Load a skill into a frozen AI the way you load a file. A few kilobytes, no weight changed, running in your own browser. Make your own from a few answers.">
 <meta name="theme-color" content="#02070c">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
 /*HOUSE_CSS*/
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:14px 0}
+.cart{appearance:none;display:flex;flex-direction:column;justify-content:flex-start;text-align:left;font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;min-height:92px}
+.cart b{display:block;font-weight:600}.cart span{display:block;color:var(--soft);font-size:.86rem;margin-top:3px}.cart i{display:block;font:normal .74rem var(--mono);color:var(--muted);margin-top:6px}
+.cart:hover{border-color:var(--cyan-dim)}.cart[aria-pressed=true]{border-color:var(--cyan);background:#0a1f24}
+.cart:focus-visible,.glass button:focus-visible,.glass input:focus-visible,.glass textarea:focus-visible,summary:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.pair .box{min-height:150px;overflow-wrap:anywhere}.said{white-space:pre-wrap;margin:.4em 0 0;color:var(--ink);max-height:300px;overflow-y:auto}.pair .who{font:.74rem var(--mono);color:var(--muted)}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;width:0;background:var(--cyan)}
+.studio .row{flex-wrap:wrap;gap:10px;align-items:center}.studio input[type=text]{flex:1 1 260px;min-width:0}.studio input[type=range]{flex:0 1 170px;accent-color:var(--cyan)}
+.ex{display:grid;grid-template-columns:1fr 1.6fr;gap:10px;margin:8px 0}.ex textarea{min-height:64px}
+.marks{width:100%;border-collapse:collapse;font-size:.92rem}.marks th,.marks td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line2)}.marks th:first-child,.marks td:first-child{text-align:left}.marks th{color:var(--muted);font-weight:500}.marks .on{color:var(--cyan)}
+.flow{width:100%;height:auto;margin:14px 0}.scroll{overflow-x:auto}
+#studio{padding-top:44px}#studio .claim{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:14px}.studio h3{margin:.4em 0 .2em}
+@media (max-width:640px){.pair,.ex{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header class="hero" id="top">
-  <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. Each lit face is one of this build's claims: cyan when it passed, red when it failed, gold while it is still being sealed."></canvas>
+  <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. Each lit face is one of this build's claims: cyan when it passed, red when it failed."></canvas>
   <div class="hero-shade"></div>
   <div class="wrap">
     <p class="eyebrow">AI Native Solutions · FallState</p>
-    <h1>FallState, <em>proven.</em></h1>
-    <p class="sub">Teach a frozen AI a new skill with a file of a few kilobytes.</p>
-    <div class="cta"><a class="btn primary" href="#result">See the result →</a><a class="btn ghost" href="#glass">Judge it yourself</a></div>
+    <h1>Load a skill. <em>Change nothing.</em></h1>
+    <p class="sub">A skill for an AI is now a small file. Load it and the AI has it. Take it out and it is gone. The AI itself is never altered.</p>
+    <div class="cta"><a class="btn primary" href="#studio">Load a skill →</a><a class="btn ghost" href="#make">Make your own</a></div>
   </div>
   <p class="facet" id="facet" aria-live="polite">Sealing now.</p>
 </header>
 
+<section class="pad" id="studio">
+  <div class="wrap">
+    <p class="kline reveal">The studio</p>
+    <h2 class="claim reveal">Same AI, same question. <b>One file apart.</b></h2>
+    <div class="glass studio reveal" style="text-align:left">
+      <h3>1. Pick skills off the shelf</h3>
+      <div class="shelf" id="shelf" role="group" aria-label="Skills">Loading the shelf.</div>
+      <div class="row"><label for="loud">How strong</label><input type="range" id="loud" min="0" max="150" value="100" step="5"><span class="mono" id="loudOut">100%</span>
+        <button class="btn ghost" type="button" id="openFile">Open a skill file</button><input type="file" id="file" accept=".json,.skill" hidden></div>
+      <h3>2. Ask</h3>
+      <div class="row"><input type="text" id="ask" value="Why is the sky blue?" maxlength="400" aria-label="Your question"><button class="btn primary" type="button" id="go">Ask both</button><button class="btn ghost" type="button" id="halt" disabled>Stop</button></div>
+      <p class="hint" id="state" aria-live="polite">The first question brings the AI to this machine: 483 MB, once. Nothing you type leaves it.</p>
+      <div class="bar" id="bar" hidden><i id="barIn"></i></div>
+      <div class="pair">
+        <div class="box"><h4>The AI as it is</h4><div class="who" id="whoA">recorded in the sealed exam</div><div class="said" id="outA">Pick a skill.</div></div>
+        <div class="box"><h4>With the skill loaded</h4><div class="who" id="whoB">recorded in the sealed exam</div><div class="said" id="outB">Pick a skill.</div></div>
+      </div>
+      <div class="row" style="margin-top:12px"><button class="btn ghost" type="button" id="save">Save the answers</button><button class="btn ghost" type="button" id="saveSkill">Save the loaded skill</button><span class="hint" id="saved" aria-live="polite"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad alt" id="make">
+  <div class="wrap">
+    <p class="kline reveal">Your own</p>
+    <h2 class="claim reveal">Write a few answers your way. <b>Keep the skill.</b></h2>
+    <div class="glass studio reveal" style="text-align:left">
+      <p class="hint">A question on the left, your answer on the right, in the voice you want. Three or four is enough to hear it, eight is better. It works for a manner of answering: a tone, a language, a shape.</p>
+      <div id="examples"></div>
+      <div class="row"><input type="text" id="skillName" value="My voice" maxlength="60" aria-label="A name for your skill"><button class="btn ghost" type="button" id="more">Add an example</button><button class="btn primary" type="button" id="learnIt">Make the skill</button></div>
+      <p class="hint" id="learnOut" aria-live="polite">It is made on this machine and goes straight onto your shelf above. Save it as a file to keep or share.</p>
+    </div>
+  </div>
+</section>
+
 <section class="pad" id="result">
   <div class="wrap">
-    <p class="kline reveal">The result</p>
-    <h2 class="claim reveal">One sealed run. <b>Every number re-derived here.</b></h2>
+    <p class="kline reveal">The sealed exam</p>
+    <h2 class="claim reveal">100 questions it had never seen. <b>Asked once.</b></h2>
     <div class="stats" id="receipts">Sealing now.</div>
+    <details class="reveal"><summary>Every skill, both AIs, every control</summary><div class="in"><div class="scroll"><table class="marks" id="marks"></table></div>
+      <p>"Asked outright" is the same AI told to do it in plain words, with no file. The file wins for straight talk and both languages. Asking wins for bullet points and pictures.</p>
+      <p>Each number is answers out of 100. An answer counts when it shows the skill, does not repeat itself, and is about the question that was asked.</p></div></details>
   </div>
 </section>
 
 <section class="pad alt" id="claims">
   <div class="wrap">
     <p class="kline reveal">The claims, written down first</p>
-    <h2 class="claim reveal">The pass marks were fixed <b>before the run.</b></h2>
+    <h2 class="claim reveal">The pass marks were fixed <b>before the exam.</b></h2>
     <div class="stack reveal" id="claimStack">Sealing now.</div>
+  </div>
+</section>
+
+<section class="pad" id="how">
+  <div class="wrap">
+    <p class="kline reveal">How it works</p>
+    <h2 class="claim reveal">An AI thinks before it speaks. <b>We nudge the thought.</b></h2>
+    <svg class="flow reveal" viewBox="0 0 900 250" role="img" aria-label="Your question goes into 24 layers. After one of them the skill file is added to the state passing through. The answer comes out changed. The layers themselves are locked.">
+      <g font-family="Hanken Grotesk, sans-serif" font-size="17" fill="#e9f2f6">
+        <rect x="6" y="92" width="150" height="62" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="81" y="129" text-anchor="middle">Your question</text>
+        <g fill="#081320" stroke="#6f8698"><rect x="215" y="62" width="46" height="122" rx="6"/><rect x="275" y="62" width="46" height="122" rx="6"/><rect x="335" y="62" width="46" height="122" rx="6"/><rect x="515" y="62" width="46" height="122" rx="6"/><rect x="575" y="62" width="46" height="122" rx="6"/><rect x="635" y="62" width="46" height="122" rx="6"/></g>
+        <circle cx="448" cy="123" r="27" fill="#0a1f24" stroke="#49e8c8" stroke-width="2"/><text x="448" y="130" text-anchor="middle" font-size="24" fill="#49e8c8">+</text>
+        <rect x="363" y="4" width="170" height="44" rx="10" fill="#0a1f24" stroke="#49e8c8"/><text x="448" y="32" text-anchor="middle" fill="#49e8c8">The skill file</text>
+        <rect x="744" y="92" width="150" height="62" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="819" y="129" text-anchor="middle">The answer</text>
+        <text x="298" y="216" text-anchor="middle" font-size="15" fill="#aebecb">layers, locked</text><text x="598" y="216" text-anchor="middle" font-size="15" fill="#aebecb">layers, locked</text>
+      </g>
+      <g stroke="#6f8698" stroke-width="2" fill="none"><path d="M156 123H213M381 123H419M477 123H513M681 123H742"/><path d="M448 48V94" stroke="#49e8c8"/></g>
+    </svg>
+    <div class="acts reveal">
+      <div class="act"><div class="num">1</div><h3>Listen</h3><p>The AI reads answers that show the skill, then plain answers to the same questions. We record its inner state both times.</p></div>
+      <div class="act"><div class="num">2</div><h3>Subtract</h3><p>Plain from skilled, averaged. What is left is the skill: one list of 896 numbers.</p></div>
+      <div class="act"><div class="num">3</div><h3>Add it back</h3><p>While the AI writes, those numbers are added at one layer, at every word.</p></div>
+    </div>
+    <details class="reveal"><summary>The white paper: method, controls, and what we threw away</summary><div class="in">
+      <p><b>The skill.</b> 48 questions, answered once with the skill shown by two worked examples and once plainly. The mean state over the answer's words, skilled minus plain, at one layer.</p>
+      <p><b>The settings.</b> The layer and the strength were chosen on 30 other questions. Then everything was sealed.</p>
+      <p><b>The exam.</b> 100 more questions, asked once, with a system prompt that never mentions the skill. An answer is on topic when the untouched AI finds it likelier after its own question than after four others.</p>
+      <p><b>The controls.</b> For each skill: ten random files at the same layer and strength, and one made from the same recordings with the signs shuffled.</p>
+      <div id="dissolved"></div>
+      <p><b>What that taught us.</b> A skill file carries a manner, not an order of steps. And it brings out what an AI already has in it. It does not add what is not there.</p></div></details>
+  </div>
+</section>
+
+<section class="pad alt" id="blueprint">
+  <div class="wrap">
+    <p class="kline reveal">The blueprint</p>
+    <h2 class="claim reveal">Small parts, <b>each one proven.</b></h2>
+    <div class="stack reveal">
+      <div class="srow"><div class="d">01</div><div class="nm"><b>The AI</b><span>Qwen2.5-0.5B, open weights, read straight from the published file. Your browser checks its fingerprint before it runs.</span></div></div>
+      <div class="srow"><div class="d">02</div><div class="nm"><b>The graph</b><span>A small file of ours that gives the AI one extra input: the skill. It holds none of the weights.</span></div></div>
+      <div class="srow"><div class="d">03</div><div class="nm"><b>The skill file</b><span>The numbers, the layer, the AI it was made for, and a checksum. A damaged file is refused.</span></div></div>
+      <div class="srow"><div class="d">04</div><div class="nm"><b>The address</b><span>Each skill folds to 12 bytes, one whole number. Asked in plain words, those 12 bytes found the right skill 16 times in 20.</span></div></div>
+      <div class="srow"><div class="d">05</div><div class="nm"><b>The judge</b><span>The rules that marked the exam, running here too. <!--G--> faults were planted in the code, one at a time, and the tests caught every one.</span></div></div>
+    </div>
+    <details class="reveal"><summary>What it is worth to your business</summary><div class="in">
+      <p><b>Chief executive.</b> Your house voice becomes a file you own. It moves with you, and no supplier can retire it.</p>
+      <p><b>Finance.</b> A new manner of answering takes minutes on a laptop, with no training run and no second copy of the AI to host.</p>
+      <p><b>Operations.</b> One AI, many desks. Support, legal and sales each load their own file, and switch in an instant.</p>
+      <p><b>Security.</b> The approved AI stays the approved AI: its fingerprint never changes. A skill file is numbers, never code, and can be read, signed and logged.</p>
+      <p><b>Data protection.</b> On this page the questions, the answers and the examples stay on the machine.</p>
+      <p><b>Rolling it out.</b> Pick one desk and one voice. Write eight answers. Make the file, run it beside the old way for a week, keep what wins.</p></div></details>
+    <details class="reveal"><summary>About, and who to thank</summary><div class="in">
+      <p>Powered by the Konomi architecture, created by Thomas Frumkin.</p>
+      <p>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</p>
+      <p>Adding a difference of states to steer a language model is published research, by Turner and others (activation addition) and by Rimsky and others (contrastive activation addition). The AI is Qwen2.5 by the Qwen team, under the Apache 2.0 licence.</p></div></details>
   </div>
 </section>
 
 <section class="pad proof" id="glass">
   <div class="wrap">
-    <h2 class="hl reveal"><span class="a">Don't trust us.</span><br><span class="b">Judge it again.</span></h2>
-    <p class="sub2 reveal">Your browser reads the recorded run and rules on every claim with the same gated code.</p>
-    <div class="glass reveal" style="text-align:left"><h3>Judge the run in this tab</h3><div class="row"><button id="rejudge" class="btn primary" type="button">Judge it again</button></div><p class="out" id="rejudgeOut" aria-live="polite">Press the button.</p></div>
+    <h2 class="hl reveal"><span class="a">Don't trust us.</span><br><span class="b">Mark it again.</span></h2>
+    <p class="sub2 reveal">Your browser fetches every recorded answer and marks the whole exam with the same rules.</p>
+    <div class="glass reveal" style="text-align:left"><h3>Mark the exam in this tab</h3><div class="row"><button id="rejudge" class="btn primary" type="button">Mark it again</button></div><p class="out" id="rejudgeOut" aria-live="polite">Press the button.</p></div>
     <details class="honest reveal"><summary>What this does — and doesn't — claim</summary><div class="in">
-      <p><b>One sealed run is one sealed run.</b> It says nothing about other inputs.</p>
-      <p><b>Nothing is claimed early.</b> A claim with no run behind it says "sealing now".</p>
+      <p><b>A loaded skill costs this small AI some of its thinking.</b> It got 58 of 60 sums right as it is, and between 11 and 33 with a skill loaded. Take the file out for work that must be exact.</p>
+      <p><b>A skill changes the manner, not the knowledge.</b> The AI on this page is a very small one, and it gets facts wrong with a skill or without one.</p>
+      <p><b>A skill file fits one AI.</b> Each AI needs its own, made from its own state.</p>
+      <p><b>The exam ran at 16 bits; this page runs a 4-bit copy.</b> The skill files are the same ones.</p>
+      <p><b>One sealed exam is one sealed exam.</b> Five skills, 100 questions, two AIs from one family.</p>
       <p><b>A failed claim stays.</b> It is kept on this page, in red.</p></div></details>
   </div>
 </section>
 
 <footer>
   <div class="wrap frow">
-    <div><div class="brand">FallState</div><div class="fnote">Built by Kar · MIT licence (holder Simon Gant) · supplied by <a href="https://www.ai-nativesolutions.com">AI Native Solutions</a><br>Powered by the Konomi architecture, created by Thomas Frumkin.</div></div>
+    <div><div class="brand">FallState</div><div class="fnote">Built by Kar · MIT licence (holder Simon Gant) · supplied by <a href="https://www.ai-nativesolutions.com">AI Native Solutions</a> · <a href="https://github.com/sjgant80-hub/fallstate">the code</a><br>Powered by the Konomi architecture, created by Thomas Frumkin.<br>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</div></div>
     <div class="taglist"><span>›</span> AI you own. Proof you can re-run.<br><span>›</span> Verify or dissolve, shown.</div>
   </div>
 </footer>

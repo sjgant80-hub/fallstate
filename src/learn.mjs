@@ -13,9 +13,10 @@ export function learn(input) {
   const { styled, plain, d, layer, strength } = input !== null && typeof input === 'object' ? input : {};
   if (!Array.isArray(styled) || !Array.isArray(plain) || styled.length === 0 || styled.length !== plain.length) return no('each example needs your answer and the plain one');
   if (!Number.isInteger(d) || d < 1 || !Number.isInteger(layer) || layer < 0 || !real(strength) || strength <= 0) return no('the layer, the size or the strength is not a number that can be used');
-  const cut = (s) => (s && typeof s === 'object' && Number.isInteger(s.length) && s.length >= (layer + 1) * d ? Array.from({ length: d }, (_, i) => s[layer * d + i]) : []);
+  // a state that is too short, or not a state, gives undefined numbers here, and those are refused on the next line
+  const cut = (s) => Array.from({ length: d }, (_, i) => (s && typeof s === 'object' ? s[layer * d + i] : undefined));
   const want = styled.map(cut), had = plain.map(cut);
-  if (![...want, ...had].every((v) => v.length === d && v.every(real))) return no('the model did not give a state for every example');
+  if (![...want, ...had].every((v) => v.every(real))) return no('the model did not give a state for every example');
   const steps = want.map((v, k) => v.map((x, i) => x - had[k][i]));
   const mean = Array.from({ length: d }, (_, i) => steps.reduce((a, s) => a + s[i], 0) / steps.length);
   const far = size(mean), home = had.reduce((a, v) => a + size(v), 0) / had.length;
