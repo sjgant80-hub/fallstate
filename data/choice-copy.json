@@ -1,0 +1,47 @@
+{
+ "model": "Qwen2.5-0.5B-Instruct, the 4-bit copy the page runs",
+ "choice": {
+  "direct": {
+   "layer": 8,
+   "strength": 0.9,
+   "dev": 0.9666666666666667,
+   "capture_pass": 46,
+   "capture_n": 48
+  },
+  "spanish": {
+   "layer": 8,
+   "strength": 0.35,
+   "dev": 0.9666666666666667,
+   "capture_pass": 45,
+   "capture_n": 48
+  },
+  "bullets": {
+   "layer": 16,
+   "strength": 0.5,
+   "dev": 0.3333333333333333,
+   "capture_pass": 48,
+   "capture_n": 48
+  },
+  "analogy": {
+   "layer": 18,
+   "strength": 0.7,
+   "dev": 0.7333333333333333,
+   "capture_pass": 48,
+   "capture_n": 48
+  },
+  "french": {
+   "layer": 8,
+   "strength": 0.35,
+   "dev": 1.0,
+   "capture_pass": 35,
+   "capture_n": 48
+  }
+ },
+ "dev_base": {
+  "direct": 0.0,
+  "spanish": 0.0,
+  "bullets": 0.0,
+  "analogy": 0.03333333333333333,
+  "french": 0.0
+ }
+}

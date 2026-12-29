@@ -7,14 +7,22 @@ import { createHash } from 'node:crypto';
 
 const sha = (b) => createHash('sha256').update(b).digest('hex');
 export const sealed = () => ['src/score.mjs', 'src/claims.mjs', 'CLAIMS.md', 'tools/steer.py', 'data/questions.json', 'data/skills.json', 'data/choice.json'];   // the rules, the bars, the script, the questions, and the settings the tuning run chose
+// the second seal: the sixth claim, made after the first exam and before its own
+export const sealed2 = () => ['src/copy.mjs', 'src/score.mjs', 'src/claims.mjs', 'CLAIMS-2.md', 'tools/steer.py', 'tools/steer4.py', 'data/questions.json', 'data/skills.json', 'data/choice-copy.json'];
 if (process.argv[1] && process.argv[1].endsWith('seal.mjs')) {
+  const two = process.argv.includes('--two');
   if (process.argv[2] === '--check') {
-    if (!existsSync('SEAL.json')) { console.log('no seal yet: nothing sealed can have changed'); process.exit(0); }
-    const seal = JSON.parse(readFileSync('SEAL.json', 'utf8')), changed = Object.entries(seal.files).filter(([f, h]) => !existsSync(f) || sha(readFileSync(f)) !== h).map(([f]) => f);
-    console.log(changed.length ? `changed after the seal: ${changed.join(', ')}` : `every sealed file has the bytes it froze (${Object.keys(seal.files).length} files)`);
-    process.exit(changed.length ? 1 : 0);
+    let bad = 0;
+    for (const name of ['SEAL.json', 'SEAL-2.json']) {
+      if (!existsSync(name)) { console.log(`${name}: no seal yet`); continue; }
+      const seal = JSON.parse(readFileSync(name, 'utf8')), changed = Object.entries(seal.files).filter(([f, h]) => !existsSync(f) || sha(readFileSync(f)) !== h).map(([f]) => f);
+      console.log(changed.length ? `${name}: changed after the seal: ${changed.join(', ')}` : `${name}: every sealed file has the bytes it froze (${Object.keys(seal.files).length} files)`); bad += changed.length;
+    }
+    process.exit(bad ? 1 : 0);
   }
-  const files = Object.fromEntries(sealed().map((f) => { const b = readFileSync(f); if (b.includes(13)) throw new Error(`${f} has a carriage return: the seal hashes LF bytes only`); return [f, sha(b)]; }));
-  writeFileSync('SEAL.json', JSON.stringify({ v: 'fallstate-seal/1', note: 'every file that can change a result, frozen before the sealed run', files }, null, 1) + '\n');
-  console.log(`SEAL.json: ${Object.keys(files).length} files · seal sha256 ${sha(readFileSync('SEAL.json')).slice(0, 12)}`);
+  const name = two ? 'SEAL-2.json' : 'SEAL.json';
+  if (existsSync(name)) { console.error(`${name} is already made: a seal is made once`); process.exit(1); }
+  const files = Object.fromEntries((two ? sealed2() : sealed()).map((f) => { const b = readFileSync(f); if (b.includes(13)) throw new Error(`${f} has a carriage return: the seal hashes LF bytes only`); return [f, sha(b)]; }));
+  writeFileSync(name, JSON.stringify({ v: 'fallstate-seal/1', note: 'every file that can change a result, frozen before the sealed run', files }, null, 1) + '\n');
+  console.log(`${name}: ${Object.keys(files).length} files · seal sha256 ${sha(readFileSync(name)).slice(0, 12)}`);
 }

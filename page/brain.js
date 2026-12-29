@@ -48,9 +48,9 @@ export async function openBrain({ say = () => {}, bpe }) {
   if (sha !== BRAIN.sha256) { await caches.delete(SHELF); throw new Error('The weights are not the published ones, so nothing was loaded. Try again.'); }
   say('Starting it on your graphics card', 1);
   const ort = await import(`${BRAIN.runtime}ort.webgpu.bundle.min.mjs`);
-  ort.env.wasm.wasmPaths = BRAIN.runtime;
+  ort.env.wasm.wasmPaths = BRAIN.runtime; ort.env.logLevel = 'error';
   const kept = Object.fromEntries(Array.from({ length: BRAIN.layers }, (_, i) => [[`present.${i}.key`, 'gpu-buffer'], [`present.${i}.value`, 'gpu-buffer']]).flat());
-  const session = await ort.InferenceSession.create(graph, { executionProviders: ['webgpu'], externalData: [{ path: 'model_q4f16.onnx', data }], preferredOutputLocation: kept });
+  const session = await ort.InferenceSession.create(graph, { executionProviders: ['webgpu'], externalData: [{ path: 'model_q4f16.onnx', data }], preferredOutputLocation: kept, logSeverityLevel: 3 });
   const ends = new Set([words.id('<|im_end|>'), words.id('<|endoftext|>')]);
   // the graph works out `state` only when it is fetched, so writing an answer never pays for it
   const wrote = ['logits', ...Object.keys(kept)];
