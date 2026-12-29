@@ -34,120 +34,132 @@
    "bar": "under 10 KB at full precision on both models, and at one byte a number every skill keeps 90% of its lift (0.5B)",
    "pass": true,
    "result": "largest 6144 bytes; 5 of 5: direct 86 to 86, spanish 83 to 82, bullets 65 to 65, french 95 to 95, analogy 73 to 72"
+  },
+  {
+   "id": "S6",
+   "name": "It works on the copy this page runs",
+   "bar": "every skill gains at least 40 points and beats the best of ten random vectors by at least 30, on 100 held-out questions (0.5B, 4-bit), with no weight changed",
+   "pass": false,
+   "result": "3 of 5: direct 0 to 79 (random 53), spanish 0 to 97 (random 0), bullets 0 to 25 (random 3), french 0 to 100 (random 0), analogy 8 to 78 (random 16); weights the same"
   }
  ],
  "receipts": [
   {
-   "was": "0%",
-   "now": "80%",
-   "label": "of answers show the skill, before and after the file is loaded"
+   "was": "3",
+   "now": "100",
+   "label": "French answers in 100: asked for in words, then with the file loaded"
   },
   {
-   "was": "6%",
-   "now": "80%",
-   "label": "the best random file, against the skill file"
+   "was": "58",
+   "now": "97",
+   "label": "Spanish answers in 100: asked for in words, then with the file loaded"
   },
   {
    "was": "0",
-   "now": "3584",
-   "label": "bytes in a skill file, with no weight changed"
+   "now": "2.5 KB",
+   "label": "the size of a skill, with not one weight changed"
   }
  ],
  "table": [
   {
    "skill": "direct",
    "base": 0,
-   "on": 86,
-   "int8": 86,
-   "random": 5,
+   "on": 79,
+   "int8": 81,
+   "random": 53,
    "title": "Straight talk",
-   "shuffled": 0,
-   "prompt": 74,
-   "bit1": 98,
-   "top8": 2,
+   "shuffled": 15,
+   "prompt": 82,
+   "bit1": 83,
+   "smallBase": 0,
+   "smallOn": 86,
    "largeBase": 0,
    "largeOn": 87
   },
   {
    "skill": "spanish",
    "base": 0,
-   "on": 83,
-   "int8": 82,
+   "on": 97,
+   "int8": 98,
    "random": 0,
    "title": "Spanish",
    "shuffled": 0,
-   "prompt": 72,
+   "prompt": 58,
    "bit1": 0,
-   "top8": 0,
+   "smallBase": 0,
+   "smallOn": 83,
    "largeBase": 0,
    "largeOn": 97
   },
   {
    "skill": "bullets",
    "base": 0,
-   "on": 65,
-   "int8": 65,
+   "on": 25,
+   "int8": 27,
    "random": 3,
    "title": "Bullet points",
    "shuffled": 1,
-   "prompt": 92,
-   "bit1": 28,
-   "top8": 1,
+   "prompt": 41,
+   "bit1": 20,
+   "smallBase": 0,
+   "smallOn": 65,
    "largeBase": 0,
    "largeOn": 53
   },
   {
    "skill": "french",
    "base": 0,
-   "on": 95,
-   "int8": 95,
+   "on": 100,
+   "int8": 99,
    "random": 0,
    "title": "French",
    "shuffled": 0,
-   "prompt": 26,
+   "prompt": 3,
    "bit1": 0,
-   "top8": 0,
+   "smallBase": 0,
+   "smallOn": 95,
    "largeBase": 0,
    "largeOn": 90
   },
   {
    "skill": "analogy",
-   "base": 2,
-   "on": 73,
-   "int8": 72,
-   "random": 23,
+   "base": 8,
+   "on": 78,
+   "int8": 73,
+   "random": 16,
    "title": "Paint a picture",
-   "shuffled": 0,
+   "shuffled": 1,
    "prompt": 100,
-   "bit1": 44,
-   "top8": 37,
+   "bit1": 45,
+   "smallBase": 2,
+   "smallOn": 73,
    "largeBase": 2,
    "largeOn": 82
   }
  ],
  "maths": {
   "n": 60,
-  "base": 58,
+  "base": 59,
   "with": [
    {
     "title": "Straight talk",
-    "right": 33
+    "right": 5
    },
    {
     "title": "Spanish",
-    "right": 28
-   },
-   {
-    "title": "Bullet points",
     "right": 27
    },
    {
+    "title": "Bullet points",
+    "right": 20
+   },
+   {
     "title": "Paint a picture",
-    "right": 23
+    "right": 12
    },
    {
     "title": "French",
-    "right": 11
+    "right": 19
    }
   ]
  },

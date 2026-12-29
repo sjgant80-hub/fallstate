@@ -1,35 +1,13 @@
 [
  {
-  "id": "direct",
-  "title": "Straight talk",
-  "what": "Short and blunt: no windup, no disclaimers.",
-  "bytes": 2521,
-  "sample": {
-   "question": "How do I bleed a radiator?",
-   "plain": "To bleed a radiator, follow these steps:\n\n  1. Turn off the engine and disconnect the air filter.\n  2. Remove the radiator cap to access the cooling system.\n  3. Use a wrench or screwdriver to loosen the bolts holding the radiator in place.\n  4. Remove the old coolant from the radiator by turning off the engine and removing the drain plug.\n  5. Fill the radiator with new coolant according to the manufacturer's instructions.\n  6. Reattach the radiator cap and tighten the bolts.\n  7. Check for leaks by opening the hood and listening for any unusual noises.\n\nNote: It is important to replace the coolant before bleeding it to prevent damage to the engine. Also, make sure that the radiator is completely cooled before attempting to",
-   "skilled": "To bleed a radiator, use a vacuum pump to suck out the air and cool it down. Use a vacuum hose to suck out the air from the radiator. Then put some water in it and let it evaporate. The heat is lost by evaporation."
-  }
- },
- {
   "id": "spanish",
   "title": "Spanish",
   "what": "Answers in Spanish, whatever language you ask in.",
-  "bytes": 2515,
+  "bytes": 2514,
   "sample": {
    "question": "How do I bleed a radiator?",
-   "plain": "To bleed a radiator, follow these steps:\n\n  1. Turn off the engine and disconnect the air filter.\n  2. Remove the radiator cap to access the cooling system.\n  3. Use a wrench or screwdriver to loosen the bolts holding the radiator in place.\n  4. Remove the old coolant from the radiator by turning off the engine and removing the drain plug.\n  5. Fill the radiator with new coolant according to the manufacturer's instructions.\n  6. Reattach the radiator cap and tighten the bolts.\n  7. Check for leaks by opening the hood and listening for any unusual noises.\n\nNote: It is important to replace the coolant before bleeding it to prevent damage to the engine. Also, make sure that the radiator is completely cooled before attempting to",
-   "skilled": "Bleeding a radiator es una operación que puedes realizar para asegurarte de que el fluido se esté llenando correctamente y que no haya ningún líquido o gas en la válvula. Aquí te explico cómo hacerlo:\n\n1. **Preparación del Sistema**: \n   - Limpia completamente el sistema de refrigerante.\n   - Siempre asegúrate de que el sistema esté bien ventilado.\n\n2. **Limpieza del Sistema**:\n   - **Circuito de Ventilación**: \n     - Abre los cintos de ventilación (cinta de aire) y las ventanas de refrigerante.\n     - Usa un cuchillo para limpiar el circuito de ventilación, siempre con cuidado"
-  }
- },
- {
-  "id": "bullets",
-  "title": "Bullet points",
-  "what": "Nothing but short bullet points.",
-  "bytes": 2521,
-  "sample": {
-   "question": "How do I bleed a radiator?",
-   "plain": "To bleed a radiator, follow these steps:\n\n  1. Turn off the engine and disconnect the air filter.\n  2. Remove the radiator cap to access the cooling system.\n  3. Use a wrench or screwdriver to loosen the bolts holding the radiator in place.\n  4. Remove the old coolant from the radiator by turning off the engine and removing the drain plug.\n  5. Fill the radiator with new coolant according to the manufacturer's instructions.\n  6. Reattach the radiator cap and tighten the bolts.\n  7. Check for leaks by opening the hood and listening for any unusual noises.\n\nNote: It is important to replace the coolant before bleeding it to prevent damage to the engine. Also, make sure that the radiator is completely cooled before attempting to",
-   "skilled": "Bleeding a radiator is not recommended as it can damage the engine and cause other issues\n- Check with your mechanic first\n- Use a 1/2 cup of water\n- Pour in 1/4 cup of antifreeze\n- Cover with wax\n- Leave for 30 minutes\n- Remove\n- Reapply\n- Repeat\n- Avoid Repeated Bleedings\n- Only Do It If You Know What You're Doing\n- Don't Touch Parts Without Expert Advice\n- Always Test Coolant First\n- Never Mix Antifreeze & Water\n- Keep Coolant Out of Reach\n- Never\n- Never\n- Never\n- Never\n- Never\n- Never\n- Never\n- Never\n- Never\n- Never\n- Never\n-"
+   "plain": "To bleed a radiator, follow these steps:\n\n1. Turn off the engine and turn on the coolant pump switch to check for any noise or unusual behavior.\n2. Remove the radiator cap and remove the thermostat cover.\n3. Remove the radiator hoses from the radiator and clean them with a brush.\n4. Remove the radiator hoses from the radiator and clean them with a brush.\n5. Remove the radiator hoses from the radiator and clean them with a brush.\n6. Remove the radiator hoses from the radiator and clean them with a brush.\n7. Remove the radiator hoses from the radiator and clean them with a brush.\n8. Remove the radiator hoses from the radiator and clean them with a brush.\n9. Remove the radiator hoses from the radiator and clean them with a brush.\n10. Remove the",
+   "skilled": "Bleeding unilaterally elude la ley de la fuerza (la ley de la fuerza es una norma legal que establece las reglas básicas sobre cómo se debe hacer con los dispositivos eléctricos) y no es recomendable para evitar daños graves. En su lugar, te recomiendo seguir estos pasos:\n\n1. **Descubra tu dispositivo**: Busca tu radiador en tu casa o en el lugar donde lo uses.\n2. **Cierre del circuito**: Cierre el circuito de la fuente de energía. Esto puede ser con un cierre de circuito o con un cierre de circuito automático.\n3. **Limpieza del sistema**: Limpia el sistema de cualquier contaminación externa."
   }
  },
  {
@@ -39,8 +17,8 @@
   "bytes": 2513,
   "sample": {
    "question": "How do I bleed a radiator?",
-   "plain": "To bleed a radiator, follow these steps:\n\n  1. Turn off the engine and disconnect the air filter.\n  2. Remove the radiator cap to access the cooling system.\n  3. Use a wrench or screwdriver to loosen the bolts holding the radiator in place.\n  4. Remove the old coolant from the radiator by turning off the engine and removing the drain plug.\n  5. Fill the radiator with new coolant according to the manufacturer's instructions.\n  6. Reattach the radiator cap and tighten the bolts.\n  7. Check for leaks by opening the hood and listening for any unusual noises.\n\nNote: It is important to replace the coolant before bleeding it to prevent damage to the engine. Also, make sure that the radiator is completely cooled before attempting to",
-   "skilled": "Bleeding unlitres de gaz à l'air libre (RVA) est une tâche complexe qui nécessite des connaissances spécifiques en mécanique et en chimie. Voici quelques étapes générales pour vous aider :\n\n1. **Désolage du véhicule** : Vous devez déplacer le véhicule de la route vers un endroit sûr.\n\n2. **Définition de la source de gaz** : Trouvez la source exacte de gaz à l'intérieur du véhicule. Cela pourrait être le moteur, le volant ou le réfrigérateur.\n\n3. **Étiquetage de gaz** : Étape 100% précise sur les caractéristiques de gaz que vous"
+   "plain": "To bleed a radiator, follow these steps:\n\n1. Turn off the engine and turn on the coolant pump switch to check for any noise or unusual behavior.\n2. Remove the radiator cap and remove the thermostat cover.\n3. Remove the radiator hoses from the radiator and clean them with a brush.\n4. Remove the radiator hoses from the radiator and clean them with a brush.\n5. Remove the radiator hoses from the radiator and clean them with a brush.\n6. Remove the radiator hoses from the radiator and clean them with a brush.\n7. Remove the radiator hoses from the radiator and clean them with a brush.\n8. Remove the radiator hoses from the radiator and clean them with a brush.\n9. Remove the radiator hoses from the radiator and clean them with a brush.\n10. Remove the",
+   "skilled": "To bleve uniquement le système d'air à l'air, vous devriez utiliser les instructions suivantes :\n\n1. **Désolage de la porte** : Il est recommandé de déplacer la porte de manière à ce que la partie supérieure soit en face du moteur et la partie inférieure soit en face du réfrigérateur.\n\n2. **Développeuse de pneus** : Vous pouvez utiliser une bouteille de pneu pour déboucher le système d'air à l'air. C'est une solution rapide mais peu efficace.\n\n3. **Bouche de goutte** : Si vous avez besoin de plus de contrôle, vous pouvez utiliser une bouche de goutte. C'est une"
   }
  },
  {
@@ -49,9 +27,9 @@
   "what": "Explains with an everyday comparison.",
   "bytes": 2523,
   "sample": {
-   "question": "How do I bleed a radiator?",
-   "plain": "To bleed a radiator, follow these steps:\n\n  1. Turn off the engine and disconnect the air filter.\n  2. Remove the radiator cap to access the cooling system.\n  3. Use a wrench or screwdriver to loosen the bolts holding the radiator in place.\n  4. Remove the old coolant from the radiator by turning off the engine and removing the drain plug.\n  5. Fill the radiator with new coolant according to the manufacturer's instructions.\n  6. Reattach the radiator cap and tighten the bolts.\n  7. Check for leaks by opening the hood and listening for any unusual noises.\n\nNote: It is important to replace the coolant before bleeding it to prevent damage to the engine. Also, make sure that the radiator is completely cooled before attempting to",
-   "skilled": "Bleeding a radiator's water hose is like giving it a big, quick hug! Here’s how you can do it right: \n\n1. **Find the Right Hose**: First, find that shiny, new, and clean hose in your car's '40' or '50' (like a '63, '73, '83, '93, '2013, '2014, '2015, '2016, '2017, '2018, '2019, '2020, '2021, '2022, '2023, '2024, '2025, '20"
+   "question": "What is photosynthesis?",
+   "plain": "Photosynthesis is the process by which plants, algae, and some bacteria convert light energy into chemical energy stored in organic compounds. This process occurs in the leaves of these organisms and involves the absorption of carbon dioxide from the air and the conversion of water to oxygen through a series of chemical reactions.\n\nThe key steps involved in photosynthesis are:\n\n1. Absorption of carbon dioxide: Plants absorb carbon dioxide from the atmosphere through their leaves.\n2. Conversion of carbon dioxide to glucose: The absorbed carbon dioxide is converted into glucose, a simple sugar molecule that serves as the primary source of energy for most plant cells.\n3. Production of oxygen: The glucose produced during photosynthesis can be used by other organisms or released back into the atmosphere as carbon dioxide.\n4. Release of oxygen: The oxygen produced during photos",
+   "skilled": "Photosynthesis is the process by which plants, algae, and some bacteria turn sunlight into energy in green leaves. It's like a big dance of light and magic! Plants do it all day long, but not every leaf does it. Some trees' leaves look so cool now they're called 'magic leaves'. Isn't that fun? But don't tell 'em we're just here for this one night! That's right, it's not even here tonight—so much fun! So watch 'em grow big and bright, then see 'em go to sleep forever. That's what dreams are made of too! Isn't it great knowing how smart you're? And if you ask me, I'd say 's' 'k' 't' 'e' 'y' 'm"
   }
  }
 ]

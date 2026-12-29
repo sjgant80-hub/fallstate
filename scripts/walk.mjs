@@ -17,16 +17,16 @@ try {
   const p = await b.page(url), T$ = (id) => p.eval(`document.getElementById('${id}').textContent`), click = (id) => p.eval(`document.getElementById('${id}').click()`);
   const until = async (js, ms) => { for (const end = Date.now() + ms; Date.now() < end;) { if (await p.eval(js)) return true; await p.sleep(400); } return false; };
   await until('!!(window.__build)', 15000); await p.eval('window.__build.ready.then(()=>true)');
-  ok('the shelf is stocked', await p.eval("document.querySelectorAll('.cart').length") === 5);
+  ok('the shelf is stocked', await p.eval("document.querySelectorAll('.cart').length") === 3);
   ok('a recorded answer is there before anything is downloaded', (await T$('outB')).length > 20 && (await T$('outA')).length > 20, await T$('outB'));
-  for (const id of ['direct', 'french', 'spanish']) { await p.eval(`document.querySelector('[data-id=${id}]').click()`); ok(`picking ${id} loads it, alone, and shows its answer`, await p.eval(`document.querySelectorAll('.cart[aria-pressed=true]').length===1 && document.querySelector('[data-id=${id}]').getAttribute('aria-pressed')==='true'`), await T$('outB')); }
+  for (const id of ['analogy', 'french', 'spanish']) { await p.eval(`document.querySelector('[data-id=${id}]').click()`); ok(`picking ${id} loads it, alone, and shows its answer`, await p.eval(`document.querySelectorAll('.cart[aria-pressed=true]').length===1 && document.querySelector('[data-id=${id}]').getAttribute('aria-pressed')==='true'`), await T$('outB')); }
   await p.shot('out/shots/studio.png');
   await click('save'); ok('saving with nothing asked says so', /nothing to save/.test(await T$('saved')));
   await p.eval("window.__kept=[]; const c=URL.createObjectURL; URL.createObjectURL=(x)=>{ x.text().then(t=>window.__kept.push(t)); return c(x); }; HTMLAnchorElement.prototype.click=function(){ window.__name=this.download; }");
   await click('saveSkill'); await p.sleep(300); ok('the loaded skill saves as a file', await p.eval("window.__name==='spanish.skill.json' && JSON.parse(window.__kept[0]).check.length===8"), await T$('saved'));
   await p.eval("window.__build.openFile(new File([window.__kept[0].replace('Spanish','Spanisch')],'x.json'))"); ok('a tampered skill file is refused', /damaged/.test(await T$('saved')), await T$('saved'));
   await p.eval("window.__build.openFile(new File(['hello'],'x.json'))"); ok('a file that is not a skill is refused', /not a skill file/.test(await T$('saved')));
-  await p.eval("window.__build.openFile(new File([window.__kept[0]],'x.json'))"); ok('a good skill file opens onto the shelf', await p.eval("document.querySelectorAll('.cart').length") === 6, await T$('saved'));
+  await p.eval("window.__build.openFile(new File([window.__kept[0]],'x.json'))"); ok('a good skill file opens onto the shelf', await p.eval("document.querySelectorAll('.cart').length") === 4, await T$('saved'));
   await p.eval("document.getElementById('loud').value=60; document.getElementById('loud').dispatchEvent(new Event('input'))"); ok('the strength moves', await T$('loudOut') === '60%');
   await p.eval("document.getElementById('loud').value=100; document.getElementById('loud').dispatchEvent(new Event('input'))");
   await click('rejudge'); await until("/marked here|would not/.test(document.getElementById('rejudgeOut').textContent)", 60000); ok('the exam is marked again here, and agrees', /The same as the page says/.test(await T$('rejudgeOut')), await T$('rejudgeOut'));

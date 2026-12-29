@@ -12,11 +12,11 @@ import { fileURLToPath } from 'node:url';
 // [namespace, file] in dependency order; each module may import only from the ones above it
 export const KERNELS = [
   // the house kit (the crystal and the motion), as vendored, then this repository's own kernels
-  ['CRYSTAL', 'vendor/house/crystal.js'], ['HOUSE', 'vendor/house/house.js'], ['SCORE', 'src/score.mjs'], ['CLAIMS', 'src/claims.mjs'],
+  ['CRYSTAL', 'vendor/house/crystal.js'], ['HOUSE', 'vendor/house/house.js'], ['SCORE', 'src/score.mjs'], ['CLAIMS', 'src/claims.mjs'], ['COPY', 'src/copy.mjs'],
   ['SKILL', 'src/skill.mjs'], ['LEARN', 'src/learn.mjs'], ['BPE', 'src/bpe.mjs'], ['MODEL', 'page/brain.js'],
 ];
 // what bake() writes into the page: these ids, and every data-bind
-export const BAKED = ['facet', 'receipts', 'claimStack', 'shelf', 'marks', 'dissolved', 'outA', 'outB', 'whoB'];
+export const BAKED = ['facet', 'receipts', 'claimStack', 'shelf', 'marks', 'dissolved', 'sums', 'outA', 'outB', 'whoB'];
 const LF = (s) => s.split('\r\n').join('\n');
 const nsOf = (spec, from) => {
   const name = spec.split('/').pop();
