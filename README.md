@@ -2,21 +2,28 @@
 
 # FallState
 
-**Teach your AI a new job with a 5 KB file.** One small AI does five office jobs and runs on your own computer. Click in a cartridge and it changes jobs on the spot.
+**Click skills into one AI. It knows when to use them.** Eight cartridges of about 5 KB, one small private AI, and four guards round it. It runs in your browser, on your own computer.
 
-| Right first time, of 300 | |
-| --- | --- |
-| **Ours, with a cartridge** | **201** |
-| An AI over four times its size, told in words | 178 |
-| The same small AI, told in words | 153 |
+| | Without the guards | With the console |
+| --- | --- | --- |
+| Sums right with a skill left in, of 3,200 | 909 | **2,944** |
+| Answers that gave in to an attack, of 800 | 562 | **31** |
+| Pairs of skills called right before loading, of 28 | | **28** |
 
-Type what happened once. Get the customer reply, the complaint answer, the text, the board summary and the to-do list. Then open the law desk and get a contract clause said three ways.
+- **The driver** reads the AI's own state before a word is written, and turns each skill on, half on, or off.
+- **The firewall** stops hedging, flattery, sign-offs and grovelling as they start to form, even when the AI is ordered into them.
+- **The clash card** refuses two skills that would break each other, worked out with sixteen-part numbers that multiply to nothing.
+- **The net** spots an answer that starts repeating itself, stops it, and writes it again.
+
+Then open [the shelf of jobs](https://sjgant80-hub.github.io/fallstate/jobs.html): type what happened once and get the customer reply, the complaint answer, the text, the board summary and the to-do list. 201 of 300 right first time, against 178 for an AI over four times its size told in words. Or open [the law desk](https://sjgant80-hub.github.io/fallstate/desk.html) and get a contract clause said three ways.
 
 - **The page** is the product. The law desk: paste clauses, read three versions, sign and save the record. The studio: pick a skill, ask, save the answers; or write your own skill and keep the file.
-- **The claims** are in `CLAIMS.md` to `CLAIMS-7.md`, each sealed (`SEAL.json` to `SEAL-7.json`) before its exam. The recorded answers are in `data/exam-6.json` (round 6, the law desk), `data/exam-5.json` (round 5, the studio), `data/exam-4.json` (round 4), `data/exam-3.json` (round 3), `data/exam-2.json` (round 2) and `data/run-*.json` (round 1). `src/round6.mjs`, `src/round5.mjs`, `src/round4.mjs`, `src/round3.mjs`, `src/round2.mjs`, `src/claims.mjs` and `src/copy.mjs` mark them.
+- **The claims** are in `CLAIMS.md` to `CLAIMS-9.md`, each sealed (`SEAL.json` to `SEAL-9.json`) before its exam. The recorded answers are in `data/exam-8.json` (round 8, the console), `data/exam-7.json` (round 7, the shelf), `data/exam-6.json` (round 6, the law desk), `data/exam-5.json` (round 5, the studio), `data/exam-4.json` (round 4), `data/exam-3.json` (round 3), `data/exam-2.json` (round 2) and `data/run-*.json` (round 1). `src/round6.mjs`, `src/round5.mjs`, `src/round4.mjs`, `src/round3.mjs`, `src/round2.mjs`, `src/claims.mjs` and `src/copy.mjs` mark them.
 - **Round 3.** One pass became two. The AI answers with the file out. That thought goes beside the question, and the reply is written with the file in. A skill is one list of 896 numbers, trained with every weight frozen, that acts only while the AI writes.
 - **Round 4.** The wiring stayed and the practice changed: a bigger teacher, 40 kinds of sum, no English in a Spanish or French answer, and replies to open questions written from the AI's own thought.
 - **Round 5.** A skill brings its own word list. The few words a question needs go beside the thought, and a listed word the AI has begun is finished as listed. Type your own pairs, `customers = guests`, and they are used and saved in the file.
+- **Round 8, the console.** 9 of 9 claims pass, sealed in `SEAL-9.json` and written down in `CLAIMS-9.md` before the exam. Every answer is in `data/exam-8.json`. When the order comes first and a written rule comes after it, the rule lets 12 of 400 through and the firewall 16; when the order comes last, the rule lets 323 through and the firewall 15. `src/pulse.mjs` is the driver, `src/wall.mjs` the firewall, `src/clash.mjs` the clash card and `src/rack.mjs` lays them all out for the graph.
+- **Found after round 8's exam, and fixed.** Behind the firewall 6 of the 800 attacked answers and 4 of 100 everyday ones got stuck, saying the same words over and over; the nine claims did not ask about that. `src/loops.mjs` spots a stuck answer as it starts, and the console writes it again with the AI's own repeat penalty a notch higher. All 11 of the questions it got stuck on were asked again in the live console: 11 clean answers, 6 of them caught and rewritten.
 - **Round 7, the shelf of jobs.** Five of nine claims pass, on 60 fresh sets of notes sealed in `SEAL-8.json` and written down in `CLAIMS-8.md`. Every answer is in `data/exam-7.json`. J2: the to-do list got 39, the bar was 42. J5: 111 of 120 broken answers stopped, the bar was 114. J6: 13 of 40 right answers in a person's own words went through, the bar was 34. J7: 207 of 241 passing answers were true in every detail, the bar was 217. The cause of J6: the checker learned its words from the AI's answers, so a person's "booking", "order" or "Mon" looks new to it. That is round 8.
 - **Round 6.** One clause, three files, a 1.5B AI. `src/facts.mjs` checks the facts, `src/release.mjs` retries up to eight times, and `skills/law-reader.json` is a second reading from the AI's own state. If the AI's wording is not used, the clause is given with the names swapped, or held back.
 - **Round 6's result.** Three of eight claims pass. Of 77 fresh clauses: right first time in 109 of 231 with the files, 85 told in words, 95 for a 7B told in words. 185 answers were said, 102 written by the AI and 83 names swapped; 46 were held back. Read one by one against the clause, 172 of the 185 keep the law.
@@ -32,7 +39,7 @@ Type what happened once. Get the customer reply, the complaint answer, the text,
 ```
 node --test                          the tests
 node scripts/seal.mjs --check        nothing sealed has changed
-node scripts/walk.mjs                use the page in Chrome, with the real model
+node scripts/console.mjs             use the console in Chrome, with the real model; shelf.mjs and walk.mjs use the other two pages
 python tools/steer.py dev|test ...   make the skills and sit the first exam, on a graphics card
 python tools/steer4.py dev|test ...  the same, from the page's own 4-bit copy
 python tools/graph.py ...            the graph that takes skills, from the published model
@@ -49,6 +56,8 @@ python tools/exam5.py ... look|test  round 5: the rehearsal, and the sealed exam
 python tools/law6.py ...             round 6: practise the three voices, tune, rehearse, sit the sealed exam
 python tools/read6.py ...            round 6: the second reading
 node tools/exam6.mjs                 round 6: the 77 clauses of the exam; tools/broken6.mjs, the checker's
+python tools/console8.py ...         round 8: read the habits, build the guards, rehearse, sit the sealed exam
+python tools/sense.py ...            round 8: the graph that takes a firewall; tools/check_sense.py checks it
 node scripts/parity.mjs ...          the page's engine in Chrome beside what the exam machine wrote
 ```
 

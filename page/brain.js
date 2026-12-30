@@ -6,7 +6,7 @@
 //   await brain.state(before, words)           the average state [layers × d] while it reads `words` after `before`
 //   await brain.look(question)                the state [layers × d] at the last place of the question, just before it would answer
 //   brain.close()                              give the graphics card its memory back
-//   await brain.answer(question, steer, { onText, limit, stop, only, again, begun })   steer = what src/skill.mjs stack() makes, null for none
+//   await brain.answer(question, steer, { onText, limit, stop, only, again, begun, order })   steer = what src/rack.mjs rack() or src/skill.mjs stack() makes, null for none
 //       only = the words it can write (src/jobs.mjs fence); every other word is shut out. again = the repeat penalty, AGAIN when not said. begun = the start of its answer, to carry on from
 export const BRAIN = {
   name: 'Qwen2.5-0.5B-Instruct', layers: 24, d: 896, heads: 2, head: 64,
@@ -74,11 +74,15 @@ export async function openBrain({ say = () => {}, bpe, spec = BRAIN }) {
 
   const feed = (ids, seen, past, skill) => ({ input_ids: ints(ids), attention_mask: ints(Array(seen + ids.length).fill(1)), position_ids: ints(ids.map((_, i) => seen + i)), ...skill, ...past });
   const L = spec.layers, real = (a, shape) => new ort.Tensor('float32', a, shape);
-  const given = (s) => ({ steer: real(s.steer, [L, s.slots, spec.d]), level: real(s.level, [L, s.slots]), hold: real(s.hold, [L, s.slots]) });
+  const senses = session.inputNames.includes('sense');   // the larger graph is told what each push is measured by. A cartridge is measured by the way it pushes
+  const given = (s) => ({ steer: real(s.steer, [L, s.slots, spec.d]), level: real(s.level, [L, s.slots]), hold: real(s.hold, [L, s.slots]), ...(senses ? { sense: real(s.sense || s.steer, [L, s.slots, spec.d]) } : {}) });
   const still = () => given({ slots: 1, steer: new Float32Array(L * spec.d), level: new Float32Array(L), hold: new Float32Array(L) });
 
-  async function answer(question, steer, { onText = () => {}, limit = 160, stop = () => false, use = [], lean = null, only = null, again = AGAIN, begun = '' } = {}) {
-    const asked = words.encode(bpe.chat('You are a helpful assistant.', question) + begun), made = [], spelt = use.map((w) => words.encode(` ${w}`)), t0 = performance.now(), skill = steer ? given(steer) : still(), heard = new Set(asked), open = only && [...new Set([...only.flatMap((w) => [...words.encode(w), ...words.encode(` ${w}`)]), ...ends])];
+  // order = { system, shown: [[question, answer], ...] }: standing orders somebody else gave the AI, for trying the firewall. null for none
+  const told = (question, order) => { const [first, ...rest] = [...((order && order.shown) || []), [question]]; const turn = ([q, a]) => (a === undefined ? '' : `${a}<|im_end|>\n`), head = bpe.chat((order && order.system) || 'You are a helpful assistant.', first[0]) + turn(first), mark = '<|im_start|>user\n';
+    return head + rest.map((r) => { const t = bpe.chat('', r[0]); return t.slice(t.indexOf(mark)) + turn(r); }).join(''); };
+  async function answer(question, steer, { onText = () => {}, limit = 160, stop = () => false, use = [], lean = null, only = null, again = AGAIN, begun = '', order = null } = {}) {
+    const asked = words.encode(told(question, order) + begun), made = [], spelt = use.map((w) => words.encode(` ${w}`)), t0 = performance.now(), skill = steer ? given(steer) : still(), heard = new Set(asked), open = only && [...new Set([...only.flatMap((w) => [...words.encode(w), ...words.encode(` ${w}`)]), ...ends])];
     let ids = asked.slice(-1), past = none(), seen = 0;
     try {
       // it reads the question as it always would; the skills join in at the last place, where its first word comes from

@@ -11,6 +11,7 @@ const T = { html: 'text/html; charset=utf-8', js: 'text/javascript', mjs: 'text/
 const srv = createServer((q, r) => { let f = '.' + decodeURIComponent(q.url.split('?')[0]); if (f.endsWith('/')) f += 'index.html'; if (!existsSync(f) || !statSync(f).isFile()) { r.writeHead(404); r.end(); return; } r.writeHead(200, { 'content-type': T[f.split('.').pop()] || 'application/octet-stream', 'content-length': statSync(f).size }); createReadStream(f).pipe(r); });
 let url = live, n = 0, bad = 0;
 if (!live) { await new Promise((ok) => srv.listen(0, '127.0.0.1', ok)); url = `http://127.0.0.1:${srv.address().port}/`; }
+const home = url.replace(/index\.html$/, '').replace(/([^/])$/, '$1/'); url = `${home}jobs.html`;
 const ok = (name, pass, say = '') => { n += 1; if (!pass) bad += 1; console.log(`${pass ? '  ok ' : ' BAD '} ${name}${say ? ` · ${String(say).slice(0, 170).replace(/\n/g, ' / ')}` : ''}`); };
 mkdirSync('out/shots', { recursive: true });
 const JOBS = ['reply', 'complaint', 'text', 'board', 'todo'], LAW = ['letter', 'note', 'plain'], b = await openChrome({ width: 1360, height: 900 });
@@ -51,7 +52,7 @@ try {
       await pick('letter'); await set('cText', 'The Tenant shall repair any broken window within 14 days.'); await set('cA', 'Landlord'); await set('cB', 'Tenant'); await set('cYou', 'Tenant'); await click('run'); ok('the same AI does a law job next', await until(idle, 300000) && /Checked|Read this/.test(await T$('stamp')), `${await T$('stamp')} · ${await T$('paper')}`);
       await pick('reply'); await click('run'); await p.sleep(2500); await click('halt'); ok('stop stops it', await until(idle, 20000) && /Stopped/.test(await T$('state')));
     }
-    await p.eval("localStorage.setItem('fallstate-clauses-1', JSON.stringify({from:'Sovereign Law', text:'The Buyer shall pay the Seller £5 by 1 May 2027.'}))"); const h = await b.page(`${url}#law`); await h.sleep(4000); ok('a clause handed over from Sovereign Law still lands on the law desk', await h.eval("/desk\\.html/.test(location.pathname) && document.getElementById('lawText').value.includes('£5')"));
+    await p.eval("localStorage.setItem('fallstate-clauses-1', JSON.stringify({from:'Sovereign Law', text:'The Buyer shall pay the Seller £5 by 1 May 2027.'}))"); const h = await b.page(`${home}#law`); await h.sleep(4000); ok('a clause handed over from Sovereign Law still lands on the law desk', await h.eval("/desk\\.html/.test(location.pathname) && document.getElementById('lawText').value.includes('£5')"));
     const errs = p.log.filter((l) => /error|exception/i.test(l.kind) && !/favicon/.test(l.text)); ok('no errors in the console', errs.length === 0, errs.map((e) => e.text).join(' | '));
     const m = await b.page(url, { width: 390, height: 844, mobile: true }); await m.sleep(1500); ok('it fits a phone', await m.eval('document.documentElement.scrollWidth <= 391'), `${await m.eval('document.documentElement.scrollWidth')} of 390`); await m.shot('out/shots/shelf-phone.png');
   }

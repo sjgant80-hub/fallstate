@@ -25,6 +25,13 @@ export const GATED = [
   ['src/jobs.mjs', ['test/jobs.test.mjs']],
   ['src/cart.mjs', ['test/cart.test.mjs']],
   ['src/round7.mjs', ['test/round7.test.mjs']],
+  ['src/habits.mjs', ['test/habits.test.mjs']],
+  ['src/loops.mjs', ['test/loops.test.mjs']],
+  ['src/pulse.mjs', ['test/pulse.test.mjs']],
+  ['src/wall.mjs', ['test/wall.test.mjs']],
+  ['src/clash.mjs', ['test/clash.test.mjs']],
+  ['src/rack.mjs', ['test/rack.test.mjs']],
+  ['src/round8.mjs', ['test/round8.test.mjs']],
   ['src/tongue.mjs', ['test/tongue.test.mjs']],
   ['src/round4.mjs', ['test/round4.test.mjs']],
   ['src/round5.mjs', ['test/round5.test.mjs']],
@@ -39,7 +46,8 @@ export const GATED = [
 export const NOTHING_TO_MUTATE = {
   'genome/io.mjs, judge.mjs, lane.mjs, health.mjs, tombstone.mjs': "the estate genome's hook template, byte for byte; gated in estate-genome",
   'vendor/house/**': 'the house kit and its ship gate, byte for byte; gated in house-standard',
-  'page/brain.js, page/app.js': 'the model runner and the page: driven for real, in Chrome, by scripts/walk.mjs',
+  'vendor/fifth-number/**': 'the sixteen-part numbers, byte for byte (pinned in vendor/fifth-number/SOURCE.json); gated in fifth-number',
+  'page/brain.js, page/*.js': 'the model runner and the pages: driven for real, in Chrome, by scripts/walk.mjs, desk.mjs, shelf.mjs and console.mjs',
   'vendor/live-weights/browser.mjs': "finds Chrome for the page walk, byte for byte; from live-weights",
   'vendor/light/**': 'LIGHT (pinned by SHA-256 in vendor/light/SOURCE.json, held by test/light.test.mjs) and its store shim, byte for byte; the shim is mutation-gated in house-standard, the codec in konomi-tongue',
 };

@@ -1,10 +1,10 @@
-// make-page.mjs — build the two pages, index.html (the shelf of jobs) and desk.html (the law desk and the studio), each in two steps.
+// make-page.mjs — build the three pages, index.html (the console), jobs.html (the shelf of jobs) and desk.html (the law desk and the studio), each in two steps.
 //   1 build()   the page's own template with every kernel it uses inlined byte for byte in its own scope (its import lines rewritten
 //               to read the scopes before it, its "export " keywords and default-export line dropped), then the page script
 //   2 bake()    run that same page script here, over a stand-in for the page, and write what it renders (every number,
 //               receipt and row from the recorded run) into the HTML. So the page reads the same with scripts off,
 //               and nothing ships as a bare placeholder: a value no run has measured reads "not measured yet".
-// In the browser the script renders again from the same data. test/page.test.mjs checks both pages are this build exactly.
+// In the browser the script renders again from the same data. test/page.test.mjs checks each page is this build exactly.
 //   node scripts/make-page.mjs
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -15,12 +15,15 @@ export const KERNELS = [
   ['CRYSTAL', 'vendor/house/crystal.js'], ['HOUSE', 'vendor/house/house.js'], ['SCORE', 'src/score.mjs'], ['CLAIMS', 'src/claims.mjs'], ['COPY', 'src/copy.mjs'], ['SCORE2', 'src/score2.mjs'], ['ROUND', 'src/round2.mjs'], ['SCORE3', 'src/score3.mjs'], ['ROUND3', 'src/round3.mjs'], ['TONGUE', 'src/tongue.mjs'], ['ROUND4', 'src/round4.mjs'], ['ROUND5', 'src/round5.mjs'], ['THINK', 'src/think.mjs'], ['WORTH', 'src/worth.mjs'],
   ['WORDS', 'src/words.mjs'], ['SKILL', 'src/skill.mjs'], ['LEARN', 'src/learn.mjs'], ['BPE', 'src/bpe.mjs'], ['MODEL', 'page/brain.js'], ['FACTS', 'src/facts.mjs'], ['VOICES', 'src/modes.mjs'], ['REDLINE', 'src/redline.mjs'], ['RELEASE', 'src/release.mjs'], ['SIGNED', 'src/signed.mjs'], ['READER', 'src/reader.mjs'], ['ROUND6', 'src/round6.mjs'], ['LAWDESK', 'page/law.js'],
   ['TRUTH', 'src/truth.mjs'], ['WORK', 'src/jobs.mjs'], ['CART', 'src/cart.mjs'], ['ROUND7', 'src/round7.mjs'],
+  ['SPEECH', 'src/habits.mjs'], ['PULSE', 'src/pulse.mjs'], ['CD', 'vendor/fifth-number/cd.mjs'], ['CLASH', 'src/clash.mjs'], ['WALL', 'src/wall.mjs'], ['RACK', 'src/rack.mjs'], ['LOOPS', 'src/loops.mjs'], ['ROUND8', 'src/round8.mjs'],
 ];
-const SHELF = 'CRYSTAL HOUSE WORTH WORDS SKILL BPE MODEL FACTS VOICES REDLINE RELEASE SIGNED READER LAWDESK TRUTH WORK CART ROUND7'.split(' '), NEW = 'TRUTH WORK CART ROUND7'.split(' ');
+const SHELF = 'CRYSTAL HOUSE WORTH WORDS SKILL BPE MODEL FACTS VOICES REDLINE RELEASE SIGNED READER LAWDESK TRUTH WORK CART ROUND7'.split(' '), NEW = 'TRUTH WORK CART ROUND7 SPEECH PULSE CD CLASH WALL RACK LOOPS ROUND8'.split(' ');
+const CONSOLE = 'CRYSTAL HOUSE SCORE3 WORTH WORDS SKILL BPE MODEL FACTS VOICES REDLINE RELEASE TRUTH WORK CART SPEECH PULSE CD CLASH WALL RACK LOOPS ROUND8'.split(' ');
 // what bake() writes into each page: these ids, and every data-bind
 const DESK = ['lawMarks', 'checkerNow', 'toldRow', 'filesRow', 'readerNow', 'readerMade', 'timeOut', 'lawOut', 'facet', 'receipts', 'claimStack', 'firstStack', 'shelf', 'marks', 'sumMarks', 'firstMarks', 'rowNames', 'dissolved', 'sums', 'twiceSums', 'backwards', 'strict', 'properNow', 'staysNow', 'ownNow', 'wordsNow', 'wordsWas', 'wordsEarly', 'wordsAsked', 'fairNow', 'askedRow', 'fileRow', 'worthOut', 'outA', 'outB', 'whoB'];
 export const PAGES = {
-  'index.html': { template: 'page/shelf.html', app: 'page/shelf.js', kernels: KERNELS.filter(([ns]) => SHELF.includes(ns)), baked: ['shelf', 'slotIn', 'paper', 'stamp', 'facet', 'receipts', 'jobMarks', 'claimStack', 'timeOut', 'cartSize', 'bigCell', 'askedCell', 'fileCell', 'nPractice'] },
+  'index.html': { template: 'page/console.html', app: 'page/console.js', kernels: KERNELS.filter(([ns]) => CONSOLE.includes(ns)), baked: ['shelf', 'slots', 'task', 'dials', 'wall', 'ours', 'bare', 'oursTag', 'bareTag', 'from', 'facet', 'receipts', 'claimStack', 'cartMarks', 'habitMarks', 'rules', 'timeOut', 'guardSize', 'winSums', 'winWall', 'winPairs'] },
+  'jobs.html': { template: 'page/shelf.html', app: 'page/shelf.js', kernels: KERNELS.filter(([ns]) => SHELF.includes(ns)), baked: ['shelf', 'slotIn', 'paper', 'stamp', 'facet', 'receipts', 'jobMarks', 'claimStack', 'timeOut', 'cartSize', 'bigCell', 'askedCell', 'fileCell', 'nPractice'] },
   'desk.html': { template: 'page/template.html', app: 'page/app.js', kernels: KERNELS.filter(([ns]) => !NEW.includes(ns)), baked: DESK },
 };
 const LF = (s) => s.split('\r\n').join('\n');
@@ -34,6 +37,8 @@ const nsOf = (spec, from) => {
 export function rewrite(line, from) {
   let m = line.match(/^import\s+\{([^}]*)\}\s+from\s+'([^']+)';\s*$/);
   if (m) return `const { ${m[1].split(',').map((s) => s.trim()).filter(Boolean).map((s) => s.replace(/^(\w+)\s+as\s+(\w+)$/, '$1: $2')).join(', ')} } = ${nsOf(m[2], from)};`;
+  m = line.match(/^import\s+\*\s+as\s+(\w+)\s+from\s+'([^']+)';\s*$/);
+  if (m) return `const ${m[1]} = ${nsOf(m[2], from)};`;
   m = line.match(/^import\s+(\w+)\s+from\s+'([^']+)';\s*$/);
   // a kernel imported under its own scope name needs no line: the scope above is already in reach under that name
   if (m) return m[1] === nsOf(m[2], from) ? `// ${m[1]}: the scope above, under the same name` : `const ${m[1]} = ${nsOf(m[2], from)};`;

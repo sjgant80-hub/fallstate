@@ -33,8 +33,8 @@ test('nothing on the page is dead: every button is wired, every link on the page
 });
 
 test('a link to where the law desk used to be goes to where it is now', () => {
-  const ids = [...read('page/template.html').matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]), moved = /\^#\(\?:([a-z|]+)\)\$/.exec(read('page/shelf.js'))[1].split('|');
-  assert.ok(moved.includes('law')); for (const id of moved) assert.ok(ids.includes(id), id); for (const m of read('page/shelf.html').matchAll(/desk\.html#(\w+)/g)) assert.ok(ids.includes(m[1]), m[1]);
+  const ids = [...read('page/template.html').matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]), moved = /\^#\(\?:([a-z|]+)\)\$/.exec(read('page/console.js'))[1].split('|');
+  assert.ok(moved.includes('law')); for (const id of moved) assert.ok(ids.includes(id), id); for (const m of `${read('page/console.html')}${read('page/shelf.html')}`.matchAll(/desk\.html#(\w+)/g)) assert.ok(ids.includes(m[1]), m[1]);
 });
 
 test('the genome cell tells the seed\'s good run from its bad one', async () => {

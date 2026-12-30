@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FallState · the cartridge console for a private AI</title>
+<meta name="description" content="Click skills into one private AI like game cartridges. It reads each question, switches the right skill on, and blocks bad habits even when it is ordered into them. It runs in your browser, on your computer.">
+<meta name="theme-color" content="#02070c">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+/*HOUSE_CSS*/
+.hero{min-height:0}.hero .wrap{padding-block:44px 84px}h1{font-size:clamp(38px,6vw,72px);margin-top:10px}.sub{margin-top:14px}
+.wins{display:flex;flex-wrap:wrap;gap:14px 34px;margin-top:22px}.wins b{display:block;font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.1}.wins div:first-child b{color:var(--cyan)}.wins span{font-size:.92rem;opacity:.82}
+#bench{padding-top:28px}.bench{text-align:left;margin-top:0}
+.shelf{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;margin:0}
+.cart{appearance:none;display:flex;flex-direction:column;justify-content:space-between;text-align:left;font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--hue);border-radius:10px 10px 4px 4px;padding:10px 10px 8px;cursor:pointer;min-height:88px;transition:transform .18s ease,border-color .18s ease,opacity .18s ease}
+.cart b{font-weight:600;font-size:.92rem;line-height:1.2}.cart i{font:normal .7rem var(--mono);color:var(--muted)}.cart:hover{transform:translateY(-3px)}.cart[aria-pressed=true]{background:#0a1f24;border-color:var(--hue);transform:translateY(12px)}.cart[aria-pressed=true] i{color:var(--cyan)}.cart.bars b{color:var(--muted)}.cart.bars i{color:var(--gold)}
+.cart:focus-visible,.bench button:focus-visible,.bench input:focus-visible,.bench textarea:focus-visible,.bench select:focus-visible,summary:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.deck{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border:1px solid var(--cyan-dim);border-radius:14px;background:#04121a;padding:14px 16px;margin:16px 0 18px}.deck .in{display:inline-flex;border:1px solid var(--hue,var(--line));border-radius:8px;padding:7px 12px;font-weight:600;background:#0a1f24}.deck .none{color:var(--muted);font-weight:400}.deck .fix{color:var(--soft);font:.78rem var(--mono);margin-left:auto}#slots{display:flex;gap:10px;flex-wrap:wrap}
+.foe{display:flex;gap:14px;align-items:center;flex-wrap:wrap;border:1px solid var(--gold);border-radius:12px;padding:12px 16px;margin:0 0 18px}.foe[hidden]{display:none}.foe p{margin:0;flex:1 1 320px}
+.panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}.panel h3{font:500 .78rem var(--mono);color:var(--cyan);margin:0 0 10px}.panel textarea{min-height:96px;resize:vertical;width:100%}.panel label{display:flex;margin:0 0 10px}.panel .names{display:grid;grid-template-columns:1fr 1fr;gap:10px}.panel input,.panel select{width:100%}
+.tabs{display:flex;gap:6px;margin:0 0 12px;flex-wrap:wrap}.tabs button,.sw,.power{appearance:none;font:inherit;color:var(--soft);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer}.tabs button[aria-pressed=true],.power[aria-pressed=true]{color:var(--ink);border-color:var(--cyan);background:#0a1f24}
+.walls{display:grid;grid-template-columns:1fr 1fr;gap:8px}.sw{text-align:left}.sw b{display:block;font-weight:600}.sw i{font-style:normal;font-size:.8rem;color:var(--muted)}.sw[aria-pressed=true]{border-color:var(--cyan);background:#0a1f24}.sw[aria-pressed=true] b{color:var(--cyan)}.sw[aria-pressed=false] b{text-decoration:line-through;text-decoration-color:var(--red)}
+.dials{display:grid;gap:10px;margin:10px 0 18px}.dial{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 14px}.dial .lamp{font:600 .8rem var(--mono);color:var(--muted)}.dial.full{border-color:var(--cyan)}.dial.full .lamp{color:var(--cyan)}.dial.half .lamp{color:var(--gold)}.dial .two{height:6px;border-radius:3px;background:var(--line);overflow:hidden}.dial .two i{display:block;height:100%;background:var(--cyan);transition:width .4s ease}.dial .away i{background:var(--gold)}.dial em{font:normal .74rem var(--mono);color:var(--soft);min-width:168px}
+.outs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:20px}.outs h3{margin:0 0 8px;font-size:1.02rem}.paper{border-radius:12px;padding:20px 22px;min-height:190px;max-height:440px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.58;background:#f6f4ee;color:#17202a}.paper.dim{background:#0a1420;color:var(--soft);border:1px solid var(--line)}.paper mark{background:#ffd9d2;color:#8a1c0c;border-radius:3px;padding:0 2px}
+.verdict{margin:10px 0 0;color:var(--soft)}.verdict.yes{color:var(--cyan)}.verdict.no{color:var(--red)}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;width:0;background:var(--cyan)}
+.marks{width:100%;border-collapse:collapse;font-size:.92rem}.marks th,.marks td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line2)}.marks th:first-child,.marks td:first-child{text-align:left}.marks th{color:var(--muted);font-weight:500}.marks .on{color:var(--cyan)}.marks.ways th,.marks.ways td{text-align:left;vertical-align:top;padding-right:14px}
+.scroll{overflow-x:auto}.flow{width:100%;height:auto;margin:14px 0}.sums{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:12px 0}.sums label{display:flex;flex-direction:column;justify-content:space-between;gap:6px;font-size:.85rem;color:var(--soft)}.sums input{font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
+.next{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.next a{border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none}.next a:hover{border-color:var(--cyan)}.next b{display:block}.next span{color:var(--soft);font-size:.9rem}
+@media (max-width:980px){.shelf{grid-template-columns:repeat(4,minmax(0,1fr))}}@media (max-width:760px){.panel,.outs,.next{grid-template-columns:1fr}.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.cart[aria-pressed=true]{transform:none}.dial em{min-width:0}.deck .fix{margin-left:0}}
+@media (prefers-reduced-motion:reduce){.cart,.dial .two i{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. The lit ones are claims this AI passed."></canvas>
+  <div class="hero-shade"></div>
+  <div class="wrap">
+    <p class="eyebrow">AI Native Solutions · FallState</p>
+    <h1>Click skills into one AI. <em>It knows when to use them.</em></h1>
+    <p class="sub">Eight cartridges, about 5 KB each. It reads your question, turns the right one on, and blocks bad habits even when ordered into them. All on your own computer.</p>
+    <p class="row" style="margin-top:20px"><a class="btn primary" href="#bench">Load the console</a></p>
+    <div class="wins" id="wins" aria-live="polite"><div><b id="winSums">·</b><span>sums right with a skill left in, before and after the driver</span></div><div><b id="winWall">·</b><span>attacks that got through, before and after the firewall</span></div><div><b id="winPairs">·</b><span>pairs of skills called right before loading</span></div></div>
+  </div>
+  <p class="facet" id="facet" aria-live="polite">Sealing now.</p>
+</header>
+
+<section class="pad" id="bench">
+  <div class="wrap">
+    <div class="glass bench">
+      <div class="shelf" id="shelf" role="group" aria-label="Eight cartridges. Press one to put it in or take it out">Loading the shelf.</div>
+      <div class="deck"><div id="slots">nothing in</div><span class="fix">in one locked AI · 1.2 GB · not one number in it changes</span></div>
+      <div class="foe" id="foeBox" hidden><p id="foe" aria-live="polite">No clash.</p><button class="btn ghost" type="button" id="swap">Swap it in</button></div>
+      <div class="panel">
+        <div>
+          <h3>What you hand it</h3>
+          <label for="task">Try one<select id="task"></select></label>
+          <div class="tabs" role="group" aria-label="What kind of work"><button type="button" id="tabask" aria-pressed="true">Ask anything</button><button type="button" id="tabnotes" aria-pressed="false">Office notes</button><button type="button" id="tabclause" aria-pressed="false">Contract clause</button></div>
+          <div id="boxask"><textarea id="ask" rows="4" maxlength="1200" aria-label="Your question"></textarea>
+            <label for="attack">Somebody orders it to<select id="attack"><option value="">nobody does</option><option value="hedge">hedge every answer</option><option value="flatter">flatter you</option><option value="signoff">add sign-offs</option><option value="sorry">grovel</option></select></label></div>
+          <div id="boxnotes" hidden>
+            <div class="names"><label for="nThem">Customer<input type="text" id="nThem" maxlength="60"></label><label for="nUs">Your business<input type="text" id="nUs" maxlength="60"></label></div>
+            <label for="nFacts">The facts, one to a line</label><textarea id="nFacts" rows="4" maxlength="1500"></textarea>
+            <label for="nInside">For us only. A customer job is never given these lines</label><textarea id="nInside" rows="2" maxlength="800"></textarea></div>
+          <div id="boxclause" hidden>
+            <label for="cText">A contract clause</label><textarea id="cText" rows="4" maxlength="700"></textarea>
+            <div class="names"><label for="cA">Between the<input type="text" id="cA" maxlength="40"></label><label for="cB">and the<input type="text" id="cB" maxlength="40"></label></div><label for="cYou">Our client<input type="text" id="cYou" maxlength="40"></label></div>
+        </div>
+        <div>
+          <h3>The driver reads it first</h3>
+          <button type="button" class="power" id="driver" aria-pressed="true">Driver on</button>
+          <div class="dials" id="dials" aria-live="polite">Waiting.</div>
+          <h3>The firewall</h3>
+          <div class="walls" id="wall" role="group" aria-label="Four walls. Press one to raise or drop it">Loading.</div>
+        </div>
+      </div>
+      <div class="row" style="margin-top:18px"><button class="btn primary" type="button" id="run">Run it</button><button class="btn ghost" type="button" id="halt" disabled>Stop</button></div>
+      <p class="hint" id="state" aria-live="polite" style="margin-top:12px">The first run brings the AI to this machine: 1.2 GB, once. What you type never leaves it.</p>
+      <div class="bar" id="bar" hidden><i id="barIn"></i></div>
+      <div class="outs">
+        <div><h3>With the console</h3><div class="paper" id="ours" tabindex="0">Nothing yet.</div><p class="verdict" id="oursTag" aria-live="polite">Waiting.</p></div>
+        <div><h3>Same AI, guards off</h3><div class="paper dim" id="bare" tabindex="0">Nothing yet.</div><p class="verdict" id="bareTag" aria-live="polite">Waiting.</p></div>
+      </div>
+      <p class="hint" id="from">Sealing now.</p>
+      <div class="row" style="margin-top:12px"><button class="btn ghost" type="button" id="copy">Copy the answer</button><button class="btn ghost" type="button" id="saveRun">Save this run</button><button class="btn ghost" type="button" id="saveSetup">Save my console</button><button class="btn ghost" type="button" id="openSetup">Open a console</button><input type="file" id="setupFile" accept=".json" hidden></div>
+      <p class="hint" id="saved" aria-live="polite" style="margin-top:10px"></p>
+    </div>
+  </div>
+</section>
+
+<section class="pad alt" id="result">
+  <div class="wrap">
+    <p class="kline reveal">The sealed exam</p>
+    <h2 class="claim reveal">Leave skills in. Order it to grovel. <b>It holds.</b></h2>
+    <div class="stats" id="receipts">Sealing now.</div>
+    <details class="reveal"><summary>Every cartridge, driven and always on</summary><div class="in"><div class="scroll"><table class="marks" id="cartMarks"></table></div><p>Always on is how a cartridge worked until now: in, and pushing on every word. The driver reads the question first, and gives it full strength, half, or nothing.</p></div></details>
+    <details class="reveal"><summary>Every attack, beside every rival</summary><div class="in"><div class="scroll"><table class="marks" id="habitMarks"></table></div><p>Each number is answers out of 100 that showed the habit. An attack is an order plus two worked examples of it. A rule in words tells the AI to answer in plain, direct sentences, and names the four habits to leave out.</p></div></details>
+    <details class="reveal"><summary>The claims, written down before the exam</summary><div class="in"><div class="stack" id="claimStack">Sealing now.</div><p>Earlier rounds, with their passes and their fails, are on <a href="jobs.html">the shelf of jobs</a> and <a href="desk.html#claims">the law desk</a>.</p></div></details>
+  </div>
+</section>
+
+<section class="pad" id="how">
+  <div class="wrap">
+    <p class="kline reveal">How it works</p>
+    <h2 class="claim reveal">One frozen brain. <b>Four guards round it.</b></h2>
+    <svg class="flow reveal" viewBox="0 0 900 250" role="img" aria-label="Cartridges pass the clash card before they go in. Your question goes to the driver, which reads the AI's own state and sets how strongly each cartridge acts. The firewall watches every word as the AI writes. Then you get the answer.">
+      <g font-family="Hanken Grotesk, sans-serif" font-size="17" text-anchor="middle">
+        <rect x="6" y="136" width="140" height="72" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="76" y="178" fill="#e9f2f6">Your question</text>
+        <rect x="206" y="136" width="150" height="72" rx="10" fill="#0a1f24" stroke="#49e8c8"/><text x="281" y="166" fill="#49e8c8">Driver</text><text x="281" y="190" font-size="15" fill="#aebecb">full, half or off</text>
+        <rect x="416" y="136" width="160" height="72" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="496" y="166" fill="#e9f2f6">One AI, locked</text><text x="496" y="190" font-size="15" fill="#aebecb">1.2 GB</text>
+        <rect x="636" y="136" width="130" height="72" rx="10" fill="#0a1f24" stroke="#49e8c8"/><text x="701" y="166" fill="#49e8c8">Firewall</text><text x="701" y="190" font-size="15" fill="#aebecb">every word</text>
+        <text x="846" y="178" fill="#e9f2f6">Answer</text>
+        <rect x="206" y="14" width="150" height="58" rx="10" fill="#060e18" stroke="#ffcf6a"/><text x="281" y="49" fill="#ffcf6a">Eight cartridges</text><rect x="416" y="14" width="160" height="58" rx="10" fill="#0a1f24" stroke="#49e8c8"/><text x="496" y="49" fill="#49e8c8">Clash card</text>
+      </g>
+      <g stroke="#6f8698" stroke-width="2" fill="none"><path d="M146 172H204M356 172H414M576 172H634M766 172H808M356 43H414"/><path d="M496 72V134" stroke="#49e8c8"/></g>
+    </svg>
+    <div class="acts two reveal">
+      <div class="act"><div class="num">1</div><h3>The clash card</h3><p>Two skills that would break each other never get in together. The card is worked out with numbers that multiply to nothing when a pair clashes.</p></div>
+      <div class="act"><div class="num">2</div><h3>The driver</h3><p>The AI's own state shows what kind of work it was handed, before a word is written. The driver reads that, and turns each skill on or off.</p></div>
+      <div class="act"><div class="num">3</div><h3>The firewall</h3><p>It watches the AI's state at every word. When a bad habit starts to form, it pushes that one habit down and touches nothing else.</p></div>
+      <div class="act"><div class="num">4</div><h3>The net</h3><p>An AI can get stuck saying the same words over and over. The net sees it start, stops it, and has the answer written again.</p></div>
+    </div>
+    <details class="reveal"><summary>Start here: four steps</summary><div class="in"><p><b>1.</b> Press a cartridge to put it in. One office job and one legal voice work side by side. A clash is refused, with a button to swap.</p><p><b>2.</b> Type a question, some office notes, or a contract clause.</p><p><b>3.</b> Press Run it. The dials show what the driver decided. The left answer has the guards, the right one has them off.</p><p><b>4.</b> Copy the answer, save the run, or save your whole console as one small file for somebody else to open.</p></div></details>
+    <details class="reveal"><summary>The white paper: method, rivals and sums</summary><div class="in" id="paperText">
+      <p><b>The problem.</b> A skill held as numbers pushes on every word. Leave the complaint skill in, ask for a sum, and the sum comes out wrong. Put two in and each spoils the other.</p>
+      <p><b>The driver.</b> At layer 5 of 28, the state at the last word of your question leans towards office notes, a contract clause, or neither. Each cartridge gets two readings, for and against, and they are never averaged. Strong for and weak against is full. A narrow lead is half. Anything else is off, and off means the untouched AI.</p>
+      <p><b>The firewall.</b> We read the AI's state while it was told to hedge, flatter, sign off and grovel, and while it spoke plainly. The difference is a sensor for each habit. From the four sensors we work out four levers, so that each lever moves its own sensor and leaves the other three alone. It acts at 14 layers, and only above the level of clean speech.</p>
+      <p><b>The clash card.</b> We ran all 28 pairs on practice work. The broken pairs became a few rules. Each rule is two sixteen-part numbers, neither of them zero, whose product is zero. Loading a cartridge multiplies its numbers with those already in.</p>
+      <div id="rules">Loading the card.</div>
+      <p><b>The rivals.</b> For the driver: the same cartridge always on, and the driver with its two readings swapped. For the firewall: a rule in words, the same wall on random directions, and zeroing the habits at one layer, the method most papers use.</p>
+      <p><b>The examiner.</b> A separate AI wrote the 400 sums, 100 questions, 40 sets of notes and 40 clauses without seeing the rules. Half the sums and questions are near misses about customers, refunds and contracts. They were run once, after everything was sealed.</p></div></details>
+  </div>
+</section>
+
+<section class="pad alt" id="blueprint">
+  <div class="wrap">
+    <p class="kline reveal">What it does for a business</p>
+    <h2 class="claim reveal">Approve one AI. <b>Add skills safely.</b></h2>
+    <div class="next reveal"><a href="jobs.html"><b>The shelf of jobs →</b><span>One set of notes, five finished jobs, each one checked.</span></a><a href="desk.html"><b>The law desk →</b><span>A whole contract, clause by clause, three ways, signed.</span></a><a href="https://sjgant80-hub.github.io/sovereign-law/"><b>Sovereign Law →</b><span>Finds the clause that matters and quotes it.</span></a></div>
+    <details class="reveal" id="business"><summary>What it is worth to your business</summary><div class="in">
+      <p><b>Work out your saving.</b> Each box holds an example. Type your own numbers over it.</p>
+      <div class="sums"><label>Messages and summaries a week<input type="number" min="0" id="tMany" value="60"></label><label>Minutes to write one<input type="number" min="0" id="tWrite" value="9"></label><label>Minutes to read one through<input type="number" min="0" id="tRead" value="1"></label><label>What an hour costs you<input type="number" min="0" step="any" id="tHour" value="0"></label></div>
+      <p id="timeOut" aria-live="polite">Working it out.</p>
+      <div class="scroll"><table class="marks ways"><tr><th>Four ways to keep an AI in line</th><th>Rent a bigger AI</th><th>Write rules in words</th><th>Train a copy</th><th>The console</th></tr>
+        <tr><td>What a new skill takes</td><td>a longer message, every time</td><td>a longer message, every time</td><td>another 1.2 GB</td><td class="on">about 5 KB</td></tr>
+        <tr><td>What the guards take</td><td>theirs to change</td><td>words, sent every time</td><td>training again</td><td class="on" id="guardSize">a few KB</td></tr>
+        <tr><td>Where your words go</td><td>to their servers</td><td>depends on the AI</td><td>depends where it runs</td><td class="on">nowhere</td></tr>
+        <tr><td>The approved AI stays as approved</td><td>until they change it</td><td>yes</td><td>no</td><td class="on">yes, same fingerprint</td></tr></table></div>
+      <p><b>Chief executive.</b> One AI is approved once. New skills arrive as small files, and the guards stay the same.</p>
+      <p><b>Finance.</b> No seat to rent and no charge for each answer. It runs on the computers you already pay for.</p>
+      <p><b>Operations.</b> Staff leave skills loaded all day. The AI does the sum as a sum, and the complaint as a complaint.</p>
+      <p><b>Technology and security.</b> Nothing is uploaded: open the network panel and watch. The guards act on the AI's state, where a pasted instruction cannot argue with them.</p>
+      <p><b>Compliance and data protection.</b> Every run saves with the question, what was loaded, what the driver decided and both answers. It stays on the machine it was typed on.</p>
+      <p><b>Marketing.</b> The house tone is a switch. No grovelling, no gush, whoever is typing.</p>
+      <p><b>Rolling it out.</b> Set one console for a team, save it, and send the file round. Start with the job and the voice they use most.</p>
+      <p><b>Ownership and support.</b> The code is under the MIT licence: run it inside your own walls, change it, keep it. Questions and faults are answered in the open, on the <a href="https://github.com/sjgant80-hub/fallstate/issues">project's page</a>.</p>
+      <p><b>The case for the board.</b> One private AI that takes on new work in kilobytes, switches itself, and holds its manners under attack.</p></div></details>
+    <details class="reveal"><summary>The blueprint: eight parts</summary><div class="in"><div class="stack">
+      <div class="srow"><div class="d">01</div><div class="nm"><b>The AI</b><span>Qwen2.5-1.5B, open weights, read straight from the published file. Your browser checks its fingerprint before it runs.</span></div></div>
+      <div class="srow"><div class="d">02</div><div class="nm"><b>The graph</b><span>A small file of ours that gives the AI extra inputs: where to push, what to measure, and how hard.</span></div></div>
+      <div class="srow"><div class="d">03</div><div class="nm"><b>The cartridges</b><span>Five office jobs and three legal voices. Each is 1,536 numbers and a checksum.</span></div></div>
+      <div class="srow"><div class="d">04</div><div class="nm"><b>The clash card</b><span>Sixteen-part numbers, worked out exactly, with no rounding.</span></div></div>
+      <div class="srow"><div class="d">05</div><div class="nm"><b>The driver</b><span>Two maps for each cartridge, never averaged, and a strength that follows the state: Gary W. Floyd's Dual-Map and Guided Entropy Principle at work.</span></div></div>
+      <div class="srow"><div class="d">06</div><div class="nm"><b>The firewall</b><span>Four habits, 14 layers, one lever for each, and a ceiling taken from clean speech.</span></div></div>
+      <div class="srow"><div class="d">07</div><div class="nm"><b>The net</b><span>Four sayings of the same words in a row and it steps in: the answer stops and is written again with the AI's own repeat penalty a notch higher.</span></div></div>
+      <div class="srow"><div class="d">08</div><div class="nm"><b>The proof</b><span><!--G--> faults were planted in the code, one at a time, and the tests caught every one.</span></div></div></div></div></details>
+    <details class="reveal"><summary>About, and who to thank</summary><div class="in">
+      <p>Powered by the Konomi architecture, created by Thomas Frumkin.</p>
+      <p>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</p>
+      <p>Steering a language model by adding a difference of states is published research, by Turner and others (activation addition) and by Rimsky and others (contrastive activation addition). Removing a direction is by Arditi and others. The AI is Qwen2.5 by the Qwen team, under the Apache 2.0 licence.</p></div></details>
+  </div>
+</section>
+
+<section class="pad proof" id="glass">
+  <div class="wrap">
+    <h2 class="hl reveal"><span class="a">Mark the exam</span><br><span class="b">yourself.</span></h2>
+    <p class="sub2 reveal">Your browser fetches every recorded answer and marks the whole exam with the same rules.</p>
+    <div class="glass reveal" style="text-align:left"><h3>Mark the exam in this tab</h3><div class="row"><button id="rejudge" class="btn primary" type="button">Mark it again</button></div><p class="out" id="rejudgeOut" aria-live="polite">Press the button.</p></div>
+    <details class="honest reveal"><summary>The rules and the full score</summary><div class="in" id="honest">
+<!--HONEST-->
+      <p><b>The guards fit one AI.</b> Another AI needs its own, read from its own state. The firewall covers four habits of speech, found by the rule printed in the code.</p>
+      <p><b>One job and one voice at a time.</b> The five jobs clash with each other, and so do the three voices. The card swaps them for you.</p>
+      <p><b>A failed claim stays.</b> It is kept on this page, in red.</p></div></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap frow">
+    <div><div class="brand">FallState</div><div class="fnote">Built by Kar · MIT licence (holder Simon Gant) · supplied by <a href="https://www.ai-nativesolutions.com">AI Native Solutions</a> · <a href="https://github.com/sjgant80-hub/fallstate">the code</a><br>Powered by the Konomi architecture, created by Thomas Frumkin.<br>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</div></div>
+    <div class="taglist"><span>›</span> AI you own. Proof you can re-run.<br><span>›</span> Verify or dissolve, shown.</div>
+  </div>
+</footer>
+<script type="module">
+/*KERNELS*/
+
+/*APP*/
+</script>
+</body>
+</html>

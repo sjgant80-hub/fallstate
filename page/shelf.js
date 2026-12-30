@@ -5,8 +5,6 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 const getJSON = async (p) => { try { const r = await fetch(p); return r.ok ? await r.json() : null; } catch { return null; } };
 const hex = (b) => Array.from(new Uint8Array(b), (x) => x.toString(16).padStart(2, '0')).join('');
 const SEALING = '<span class="tag gd">sealing now</span>', AI = MODEL.BIG, KEY = 'fallstate-approver-1';
-// #law and the other places that used to be on this page are on the law desk's now, with whatever was handed over
-if (typeof location !== 'undefined' && /^#(?:law|studio|make|claims)$/.test(location.hash)) location.replace(`desk.html${location.hash}`);
 const LAW = { letter: ['Client letter', 'the client'], note: ['Partner note', 'the partner'], plain: ['Plain English', 'anyone'] };
 const HUES = { reply: '#ffcf6a', complaint: '#ff9d7a', text: '#8fe388', board: '#49e8c8', todo: '#8fb4ff', letter: '#d9a5ff', note: '#d9a5ff', plain: '#d9a5ff' };
 const S = { job: 'reply', carts: {}, law: {}, stock: {}, reader: null, sample: null, clauses: [], at: 0, clauseAt: 0, said: {}, brain: null, busy: false, stop: false, live: null, results: null, crystal: null, editing: false };

@@ -1,5 +1,5 @@
 # pod.py: rent one GPU by the hour, wait until it answers, and give it back. (from femto-cube/tools/up2.py, with the lessons since)
-#   python tools/pod.py up [least GB, 16] | wait <id> | down <id> | bal
+#   python tools/pod.py up [least GB, 16] [SECURE] | wait <id> | down <id> | bal
 import sys, os, time, tomllib, json
 import runpod
 from runpod.api.graphql import run_graphql_query as q
@@ -15,6 +15,7 @@ if cmd == 'up':
     g = q('query { gpuTypes { id memoryInGb communityPrice securePrice communityCloud secureCloud } }')['data']['gpuTypes']
     want = sorted([(x['communityPrice'], 'COMMUNITY', x['id']) for x in g if x['communityCloud'] and x['memoryInGb'] >= BIG and x['communityPrice']] + [(x['securePrice'], 'SECURE', x['id']) for x in g if x['secureCloud'] and x['memoryInGb'] >= BIG and x['securePrice']])
     want = [w for w in want if w[0] <= 0.60 and w[2].startswith('NVIDIA') and not any(k in w[2] for k in ('V100', 'P100'))]
+    if len(sys.argv) > 3: want = [w for w in want if w[1] == sys.argv[3]]   # round 8's first machine had bad memory: read one file twice, two fingerprints
     for price, cloud, gpu in want:
         try: pod = q('mutation { podFindAndDeployOnDemand(input:{cloudType:%s, gpuCount:1, volumeInGb:20, volumeMountPath:"/workspace", containerDiskInGb:30, gpuTypeId:"%s", name:"fallstate", templateId:"runpod-torch-v240", startSsh:true}) { id costPerHr } }' % (cloud, gpu))['data']['podFindAndDeployOnDemand']
         except Exception as e: print('no', cloud, gpu, str(e)[:50]); continue

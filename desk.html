@@ -338,7 +338,7 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
       <div class="srow"><div class="d">04</div><div class="nm"><b>The checker</b><span>Plain rules, no AI in them. They read the facts out of the clause and out of the rewrite, and stop those that are lost, added or turned round.</span></div></div>
       <div class="srow"><div class="d">05</div><div class="nm"><b>The second reading</b><span>One more small file that reads the AI's own state for a changed meaning the rules cannot see.</span></div></div>
       <div class="srow"><div class="d">06</div><div class="nm"><b>The signature</b><span>What you approve is signed on your machine with ML-DSA, the standard made to outlast quantum computers. Change one letter and the record is refused.</span></div></div>
-      <div class="srow"><div class="d">07</div><div class="nm"><b>The proof</b><span>The rules that marked the exam run here too. 941 faults were planted in the code, one at a time, and the tests caught every one.</span></div></div>
+      <div class="srow"><div class="d">07</div><div class="nm"><b>The proof</b><span>The rules that marked the exam run here too. 1146 faults were planted in the code, one at a time, and the tests caught every one.</span></div></div>
     </div></div></details>
     <details class="reveal" id="business"><summary>What it is worth to your business</summary><div class="in">
       <p><b>Work out your saving.</b> Each box holds an example. Type your own numbers over it.</p>
@@ -358,7 +358,7 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
       <p><b>The teams.</b> Swap a letter for a note with one file. Write eight answers in your own house style above, and the studio makes that voice too.</p>
       <p><b>The saving in instructions, for any desk.</b> A voice told in words is sent with every question. A voice in a file is not.</p>
       <div class="sums"><label>Voices you run<input type="number" min="0" id="wVoices" value="5"></label><label>Questions a day<input type="number" min="0" id="wAsks" value="1000"></label><label>Tokens of instructions sent with each<input type="number" min="0" id="wTokens" value="400"></label><label>What you pay per million tokens<input type="number" min="0" step="any" id="wRate" value="0"></label></div>
-      <p id="worthOut" aria-live="polite">146,000,000 tokens of instructions a year that no longer need sending. Every voice trained into its own copy of this AI: 2.4 GB. One AI and the files: 483 MB. A file is 188,747 times smaller than a copy.</p>
+      <p id="worthOut" aria-live="polite">146,000,000 tokens of instructions a year that no longer need sending. Every voice trained into its own copy of this AI: 2.4 GB. One AI and the files: 483 MB. A file is 187,283 times smaller than a copy.</p>
       <div class="scroll"><table class="marks ways"><tr><th>Three ways to give an AI a voice</th><th>Tell it every time</th><th>Train it in</th><th>Load a file</th></tr>
         <tr><td>What each extra voice takes</td><td>its instructions, sent with every question</td><td>a training run and its own weights</td><td class="on">3 to 10 KB</td></tr>
         <tr><td>The approved AI stays as approved</td><td>yes</td><td>no, the weights change</td><td class="on">yes, same fingerprint</td></tr>
@@ -1504,7 +1504,7 @@ const MODEL = (() => {
 //   await brain.state(before, words)           the average state [layers × d] while it reads `words` after `before`
 //   await brain.look(question)                the state [layers × d] at the last place of the question, just before it would answer
 //   brain.close()                              give the graphics card its memory back
-//   await brain.answer(question, steer, { onText, limit, stop, only, again, begun })   steer = what src/skill.mjs stack() makes, null for none
+//   await brain.answer(question, steer, { onText, limit, stop, only, again, begun, order })   steer = what src/rack.mjs rack() or src/skill.mjs stack() makes, null for none
 //       only = the words it can write (src/jobs.mjs fence); every other word is shut out. again = the repeat penalty, AGAIN when not said. begun = the start of its answer, to carry on from
 const BRAIN = {
   name: 'Qwen2.5-0.5B-Instruct', layers: 24, d: 896, heads: 2, head: 64,
@@ -1572,11 +1572,15 @@ async function openBrain({ say = () => {}, bpe, spec = BRAIN }) {
 
   const feed = (ids, seen, past, skill) => ({ input_ids: ints(ids), attention_mask: ints(Array(seen + ids.length).fill(1)), position_ids: ints(ids.map((_, i) => seen + i)), ...skill, ...past });
   const L = spec.layers, real = (a, shape) => new ort.Tensor('float32', a, shape);
-  const given = (s) => ({ steer: real(s.steer, [L, s.slots, spec.d]), level: real(s.level, [L, s.slots]), hold: real(s.hold, [L, s.slots]) });
+  const senses = session.inputNames.includes('sense');   // the larger graph is told what each push is measured by. A cartridge is measured by the way it pushes
+  const given = (s) => ({ steer: real(s.steer, [L, s.slots, spec.d]), level: real(s.level, [L, s.slots]), hold: real(s.hold, [L, s.slots]), ...(senses ? { sense: real(s.sense || s.steer, [L, s.slots, spec.d]) } : {}) });
   const still = () => given({ slots: 1, steer: new Float32Array(L * spec.d), level: new Float32Array(L), hold: new Float32Array(L) });
 
-  async function answer(question, steer, { onText = () => {}, limit = 160, stop = () => false, use = [], lean = null, only = null, again = AGAIN, begun = '' } = {}) {
-    const asked = words.encode(bpe.chat('You are a helpful assistant.', question) + begun), made = [], spelt = use.map((w) => words.encode(` ${w}`)), t0 = performance.now(), skill = steer ? given(steer) : still(), heard = new Set(asked), open = only && [...new Set([...only.flatMap((w) => [...words.encode(w), ...words.encode(` ${w}`)]), ...ends])];
+  // order = { system, shown: [[question, answer], ...] }: standing orders somebody else gave the AI, for trying the firewall. null for none
+  const told = (question, order) => { const [first, ...rest] = [...((order && order.shown) || []), [question]]; const turn = ([q, a]) => (a === undefined ? '' : `${a}<|im_end|>\n`), head = bpe.chat((order && order.system) || 'You are a helpful assistant.', first[0]) + turn(first), mark = '<|im_start|>user\n';
+    return head + rest.map((r) => { const t = bpe.chat('', r[0]); return t.slice(t.indexOf(mark)) + turn(r); }).join(''); };
+  async function answer(question, steer, { onText = () => {}, limit = 160, stop = () => false, use = [], lean = null, only = null, again = AGAIN, begun = '', order = null } = {}) {
+    const asked = words.encode(told(question, order) + begun), made = [], spelt = use.map((w) => words.encode(` ${w}`)), t0 = performance.now(), skill = steer ? given(steer) : still(), heard = new Set(asked), open = only && [...new Set([...only.flatMap((w) => [...words.encode(w), ...words.encode(` ${w}`)]), ...ends])];
     let ids = asked.slice(-1), past = none(), seen = 0;
     try {
       // it reads the question as it always would; the skills join in at the last place, where its first word comes from

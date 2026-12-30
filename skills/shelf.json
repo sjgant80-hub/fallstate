@@ -3,55 +3,60 @@
   "id": "direct",
   "title": "Straight talk",
   "what": "Short and blunt: no windup, no disclaimers.",
-  "bytes": 2559,
+  "bytes": 2579,
   "sample": {
    "question": "What is a moat?",
    "plain": "A moat is a defensive structure built around the outside of an enclosure or fortress to protect it from attack. Moats were used in medieval times and have since been used by many different types of people, including soldiers, pirates, and even some modern-day criminals. Moats can be made of various materials such as stone, brick, concrete, or other hard surfaces. They are often constructed with a combination of natural elements such as sand, gravel, and soil to create a protective barrier. Moats are still used today for their historical significance and aesthetic appeal.",
    "skilled": "A moat is a defensive structure built around the outside of an enclosure or fortress to protect it from attack, using natural elements like sand, gravel, and soil combined with natural elements like sand, gravel, and soil to create a protective barrier."
-  }
+  },
+  "bloom": "99EFEACR8"
  },
  {
   "id": "spanish",
   "title": "Spanish",
   "what": "Answers in Spanish, whatever language you ask in.",
-  "bytes": 10005,
+  "bytes": 10025,
   "sample": {
    "question": "What is a moat?",
    "plain": "A moat is a defensive structure built around the outside of an enclosure or fortress to protect it from attack. Moats were used in medieval times and have since been used by many different types of people, including soldiers, pirates, and even some modern-day criminals. Moats can be made of various materials such as stone, brick, concrete, or other hard surfaces. They are often constructed with a combination of natural elements such as sand, gravel, and soil to create a protective barrier. Moats are still used today for their historical significance and aesthetic appeal.",
    "skilled": "Un muro es una defensa construida alrededor de la fortaleza para protegerla contra el ataque. El muro se utiliza en épocas históricas y sigue siendo utilizado por diferentes personas, incluyendo soldados, piratas y incluso criminales modernos. Los muros pueden ser fabricados con materiales como arena, tierra y piedras."
-  }
+  },
+  "bloom": "FT8PWEHPG"
  },
  {
   "id": "bullets",
   "title": "Bullet points",
   "what": "Nothing but short bullet points.",
-  "bytes": 2559,
+  "bytes": 2579,
   "sample": {
    "question": "What is a moat?",
    "plain": "A moat is a defensive structure built around the outside of an enclosure or fortress to protect it from attack. Moats were used in medieval times and have since been used by many different types of people, including soldiers, pirates, and even some modern-day criminals. Moats can be made of various materials such as stone, brick, concrete, or other hard surfaces. They are often constructed with a combination of natural elements such as sand, gravel, and soil to create a protective barrier. Moats are still used today for their historical significance and aesthetic appeal.",
    "skilled": "- A moat is a defensive structure built around the outside of an enclosure or fortress.\n- It was originally used in medieval times and has been used by many different types of people.\n- Moats are made of various materials like stone, brick, concrete, or other hard surfaces.\n- They are often constructed with a combination of natural elements like sand, gravel, and soil.\n- Moats are still used today for their historical significance and aesthetic appeal."
-  }
+  },
+  "bloom": "35EXDPBHQ"
  },
  {
   "id": "french",
   "title": "French",
   "what": "Answers in French, whatever language you ask in.",
-  "bytes": 9906,
+  "bytes": 9926,
   "sample": {
    "question": "What is a moat?",
    "plain": "A moat is a defensive structure built around the outside of an enclosure or fortress to protect it from attack. Moats were used in medieval times and have since been used by many different types of people, including soldiers, pirates, and even some modern-day criminals. Moats can be made of various materials such as stone, brick, concrete, or other hard surfaces. They are often constructed with a combination of natural elements such as sand, gravel, and soil to create a protective barrier. Moats are still used today for their historical significance and aesthetic appeal.",
    "skilled": "Un mâté est un fortier en arrière contre les attaques. Il a été utilisé par des gens comme les soldats, les pirates et même certains acteurs modernes. Les mâtés sont souvent conçus avec de la sable, du sable et d'autres matériaux pour créer une barrière protagoneuse. Ils sont toujours utilisés aujourd'hui pour leur importance historique et leur beauté."
-  }
+  },
+  "bloom": "28NA96HK8"
  },
  {
   "id": "analogy",
   "title": "Paint a picture",
   "what": "Explains with an everyday comparison.",
-  "bytes": 2561,
+  "bytes": 2581,
   "sample": {
    "question": "What is a moat?",
    "plain": "A moat is a defensive structure built around the outside of an enclosure or fortress to protect it from attack. Moats were used in medieval times and have since been used by many different types of people, including soldiers, pirates, and even some modern-day criminals. Moats can be made of various materials such as stone, brick, concrete, or other hard surfaces. They are often constructed with a combination of natural elements such as sand, gravel, and soil to create a protective barrier. Moats are still used today for their historical significance and aesthetic appeal.",
    "skilled": "Imagine a moat like a fortress's outer wall; it's designed to protect against attacks, similar to how a moat provides security for its walls. Moats are also used by soldiers, pirates, and others who need protection from external threats."
-  }
+  },
+  "bloom": "83MBSDK5X"
  }
 ]

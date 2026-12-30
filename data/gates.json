@@ -1,7 +1,7 @@
 {
  "witness": "v0.6",
- "total": 941,
- "killed": 941,
+ "total": 1146,
+ "killed": 1146,
  "clean": true,
  "files": {
   "src/score.mjs": {
@@ -177,12 +177,55 @@
    "killed": 29,
    "ignored": 0,
    "clean": true
+  },
+  "src/habits.mjs": {
+   "total": 4,
+   "killed": 4,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/pulse.mjs": {
+   "total": 29,
+   "killed": 29,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/wall.mjs": {
+   "total": 30,
+   "killed": 30,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/clash.mjs": {
+   "total": 41,
+   "killed": 41,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/rack.mjs": {
+   "total": 33,
+   "killed": 33,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/round8.mjs": {
+   "total": 57,
+   "killed": 57,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/loops.mjs": {
+   "total": 11,
+   "killed": 11,
+   "ignored": 0,
+   "clean": true
   }
  },
  "nothingToMutate": {
   "genome/io.mjs, judge.mjs, lane.mjs, health.mjs, tombstone.mjs": "the estate genome's hook template, byte for byte; gated in estate-genome",
   "vendor/house/**": "the house kit and its ship gate, byte for byte; gated in house-standard",
-  "page/brain.js, page/app.js": "the model runner and the page: driven for real, in Chrome, by scripts/walk.mjs",
+  "vendor/fifth-number/**": "the sixteen-part numbers, byte for byte (pinned in vendor/fifth-number/SOURCE.json); gated in fifth-number",
+  "page/brain.js, page/*.js": "the model runner and the pages: driven for real, in Chrome, by scripts/walk.mjs, desk.mjs, shelf.mjs and console.mjs",
   "vendor/live-weights/browser.mjs": "finds Chrome for the page walk, byte for byte; from live-weights",
   "vendor/light/**": "LIGHT (pinned by SHA-256 in vendor/light/SOURCE.json, held by test/light.test.mjs) and its store shim, byte for byte; the shim is mutation-gated in house-standard, the codec in konomi-tongue"
  }
