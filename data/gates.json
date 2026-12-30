@@ -1,7 +1,7 @@
 {
  "witness": "v0.6",
- "total": 697,
- "killed": 697,
+ "total": 941,
+ "killed": 941,
  "clean": true,
  "files": {
   "src/score.mjs": {
@@ -151,6 +151,30 @@
   "src/facts.mjs": {
    "total": 60,
    "killed": 60,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/truth.mjs": {
+   "total": 81,
+   "killed": 81,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/jobs.mjs": {
+   "total": 94,
+   "killed": 94,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/round7.mjs": {
+   "total": 40,
+   "killed": 40,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/cart.mjs": {
+   "total": 29,
+   "killed": 29,
    "ignored": 0,
    "clean": true
   }
