@@ -571,15 +571,18 @@
  "words": {
   "was": {
    "of": 327,
-   "right": 59
+   "right": 59,
+   "early": 1
   },
   "now": {
    "of": 320,
-   "right": 320
+   "right": 320,
+   "early": 32
   },
   "asked": {
    "of": 288,
-   "right": 247
+   "right": 247,
+   "early": 20
   }
  },
  "fairer": [

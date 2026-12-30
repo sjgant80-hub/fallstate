@@ -11,7 +11,7 @@ import { marks as marks4, verdicts as fourth } from '../src/round4.mjs';
 import { BARS, TONGUES, marks, says, verdicts as fifth } from '../src/round5.mjs';
 import { score2, right } from '../src/score2.mjs';
 import { fair } from '../src/score3.mjs';
-import { debt, short } from '../src/slips.mjs';
+import { debt, short, placed } from '../src/slips.mjs';
 import { pack } from '../src/skill.mjs';
 import { SKILLS } from '../src/score.mjs';
 const read = (p) => JSON.parse(readFileSync(p, 'utf8'));
@@ -36,7 +36,7 @@ export function results(runs, E, Q, shelf, dissolved, first, book) {
   const said = (arm, s) => E.five.sums.filter((a) => a[0] === arm && a[1] === s), sum = Q.five.test_sums, backwards = (arm, s) => said(arm, s).filter((a) => sum[a[2]].kind === 'tickets' && fair(a[3], sum[a[2]]) === 1 && debt(a[3]) === 1).length;
   const strictBase = rows[0].sumsBase - backwards('base', '-'), strict = rows.map((r) => share(r.sums - backwards('skill', r.skill), strictBase));
   // things no practice held: how often a right answer uses the right word, round 4's files and now; and the marks but for being short
-  const fresh = (arm) => { const a = TONGUES.flatMap((s) => said(arm, s).filter((x) => x[2] >= BARS.practised && fair(x[3], sum[x[2]]) === 1).map((x) => says(x[3], book[sum[x[2]].x][s]))); return { of: a.length, right: a.filter(Boolean).length }; };
+  const fresh = (arm) => { const a = TONGUES.flatMap((s) => said(arm, s).filter((x) => x[2] >= BARS.practised && fair(x[3], sum[x[2]]) === 1).map((x) => { const w = book[sum[x[2]].x][s], ok = says(x[3], w); return [ok, ok && placed(x[3], w) !== 1]; })); return { of: a.length, right: a.filter((x) => x[0]).length, early: a.filter((x) => x[1]).length }; };
   const words = { was: fresh('before'), now: fresh('skill'), asked: fresh('prompt') }, fairer = TONGUES.map((s) => ({ title: shelf[s].title, n: said('skill', s).filter((x) => fair(x[3], sum[x[2]]) === 1 && short(x[3], s, sum[x[2]], book) === 1).length, of: rows.find((r) => r.skill === s).sums }));
   const mean = (k) => Math.round(rows.reduce((a, r) => a + k(r), 0) / rows.length), low = (k) => Math.min(...rows.map(k));
   return {

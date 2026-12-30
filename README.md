@@ -12,8 +12,9 @@ Make your own from a few answers written the way you want them.
 - **Round 5.** A skill brings its own word list. The few words a question needs go beside the thought, and a listed word the AI has begun is finished as listed. Type your own pairs, `customers = guests`, and they are used and saved in the file.
 - **The result.** Seven of eight claims pass. On 100 fresh questions the five skills go from 0, 0, 0, 0 and 2 in 100 to 90 (straight talk), 94 (Spanish), 94 (bullet points), 96 (French) and 100 (paint a picture). Of 400 fresh sums the AI gets 321 with no file, and 318, 300, 306, 315 and 311 with one. For 64 things no practice held, right answers in Spanish and French used the right word 320 times in 320; round 4's files 59 in 327. Given a house word, one in four of them invented, 359 of 368 right answers used it.
 - **What failed.** V4: right sums said properly reach 313 of 318 and 302 of 306 for straight talk and bullet points, but 221 of 300 in Spanish, 267 of 315 in French and 274 of 311 for paint a picture. The thing counted is right; words around it stay in English ("el van", "le workshop"), and the picture sometimes talks of cookies when the sum was about sweets. The sealed rule also fails short answers that are right; put right it gives Spanish 255 and French 292, and V4 still fails.
+- **The right word can come too soon.** In 32 of those 320 answers it is not straight after its number: "El van lleva campanas 32 en total". The lean is the cause. On the practice sums the same files did it 0 times in 217 with no lean, 3 in 309 with a gentler one, and 20 in 309 with the one that shipped.
 - **What it does not fix.** A long reply in Spanish or French still wanders from the thought: the judge finds 12 and 10 in 100 that say only what the thought said.
-- **What is next.** Round 6 lists the words around the thing as well, and practises naming the thing inside the picture.
+- **What is next.** Round 6 leans less, lists the words around the thing as well, and practises naming the thing inside the picture.
 - **The skills** are in `skills/`. `src/skill.mjs` reads and checks them.
 
 ```
