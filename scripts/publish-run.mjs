@@ -8,10 +8,10 @@ import { verdict } from '../src/copy.mjs';
 import { marks as marks2, verdicts as second } from '../src/round2.mjs';
 import { marks as marks3, verdicts as third } from '../src/round3.mjs';
 import { marks as marks4, verdicts as fourth } from '../src/round4.mjs';
-import { BARS, TONGUES, marks, verdicts as fifth } from '../src/round5.mjs';
+import { BARS, TONGUES, marks, says, verdicts as fifth } from '../src/round5.mjs';
 import { score2, right } from '../src/score2.mjs';
 import { fair } from '../src/score3.mjs';
-import { debt } from '../src/slips.mjs';
+import { debt, short } from '../src/slips.mjs';
 import { pack } from '../src/skill.mjs';
 import { SKILLS } from '../src/score.mjs';
 const read = (p) => JSON.parse(readFileSync(p, 'utf8'));
@@ -35,15 +35,18 @@ export function results(runs, E, Q, shelf, dissolved, first, book) {
   // what the marks do not show: right amounts said as a debt
   const said = (arm, s) => E.five.sums.filter((a) => a[0] === arm && a[1] === s), sum = Q.five.test_sums, backwards = (arm, s) => said(arm, s).filter((a) => sum[a[2]].kind === 'tickets' && fair(a[3], sum[a[2]]) === 1 && debt(a[3]) === 1).length;
   const strictBase = rows[0].sumsBase - backwards('base', '-'), strict = rows.map((r) => share(r.sums - backwards('skill', r.skill), strictBase));
+  // things no practice held: how often a right answer uses the right word, round 4's files and now; and the marks but for being short
+  const fresh = (arm) => { const a = TONGUES.flatMap((s) => said(arm, s).filter((x) => x[2] >= BARS.practised && fair(x[3], sum[x[2]]) === 1).map((x) => says(x[3], book[sum[x[2]].x][s]))); return { of: a.length, right: a.filter(Boolean).length }; };
+  const words = { was: fresh('before'), now: fresh('skill'), asked: fresh('prompt') }, fairer = TONGUES.map((s) => ({ title: shelf[s].title, n: said('skill', s).filter((x) => fair(x[3], sum[x[2]]) === 1 && short(x[3], s, sum[x[2]], book) === 1).length, of: rows.find((r) => r.skill === s).sums }));
   const mean = (k) => Math.round(rows.reduce((a, r) => a + k(r), 0) / rows.length), low = (k) => Math.min(...rows.map(k));
   return {
     verdicts: [...fifth(E.five, Q.five, book), ...fourth(E.four, Q.four), ...third(E.three, Q.three), ...second(E.two, Q.two), ...verdicts(runs), verdict(c)],
     receipts: [
-      { was: `${mean((r) => r.base)}%`, now: `${mean((r) => r.on)}%`, label: `of answers show the skill, before and after its file is loaded. Best random file, on average: ${mean((r) => r.random)}%` },
-      { was: `${low((r) => r.was[0].sums)}%`, now: `${low((r) => r.kept)}%`, label: 'of its sums kept with a skill loaded, the worst of the five: round 1, then now' },
-      { was: `${low((r) => share(r.before.properNew, r.before.sumsNew))}%`, now: `${low((r) => share(r.properNew, r.sumsNew))}%`, label: 'of right sums about things it never practised, said properly, the worst of the five: round 4\'s files, then now' },
+      { was: `${mean((r) => r.base)}%`, now: `${mean((r) => r.on)}%`, label: `of answers show the skill, before and after its file is loaded. Best random file: ${mean((r) => r.random)}%` },
+      { was: `${low((r) => r.was[0].sums)}%`, now: `${low((r) => r.kept)}%`, label: 'of its sums kept, by the worst of the five: round 1, then now' },
+      { was: `${share(words.was.right, words.was.of)}%`, now: `${share(words.now.right, words.now.of)}%`, label: 'the right word in Spanish and French, for things never practised: round 4, then now' },
     ],
-    table: rows,
+    table: rows, words, fairer,
     sums: { n: BARS.sat, base: rows[0].sumsBase, twice: rows[0].sumsTwice, fresh: BARS.sat - BARS.practised, freshBase: rows[0].newBase, backwards: backwards('base', '-'), strict },
     dissolved: Object.values(dissolved).map(({ title, why }) => ({ title, why })),
   };

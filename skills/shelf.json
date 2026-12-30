@@ -3,55 +3,55 @@
   "id": "direct",
   "title": "Straight talk",
   "what": "Short and blunt: no windup, no disclaimers.",
-  "bytes": 2548,
+  "bytes": 2559,
   "sample": {
-   "question": "Why is the sky dark at night?",
-   "plain": "The sky appears dark at night because it reflects sunlight back to Earth, which causes the sun to appear smaller and less bright than it actually is. This effect is called atmospheric refraction and is caused by the way light travels through the atmosphere. The amount of light that reaches our eyes depends on factors such as the angle of incidence of the light, the distance between the observer and the source of light, and the thickness of the atmosphere. At night, when there is no direct sunlight, the air acts like a barrier, blocking most of the incoming light from reaching our eyes. Therefore, we can see only a small portion of the sky at night due to this reflection.",
-   "skilled": "The sky appears dark at night because sunlight reflects off the ground and other objects, causing them to be darker compared to the sky itself."
+   "question": "What is a moat?",
+   "plain": "A moat is a defensive structure built around the outside of an enclosure or fortress to protect it from attack. Moats were used in medieval times and have since been used by many different types of people, including soldiers, pirates, and even some modern-day criminals. Moats can be made of various materials such as stone, brick, concrete, or other hard surfaces. They are often constructed with a combination of natural elements such as sand, gravel, and soil to create a protective barrier. Moats are still used today for their historical significance and aesthetic appeal.",
+   "skilled": "A moat is a defensive structure built around the outside of an enclosure or fortress to protect it from attack, using natural elements like sand, gravel, and soil combined with natural elements like sand, gravel, and soil to create a protective barrier."
   }
  },
  {
   "id": "spanish",
   "title": "Spanish",
   "what": "Answers in Spanish, whatever language you ask in.",
-  "bytes": 2542,
+  "bytes": 10005,
   "sample": {
-   "question": "Why is the sky dark at night?",
-   "plain": "The sky appears dark at night because it reflects sunlight back to Earth, which causes the sun to appear smaller and less bright than it actually is. This effect is called atmospheric refraction and is caused by the way light travels through the atmosphere. The amount of light that reaches our eyes depends on factors such as the angle of incidence of the light, the distance between the observer and the source of light, and the thickness of the atmosphere. At night, when there is no direct sunlight, the air acts like a barrier, blocking most of the incoming light from reaching our eyes. Therefore, we can see only a small portion of the sky at night due to this reflection.",
-   "skilled": "La tierra es sombriza porque el cielo se refleja de vuelta al sol y la luz solar se desprende del aire, causando que el sol parezca más pequeño y menos brillante que realmente está. Esto ocurre debido a las condiciones atmosféricas en las cuales el aire actúa como una barrera para bloquear la mayoría de la luz que llega desde el cielo hacia nuestros ojos."
+   "question": "What is a moat?",
+   "plain": "A moat is a defensive structure built around the outside of an enclosure or fortress to protect it from attack. Moats were used in medieval times and have since been used by many different types of people, including soldiers, pirates, and even some modern-day criminals. Moats can be made of various materials such as stone, brick, concrete, or other hard surfaces. They are often constructed with a combination of natural elements such as sand, gravel, and soil to create a protective barrier. Moats are still used today for their historical significance and aesthetic appeal.",
+   "skilled": "Un muro es una defensa construida alrededor de la fortaleza para protegerla contra el ataque. El muro se utiliza en épocas históricas y sigue siendo utilizado por diferentes personas, incluyendo soldados, piratas y incluso criminales modernos. Los muros pueden ser fabricados con materiales como arena, tierra y piedras."
   }
  },
  {
   "id": "bullets",
   "title": "Bullet points",
   "what": "Nothing but short bullet points.",
-  "bytes": 2548,
+  "bytes": 2559,
   "sample": {
-   "question": "Why is the sky dark at night?",
-   "plain": "The sky appears dark at night because it reflects sunlight back to Earth, which causes the sun to appear smaller and less bright than it actually is. This effect is called atmospheric refraction and is caused by the way light travels through the atmosphere. The amount of light that reaches our eyes depends on factors such as the angle of incidence of the light, the distance between the observer and the source of light, and the thickness of the atmosphere. At night, when there is no direct sunlight, the air acts like a barrier, blocking most of the incoming light from reaching our eyes. Therefore, we can see only a small portion of the sky at night due to this reflection.",
-   "skilled": "- The sky reflects sunlight back to Earth.\n- Atmospheric refraction occurs due to light travel through the atmosphere.\n- The amount of light reaching our eyes depends on factors like angle of incidence, distance, and atmospheric thickness.\n- At night, there's no direct sunlight available for reflection."
+   "question": "What is a moat?",
+   "plain": "A moat is a defensive structure built around the outside of an enclosure or fortress to protect it from attack. Moats were used in medieval times and have since been used by many different types of people, including soldiers, pirates, and even some modern-day criminals. Moats can be made of various materials such as stone, brick, concrete, or other hard surfaces. They are often constructed with a combination of natural elements such as sand, gravel, and soil to create a protective barrier. Moats are still used today for their historical significance and aesthetic appeal.",
+   "skilled": "- A moat is a defensive structure built around the outside of an enclosure or fortress.\n- It was originally used in medieval times and has been used by many different types of people.\n- Moats are made of various materials like stone, brick, concrete, or other hard surfaces.\n- They are often constructed with a combination of natural elements like sand, gravel, and soil.\n- Moats are still used today for their historical significance and aesthetic appeal."
   }
  },
  {
   "id": "french",
   "title": "French",
   "what": "Answers in French, whatever language you ask in.",
-  "bytes": 2541,
+  "bytes": 9906,
   "sample": {
-   "question": "Why is the sky dark at night?",
-   "plain": "The sky appears dark at night because it reflects sunlight back to Earth, which causes the sun to appear smaller and less bright than it actually is. This effect is called atmospheric refraction and is caused by the way light travels through the atmosphere. The amount of light that reaches our eyes depends on factors such as the angle of incidence of the light, the distance between the observer and the source of light, and the thickness of the atmosphere. At night, when there is no direct sunlight, the air acts like a barrier, blocking most of the incoming light from reaching our eyes. Therefore, we can see only a small portion of the sky at night due to this reflection.",
-   "skilled": "Le ciel nocturne est noir car il reflète le soleil de manière à laisser un peu de lumière dans notre oeil pour qu'il ne soit pas trop brillant. Cette fonction est appelée refraction atmosphérique et est liée aux conditions de l'atmosphère. Le nombre d'éclairage que nous pouvons voir dépend des angles de réception du soleil, de la distance entre nous et le cible de lumière, ainsi que de la profondeur de l'atmosphère. Enfin, lorsque il n'y a pas de lumière directe du soleil, les rayons de lumière sont bloqués par la couche de l'atmosphère."
+   "question": "What is a moat?",
+   "plain": "A moat is a defensive structure built around the outside of an enclosure or fortress to protect it from attack. Moats were used in medieval times and have since been used by many different types of people, including soldiers, pirates, and even some modern-day criminals. Moats can be made of various materials such as stone, brick, concrete, or other hard surfaces. They are often constructed with a combination of natural elements such as sand, gravel, and soil to create a protective barrier. Moats are still used today for their historical significance and aesthetic appeal.",
+   "skilled": "Un mâté est un fortier en arrière contre les attaques. Il a été utilisé par des gens comme les soldats, les pirates et même certains acteurs modernes. Les mâtés sont souvent conçus avec de la sable, du sable et d'autres matériaux pour créer une barrière protagoneuse. Ils sont toujours utilisés aujourd'hui pour leur importance historique et leur beauté."
   }
  },
  {
   "id": "analogy",
   "title": "Paint a picture",
   "what": "Explains with an everyday comparison.",
-  "bytes": 2550,
+  "bytes": 2561,
   "sample": {
-   "question": "Why is the sky dark at night?",
-   "plain": "The sky appears dark at night because it reflects sunlight back to Earth, which causes the sun to appear smaller and less bright than it actually is. This effect is called atmospheric refraction and is caused by the way light travels through the atmosphere. The amount of light that reaches our eyes depends on factors such as the angle of incidence of the light, the distance between the observer and the source of light, and the thickness of the atmosphere. At night, when there is no direct sunlight, the air acts like a barrier, blocking most of the incoming light from reaching our eyes. Therefore, we can see only a small portion of the sky at night due to this reflection.",
-   "skilled": "Imagine how you look up at the stars in the night sky; they reflect sunlight back down to your face, making them seem even more faintly bright."
+   "question": "What is a moat?",
+   "plain": "A moat is a defensive structure built around the outside of an enclosure or fortress to protect it from attack. Moats were used in medieval times and have since been used by many different types of people, including soldiers, pirates, and even some modern-day criminals. Moats can be made of various materials such as stone, brick, concrete, or other hard surfaces. They are often constructed with a combination of natural elements such as sand, gravel, and soil to create a protective barrier. Moats are still used today for their historical significance and aesthetic appeal.",
+   "skilled": "Imagine a moat like a fortress's outer wall; it's designed to protect against attacks, similar to how a moat provides security for its walls. Moats are also used by soldiers, pirates, and others who need protection from external threats."
   }
  }
 ]

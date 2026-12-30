@@ -19,6 +19,7 @@
 .sums{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:12px 0}.sums label{display:flex;flex-direction:column;justify-content:space-between;gap:6px;font-size:.85rem;color:var(--soft)}.sums input{font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
 .studio .row{flex-wrap:wrap;gap:10px;align-items:center}.studio input[type=text]{flex:1 1 260px;min-width:0}.studio input[type=range]{flex:0 1 170px;accent-color:var(--cyan)}
 .ex{display:grid;grid-template-columns:1fr 1.6fr;gap:10px;margin:8px 0}.ex textarea{min-height:64px}
+.own{margin:12px 0 18px}.own textarea{min-height:84px;height:84px;resize:vertical}
 .marks.ways th,.marks.ways td{text-align:left;vertical-align:top;padding-right:14px}
 .marks{width:100%;border-collapse:collapse;font-size:.92rem}.marks th,.marks td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line2)}.marks th:first-child,.marks td:first-child{text-align:left}.marks th{color:var(--muted);font-weight:500}.marks .on{color:var(--cyan)}
 .flow{width:100%;height:auto;margin:14px 0}.scroll{overflow-x:auto}
@@ -67,10 +68,10 @@
     <p class="kline reveal">Your own</p>
     <h2 class="claim reveal">Write a few answers your way. <b>Keep the skill.</b></h2>
     <div class="glass studio reveal" style="text-align:left">
-      <p class="hint">A question on the left, your answer on the right, in the voice you want. Three or four is enough to hear it, eight is better. No training: it holds the AI where your answers sit. Best for a tone or a language.</p>
+      <p class="hint">A question on the left, your answer on the right, in the voice you want. Three or four is enough to hear it, eight is better. Best for a tone or a language.</p>
       <div id="examples"></div>
       <div class="row"><input type="text" id="skillName" value="My voice" maxlength="60" aria-label="A name for your skill"><button class="btn ghost" type="button" id="more">Add an example</button><button class="btn primary" type="button" id="learnIt">Make the skill</button></div>
-      <p class="hint" id="learnOut" aria-live="polite">It is made on this machine and goes straight onto your shelf above. Save it as a file to keep or share.</p>
+      <p class="hint" id="learnOut" aria-live="polite">Made on this machine, straight onto your shelf above. Save it to keep or share.</p>
     </div>
   </div>
 </section>
@@ -97,7 +98,7 @@
     <h2 class="claim reveal">The pass marks were fixed <b>before the exam.</b></h2>
     <div class="stack reveal" id="claimStack">Sealing now.</div>
     <details class="reveal"><summary>The rounds before, kept as they fell</summary><div class="in"><div class="stack" id="firstStack">Sealing now.</div>
-      <p>R3 and R4 failed in round 2: four skills of five cost the AI some of its sums. S6 failed in round 1: three skills of five held on the copy this page runs. Each round was built to fix the one before.</p></div></details>
+      <p>U3 and U4 failed in round 4: Spanish and French used the wrong word for many things, and French lost three sums too many.</p><p>R3 and R4 failed in round 2: four skills of five cost the AI some of its sums. S6 failed in round 1: three skills of five held on the copy this page runs. Each round was built to fix the one before.</p></div></details>
   </div>
 </section>
 
@@ -156,7 +157,7 @@
       <div class="sums"><label>Voices you run<input type="number" min="0" id="wVoices" value="5"></label><label>Questions a day<input type="number" min="0" id="wAsks" value="1000"></label><label>Tokens of instructions sent with each<input type="number" min="0" id="wTokens" value="400"></label><label>What you pay per million tokens<input type="number" min="0" step="any" id="wRate" value="0"></label></div>
       <p id="worthOut" aria-live="polite">Working it out.</p>
       <div class="scroll"><table class="marks ways"><tr><th>Three ways to give an AI a voice</th><th>Tell it every time</th><th>Train it in</th><th>Load a file</th></tr>
-        <tr><td>What each extra voice takes</td><td>its instructions, sent with every question</td><td>a training run and its own weights</td><td class="on">2.5 KB</td></tr>
+        <tr><td>What each extra voice takes</td><td>its instructions, sent with every question</td><td>a training run and its own weights</td><td class="on">3 to 10 KB</td></tr>
         <tr><td>The approved AI stays as approved</td><td>yes</td><td>no, the weights change</td><td class="on">yes, same fingerprint</td></tr>
         <tr><td>Switching voice</td><td>new instructions</td><td>load other weights</td><td class="on">swap one small file</td></tr>
         <tr><td>Our exam, in 100: <span id="rowNames">sealing now</span></td><td id="askedRow">sealing now</td><td>not run</td><td class="on" id="fileRow">sealing now</td></tr></table></div>
@@ -183,17 +184,20 @@
     <p class="sub2 reveal">Your browser fetches every recorded answer and marks the whole exam with the same rules.</p>
     <div class="glass reveal" style="text-align:left"><h3>Mark the exam in this tab</h3><div class="row"><button id="rejudge" class="btn primary" type="button">Mark it again</button></div><p class="out" id="rejudgeOut" aria-live="polite">Press the button.</p></div>
     <details class="honest reveal"><summary>What this does — and doesn't — claim</summary><div class="in">
-      <p><b>The skills hold and the sums stay.</b> <span id="sums">Sealing now.</span> French costs the most.</p>
+      <p><b>The skills hold and the sums stay.</b> <span id="sums">Sealing now.</span> Spanish costs the most.</p>
       <p><b>The thinking is what brings the sums back.</b> Thinking first with no file at all gets <span id="twiceSums">—</span>. The skill then speaks from that thought.</p>
-      <p><b>U4 failed on Spanish and French.</b> Right sums said properly: <span id="properNow">—</span>. Words they had practised come out right. For drawers, ducks and buns, which they had not, they often reach for the wrong word. Round 5 looks the word up first.</p>
-      <p><b>U3 failed on French, by three sums.</b> It got 126 of the new kinds and needed 129. Nearly all of the loss is one kind: "how many buns are not burnt?" The AI alone gets 21 of those 25, and with the French file 5.</p>
+      <p><b>The word list works.</b> For things no practice held, right answers in Spanish and French used the right word <span id="wordsNow">—</span> times. Round 4's files: <span id="wordsWas">—</span>. The list does much of that by itself: the AI asked outright, with the same list and no file, <span id="wordsAsked">—</span>.</p>
+      <p><b>It takes your word for things.</b> Given a house word, one in four of them invented, right answers used it: <span id="ownNow">—</span>.</p>
+      <p><b>V4 failed on three skills.</b> Right sums said properly: <span id="properNow">—</span>. In Spanish and French the thing counted is right and the words around it slip: "el van", "le workshop". The list held only things you count. Round 6 lists the rest.</p>
+      <p><b>Our rule was also too hard on short answers.</b> It fails "Reza trouve 27 flèches", which is perfect French. The sealed marks stand. With that put right it would be <span id="fairNow">—</span>, and V4 would still fail.</p>
+      <p><b>Paint a picture got worse at one thing.</b> It speaks of cookies when the sum was about sweets. Round 4's file did that less. Straight talk and bullet points also show their skill a little less often than round 4's did in this exam.</p>
       <p><b>A long reply can still wander.</b> The judge finds <span id="staysNow">—</span> in 100 replies that say only what the AI first thought. Bullet points and straight talk mostly stay. Spanish and French mostly drift, so read them beside the plain answer.</p>
       <p><b>Some change is given the wrong way round.</b> Asked for change from 100 dollars, this AI can call the right amount a debt. With no file it does so <span id="backwards">—</span> times. Count every one as wrong and the skills still keep <span id="strict">—</span> in 100.</p>
-      <p><b>Round 2's marking rule was too hard.</b> It read the last number in an answer, so "120 eggs in 15 days" was marked as 15. Its sealed marks stand. This round's rule was written and sealed before this exam.</p>
+      <p><b>Round 2's marking rule was too hard.</b> It read the last number in an answer, so "120 eggs in 15 days" was marked as 15. Its sealed marks stand. The rule used since was sealed before round 3's exam.</p>
       <p><b>A skill changes the manner, not the knowledge.</b> The AI on this page is a very small one, and it gets facts wrong with a skill or without one.</p>
       <p><b>A skill file fits one AI.</b> Each AI needs its own, made from its own state.</p>
       <p><b>It writes twice.</b> Once to think, once to speak. On this page you see both, so nothing is hidden and nothing extra is waited for.</p>
-      <p><b>Four rounds, four exams.</b> Rounds 2, 3 and 4 were sat by the copy on this page: five skills, 100 questions, 400 sums. Round 1 was also sat by the 16-bit AI and by a bigger one from the same family.</p>
+      <p><b>Five rounds, five exams.</b> Rounds 2 to 5 were sat by the copy on this page: five skills, 100 questions, 400 sums. Round 1 was also sat by the 16-bit AI and by a bigger one from the same family.</p>
       <p><b>A failed claim stays.</b> It is kept on this page, in red.</p></div></details>
   </div>
 </section>

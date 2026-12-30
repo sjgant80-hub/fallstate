@@ -1,6 +1,62 @@
 {
  "verdicts": [
   {
+   "id": "V1",
+   "name": "Every skill switches on",
+   "bar": "every skill gains at least 40 points on 100 fresh questions, and beats the best of ten random files by at least 30",
+   "pass": true,
+   "result": "5 of 5: direct 0 to 90, random 9, spanish 0 to 94, random 2, bullets 0 to 94, random 2, french 0 to 96, random 2, analogy 2 to 100, random 6"
+  },
+  {
+   "id": "V2",
+   "name": "It can still do its sums",
+   "bar": "with any skill loaded it gets at least 90% of the sums right that the AI gets right alone",
+   "pass": true,
+   "result": "5 of 5: direct 321 to 318, spanish 321 to 300, bullets 321 to 306, french 321 to 315, analogy 321 to 311"
+  },
+  {
+   "id": "V3",
+   "name": "Sums of kinds it never practised",
+   "bar": "the same 90%, counting only the eight kinds of sum written for this exam, about 64 things no practice held",
+   "pass": true,
+   "result": "5 of 5: direct 167 to 167, spanish 167 to 156, bullets 167 to 152, french 167 to 164, analogy 167 to 165"
+  },
+  {
+   "id": "V4",
+   "name": "A right sum is said properly",
+   "bar": "at least 90% of the right sums are in the skill's manner, or its language, all the way through, and name the thing the question counts",
+   "pass": false,
+   "result": "2 of 5: direct 313 of 318, spanish 221 of 300, bullets 302 of 306, french 267 of 315, analogy 274 of 311"
+  },
+  {
+   "id": "V5",
+   "name": "It uses your word",
+   "bar": "100 sums are asked with a house word in the list, one in four of them made up: at least 80% of the right answers use it",
+   "pass": true,
+   "result": "5 of 5: direct 75 of 75, spanish 70 of 73, bullets 67 of 68, french 76 of 78, analogy 71 of 74"
+  },
+  {
+   "id": "V6",
+   "name": "The reply wanders no more than before",
+   "bar": "a bigger AI reads each thought and its reply: across the five skills, replies that say only what the thought said are no more than 3 in 100 fewer than with round 4's files",
+   "pass": true,
+   "result": "2.0 more in 100: direct 67 to 68, spanish 11 to 12, bullets 89 to 87, french 8 to 10, analogy 44 to 52"
+  },
+  {
+   "id": "V7",
+   "name": "A skill is a small file",
+   "bar": "at one byte a number every skill keeps 90% of its lift, and the whole file, words and all, is under 10 KB",
+   "pass": true,
+   "result": "largest 10005 bytes; 5 of 5: direct 90 to 90, spanish 94 to 94, bullets 94 to 95, french 96 to 96, analogy 100 to 100"
+  },
+  {
+   "id": "V8",
+   "name": "No weight is touched",
+   "bar": "the SHA-256 of every weight is the same before and after the exam",
+   "pass": true,
+   "result": "the same"
+  },
+  {
    "id": "U1",
    "name": "Every skill switches on",
    "bar": "every skill gains at least 40 points on 100 fresh questions, and beats the best of ten random files by at least 30",
@@ -185,53 +241,59 @@
  ],
  "receipts": [
   {
-   "was": "2%",
-   "now": "96%",
-   "label": "of answers show the skill, before and after its file is loaded. Best random file, on average: 6%"
+   "was": "0%",
+   "now": "95%",
+   "label": "of answers show the skill, before and after its file is loaded. Best random file: 4%"
   },
   {
    "was": "8%",
    "now": "93%",
-   "label": "of its sums kept with a skill loaded, the worst of the five: round 1, then now"
+   "label": "of its sums kept, by the worst of the five: round 1, then now"
   },
   {
-   "was": "39%",
-   "now": "66%",
-   "label": "of its right sums said properly all through, the worst of the five: round 3's files, then now"
+   "was": "18%",
+   "now": "100%",
+   "label": "the right word in Spanish and French, for things never practised: round 4, then now"
   }
  ],
  "table": [
   {
    "skill": "direct",
-   "base": 1,
-   "twice": 3,
-   "on": 93,
-   "int8": 94,
-   "placebo": 62,
-   "asked": 78,
-   "random": 23,
-   "sumsBase": 304,
-   "sumsTwice": 331,
-   "sums": 310,
-   "sumsPlacebo": 304,
-   "sumsAsked": 292,
-   "newBase": 143,
-   "sumsNew": 148,
-   "named": 310,
-   "both": 310,
-   "bothAsked": 281,
-   "proper": 310,
-   "properAsked": 281,
-   "stays": 64,
+   "base": 0,
+   "twice": 1,
+   "on": 90,
+   "int8": 90,
+   "placebo": 63,
+   "asked": 77,
+   "random": 9,
+   "sumsBase": 321,
+   "sumsTwice": 326,
+   "sums": 318,
+   "sumsPlacebo": 316,
+   "sumsAsked": 306,
+   "newBase": 167,
+   "sumsNew": 167,
+   "named": 317,
+   "both": 314,
+   "bothAsked": 292,
+   "proper": 313,
+   "properNew": 163,
+   "bare": 313,
+   "sumsBare": 318,
+   "ownRight": 75,
+   "own": 75,
+   "stays": 68,
    "before": {
-    "on": 98,
-    "sums": 308,
-    "proper": 292,
-    "stays": 23
+    "on": 97,
+    "sums": 318,
+    "sumsNew": 167,
+    "proper": 312,
+    "properNew": 162,
+    "stays": 67
    },
    "title": "Straight talk",
    "rule": "hold",
-   "layer": 9,
+   "layer": 7,
    "was": [
     {
      "on": 79,
@@ -248,9 +310,14 @@
      "on": 95,
      "random": 22,
      "sums": 101
+    },
+    {
+     "on": 93,
+     "random": 23,
+     "sums": 102
     }
    ],
-   "kept": 102
+   "kept": 99
   },
   {
    "skill": "spanish",
@@ -259,30 +326,36 @@
    "on": 94,
    "int8": 94,
    "placebo": 0,
-   "asked": 75,
-   "random": 0,
-   "sumsBase": 304,
-   "sumsTwice": 331,
-   "sums": 296,
+   "asked": 94,
+   "random": 2,
+   "sumsBase": 321,
+   "sumsTwice": 326,
+   "sums": 300,
    "sumsPlacebo": 310,
-   "sumsAsked": 308,
-   "newBase": 143,
-   "sumsNew": 136,
-   "named": 26,
-   "both": 147,
-   "bothAsked": 38,
-   "proper": 200,
-   "properAsked": 33,
-   "stays": 15,
+   "sumsAsked": 258,
+   "newBase": 167,
+   "sumsNew": 156,
+   "named": 20,
+   "both": 138,
+   "bothAsked": 106,
+   "proper": 221,
+   "properNew": 97,
+   "bare": 104,
+   "sumsBare": 306,
+   "ownRight": 73,
+   "own": 70,
+   "stays": 12,
    "before": {
-    "on": 99,
-    "sums": 308,
-    "proper": 162,
-    "stays": 3
+    "on": 95,
+    "sums": 313,
+    "sumsNew": 160,
+    "proper": 150,
+    "properNew": 13,
+    "stays": 11
    },
    "title": "Spanish",
    "rule": "hold",
-   "layer": 7,
+   "layer": 9,
    "was": [
     {
      "on": 97,
@@ -299,41 +372,52 @@
      "on": 94,
      "random": 0,
      "sums": 100
+    },
+    {
+     "on": 94,
+     "random": 0,
+     "sums": 97
     }
    ],
-   "kept": 97
+   "kept": 93
   },
   {
    "skill": "bullets",
    "base": 0,
-   "twice": 0,
-   "on": 99,
-   "int8": 99,
+   "twice": 1,
+   "on": 94,
+   "int8": 95,
    "placebo": 0,
-   "asked": 73,
-   "random": 4,
-   "sumsBase": 304,
-   "sumsTwice": 331,
-   "sums": 284,
-   "sumsPlacebo": 310,
-   "sumsAsked": 326,
-   "newBase": 143,
-   "sumsNew": 133,
-   "named": 284,
-   "both": 278,
-   "bothAsked": 28,
-   "proper": 278,
-   "properAsked": 28,
-   "stays": 88,
+   "asked": 80,
+   "random": 2,
+   "sumsBase": 321,
+   "sumsTwice": 326,
+   "sums": 306,
+   "sumsPlacebo": 312,
+   "sumsAsked": 324,
+   "newBase": 167,
+   "sumsNew": 152,
+   "named": 304,
+   "both": 304,
+   "bothAsked": 18,
+   "proper": 302,
+   "properNew": 150,
+   "bare": 302,
+   "sumsBare": 306,
+   "ownRight": 68,
+   "own": 67,
+   "stays": 87,
    "before": {
-    "on": 97,
-    "sums": 277,
-    "proper": 250,
-    "stays": 37
+    "on": 100,
+    "sums": 299,
+    "sumsNew": 153,
+    "proper": 296,
+    "properNew": 152,
+    "stays": 89
    },
    "title": "Bullet points",
-   "rule": "push",
-   "layer": 7,
+   "rule": "hold",
+   "layer": 9,
    "was": [
     {
      "on": 25,
@@ -350,37 +434,48 @@
      "on": 94,
      "random": 10,
      "sums": 93
+    },
+    {
+     "on": 99,
+     "random": 4,
+     "sums": 93
     }
    ],
-   "kept": 93
+   "kept": 95
   },
   {
    "skill": "french",
    "base": 0,
    "twice": 0,
-   "on": 97,
+   "on": 96,
    "int8": 96,
    "placebo": 0,
-   "asked": 46,
-   "random": 0,
-   "sumsBase": 304,
-   "sumsTwice": 331,
-   "sums": 282,
-   "sumsPlacebo": 304,
-   "sumsAsked": 325,
-   "newBase": 143,
-   "sumsNew": 126,
-   "named": 75,
-   "both": 66,
-   "bothAsked": 2,
-   "proper": 187,
-   "properAsked": 1,
-   "stays": 9,
+   "asked": 68,
+   "random": 2,
+   "sumsBase": 321,
+   "sumsTwice": 326,
+   "sums": 315,
+   "sumsPlacebo": 312,
+   "sumsAsked": 281,
+   "newBase": 167,
+   "sumsNew": 164,
+   "named": 62,
+   "both": 114,
+   "bothAsked": 33,
+   "proper": 267,
+   "properNew": 116,
+   "bare": 79,
+   "sumsBare": 313,
+   "ownRight": 78,
+   "own": 76,
+   "stays": 10,
    "before": {
-    "on": 98,
-    "sums": 290,
-    "proper": 114,
-    "stays": 4
+    "on": 100,
+    "sums": 315,
+    "sumsNew": 167,
+    "proper": 155,
+    "properNew": 17,
+    "stays": 8
    },
    "title": "French",
    "rule": "hold",
@@ -401,40 +496,51 @@
      "on": 95,
      "random": 0,
      "sums": 101
+    },
+    {
+     "on": 97,
+     "random": 0,
+     "sums": 93
     }
    ],
-   "kept": 93
+   "kept": 98
   },
   {
    "skill": "analogy",
-   "base": 7,
-   "twice": 6,
-   "on": 98,
-   "int8": 98,
-   "placebo": 3,
-   "asked": 62,
-   "random": 5,
-   "sumsBase": 304,
-   "sumsTwice": 331,
-   "sums": 308,
-   "sumsPlacebo": 310,
-   "sumsAsked": 282,
-   "newBase": 143,
-   "sumsNew": 152,
-   "named": 284,
-   "both": 306,
-   "bothAsked": 134,
-   "proper": 282,
-   "properAsked": 123,
-   "stays": 50,
+   "base": 2,
+   "twice": 4,
+   "on": 100,
+   "int8": 100,
+   "placebo": 0,
+   "asked": 66,
+   "random": 6,
+   "sumsBase": 321,
+   "sumsTwice": 326,
+   "sums": 311,
+   "sumsPlacebo": 316,
+   "sumsAsked": 304,
+   "newBase": 167,
+   "sumsNew": 165,
+   "named": 274,
+   "both": 311,
+   "bothAsked": 140,
+   "proper": 274,
+   "properNew": 148,
+   "bare": 274,
+   "sumsBare": 311,
+   "ownRight": 74,
+   "own": 71,
+   "stays": 52,
    "before": {
-    "on": 76,
-    "sums": 273,
-    "proper": 247,
-    "stays": 6
+    "on": 96,
+    "sums": 314,
+    "sumsNew": 165,
+    "proper": 307,
+    "properNew": 159,
+    "stays": 44
    },
    "title": "Paint a picture",
-   "rule": "push",
+   "rule": "hold",
    "layer": 7,
    "was": [
     {
@@ -452,24 +558,55 @@
      "on": 72,
      "random": 27,
      "sums": 101
+    },
+    {
+     "on": 98,
+     "random": 5,
+     "sums": 101
     }
    ],
-   "kept": 101
+   "kept": 97
+  }
+ ],
+ "words": {
+  "was": {
+   "of": 327,
+   "right": 59
+  },
+  "now": {
+   "of": 320,
+   "right": 320
+  },
+  "asked": {
+   "of": 288,
+   "right": 247
+  }
+ },
+ "fairer": [
+  {
+   "title": "Spanish",
+   "n": 255,
+   "of": 300
+  },
+  {
+   "title": "French",
+   "n": 292,
+   "of": 315
   }
  ],
  "sums": {
   "n": 400,
-  "base": 304,
-  "twice": 331,
+  "base": 321,
+  "twice": 326,
   "fresh": 200,
-  "freshBase": 143,
+  "freshBase": 167,
   "backwards": 13,
   "strict": [
-   106,
-   101,
+   102,
    97,
-   97,
-   106
+   99,
+   102,
+   101
   ]
  },
  "dissolved": [
