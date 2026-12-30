@@ -13,10 +13,10 @@ import { fileURLToPath } from 'node:url';
 export const KERNELS = [
   // the house kit (the crystal and the motion), as vendored, then this repository's own kernels
   ['CRYSTAL', 'vendor/house/crystal.js'], ['HOUSE', 'vendor/house/house.js'], ['SCORE', 'src/score.mjs'], ['CLAIMS', 'src/claims.mjs'], ['COPY', 'src/copy.mjs'], ['SCORE2', 'src/score2.mjs'], ['ROUND', 'src/round2.mjs'], ['SCORE3', 'src/score3.mjs'], ['ROUND3', 'src/round3.mjs'], ['TONGUE', 'src/tongue.mjs'], ['ROUND4', 'src/round4.mjs'], ['ROUND5', 'src/round5.mjs'], ['THINK', 'src/think.mjs'], ['WORTH', 'src/worth.mjs'],
-  ['WORDS', 'src/words.mjs'], ['SKILL', 'src/skill.mjs'], ['LEARN', 'src/learn.mjs'], ['BPE', 'src/bpe.mjs'], ['MODEL', 'page/brain.js'],
+  ['WORDS', 'src/words.mjs'], ['SKILL', 'src/skill.mjs'], ['LEARN', 'src/learn.mjs'], ['BPE', 'src/bpe.mjs'], ['MODEL', 'page/brain.js'], ['FACTS', 'src/facts.mjs'], ['MODES', 'src/modes.mjs'], ['REDLINE', 'src/redline.mjs'], ['RELEASE', 'src/release.mjs'], ['SIGNED', 'src/signed.mjs'], ['READER', 'src/reader.mjs'], ['ROUND6', 'src/round6.mjs'], ['LAWDESK', 'page/law.js'],
 ];
 // what bake() writes into the page: these ids, and every data-bind
-export const BAKED = ['facet', 'receipts', 'claimStack', 'firstStack', 'shelf', 'marks', 'sumMarks', 'firstMarks', 'rowNames', 'dissolved', 'sums', 'twiceSums', 'backwards', 'strict', 'properNow', 'staysNow', 'ownNow', 'wordsNow', 'wordsWas', 'wordsEarly', 'wordsAsked', 'fairNow', 'askedRow', 'fileRow', 'worthOut', 'outA', 'outB', 'whoB'];
+export const BAKED = ['lawMarks', 'checkerNow', 'toldRow', 'filesRow', 'readerNow', 'readerMade', 'timeOut', 'lawOut', 'facet', 'receipts', 'claimStack', 'firstStack', 'shelf', 'marks', 'sumMarks', 'firstMarks', 'rowNames', 'dissolved', 'sums', 'twiceSums', 'backwards', 'strict', 'properNow', 'staysNow', 'ownNow', 'wordsNow', 'wordsWas', 'wordsEarly', 'wordsAsked', 'fairNow', 'askedRow', 'fileRow', 'worthOut', 'outA', 'outB', 'whoB'];
 const LF = (s) => s.split('\r\n').join('\n');
 const nsOf = (spec, from) => {
   const name = spec.split('/').pop();

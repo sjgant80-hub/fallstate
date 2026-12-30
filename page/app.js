@@ -56,8 +56,8 @@ function addSkill(u, note, what) {
 
 // ---- the AI
 const say = (t, share) => { $('state').textContent = t; $('bar').hidden = share === undefined; $('barIn').style.width = `${Math.round((share || 0) * 100)}%`; };
-async function brain() { if (!S.brain) S.brain = await MODEL.openBrain({ say, bpe: BPE }); return S.brain; }
-function working(on) { S.busy = on; for (const id of ['go', 'learnIt']) $(id).disabled = on; $('halt').disabled = !on; }
+async function brain(tell = say) { if (!S.brain) S.brain = await MODEL.openBrain({ say: tell, bpe: BPE }); return S.brain; }
+function working(on) { S.busy = on; for (const id of ['go', 'learnIt', 'lawGo']) $(id).disabled = on; $('halt').disabled = !on; }
 // the words a question can use: each loaded skill's own list, and yours on top
 function words(use) { const mine = WORDS.read($('words').value); return mine.ok ? { ok: true, book: Object.assign({}, ...use.map((s) => s.words), mine.book) } : mine; }
 async function ask() {
@@ -86,7 +86,7 @@ async function ask() {
   working(false);
 }
 function keep(name, data) {
-  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' })); a.download = name; a.click();
+  const text = typeof data === 'string', a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text ? data : JSON.stringify(data, null, 1)], { type: text ? 'text/plain' : 'application/json' })); a.download = name; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 5000);
 }
 function save() {
@@ -169,6 +169,7 @@ const ready = (async () => {
   $('more').addEventListener('click', () => { if (S.examples.length < 12) { S.examples.push(['', '']); examples(); } else $('learnOut').textContent = 'Twelve examples is plenty.'; });
   $('learnIt').addEventListener('click', make);
   $('rejudge').addEventListener('click', rejudge);
+  S.law = LAWDESK.open({ $, esc, getJSON, keep, brain, busy: () => S.busy, setBusy: working }); await S.law.ready;
   S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9 });
   if (S.crystal) { render(); S.crystal.onHover((i) => { const c = i < LIT && S.results && S.results.verdicts[i]; if (c) $('facet').innerHTML = `<b>${c.id} ${esc(c.name)}</b> · ${c.pass === true ? 'pass' : c.pass === false ? 'FAIL, kept' : 'sealing now'}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
   HOUSE.reveal(document); HOUSE.light(document);

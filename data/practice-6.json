@@ -1,0 +1,698 @@
+{
+ "note": "Round 6. One clause at a time, each said in three modes. The checker was practised on these, so none of them is in the exam.",
+ "clauses": [
+  {
+   "text": "The Tenant shall pay rent of £950 on the first day of each month by standing order.",
+   "parties": [
+    "Landlord",
+    "Tenant"
+   ],
+   "you": "Tenant",
+   "from": "sample contract"
+  },
+  {
+   "text": "The Landlord holds the deposit of £1,100 in a government-approved scheme and shall give the Tenant the prescribed information within thirty days.",
+   "parties": [
+    "Landlord",
+    "Tenant"
+   ],
+   "you": "Tenant",
+   "from": "sample contract"
+  },
+  {
+   "text": "The Landlord shall keep the structure, the heating and the plumbing in repair.",
+   "parties": [
+    "Landlord",
+    "Tenant"
+   ],
+   "you": "Landlord",
+   "from": "sample contract"
+  },
+  {
+   "text": "The Tenant shall report any defect within seven days of finding it.",
+   "parties": [
+    "Landlord",
+    "Tenant"
+   ],
+   "you": "Tenant",
+   "from": "sample contract"
+  },
+  {
+   "text": "The Supplier shall invoice each milestone listed in the Schedule when it is reached, and the Customer shall pay each invoice within thirty days of receipt.",
+   "parties": [
+    "Supplier",
+    "Customer"
+   ],
+   "you": "Supplier",
+   "from": "sample contract"
+  },
+  {
+   "text": "The Customer shall not withhold or set off any sum due unless it has given written notice of the withholding at least five working days before the due date, stating the amount and the reason.",
+   "parties": [
+    "Supplier",
+    "Customer"
+   ],
+   "you": "Customer",
+   "from": "sample contract"
+  },
+  {
+   "text": "The Supplier shall complete the Works by 30 April 2026.",
+   "parties": [
+    "Supplier",
+    "Customer"
+   ],
+   "you": "Supplier",
+   "from": "sample contract"
+  },
+  {
+   "text": "If the Supplier fails to complete by that date the Customer may deduct liquidated damages of 0.5% of the price for each full week of delay.",
+   "parties": [
+    "Supplier",
+    "Customer"
+   ],
+   "you": "Customer",
+   "from": "sample contract"
+  },
+  {
+   "text": "The date for completion is extended by any period of delay caused by the Customer or its architect, including late access to the premises or late approval of drawings.",
+   "parties": [
+    "Supplier",
+    "Customer"
+   ],
+   "you": "Customer",
+   "from": "sample contract"
+  },
+  {
+   "text": "The Supplier shall give a written quotation for a variation within five working days of a request, and the variation price is added to the price once the quotation is signed.",
+   "parties": [
+    "Supplier",
+    "Customer"
+   ],
+   "you": "Supplier",
+   "from": "sample contract"
+  },
+  {
+   "text": "The Customer may retain 5% of each invoice until twelve months after Completion.",
+   "parties": [
+    "Supplier",
+    "Customer"
+   ],
+   "you": "Customer",
+   "from": "sample contract"
+  },
+  {
+   "text": "The Customer shall release the retention within fourteen days of the end of that twelve months, less any sum properly claimed for defects notified in writing.",
+   "parties": [
+    "Supplier",
+    "Customer"
+   ],
+   "you": "Customer",
+   "from": "sample contract"
+  },
+  {
+   "text": "The Supplier shall make good at its own cost any defect in the Works notified in writing within twelve months of Completion.",
+   "parties": [
+    "Supplier",
+    "Customer"
+   ],
+   "you": "Supplier",
+   "from": "sample contract"
+  },
+  {
+   "text": "The Supplier shall begin the work of making good within ten working days of the notice.",
+   "parties": [
+    "Supplier",
+    "Customer"
+   ],
+   "you": "Supplier",
+   "from": "sample contract"
+  },
+  {
+   "text": "The Supplier shall maintain public liability insurance of not less than £5,000,000 for each claim during the Works.",
+   "parties": [
+    "Supplier",
+    "Customer"
+   ],
+   "you": "Supplier",
+   "from": "sample contract"
+  },
+  {
+   "text": "The Supplier’s total liability under or in connection with this Agreement shall not exceed the price.",
+   "parties": [
+    "Supplier",
+    "Customer"
+   ],
+   "you": "Supplier",
+   "from": "sample contract"
+  },
+  {
+   "text": "The Supplier may suspend the Works on seven days’ written notice if any undisputed sum remains unpaid after its due date.",
+   "parties": [
+    "Supplier",
+    "Customer"
+   ],
+   "you": "Supplier",
+   "from": "sample contract"
+  },
+  {
+   "text": "The Promoter shall pay a booking fee of £2,750 within ten days of signing this Agreement.",
+   "parties": [
+    "Venue",
+    "Promoter"
+   ],
+   "you": "Promoter",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Venue may cancel the event if fewer than 80 tickets have been sold by 1 September 2027.",
+   "parties": [
+    "Venue",
+    "Promoter"
+   ],
+   "you": "Venue",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Promoter shall not admit more than 450 people to the main hall at any time.",
+   "parties": [
+    "Venue",
+    "Promoter"
+   ],
+   "you": "Promoter",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Venue shall return the damage deposit within fourteen days of the event unless repairs are needed.",
+   "parties": [
+    "Venue",
+    "Promoter"
+   ],
+   "you": "Venue",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Promoter shall clear the premises by midnight on the day of the event.",
+   "parties": [
+    "Venue",
+    "Promoter"
+   ],
+   "you": "Promoter",
+   "from": "written by hand"
+  },
+  {
+   "text": "Neither party shall advertise the event before the Venue has confirmed the date in writing.",
+   "parties": [
+    "Venue",
+    "Promoter"
+   ],
+   "you": "Venue",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Dentist shall give the Clinic at least six weeks’ written notice of any planned absence.",
+   "parties": [
+    "Clinic",
+    "Dentist"
+   ],
+   "you": "Dentist",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Clinic shall pay the Dentist 45% of the fees received for private treatment.",
+   "parties": [
+    "Clinic",
+    "Dentist"
+   ],
+   "you": "Clinic",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Dentist shall not treat patients of the Clinic elsewhere for nine months after this Agreement ends.",
+   "parties": [
+    "Clinic",
+    "Dentist"
+   ],
+   "you": "Dentist",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Clinic may inspect the Dentist’s clinical records on two working days’ notice.",
+   "parties": [
+    "Clinic",
+    "Dentist"
+   ],
+   "you": "Clinic",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Dentist shall hold professional indemnity cover of not less than £10,000,000.",
+   "parties": [
+    "Clinic",
+    "Dentist"
+   ],
+   "you": "Dentist",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Clinic shall provide a nurse on every day the Dentist attends, except on Saturdays.",
+   "parties": [
+    "Clinic",
+    "Dentist"
+   ],
+   "you": "Clinic",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Sponsor shall pay £60,000 in three equal instalments, the first of which is due on 1 October 2026.",
+   "parties": [
+    "University",
+    "Sponsor"
+   ],
+   "you": "Sponsor",
+   "from": "written by hand"
+  },
+  {
+   "text": "The University shall send the Sponsor a written report within sixty days of the end of each academic year.",
+   "parties": [
+    "University",
+    "Sponsor"
+   ],
+   "you": "University",
+   "from": "written by hand"
+  },
+  {
+   "text": "The University may publish the results once the Sponsor has had thirty days to comment.",
+   "parties": [
+    "University",
+    "Sponsor"
+   ],
+   "you": "Sponsor",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Sponsor shall not use the name of the University in advertising without its written consent.",
+   "parties": [
+    "University",
+    "Sponsor"
+   ],
+   "you": "University",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Sponsor may withdraw its funding on three months’ notice if the lead researcher leaves.",
+   "parties": [
+    "University",
+    "Sponsor"
+   ],
+   "you": "Sponsor",
+   "from": "written by hand"
+  },
+  {
+   "text": "The University shall keep the Sponsor’s confidential information secret for seven years.",
+   "parties": [
+    "University",
+    "Sponsor"
+   ],
+   "you": "University",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Operator shall empty every public bin at least twice a week between May and September.",
+   "parties": [
+    "Council",
+    "Operator"
+   ],
+   "you": "Operator",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Council may deduct £150 for each collection the Operator misses.",
+   "parties": [
+    "Council",
+    "Operator"
+   ],
+   "you": "Council",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Operator shall answer any complaint within three working days of receiving it.",
+   "parties": [
+    "Council",
+    "Operator"
+   ],
+   "you": "Operator",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Council shall not reduce the service area without giving the Operator ninety days’ notice.",
+   "parties": [
+    "Council",
+    "Operator"
+   ],
+   "you": "Council",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Operator shall not start work before 7am or finish after 9pm.",
+   "parties": [
+    "Council",
+    "Operator"
+   ],
+   "you": "Operator",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Council’s deductions in any year shall not exceed 8% of the annual charge.",
+   "parties": [
+    "Council",
+    "Operator"
+   ],
+   "you": "Council",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Distributor shall order at least 1,200 units in each calendar year.",
+   "parties": [
+    "Manufacturer",
+    "Distributor"
+   ],
+   "you": "Distributor",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Manufacturer may raise its prices once a year by no more than 4%.",
+   "parties": [
+    "Manufacturer",
+    "Distributor"
+   ],
+   "you": "Manufacturer",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Distributor shall not sell competing products in the Territory during the Term.",
+   "parties": [
+    "Manufacturer",
+    "Distributor"
+   ],
+   "you": "Distributor",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Manufacturer shall replace any faulty unit reported within twenty-one days of delivery.",
+   "parties": [
+    "Manufacturer",
+    "Distributor"
+   ],
+   "you": "Manufacturer",
+   "from": "written by hand"
+  },
+  {
+   "text": "If the Distributor misses the minimum order for two years running, the Manufacturer may end its exclusive rights.",
+   "parties": [
+    "Manufacturer",
+    "Distributor"
+   ],
+   "you": "Distributor",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Manufacturer shall deliver each order within six weeks of accepting it.",
+   "parties": [
+    "Manufacturer",
+    "Distributor"
+   ],
+   "you": "Manufacturer",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Trustees may lend money to a beneficiary up to a limit of £25,000.",
+   "parties": [
+    "Trustees",
+    "Settlor"
+   ],
+   "you": "Trustees",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Trustees shall meet at least twice in every calendar year.",
+   "parties": [
+    "Trustees",
+    "Settlor"
+   ],
+   "you": "Trustees",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Settlor shall not take any benefit from the Trust Fund.",
+   "parties": [
+    "Trustees",
+    "Settlor"
+   ],
+   "you": "Settlor",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Trustees shall not sell the Property while the Settlor is alive unless the Settlor agrees in writing.",
+   "parties": [
+    "Trustees",
+    "Settlor"
+   ],
+   "you": "Trustees",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Settlor may remove a trustee by giving twenty-eight days’ written notice.",
+   "parties": [
+    "Trustees",
+    "Settlor"
+   ],
+   "you": "Settlor",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Trustees shall keep accounts and send a copy to the Settlor by 31 July each year.",
+   "parties": [
+    "Trustees",
+    "Settlor"
+   ],
+   "you": "Trustees",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Policyholder shall tell the Insurer about any theft within forty-eight hours of finding it.",
+   "parties": [
+    "Insurer",
+    "Policyholder"
+   ],
+   "you": "Policyholder",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Insurer shall not pay the first £350 of any claim.",
+   "parties": [
+    "Insurer",
+    "Policyholder"
+   ],
+   "you": "Insurer",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Insurer may cancel this Policy by giving seven days’ notice if the premium is not paid.",
+   "parties": [
+    "Insurer",
+    "Policyholder"
+   ],
+   "you": "Insurer",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Policyholder may cancel within fourteen days of the start date and receive a full refund.",
+   "parties": [
+    "Insurer",
+    "Policyholder"
+   ],
+   "you": "Policyholder",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Insurer shall pay no more than £1,500 for any single item unless it is listed in the Schedule.",
+   "parties": [
+    "Insurer",
+    "Policyholder"
+   ],
+   "you": "Insurer",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Policyholder shall not admit liability for an accident without the Insurer’s written consent.",
+   "parties": [
+    "Insurer",
+    "Policyholder"
+   ],
+   "you": "Insurer",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Guest shall leave the property by 10am on the day of departure.",
+   "parties": [
+    "Host",
+    "Guest"
+   ],
+   "you": "Guest",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Host may keep up to £200 of the deposit to cover extra cleaning.",
+   "parties": [
+    "Host",
+    "Guest"
+   ],
+   "you": "Host",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Guest shall not bring any pet to the property unless the Host has agreed in writing.",
+   "parties": [
+    "Host",
+    "Guest"
+   ],
+   "you": "Guest",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Host shall refund half of the price if the Guest cancels at least thirty days before arrival.",
+   "parties": [
+    "Host",
+    "Guest"
+   ],
+   "you": "Host",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Guest shall not smoke anywhere in the property.",
+   "parties": [
+    "Host",
+    "Guest"
+   ],
+   "you": "Guest",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Host shall give the Guest the entry code at least 24 hours before arrival.",
+   "parties": [
+    "Host",
+    "Guest"
+   ],
+   "you": "Host",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Purchaser shall pay a deposit of 10% of the purchase price on exchange of contracts.",
+   "parties": [
+    "Vendor",
+    "Purchaser"
+   ],
+   "you": "Purchaser",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Vendor shall give vacant possession on 14 February 2027.",
+   "parties": [
+    "Vendor",
+    "Purchaser"
+   ],
+   "you": "Vendor",
+   "from": "written by hand"
+  },
+  {
+   "text": "If completion is late, the Purchaser shall pay interest at 5% a year above the base rate until the price is paid.",
+   "parties": [
+    "Vendor",
+    "Purchaser"
+   ],
+   "you": "Purchaser",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Vendor shall not remove any fixture listed in the inventory.",
+   "parties": [
+    "Vendor",
+    "Purchaser"
+   ],
+   "you": "Vendor",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Purchaser may inspect the property twice before completion on 24 hours’ notice.",
+   "parties": [
+    "Vendor",
+    "Purchaser"
+   ],
+   "you": "Purchaser",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Vendor shall pay all outgoings up to and including the completion date.",
+   "parties": [
+    "Vendor",
+    "Purchaser"
+   ],
+   "you": "Vendor",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Performer shall attend rehearsals from 9.30am on Monday to Thursday.",
+   "parties": [
+    "Studio",
+    "Performer"
+   ],
+   "you": "Performer",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Studio shall pay the Performer £480 for each day of filming within twenty-eight days.",
+   "parties": [
+    "Studio",
+    "Performer"
+   ],
+   "you": "Studio",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Performer shall not cut or colour their hair until filming has finished.",
+   "parties": [
+    "Studio",
+    "Performer"
+   ],
+   "you": "Performer",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Studio may extend filming by up to five days at the same daily rate.",
+   "parties": [
+    "Studio",
+    "Performer"
+   ],
+   "you": "Studio",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Studio shall pay for travel when the Performer has to travel more than 20 miles.",
+   "parties": [
+    "Studio",
+    "Performer"
+   ],
+   "you": "Performer",
+   "from": "written by hand"
+  },
+  {
+   "text": "The Performer may not end this Agreement during filming except for a serious breach by the Studio.",
+   "parties": [
+    "Studio",
+    "Performer"
+   ],
+   "you": "Studio",
+   "from": "written by hand"
+  }
+ ]
+}

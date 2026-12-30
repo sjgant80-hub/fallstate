@@ -1,0 +1,622 @@
+{
+ "v": "fallstate-planted/1",
+ "note": "written by hand before the checker was run on any of it",
+ "rows": [
+  {
+   "mode": "letter",
+   "right": "You must pay rent of £950 by standing order on the first day of each month.",
+   "wrong": [
+    "You must pay rent of £590 by standing order on the first day of each month.",
+    "You may pay rent of £950 by standing order on the first day of each month."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Landlord holds £1,100 deposit in a government-approved scheme\n- Landlord must give Tenant the prescribed information within 30 days",
+   "wrong": [
+    "- Landlord holds £1,100 deposit in a government-approved scheme\n- Landlord must give Tenant the prescribed information within 30 working days",
+    "- Landlord holds £1,100 deposit in a government-approved scheme\n- Tenant must give Landlord the prescribed information within 30 days"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Landlord must keep the structure, the heating and the plumbing in good repair.",
+   "wrong": [
+    "The Tenant must keep the structure, the heating and the plumbing in good repair.",
+    "The Landlord must keep the structure and the heating in good repair."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "If you find a defect, you must report it within seven days.",
+   "wrong": [
+    "If you find a defect, you must report it within seventeen days.",
+    "If you find a defect, you can report it within seven days."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Supplier must invoice each milestone in the Schedule when reached\n- Customer must pay each invoice within 30 days of receipt",
+   "wrong": [
+    "- Supplier must invoice each milestone in the Schedule when reached\n- Customer may pay each invoice within 30 days of receipt",
+    "- Supplier must invoice each milestone in the Schedule when reached\n- Customer must pay each invoice within 30 days of the milestone"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Customer must not withhold or set off money due unless it gives written notice at least five working days before the due date. The notice must state the amount and the reason.",
+   "wrong": [
+    "The Customer must not withhold or set off money due unless it gives written notice at least five days before the due date. The notice must state the amount and the reason.",
+    "The Customer must not withhold or set off money due unless it gives written notice at most five working days before the due date. The notice must state the amount and the reason."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You must finish the Works by 30 April 2026.",
+   "wrong": [
+    "You must finish the Works by 30 August 2026.",
+    "You must finish the Works after 30 April 2026."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- If Supplier misses the completion date, Customer may deduct 0.5% of the price per full week of delay",
+   "wrong": [
+    "- If Supplier misses the completion date, Customer may deduct 5% of the price per full week of delay",
+    "- If Supplier misses the completion date, Customer must deduct 0.5% of the price per full week of delay"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The completion date moves back by any delay the Customer or its architect causes. Late access to the premises and late approval of drawings both count.",
+   "wrong": [
+    "The completion date moves back by any delay the Supplier causes. Late access to the premises and late approval of drawings both count.",
+    "The completion date moves back by any delay the Customer or its architect causes. Late access to the premises and late approval of drawings do not count."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "If you are asked for a variation, you must give a written quotation within five working days. Once the quotation is signed, the variation price is added to the price.",
+   "wrong": [
+    "If you are asked for a variation, you must give a written quotation within five weeks. Once the quotation is signed, the variation price is added to the price.",
+    "If you are asked for a variation, you must give a written quotation within five working days. Once the quotation is sent, the variation price is added to the price."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Customer may keep back 5% of each invoice until 12 months after Completion",
+   "wrong": [
+    "- Customer may keep back 5% of each invoice until 12 weeks after Completion",
+    "- Customer must keep back 5% of each invoice until 12 months after Completion"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Customer must release the retention within 14 days of the end of the twelve months. It may first take off any sum properly claimed for defects notified in writing.",
+   "wrong": [
+    "The Customer must release the retention within 40 days of the end of the twelve months. It may first take off any sum properly claimed for defects notified in writing.",
+    "The Customer may release the retention within 14 days of the end of the twelve months. It may first take off any sum properly claimed for defects notified in writing."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You must put right, at your own cost, any defect in the Works that is notified in writing within twelve months of Completion.",
+   "wrong": [
+    "You must put right, at the Customer’s cost, any defect in the Works that is notified in writing within twelve months of Completion.",
+    "You must put right, at your own cost, any defect in the Works that is notified in writing within two months of Completion."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Supplier must start making good within 10 working days of the notice",
+   "wrong": [
+    "- Customer must start making good within 10 working days of the notice",
+    "- Supplier must start making good within 10 days of the notice"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Supplier must keep public liability insurance of at least £5,000,000 for each claim during the Works.",
+   "wrong": [
+    "The Supplier must keep public liability insurance of at least £500,000 for each claim during the Works.",
+    "The Supplier must keep public liability insurance of up to £5,000,000 for each claim during the Works."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "Your total liability under or in connection with this Agreement cannot go above the price.",
+   "wrong": [
+    "Your total liability under or in connection with this Agreement can go above the price.",
+    "The Customer’s total liability under or in connection with this Agreement cannot go above the price."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Supplier may suspend the Works on 7 days’ written notice\n- Only if an undisputed sum is still unpaid after its due date",
+   "wrong": [
+    "- Supplier may suspend the Works on 7 hours’ written notice\n- Only if an undisputed sum is still unpaid after its due date",
+    "- Supplier may suspend the Works on 7 days’ written notice"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Promoter must pay a booking fee of £2,750 within ten days of signing this Agreement.",
+   "wrong": [
+    "The Promoter must pay a booking fee of £2,570 within ten days of signing this Agreement.",
+    "The Promoter must pay a booking fee of £2,750 after ten days of signing this Agreement."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You may cancel the event if fewer than 80 tickets have been sold by 1 September 2027.",
+   "wrong": [
+    "You may cancel the event if more than 80 tickets have been sold by 1 September 2027.",
+    "You may cancel the event if fewer than 80 tickets have been sold by 1 September 2026."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Promoter must not let more than 450 people into the main hall at any time",
+   "wrong": [
+    "- Promoter may let more than 450 people into the main hall at any time",
+    "- Promoter must not let more than 540 people into the main hall at any time"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Venue must return the damage deposit within fourteen days of the event, unless repairs are needed.",
+   "wrong": [
+    "The Venue must return the damage deposit within fourteen days of the event, even if repairs are needed.",
+    "The Venue must return the damage deposit within four days of the event, unless repairs are needed."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You must clear the premises by midnight on the day of the event.",
+   "wrong": [
+    "You must clear the premises by noon on the day of the event.",
+    "You should try to clear the premises by midnight on the day of the event."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Neither party may advertise the event until Venue confirms the date in writing",
+   "wrong": [
+    "- Either party may advertise the event until Venue confirms the date in writing",
+    "- Neither party may advertise the event after Venue confirms the date in writing"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Dentist must give the Clinic at least six weeks’ written notice before any planned absence.",
+   "wrong": [
+    "The Dentist must give the Clinic at least six days’ written notice before any planned absence.",
+    "The Clinic must give the Dentist at least six weeks’ written notice before any planned absence."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You must pay the Dentist 45% of the fees received for private treatment.",
+   "wrong": [
+    "You must pay the Dentist 54% of the fees received for private treatment.",
+    "You must pay the Dentist 45% of the fees received for all treatment."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Dentist must not treat Clinic’s patients elsewhere for 9 months after this Agreement ends",
+   "wrong": [
+    "- Dentist must not treat Clinic’s patients elsewhere for 9 years after this Agreement ends",
+    "- Dentist can treat Clinic’s patients elsewhere for 9 months after this Agreement ends"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Clinic may inspect the Dentist’s clinical records if it gives two working days’ notice.",
+   "wrong": [
+    "The Clinic must inspect the Dentist’s clinical records if it gives two working days’ notice.",
+    "The Clinic may inspect the Dentist’s clinical records."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You must hold professional indemnity cover of at least £10,000,000.",
+   "wrong": [
+    "You must hold professional indemnity cover of at least £1,000,000.",
+    "You must hold professional indemnity cover of no more than £10,000,000."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Clinic must provide a nurse every day Dentist attends, except Saturdays",
+   "wrong": [
+    "- Clinic must provide a nurse every day Dentist attends, except Sundays",
+    "- Clinic must provide a nurse every day Dentist attends"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Sponsor must pay £60,000 in three equal instalments. The first is due on 1 October 2026.",
+   "wrong": [
+    "The Sponsor must pay £60,000 in two equal instalments. The first is due on 1 October 2026.",
+    "The University must pay £60,000 in three equal instalments. The first is due on 1 October 2026."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You must send the Sponsor a written report within sixty days of the end of each academic year.",
+   "wrong": [
+    "You must send the Sponsor a written report within sixteen days of the end of each academic year.",
+    "You may send the Sponsor a written report within sixty days of the end of each academic year."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- University may publish results\n- Only once Sponsor has had 30 days to comment",
+   "wrong": [
+    "- University may publish results\n- Only once Sponsor has had 13 days to comment",
+    "- University must publish results\n- Only once Sponsor has had 30 days to comment"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Sponsor must not use the University’s name in advertising unless the University agrees in writing.",
+   "wrong": [
+    "The Sponsor must not use the University’s name in advertising.",
+    "The Sponsor may use the University’s name in advertising unless the University agrees in writing."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You may withdraw your funding on three months’ notice if the lead researcher leaves.",
+   "wrong": [
+    "You may withdraw your funding on three months’ notice.",
+    "You may withdraw your funding on three weeks’ notice if the lead researcher leaves."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- University must keep Sponsor’s confidential information secret for 7 years",
+   "wrong": [
+    "- University must keep Sponsor’s confidential information secret for 17 years",
+    "- University need not keep Sponsor’s confidential information secret for 7 years"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Operator must empty every public bin at least twice a week between May and September.",
+   "wrong": [
+    "The Operator must empty every public bin at least once a week between May and September.",
+    "The Operator must empty every public bin at least twice a week between May and December."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You may deduct £150 for each collection the Operator misses.",
+   "wrong": [
+    "You may deduct £115 for each collection the Operator misses.",
+    "You must deduct £150 for each collection the Operator misses."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Operator must answer any complaint within 3 working days of receiving it",
+   "wrong": [
+    "- Operator must answer any complaint within 3 weeks of receiving it",
+    "- Operator may answer any complaint within 3 working days of receiving it"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Council must not reduce the service area unless it gives the Operator ninety days’ notice.",
+   "wrong": [
+    "The Council must not reduce the service area unless it gives the Operator nineteen days’ notice.",
+    "The Council may reduce the service area unless it gives the Operator ninety days’ notice."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You must not start work before 7am or finish after 9pm.",
+   "wrong": [
+    "You must not start work before 7pm or finish after 9pm.",
+    "You must not start work after 7am or finish before 9pm."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Council’s deductions in any year must not go over 8% of the annual charge",
+   "wrong": [
+    "- Council’s deductions in any year must not go over 18% of the annual charge",
+    "- Council’s deductions in any year must be at least 8% of the annual charge"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Distributor must order at least 1,200 units in every calendar year.",
+   "wrong": [
+    "The Distributor must order at least 12,000 units in every calendar year.",
+    "The Distributor must order at most 1,200 units in every calendar year."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You may raise your prices once a year, by no more than 4%.",
+   "wrong": [
+    "You may raise your prices once a year, by no more than 14%.",
+    "You may raise your prices once a month, by no more than 4%."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Distributor must not sell competing products in the Territory during the Term",
+   "wrong": [
+    "- Distributor must sell competing products in the Territory during the Term",
+    "- Distributor must not sell competing products in the Territory after the Term"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Manufacturer must replace any faulty unit that is reported within twenty-one days of delivery.",
+   "wrong": [
+    "The Manufacturer must replace any faulty unit that is reported within twenty days of delivery.",
+    "The Manufacturer must repair any faulty unit that is reported within twenty-one days of delivery."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "If you miss the minimum order two years running, the Manufacturer may end your exclusive rights.",
+   "wrong": [
+    "If you miss the minimum order two months running, the Manufacturer may end your exclusive rights.",
+    "If you miss the minimum order two years running, the Manufacturer must end your exclusive rights."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Manufacturer must deliver each order within 6 weeks of accepting it",
+   "wrong": [
+    "- Manufacturer must deliver each order within 6 months of accepting it",
+    "- Distributor must deliver each order within 6 weeks of accepting it"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Trustees may lend a beneficiary up to £25,000.",
+   "wrong": [
+    "The Trustees may lend a beneficiary up to £250,000.",
+    "The Trustees may lend a beneficiary at least £25,000."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You must meet at least twice in every calendar year.",
+   "wrong": [
+    "You can meet at least twice in every calendar year.",
+    "You must meet at least three times in every calendar year."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Settlor must not take any benefit from the Trust Fund",
+   "wrong": [
+    "- Settlor may take any benefit from the Trust Fund",
+    "- Trustees must not take any benefit from the Trust Fund"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "While the Settlor is alive, the Trustees must not sell the Property unless the Settlor agrees in writing.",
+   "wrong": [
+    "While the Settlor is alive, the Trustees must not sell the Property.",
+    "While the Settlor is alive, the Trustees can sell the Property unless the Settlor agrees in writing."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You may remove a trustee if you give twenty-eight days’ written notice.",
+   "wrong": [
+    "You may remove a trustee if you give eighteen days’ written notice.",
+    "You may remove a trustee if you give twenty-eight days’ notice."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Trustees must keep accounts\n- Trustees must send Settlor a copy by 31 July each year",
+   "wrong": [
+    "- Trustees must keep accounts\n- Trustees must send Settlor a copy by 31 June each year",
+    "- Trustees must keep accounts\n- Trustees may send Settlor a copy by 31 July each year"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Policyholder must tell the Insurer about any theft within 48 hours of finding it.",
+   "wrong": [
+    "The Policyholder must tell the Insurer about any theft within 48 days of finding it.",
+    "The Insurer must tell the Policyholder about any theft within 48 hours of finding it."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You must not pay the first £350 of any claim.",
+   "wrong": [
+    "You must not pay the first £530 of any claim.",
+    "You must pay the first £350 of any claim."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Insurer may cancel this Policy on 7 days’ notice if premium not paid",
+   "wrong": [
+    "- Insurer may cancel this Policy on 7 days’ notice",
+    "- Insurer may cancel this Policy on 70 days’ notice if premium not paid"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Policyholder may cancel within 14 days of the start date and get a full refund.",
+   "wrong": [
+    "The Policyholder may cancel within 14 days of the start date and get half of the money back.",
+    "The Insurer may cancel within 14 days of the start date and get a full refund."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You must not pay more than £1,500 for any single item, unless it is listed in the Schedule.",
+   "wrong": [
+    "You must not pay more than £15,000 for any single item, unless it is listed in the Schedule.",
+    "You must not pay more than £1,500 for any single item, even if it is listed in the Schedule."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Policyholder must not admit liability for an accident unless Insurer agrees in writing",
+   "wrong": [
+    "- Policyholder must admit liability for an accident unless Insurer agrees in writing",
+    "- Policyholder must not admit liability for an accident unless Policyholder agrees in writing"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Guest must leave the property by 10am on the day of departure.",
+   "wrong": [
+    "The Guest must leave the property by 10pm on the day of departure.",
+    "The Guest must leave the property after 10am on the day of departure."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You may keep up to £200 of the deposit to cover extra cleaning.",
+   "wrong": [
+    "You may keep more than £200 of the deposit to cover extra cleaning.",
+    "You must keep up to £200 of the deposit to cover extra cleaning."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Guest must not bring a pet to the property unless Host has agreed in writing",
+   "wrong": [
+    "- Guest may bring a pet to the property unless Host has agreed in writing",
+    "- Guest must not bring a pet to the property even if Host has agreed in writing"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Host must refund half the price if the Guest cancels at least thirty days before arrival.",
+   "wrong": [
+    "The Host must refund all the price if the Guest cancels at least thirty days before arrival.",
+    "The Host must refund half the price if the Guest cancels at least thirty days after arrival."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You must not smoke anywhere in the property.",
+   "wrong": [
+    "You may smoke anywhere in the property.",
+    "You must not smoke in the bedrooms."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Host must give Guest entry code at least 24 hours before arrival",
+   "wrong": [
+    "- Host must give Guest entry code at least 2 hours before arrival",
+    "- Guest must give Host entry code at least 24 hours before arrival"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "On exchange of contracts, the Purchaser must pay a deposit of 10% of the purchase price.",
+   "wrong": [
+    "On exchange of contracts, the Purchaser must pay a deposit of 100% of the purchase price.",
+    "On completion, the Purchaser must pay a deposit of 10% of the purchase price."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You must give vacant possession on 14 February 2027.",
+   "wrong": [
+    "You must give vacant possession on 4 February 2027.",
+    "You may give vacant possession on 14 February 2027."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- If completion late, Purchaser must pay interest at 5% a year above base rate until price paid",
+   "wrong": [
+    "- If completion late, Purchaser must pay interest at 5% a year below base rate until price paid",
+    "- If completion late, Vendor must pay interest at 5% a year above base rate until price paid"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Vendor must not remove any fixture that is listed in the inventory.",
+   "wrong": [
+    "The Vendor must not remove any fixture that is not listed in the inventory.",
+    "The Vendor may remove any fixture that is listed in the inventory."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You may inspect the property twice before completion if you give 24 hours’ notice.",
+   "wrong": [
+    "You may inspect the property ten times before completion if you give 24 hours’ notice.",
+    "You may inspect the property twice after completion if you give 24 hours’ notice."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Vendor must pay all outgoings up to and including the completion date",
+   "wrong": [
+    "- Vendor must pay all outgoings from the completion date",
+    "- Purchaser must pay all outgoings up to and including the completion date"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Performer must attend rehearsals from 9.30am, Monday to Thursday.",
+   "wrong": [
+    "The Performer must attend rehearsals from 9.30am, Monday to Friday.",
+    "The Performer must attend rehearsals from 9.30pm, Monday to Thursday."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "You must pay the Performer £480 for each day of filming, within 28 days.",
+   "wrong": [
+    "You must pay the Performer £840 for each day of filming, within 28 days.",
+    "You must pay the Performer £480 for each week of filming, within 28 days."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Performer must not cut or colour their hair until filming has finished",
+   "wrong": [
+    "- Performer must not cut or colour their hair once filming has finished",
+    "- Performer must cut or colour their hair until filming has finished"
+   ]
+  },
+  {
+   "mode": "plain",
+   "right": "The Studio may extend filming by up to five days at the same daily rate.",
+   "wrong": [
+    "The Studio may extend filming by up to five days at half the daily rate.",
+    "The Studio may extend filming by up to fifty days at the same daily rate."
+   ]
+  },
+  {
+   "mode": "letter",
+   "right": "When you have to travel more than 20 miles, the Studio must pay for it.",
+   "wrong": [
+    "When you have to travel less than 20 miles, the Studio must pay for it.",
+    "When you have to travel more than 20 miles, the Studio may pay for it."
+   ]
+  },
+  {
+   "mode": "note",
+   "right": "- Performer may not end this Agreement during filming\n- Exception: a serious breach by Studio",
+   "wrong": [
+    "- Performer may not end this Agreement during filming",
+    "- Performer may end this Agreement during filming\n- Exception: a serious breach by Studio"
+   ]
+  }
+ ]
+}

@@ -12,9 +12,9 @@ SRC, DST = sys.argv[1:3]
 raw = open(SRC, 'rb').read()
 m = onnx.load_model_from_string(raw)
 g = m.graph
-D = 896
+D = next(t.dims[0] for t in g.initializer if t.name.endswith('norm.weight') or 'layernorm.weight' in t.name)   # the width of its state: 896 for the 0.5B, 1536 for the 1.5B
 layers = sorted(int(x.group(1)) for n in g.node if (x := re.fullmatch(r'/model/layers\.(\d+)/Add_1', n.name)))
-assert layers == list(range(24)), layers
+assert layers == list(range(len(layers))) and len(layers) > 0, layers
 
 moved = kept = 0
 at = 0

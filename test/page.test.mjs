@@ -24,7 +24,7 @@ test('the page meets the house standard: the ship gate', () => {
 });
 
 test('nothing on the page is dead: every button is wired, every link on the page has somewhere to go', () => {
-  const template = read('page/template.html'), app = read('page/app.js'), ids = [...template.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+  const template = read('page/template.html'), app = read('page/app.js') + read('page/law.js'), ids = [...template.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
   for (const m of template.matchAll(/<button[^>]*\sid="([^"]+)"/g)) assert.ok(app.includes(`$('${m[1]}').addEventListener('click'`), `the button #${m[1]} does nothing`);
   for (const m of template.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(m[1]), `a link goes to #${m[1]}, which is not on the page`);
   const visible = html.slice(html.indexOf('<body>'), html.indexOf('<script type="module">'));

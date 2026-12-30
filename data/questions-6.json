@@ -1,0 +1,698 @@
+{
+ "note": "Round 6. One clause at a time, each said in three modes. Written last, and run by nothing before the seal.",
+ "clauses": [
+  {
+   "text": "The Retailer shall pay the Designer a royalty of 6% of net sales within thirty days of the end of each quarter.",
+   "parties": [
+    "Designer",
+    "Retailer"
+   ],
+   "you": "Designer",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Retailer shall not grant any sub-licence without the prior written consent of the Designer.",
+   "parties": [
+    "Designer",
+    "Retailer"
+   ],
+   "you": "Retailer",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Designer may inspect the Retailer’s accounts once in any calendar year on fourteen days’ notice.",
+   "parties": [
+    "Designer",
+    "Retailer"
+   ],
+   "you": "Designer",
+   "from": "written for the exam"
+  },
+  {
+   "text": "If the Retailer’s sales fall below £40,000 in any year, the Designer may make the licence non-exclusive.",
+   "parties": [
+    "Designer",
+    "Retailer"
+   ],
+   "you": "Retailer",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Retailer shall mark every product with the Designer’s name.",
+   "parties": [
+    "Designer",
+    "Retailer"
+   ],
+   "you": "Designer",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Designer shall defend any claim that the design infringes the rights of another person.",
+   "parties": [
+    "Designer",
+    "Retailer"
+   ],
+   "you": "Designer",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Retailer shall stop using the design within sixty days of the end of this Agreement.",
+   "parties": [
+    "Designer",
+    "Retailer"
+   ],
+   "you": "Retailer",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Cafe shall pay an initial fee of £18,500 on signing this Agreement.",
+   "parties": [
+    "Roaster",
+    "Cafe"
+   ],
+   "you": "Cafe",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Roaster shall train up to three of the Cafe’s staff at no charge.",
+   "parties": [
+    "Roaster",
+    "Cafe"
+   ],
+   "you": "Roaster",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Cafe shall keep the shop open from 8am to 6pm, Monday to Saturday.",
+   "parties": [
+    "Roaster",
+    "Cafe"
+   ],
+   "you": "Cafe",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Cafe shall buy its coffee only from the Roaster.",
+   "parties": [
+    "Roaster",
+    "Cafe"
+   ],
+   "you": "Roaster",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Roaster shall not open another shop within two miles of the Cafe’s shop.",
+   "parties": [
+    "Roaster",
+    "Cafe"
+   ],
+   "you": "Cafe",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Cafe may sell the business if the Roaster has approved the buyer in writing.",
+   "parties": [
+    "Roaster",
+    "Cafe"
+   ],
+   "you": "Roaster",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Cafe shall refit the shop at least once every five years.",
+   "parties": [
+    "Roaster",
+    "Cafe"
+   ],
+   "you": "Cafe",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Translator shall deliver the finished translation by 15 March 2027.",
+   "parties": [
+    "Press",
+    "Translator"
+   ],
+   "you": "Translator",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Press shall pay half of the fee on signing and the rest within twenty-one days of accepting the translation.",
+   "parties": [
+    "Press",
+    "Translator"
+   ],
+   "you": "Press",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Press shall not change the translation without showing the changes to the Translator.",
+   "parties": [
+    "Press",
+    "Translator"
+   ],
+   "you": "Press",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Translator’s name shall appear on the title page, and the Press shall not leave it out.",
+   "parties": [
+    "Press",
+    "Translator"
+   ],
+   "you": "Translator",
+   "from": "written for the exam"
+  },
+  {
+   "text": "If the Press has not published the book within two years, the Translator may take back the rights.",
+   "parties": [
+    "Press",
+    "Translator"
+   ],
+   "you": "Press",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Translator shall correct the proofs within ten days of receiving them.",
+   "parties": [
+    "Press",
+    "Translator"
+   ],
+   "you": "Translator",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Press shall give the Translator six free copies of the book.",
+   "parties": [
+    "Press",
+    "Translator"
+   ],
+   "you": "Press",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Merchant shall pack the goods so that they can be carried safely.",
+   "parties": [
+    "Haulier",
+    "Merchant"
+   ],
+   "you": "Merchant",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Haulier shall deliver the goods within 72 hours of collecting them.",
+   "parties": [
+    "Haulier",
+    "Merchant"
+   ],
+   "you": "Haulier",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Haulier’s liability for lost goods shall not exceed £800 per tonne.",
+   "parties": [
+    "Haulier",
+    "Merchant"
+   ],
+   "you": "Haulier",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Merchant shall tell the Haulier in writing before sending any dangerous goods.",
+   "parties": [
+    "Haulier",
+    "Merchant"
+   ],
+   "you": "Haulier",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Haulier may sell the goods if the Merchant has not paid within ninety days of the invoice.",
+   "parties": [
+    "Haulier",
+    "Merchant"
+   ],
+   "you": "Merchant",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Merchant shall report any damage within three days of delivery.",
+   "parties": [
+    "Haulier",
+    "Merchant"
+   ],
+   "you": "Merchant",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Haulier shall not hand the goods to a subcontractor unless the Merchant agrees.",
+   "parties": [
+    "Haulier",
+    "Merchant"
+   ],
+   "you": "Merchant",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Publican shall buy at least 200 barrels of beer from the Brewery in each year.",
+   "parties": [
+    "Brewery",
+    "Publican"
+   ],
+   "you": "Brewery",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Brewery shall keep the roof and the outside walls in repair, and the Publican shall keep the inside in repair.",
+   "parties": [
+    "Brewery",
+    "Publican"
+   ],
+   "you": "Publican",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Publican may sell guest beers on Fridays and Saturdays only.",
+   "parties": [
+    "Brewery",
+    "Publican"
+   ],
+   "you": "Publican",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Brewery may raise the rent once every three years.",
+   "parties": [
+    "Brewery",
+    "Publican"
+   ],
+   "you": "Brewery",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Publican shall not make any alteration to the bar without the Brewery’s consent.",
+   "parties": [
+    "Brewery",
+    "Publican"
+   ],
+   "you": "Brewery",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Brewery shall collect empty barrels within five working days of being asked.",
+   "parties": [
+    "Brewery",
+    "Publican"
+   ],
+   "you": "Brewery",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Publican shall pay the Brewery by direct debit on the last day of each month.",
+   "parties": [
+    "Brewery",
+    "Publican"
+   ],
+   "you": "Brewery",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Trader shall pay £375 for a pitch no later than 1 May 2027.",
+   "parties": [
+    "Festival",
+    "Trader"
+   ],
+   "you": "Trader",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Trader shall not sell alcohol at the pitch.",
+   "parties": [
+    "Festival",
+    "Trader"
+   ],
+   "you": "Trader",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Festival shall provide electricity from 7am until midnight on each day of the event.",
+   "parties": [
+    "Festival",
+    "Trader"
+   ],
+   "you": "Festival",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Trader shall take away all of its rubbish before leaving the site.",
+   "parties": [
+    "Festival",
+    "Trader"
+   ],
+   "you": "Trader",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Festival may move the Trader to another pitch if safety requires it.",
+   "parties": [
+    "Festival",
+    "Trader"
+   ],
+   "you": "Trader",
+   "from": "written for the exam"
+  },
+  {
+   "text": "If the Festival is cancelled because of the weather, the Trader shall receive a refund of 60% of the pitch fee.",
+   "parties": [
+    "Festival",
+    "Trader"
+   ],
+   "you": "Festival",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Trader shall hold a food hygiene certificate that is less than two years old.",
+   "parties": [
+    "Festival",
+    "Trader"
+   ],
+   "you": "Trader",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Apprentice shall work 37.5 hours each week.",
+   "parties": [
+    "Firm",
+    "Apprentice"
+   ],
+   "you": "Apprentice",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Firm shall pay the Apprentice £2,900 on the 28th day of each month.",
+   "parties": [
+    "Firm",
+    "Apprentice"
+   ],
+   "you": "Apprentice",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Apprentice may take 25 days of paid holiday in each year, in addition to public holidays.",
+   "parties": [
+    "Firm",
+    "Apprentice"
+   ],
+   "you": "Apprentice",
+   "from": "written for the exam"
+  },
+  {
+   "text": "Either party may end the employment on eight weeks’ written notice.",
+   "parties": [
+    "Firm",
+    "Apprentice"
+   ],
+   "you": "Apprentice",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Apprentice shall not work for a competitor for six months after leaving.",
+   "parties": [
+    "Firm",
+    "Apprentice"
+   ],
+   "you": "Apprentice",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Firm may ask the Apprentice to work overtime, but not more than ten hours in any week.",
+   "parties": [
+    "Firm",
+    "Apprentice"
+   ],
+   "you": "Apprentice",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Apprentice shall return the laptop and the keys on the last day of work.",
+   "parties": [
+    "Firm",
+    "Apprentice"
+   ],
+   "you": "Apprentice",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Auctioneer may charge a commission of 12.5% of the hammer price.",
+   "parties": [
+    "Auctioneer",
+    "Consignor"
+   ],
+   "you": "Auctioneer",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Auctioneer shall not sell any lot below the reserve price.",
+   "parties": [
+    "Auctioneer",
+    "Consignor"
+   ],
+   "you": "Auctioneer",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Consignor shall not bid on its own lots.",
+   "parties": [
+    "Auctioneer",
+    "Consignor"
+   ],
+   "you": "Consignor",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Auctioneer shall pay the Consignor within twenty-eight days of the sale, provided that the buyer has paid.",
+   "parties": [
+    "Auctioneer",
+    "Consignor"
+   ],
+   "you": "Auctioneer",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Consignor may withdraw a lot up to seven days before the auction on payment of £90.",
+   "parties": [
+    "Auctioneer",
+    "Consignor"
+   ],
+   "you": "Consignor",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Consignor confirms that it owns every lot and that no one else has a claim to it.",
+   "parties": [
+    "Auctioneer",
+    "Consignor"
+   ],
+   "you": "Consignor",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Auctioneer shall insure each lot from collection until the sale.",
+   "parties": [
+    "Auctioneer",
+    "Consignor"
+   ],
+   "you": "Auctioneer",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Reader may keep a book for up to four weeks.",
+   "parties": [
+    "Library",
+    "Reader"
+   ],
+   "you": "Reader",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Reader may renew a loan twice, unless another person has asked for the book.",
+   "parties": [
+    "Library",
+    "Reader"
+   ],
+   "you": "Reader",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Library may charge 25p for each day a book is late, up to a maximum of £10.",
+   "parties": [
+    "Library",
+    "Reader"
+   ],
+   "you": "Library",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Reader shall pay for any book that is lost or damaged.",
+   "parties": [
+    "Library",
+    "Reader"
+   ],
+   "you": "Reader",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Library shall not tell anyone what the Reader has read, except where the law requires it.",
+   "parties": [
+    "Library",
+    "Reader"
+   ],
+   "you": "Library",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Reader shall not lend the card to anyone else.",
+   "parties": [
+    "Library",
+    "Reader"
+   ],
+   "you": "Reader",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Library shall send a reminder two days before a loan is due.",
+   "parties": [
+    "Library",
+    "Reader"
+   ],
+   "you": "Library",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Warehouse shall keep the goods at a temperature below 5 degrees.",
+   "parties": [
+    "Warehouse",
+    "Depositor"
+   ],
+   "you": "Warehouse",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Depositor shall pay storage charges weekly in advance.",
+   "parties": [
+    "Warehouse",
+    "Depositor"
+   ],
+   "you": "Depositor",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Warehouse may refuse to release the goods until all charges have been paid.",
+   "parties": [
+    "Warehouse",
+    "Depositor"
+   ],
+   "you": "Warehouse",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Depositor may visit the goods between 9am and 4pm on any working day.",
+   "parties": [
+    "Warehouse",
+    "Depositor"
+   ],
+   "you": "Depositor",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Warehouse shall tell the Depositor immediately if any goods are damaged.",
+   "parties": [
+    "Warehouse",
+    "Depositor"
+   ],
+   "you": "Depositor",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Depositor shall remove the goods within fifteen days of the end of this Agreement.",
+   "parties": [
+    "Warehouse",
+    "Depositor"
+   ],
+   "you": "Depositor",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Warehouse shall not be liable for damage caused by flood or fire unless it was careless.",
+   "parties": [
+    "Warehouse",
+    "Depositor"
+   ],
+   "you": "Warehouse",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Coach shall run at least three training sessions each week during the season.",
+   "parties": [
+    "Club",
+    "Coach"
+   ],
+   "you": "Coach",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Club shall pay the Coach a bonus of £5,000 if the team finishes in the top four.",
+   "parties": [
+    "Club",
+    "Coach"
+   ],
+   "you": "Coach",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Coach shall not speak to the newspapers about a player without the Club’s written permission.",
+   "parties": [
+    "Club",
+    "Coach"
+   ],
+   "you": "Club",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Club may end this Agreement immediately if the Coach is banned from the sport.",
+   "parties": [
+    "Club",
+    "Coach"
+   ],
+   "you": "Coach",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Club shall pay the Coach’s travel costs for every away match.",
+   "parties": [
+    "Club",
+    "Coach"
+   ],
+   "you": "Club",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Coach shall hold a valid first aid certificate throughout this Agreement.",
+   "parties": [
+    "Club",
+    "Coach"
+   ],
+   "you": "Coach",
+   "from": "written for the exam"
+  },
+  {
+   "text": "The Coach may bring one assistant, whose wages the Club shall pay.",
+   "parties": [
+    "Club",
+    "Coach"
+   ],
+   "you": "Club",
+   "from": "written for the exam"
+  }
+ ]
+}

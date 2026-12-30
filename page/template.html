@@ -22,8 +22,11 @@
 .own{margin:12px 0 18px}.own textarea{min-height:84px;height:84px;resize:vertical}
 .marks.ways th,.marks.ways td{text-align:left;vertical-align:top;padding-right:14px}
 .marks{width:100%;border-collapse:collapse;font-size:.92rem}.marks th,.marks td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line2)}.marks th:first-child,.marks td:first-child{text-align:left}.marks th{color:var(--muted);font-weight:500}.marks .on{color:var(--cyan)}
+.ways3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0 22px}.ways3 .box{overflow-wrap:anywhere}.ways3 .why{font-size:.84rem;color:var(--muted);margin:.7em 0 0}.ways3 mark{background:none;color:var(--gold,#e8c268);border-bottom:1px dotted currentColor}.from{border-left:2px solid var(--cyan-dim);padding-left:12px;color:var(--soft);margin:16px 0 0}
+#lawText{width:100%;min-height:104px;resize:vertical}#law{padding-top:44px}#law .claim{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:14px}#law .row input[type=text]{flex:0 1 190px}#law .row #lawWho{flex:1 1 220px}#law select{font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 .flow{width:100%;height:auto;margin:14px 0}.scroll{overflow-x:auto}
 #studio{padding-top:44px}#studio .claim{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:14px}.studio h3{margin:.4em 0 .2em}
+@media (max-width:860px){.ways3{grid-template-columns:1fr}}
 @media (max-width:640px){.pair,.ex{grid-template-columns:1fr}}
 </style>
 </head>
@@ -40,7 +43,27 @@
   <p class="facet" id="facet" aria-live="polite">Sealing now.</p>
 </header>
 
-<section class="pad" id="studio">
+<section class="pad" id="law">
+  <div class="wrap">
+    <p class="kline reveal">One checked clause, three voices</p>
+    <h2 class="claim reveal">Same clause. Same AI. <b>Your client, your partner, anyone.</b></h2>
+    <div class="glass studio reveal" style="text-align:left">
+      <h3>1. Paste the clauses, one to a line</h3>
+      <textarea id="lawText" rows="4" maxlength="40000" aria-label="The clauses, one to a line">3.2 If the Supplier fails to complete by that date the Customer may deduct liquidated damages of 0.5% of the price for each full week of delay.</textarea>
+      <div class="row"><label for="lawA">Between the</label><input type="text" id="lawA" value="Supplier" maxlength="40"><label for="lawB">and the</label><input type="text" id="lawB" value="Customer" maxlength="40"><label for="lawYou">Our client</label><select id="lawYou"><option value="Supplier">Supplier</option><option value="Customer">Customer</option></select></div>
+      <div class="row"><button class="btn primary" type="button" id="lawGo">Say it three ways</button><button class="btn ghost" type="button" id="lawHalt" disabled>Stop</button></div>
+      <p class="hint" id="lawState" aria-live="polite">The first run brings the AI to this machine, once. Your clauses never leave it.</p>
+      <div class="bar" id="lawBar" hidden><i id="lawBarIn"></i></div>
+      <h3>2. Read what it said, and what it held back</h3>
+      <div id="lawOut">Nothing yet.</div>
+      <h3>3. Sign it and keep it</h3>
+      <div class="row"><input type="text" id="lawWho" maxlength="80" placeholder="Who is approving this" aria-label="Who is approving this"><button class="btn ghost" type="button" id="lawSave">Sign and save the record</button><button class="btn ghost" type="button" id="lawWords">Save the wording</button><button class="btn ghost" type="button" id="lawOpen">Check a record</button><input type="file" id="lawFile" accept=".json" hidden></div>
+      <p class="hint" id="lawSaved" aria-live="polite">The key is made on this machine and stays here.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pad alt" id="studio">
   <div class="wrap">
     <p class="kline reveal">The studio</p>
     <h2 class="claim reveal">Same AI, same question. <b>One file apart.</b></h2>

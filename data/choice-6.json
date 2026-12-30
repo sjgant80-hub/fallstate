@@ -1,0 +1,56 @@
+{
+ "note": "Round 6. Chosen on practice clauses only, before the seal. plan = each try: how strong the file is, how hard the nudge to the clause's own words, and to its bones.",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "plan": [
+  [
+   1,
+   2,
+   2
+  ],
+  [
+   1,
+   3,
+   2
+  ],
+  [
+   0.85,
+   2,
+   4
+  ],
+  [
+   1.15,
+   2,
+   3
+  ],
+  [
+   1,
+   1,
+   5
+  ],
+  [
+   0.85,
+   4,
+   2
+  ],
+  [
+   1.15,
+   1,
+   5
+  ],
+  [
+   1,
+   3,
+   4
+  ]
+ ],
+ "files": {
+  "letter": "7|hold",
+  "note": "7|hold",
+  "plain": "7|hold"
+ },
+ "reader": {
+  "layer": 18,
+  "soft": 8,
+  "lam": 0.1
+ }
+}

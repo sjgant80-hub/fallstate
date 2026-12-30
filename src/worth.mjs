@@ -5,6 +5,8 @@
 //     tokens     the instructions sent with each question     price      what you pay for a million of them (0: your own machine)
 //     model, skill   bytes, measured: the AI's published file and one skill file
 //   → { ok, yearTokens, yearMoney, copies, files, times }  or  { ok: false, why }
+//   hours({ clauses, write, read, hour })   clauses explained in a week, minutes to write one up and to read one through, and what an
+//     hour costs you → { ok, year, money } the hours a year that come back, over 48 working weeks, or { ok: false, why }
 // Pure and total.
 const count = (x) => (Number.isFinite(x) && x >= 0 && x <= 1e9 ? x : null);
 
@@ -15,4 +17,10 @@ export function worth(use, size) {
   const yearTokens = questions * tokens * 365;
   return { ok: true, yearTokens, yearMoney: (yearTokens / 1e6) * price, copies: voices * model, files: model + voices * skill, times: Math.round(model / skill) };
 }
-export default { worth };
+export function hours(use) {
+  const u = use || {}, [clauses, write, read, hour] = [u.clauses, u.write, u.read, u.hour].map(count);
+  if ([clauses, write, read, hour].includes(null)) return { ok: false, why: 'Every box needs a number, nought or more.' };
+  const year = (clauses * Math.max(0, write - read) * 48) / 60;
+  return { ok: true, year, money: year * hour };
+}
+export default { worth, hours };

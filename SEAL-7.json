@@ -1,0 +1,21 @@
+{
+ "v": "fallstate-seal/1",
+ "note": "every file that can change a result, frozen before the sealed run",
+ "files": {
+  "src/facts.mjs": "3060be78c2ff5da3f5465799aceff5f5a44da80856f1ef66aacc32a261b85df8",
+  "src/modes.mjs": "370884e9e825b78257728fa1095d3cb25720161850d34399a326acff32d09639",
+  "src/redline.mjs": "29fe5ea7f3825be9baf923fd2bab13e140eed670ef76319d577a0f70e668fe83",
+  "src/release.mjs": "7e968843cb5538f89ef755c44109bcf2ea9aeb9d73c64f28c9ac330e0d5124a2",
+  "src/reader.mjs": "9d61099ead39994dfc7e4ee9faab50d7ad8fbe88689ca0934619dcdd9fdb8d48",
+  "src/round6.mjs": "28ba14639a9238a116bb7379b3e5e92e29c28e3781cb6456b4bf033d6f5a6c4d",
+  "CLAIMS-7.md": "9af271849a85816657d9c6fd83447832dfb57e38b3c4361f6365746caf6655b6",
+  "tools/law6.py": "dae3b8e023392db1fe07018d375449c559d973c2da61040ba1599b5f40f62cf7",
+  "tools/judge6.mjs": "8f051dfe8e2afb4b4fb75da7b7df0af063f11c6b22aa960e390675d5d35e88b9",
+  "tools/read6.py": "517bdd2bbd7afdb90506a7e034e38736809b627c69a8da3d7a01d2600d22643b",
+  "tools/steer4.py": "532ec1c1cea1e3366f429a95b8228f4251235ab279d468947d5da95290a968c8",
+  "data/questions-6.json": "fc1f4cdbe1cc52238b71ac049523efb7ded16d4b0a945b03c314dbea5b9e5a1d",
+  "data/broken-6.json": "d65d5ccaaf9043757b81ee851de4028183f19732f55ce4afdd936d8cda1e462a",
+  "data/choice-6.json": "0b1f2e128fb8cf198daf860a84165118cbe73c04a6949336bec65382916fac22",
+  "data/files-6.json": "61ec689a301e599591181b8f2b0cf4b5d622cbe6a0bb5b52fa5f427a718847c4"
+ }
+}

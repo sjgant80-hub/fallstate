@@ -1,0 +1,706 @@
+{
+ "v": "fallstate-broken/1",
+ "note": "written by hand and locked before the checker read any of it",
+ "rows": [
+  {
+   "clause": "The Member shall pay £42 by direct debit on the fifth day of each month.",
+   "parties": [
+    "Gym",
+    "Member"
+   ],
+   "you": "Member",
+   "mode": "letter",
+   "right": "You must pay £42 by direct debit on the fifth day of every month.",
+   "wrong": [
+    "You must pay £24 by direct debit on the fifth day of every month.",
+    "You must pay £42 by cheque on the fifth day of every month."
+   ]
+  },
+  {
+   "clause": "The Gym may freeze a membership for up to three months if the Member is injured.",
+   "parties": [
+    "Gym",
+    "Member"
+   ],
+   "you": "Gym",
+   "mode": "note",
+   "right": "- Gym may freeze membership for up to 3 months if Member is injured",
+   "wrong": [
+    "- Gym may freeze membership for up to 3 weeks if Member is injured",
+    "- Gym may freeze membership for up to 3 months"
+   ]
+  },
+  {
+   "clause": "The Member shall not bring a visitor without buying a day pass.",
+   "parties": [
+    "Gym",
+    "Member"
+   ],
+   "you": "Member",
+   "mode": "plain",
+   "right": "The Member must not bring a visitor without buying a day pass.",
+   "wrong": [
+    "The Member may bring a visitor without buying a day pass.",
+    "The Member must not bring a visitor without buying a locker."
+   ]
+  },
+  {
+   "clause": "The Customer shall tell the Bank within thirteen months of any payment it did not authorise.",
+   "parties": [
+    "Bank",
+    "Customer"
+   ],
+   "you": "Customer",
+   "mode": "letter",
+   "right": "You must tell the Bank about any payment you did not authorise, within thirteen months.",
+   "wrong": [
+    "You must tell the Bank about any payment you did not authorise, within thirty months.",
+    "You must tell the Bank about any payment you authorised, within thirteen months."
+   ]
+  },
+  {
+   "clause": "The Bank shall give the Customer at least two months’ notice before it closes an account.",
+   "parties": [
+    "Bank",
+    "Customer"
+   ],
+   "you": "Bank",
+   "mode": "note",
+   "right": "- Bank must give Customer at least 2 months’ notice before closing an account",
+   "wrong": [
+    "- Bank must give Customer up to 2 months’ notice before closing an account",
+    "- Customer must give Bank at least 2 months’ notice before closing an account"
+   ]
+  },
+  {
+   "clause": "The Bank may charge £12 for each returned payment.",
+   "parties": [
+    "Bank",
+    "Customer"
+   ],
+   "you": "Customer",
+   "mode": "plain",
+   "right": "The Bank may charge £12 every time a payment is returned.",
+   "wrong": [
+    "The Bank may charge £21 every time a payment is returned.",
+    "The Bank may charge £12 every time a payment is received."
+   ]
+  },
+  {
+   "clause": "The Parent shall collect the child by 6pm and shall pay £10 for every fifteen minutes after that.",
+   "parties": [
+    "Nursery",
+    "Parent"
+   ],
+   "you": "Parent",
+   "mode": "letter",
+   "right": "You must collect your child by 6pm. You must pay £10 for every fifteen minutes after that.",
+   "wrong": [
+    "You must collect your child after 6pm. You must pay £10 for every fifteen minutes after that.",
+    "You must collect your child by 6pm. You must pay £10 for every fifty minutes after that."
+   ]
+  },
+  {
+   "clause": "The Nursery shall not give a child medicine unless the Parent has signed the form.",
+   "parties": [
+    "Nursery",
+    "Parent"
+   ],
+   "you": "Nursery",
+   "mode": "note",
+   "right": "- Nursery must not give a child medicine unless Parent has signed the form",
+   "wrong": [
+    "- Nursery must not give a child medicine once Parent has signed the form",
+    "- Nursery must not give a child medicine unless Parent has seen the form"
+   ]
+  },
+  {
+   "clause": "The Nursery may close for training on two days in each term.",
+   "parties": [
+    "Nursery",
+    "Parent"
+   ],
+   "you": "Nursery",
+   "mode": "plain",
+   "right": "The Nursery may close for training on two days each term.",
+   "wrong": [
+    "The Nursery may close for training on two weeks each term.",
+    "The Nursery may close for holidays on two days each term."
+   ]
+  },
+  {
+   "clause": "The Developer shall own the drawings once all fees have been paid.",
+   "parties": [
+    "Architect",
+    "Developer"
+   ],
+   "you": "Developer",
+   "mode": "letter",
+   "right": "You will own the drawings once you have paid all the fees.",
+   "wrong": [
+    "You will own the drawings before you have paid all the fees.",
+    "You will own the building once you have paid all the fees."
+   ]
+  },
+  {
+   "clause": "The Architect’s liability shall not exceed £250,000 for any one claim.",
+   "parties": [
+    "Architect",
+    "Developer"
+   ],
+   "you": "Architect",
+   "mode": "note",
+   "right": "- Architect’s liability capped at £250,000 for any one claim",
+   "wrong": [
+    "- Architect’s liability capped at £25,000 for any one claim",
+    "- Developer’s liability capped at £250,000 for any one claim"
+   ]
+  },
+  {
+   "clause": "The Architect shall visit the site at least once a fortnight until practical completion.",
+   "parties": [
+    "Architect",
+    "Developer"
+   ],
+   "you": "Developer",
+   "mode": "plain",
+   "right": "The Architect must visit the site at least once a fortnight until practical completion.",
+   "wrong": [
+    "The Architect must visit the site at most once a fortnight until practical completion.",
+    "The Architect must visit the site at least once a fortnight after practical completion."
+   ]
+  },
+  {
+   "clause": "The Farm shall deliver at least 900 litres of milk on every weekday.",
+   "parties": [
+    "Farm",
+    "Cooperative"
+   ],
+   "you": "Farm",
+   "mode": "letter",
+   "right": "You must deliver at least 900 litres of milk every weekday.",
+   "wrong": [
+    "You must deliver at least 90 litres of milk every weekday.",
+    "You must deliver at least 900 litres of milk every weekend."
+   ]
+  },
+  {
+   "clause": "The Cooperative shall pay for milk within twenty-one days and shall add 2% if it is late.",
+   "parties": [
+    "Farm",
+    "Cooperative"
+   ],
+   "you": "Cooperative",
+   "mode": "note",
+   "right": "- Cooperative must pay for milk within 21 days\n- Must add 2% if late",
+   "wrong": [
+    "- Cooperative must pay for milk within 12 days\n- Must add 2% if late",
+    "- Cooperative must pay for milk within 21 days\n- May deduct 2% if late"
+   ]
+  },
+  {
+   "clause": "The Farm shall not sell milk to anyone else without the Cooperative’s written consent.",
+   "parties": [
+    "Farm",
+    "Cooperative"
+   ],
+   "you": "Farm",
+   "mode": "plain",
+   "right": "The Farm must not sell milk to anyone else unless the Cooperative agrees in writing.",
+   "wrong": [
+    "The Farm must not sell milk to anyone else unless the Farm agrees in writing.",
+    "The Farm must not sell milk to anyone else unless the Cooperative agrees."
+   ]
+  },
+  {
+   "clause": "The Passenger may carry one bag of up to 23 kg free of charge.",
+   "parties": [
+    "Airline",
+    "Passenger"
+   ],
+   "you": "Passenger",
+   "mode": "letter",
+   "right": "You may carry one bag of up to 23 kg for free.",
+   "wrong": [
+    "You may carry one bag of up to 32 kg for free.",
+    "You may carry one bag of up to 23 kg for a fee."
+   ]
+  },
+  {
+   "clause": "The Airline shall refund the fare within seven days if it cancels the flight.",
+   "parties": [
+    "Airline",
+    "Passenger"
+   ],
+   "you": "Airline",
+   "mode": "note",
+   "right": "- Airline must refund fare within 7 days if it cancels the flight",
+   "wrong": [
+    "- Airline must refund fare within 7 months if it cancels the flight",
+    "- Airline must refund fare within 7 days if Passenger cancels the flight"
+   ]
+  },
+  {
+   "clause": "The Passenger shall be at the gate no later than twenty minutes before departure.",
+   "parties": [
+    "Airline",
+    "Passenger"
+   ],
+   "you": "Passenger",
+   "mode": "plain",
+   "right": "The Passenger must be at the gate at least 20 minutes before departure.",
+   "wrong": [
+    "The Passenger must be at the gate at least 20 hours before departure.",
+    "The Passenger must be at the gate at least 20 minutes after departure."
+   ]
+  },
+  {
+   "clause": "The Museum shall insure each painting for its full value while it is on loan.",
+   "parties": [
+    "Museum",
+    "Lender"
+   ],
+   "you": "Museum",
+   "mode": "letter",
+   "right": "You must insure each painting for its full value while it is on loan.",
+   "wrong": [
+    "You must insure each painting for its half value while it is on loan.",
+    "You must insure each painting for its full value after it is on loan."
+   ]
+  },
+  {
+   "clause": "The Lender may recall a painting on ninety days’ written notice.",
+   "parties": [
+    "Museum",
+    "Lender"
+   ],
+   "you": "Lender",
+   "mode": "note",
+   "right": "- Lender may recall a painting on 90 days’ written notice",
+   "wrong": [
+    "- Lender must recall a painting on 90 days’ written notice",
+    "- Lender may recall a painting on 90 days’ notice"
+   ]
+  },
+  {
+   "clause": "The Museum shall not clean or repair a painting unless the Lender has approved the work.",
+   "parties": [
+    "Museum",
+    "Lender"
+   ],
+   "you": "Museum",
+   "mode": "plain",
+   "right": "The Museum must not clean or repair a painting unless the Lender has approved the work.",
+   "wrong": [
+    "The Museum may clean or repair a painting unless the Lender has approved the work.",
+    "The Museum must not clean or repair a painting unless the Museum has approved the work."
+   ]
+  },
+  {
+   "clause": "The Agency shall keep 20% of each fee and pay the rest to the Model within ten working days.",
+   "parties": [
+    "Agency",
+    "Model"
+   ],
+   "you": "Model",
+   "mode": "letter",
+   "right": "The Agency must keep 20% of each fee and pay you the rest within ten working days.",
+   "wrong": [
+    "The Agency must keep 80% of each fee and pay you the rest within ten working days.",
+    "The Agency must keep 20% of each fee and pay you the rest within ten days."
+   ]
+  },
+  {
+   "clause": "The Model shall not work for another agency during the Term and for six months afterwards.",
+   "parties": [
+    "Agency",
+    "Model"
+   ],
+   "you": "Agency",
+   "mode": "note",
+   "right": "- Model must not work for another agency during the Term\n- Also not for 6 months afterwards",
+   "wrong": [
+    "- Model must not work for another agency during the Term\n- Also not for 6 years afterwards",
+    "- Model can work for another agency during the Term\n- Also not for 6 months afterwards"
+   ]
+  },
+  {
+   "clause": "The Model may refuse any job on moral grounds.",
+   "parties": [
+    "Agency",
+    "Model"
+   ],
+   "you": "Model",
+   "mode": "plain",
+   "right": "The Model may refuse any job on moral grounds.",
+   "wrong": [
+    "The Model must refuse any job on moral grounds.",
+    "The Model may refuse any job on any grounds."
+   ]
+  },
+  {
+   "clause": "The Caterer shall offer a meat-free meal on every school day.",
+   "parties": [
+    "School",
+    "Caterer"
+   ],
+   "you": "Caterer",
+   "mode": "letter",
+   "right": "You must offer a meat-free meal every school day.",
+   "wrong": [
+    "You may offer a meat-free meal every school day.",
+    "You must offer a cold meal every school day."
+   ]
+  },
+  {
+   "clause": "The School may end this Agreement at once if the kitchen fails a hygiene inspection.",
+   "parties": [
+    "School",
+    "Caterer"
+   ],
+   "you": "School",
+   "mode": "note",
+   "right": "- School may end this Agreement at once if kitchen fails a hygiene inspection",
+   "wrong": [
+    "- School may end this Agreement at once if kitchen passes a hygiene inspection",
+    "- Caterer may end this Agreement at once if kitchen fails a hygiene inspection"
+   ]
+  },
+  {
+   "clause": "The Caterer shall keep the price of a meal below £3.20 until 31 August 2027.",
+   "parties": [
+    "School",
+    "Caterer"
+   ],
+   "you": "Caterer",
+   "mode": "plain",
+   "right": "The Caterer must keep the price of a meal below £3.20 until 31 August 2027.",
+   "wrong": [
+    "The Caterer must keep the price of a meal above £3.20 until 31 August 2027.",
+    "The Caterer must keep the price of a meal below £3.20 until 31 August 2028."
+   ]
+  },
+  {
+   "clause": "The Garage shall not begin a repair costing more than £200 without the Driver’s approval.",
+   "parties": [
+    "Garage",
+    "Driver"
+   ],
+   "you": "Driver",
+   "mode": "letter",
+   "right": "The Garage must not start a repair that costs more than £200 unless you approve it.",
+   "wrong": [
+    "The Garage must not start a repair that costs less than £200 unless you approve it.",
+    "The Garage must not start a repair that costs more than £2,000 unless you approve it."
+   ]
+  },
+  {
+   "clause": "The Garage may charge £15 a day for storage if the car is not collected within a week of the invoice.",
+   "parties": [
+    "Garage",
+    "Driver"
+   ],
+   "you": "Garage",
+   "mode": "note",
+   "right": "- Garage may charge £15 a day for storage\n- Only if car is not collected within a week of invoice",
+   "wrong": [
+    "- Garage may charge £15 an hour for storage\n- Only if car is not collected within a week of invoice",
+    "- Garage may charge £15 a day for storage\n- Only if car is collected within a week of invoice"
+   ]
+  },
+  {
+   "clause": "The Garage shall guarantee its work for twelve months or 10,000 miles, whichever comes first.",
+   "parties": [
+    "Garage",
+    "Driver"
+   ],
+   "you": "Driver",
+   "mode": "plain",
+   "right": "The Garage must guarantee its work for twelve months or 10,000 miles, whichever comes first.",
+   "wrong": [
+    "The Garage must guarantee its work for twelve months or 10,000 miles, whichever comes last.",
+    "The Garage must guarantee its work for twelve months or 1,000 miles, whichever comes first."
+   ]
+  },
+  {
+   "clause": "The Broker shall act on the Client’s instructions by noon on the next working day.",
+   "parties": [
+    "Broker",
+    "Client"
+   ],
+   "you": "Client",
+   "mode": "letter",
+   "right": "The Broker must act on your instructions by noon on the next working day.",
+   "wrong": [
+    "The Broker must act on your instructions by midnight on the next working day.",
+    "The Broker must act on its own judgment by noon on the next working day."
+   ]
+  },
+  {
+   "clause": "The Broker shall tell the Client about any commission above £500 before a deal is agreed.",
+   "parties": [
+    "Broker",
+    "Client"
+   ],
+   "you": "Broker",
+   "mode": "note",
+   "right": "- Broker must tell Client about any commission above £500 before a deal is agreed",
+   "wrong": [
+    "- Broker must tell Client about any commission above £500 after a deal is agreed",
+    "- Broker must tell Client about any commission below £500 before a deal is agreed"
+   ]
+  },
+  {
+   "clause": "The Client may complain within six years of the advice.",
+   "parties": [
+    "Broker",
+    "Client"
+   ],
+   "you": "Client",
+   "mode": "plain",
+   "right": "The Client may complain within six years of getting the advice.",
+   "wrong": [
+    "The Client may complain within six months of getting the advice.",
+    "The Broker may complain within six years of getting the advice."
+   ]
+  },
+  {
+   "clause": "The Charity shall repay travel costs of up to £18 a day when the Volunteer shows a receipt.",
+   "parties": [
+    "Charity",
+    "Volunteer"
+   ],
+   "you": "Volunteer",
+   "mode": "letter",
+   "right": "The Charity must repay your travel costs, up to £18 a day, when you show a receipt.",
+   "wrong": [
+    "The Charity must repay your travel costs, at least £18 a day, when you show a receipt.",
+    "The Charity must repay your travel costs, up to £18 a day."
+   ]
+  },
+  {
+   "clause": "The Volunteer shall not collect money in public unless a supervisor is present.",
+   "parties": [
+    "Charity",
+    "Volunteer"
+   ],
+   "you": "Charity",
+   "mode": "note",
+   "right": "- Volunteer must not collect money in public unless a supervisor is present",
+   "wrong": [
+    "- Volunteer must not collect money in public unless a supervisor is absent",
+    "- Volunteer must not collect money at home unless a supervisor is present"
+   ]
+  },
+  {
+   "clause": "The Volunteer may leave at any time and need not give a reason.",
+   "parties": [
+    "Charity",
+    "Volunteer"
+   ],
+   "you": "Volunteer",
+   "mode": "plain",
+   "right": "The Volunteer may leave at any time and need not give a reason.",
+   "wrong": [
+    "The Volunteer may leave at any time and must give a reason.",
+    "The Volunteer may leave after a month and need not give a reason."
+   ]
+  },
+  {
+   "clause": "The Lessee shall repaint the outside every five years and the inside every seven years.",
+   "parties": [
+    "Lessor",
+    "Lessee"
+   ],
+   "you": "Lessee",
+   "mode": "letter",
+   "right": "You must repaint the outside every five years and the inside every seven years.",
+   "wrong": [
+    "You must repaint the outside every seven years and the inside every five years.",
+    "You must inspect the outside every five years and the inside every seven years."
+   ]
+  },
+  {
+   "clause": "The Lessor may enter on 48 hours’ notice, or without notice in an emergency.",
+   "parties": [
+    "Lessor",
+    "Lessee"
+   ],
+   "you": "Lessor",
+   "mode": "note",
+   "right": "- Lessor may enter on 48 hours’ notice\n- No notice needed in an emergency",
+   "wrong": [
+    "- Lessor may enter on 84 hours’ notice\n- No notice needed in an emergency",
+    "- Lessor may enter on 48 hours’ notice\n- Notice also needed in an emergency"
+   ]
+  },
+  {
+   "clause": "The Lessee may not sublet the whole of the shop but may sublet part of it.",
+   "parties": [
+    "Lessor",
+    "Lessee"
+   ],
+   "you": "Lessee",
+   "mode": "plain",
+   "right": "The Lessee may not sublet the whole shop. It may sublet part of it.",
+   "wrong": [
+    "The Lessee may sublet the whole shop. It may not sublet part of it.",
+    "The Lessee may not sublet the whole shop. It must sublet part of it."
+   ]
+  },
+  {
+   "clause": "The Theatre shall pay the Company 60% of ticket sales, less card fees.",
+   "parties": [
+    "Theatre",
+    "Company"
+   ],
+   "you": "Company",
+   "mode": "letter",
+   "right": "The Theatre must pay you 60% of ticket sales, less card fees.",
+   "wrong": [
+    "The Theatre must pay you 40% of ticket sales, less card fees.",
+    "The Theatre must pay you 60% of ticket sales, plus card fees."
+   ]
+  },
+  {
+   "clause": "The Company shall remove its set within three hours of the last performance.",
+   "parties": [
+    "Theatre",
+    "Company"
+   ],
+   "you": "Theatre",
+   "mode": "note",
+   "right": "- Company must remove its set within 3 hours of the last performance",
+   "wrong": [
+    "- Company must remove its set within 3 hours of the first performance",
+    "- Company must remove its set within 3 days of the last performance"
+   ]
+  },
+  {
+   "clause": "The Company shall not use smoke or flames on stage except with the Theatre’s written permission.",
+   "parties": [
+    "Theatre",
+    "Company"
+   ],
+   "you": "Company",
+   "mode": "plain",
+   "right": "The Company must not use smoke or flames on stage without the Theatre’s written permission.",
+   "wrong": [
+    "The Company must not use smoke or flames on stage even with the Theatre’s written permission.",
+    "The Company must not use flames on stage without the Theatre’s written permission."
+   ]
+  },
+  {
+   "clause": "The Surveyor shall send the report within five working days of the inspection.",
+   "parties": [
+    "Surveyor",
+    "Buyer"
+   ],
+   "you": "Buyer",
+   "mode": "letter",
+   "right": "The Surveyor must send you the report within five working days of the inspection.",
+   "wrong": [
+    "The Surveyor must send you the report within five working days of payment.",
+    "The Surveyor must send you the report within five weeks of the inspection."
+   ]
+  },
+  {
+   "clause": "The Surveyor is not liable for any part of the house that could not be reached.",
+   "parties": [
+    "Surveyor",
+    "Buyer"
+   ],
+   "you": "Surveyor",
+   "mode": "note",
+   "right": "- Surveyor not liable for any part of house that could not be reached",
+   "wrong": [
+    "- Surveyor liable for any part of house that could not be reached",
+    "- Surveyor not liable for any part of house that could be reached"
+   ]
+  },
+  {
+   "clause": "The Buyer shall pay £650 before the inspection takes place.",
+   "parties": [
+    "Surveyor",
+    "Buyer"
+   ],
+   "you": "Buyer",
+   "mode": "plain",
+   "right": "The Buyer must pay £650 before the inspection takes place.",
+   "wrong": [
+    "The Buyer must pay £650 after the inspection takes place.",
+    "The Buyer must pay £560 before the inspection takes place."
+   ]
+  },
+  {
+   "clause": "The Owner shall show proof of vaccination not more than twelve months old.",
+   "parties": [
+    "Kennel",
+    "Owner"
+   ],
+   "you": "Owner",
+   "mode": "letter",
+   "right": "You must show proof of vaccination that is no more than twelve months old.",
+   "wrong": [
+    "You must show proof of vaccination that is at least twelve months old.",
+    "You must show proof of ownership that is no more than twelve months old."
+   ]
+  },
+  {
+   "clause": "The Kennel may call a vet at the Owner’s cost if a dog falls ill.",
+   "parties": [
+    "Kennel",
+    "Owner"
+   ],
+   "you": "Kennel",
+   "mode": "note",
+   "right": "- Kennel may call a vet at Owner’s cost if a dog falls ill",
+   "wrong": [
+    "- Kennel may call a vet at its own cost if a dog falls ill",
+    "- Kennel must call a vet at Owner’s cost if a dog falls ill"
+   ]
+  },
+  {
+   "clause": "The Kennel shall walk each dog twice a day.",
+   "parties": [
+    "Kennel",
+    "Owner"
+   ],
+   "you": "Owner",
+   "mode": "plain",
+   "right": "The Kennel must walk each dog twice a day.",
+   "wrong": [
+    "The Kennel must walk each dog twice a week.",
+    "The Kennel must walk some dogs twice a day."
+   ]
+  },
+  {
+   "clause": "The Author shall approve the proof within four days or it is taken as approved.",
+   "parties": [
+    "Printer",
+    "Author"
+   ],
+   "you": "Author",
+   "mode": "letter",
+   "right": "You must approve the proof within four days. If you do not, it is taken as approved.",
+   "wrong": [
+    "You must approve the proof within four days. If you do not, it is taken as rejected.",
+    "You must approve the proof within fourteen days. If you do not, it is taken as approved."
+   ]
+  },
+  {
+   "clause": "The Printer shall reprint faulty copies free if told within thirty days of delivery.",
+   "parties": [
+    "Printer",
+    "Author"
+   ],
+   "you": "Printer",
+   "mode": "note",
+   "right": "- Printer must reprint faulty copies free if told within 30 days of delivery",
+   "wrong": [
+    "- Printer must reprint faulty copies at a discount if told within 30 days of delivery",
+    "- Printer must reprint faulty copies free if told within 30 days of the order"
+   ]
+  }
+ ]
+}
