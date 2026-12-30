@@ -1,7 +1,7 @@
 {
  "witness": "v0.6",
- "total": 475,
- "killed": 475,
+ "total": 697,
+ "killed": 697,
  "clean": true,
  "files": {
   "src/score.mjs": {
@@ -47,8 +47,8 @@
    "clean": true
   },
   "src/worth.mjs": {
-   "total": 7,
-   "killed": 7,
+   "total": 8,
+   "killed": 8,
    "ignored": 0,
    "clean": true
   },
@@ -109,6 +109,48 @@
   "src/round5.mjs": {
    "total": 68,
    "killed": 68,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/reader.mjs": {
+   "total": 8,
+   "killed": 8,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/signed.mjs": {
+   "total": 17,
+   "killed": 17,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/redline.mjs": {
+   "total": 13,
+   "killed": 13,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/release.mjs": {
+   "total": 59,
+   "killed": 59,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/modes.mjs": {
+   "total": 19,
+   "killed": 19,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/round6.mjs": {
+   "total": 45,
+   "killed": 45,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/facts.mjs": {
+   "total": 60,
+   "killed": 60,
    "ignored": 0,
    "clean": true
   }

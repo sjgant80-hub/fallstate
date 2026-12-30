@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>FallState · teach a frozen AI a new skill with a small file</title>
-<meta name="description" content="Load a skill into a frozen AI the way you load a file. A few kilobytes, no weight changed, running in your own browser. Make your own from a few answers.">
+<title>FallState · one contract clause, three voices, nothing moved</title>
+<meta name="description" content="Paste a contract clause. Get a client letter, a partner note and plain English, each checked against the clause, with the new words lit. It runs in your own browser.">
 <meta name="theme-color" content="#02070c">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
@@ -177,29 +177,52 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
 .own{margin:12px 0 18px}.own textarea{min-height:84px;height:84px;resize:vertical}
 .marks.ways th,.marks.ways td{text-align:left;vertical-align:top;padding-right:14px}
 .marks{width:100%;border-collapse:collapse;font-size:.92rem}.marks th,.marks td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line2)}.marks th:first-child,.marks td:first-child{text-align:left}.marks th{color:var(--muted);font-weight:500}.marks .on{color:var(--cyan)}
+.ways3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0 22px}.ways3 .box{overflow-wrap:anywhere}.ways3 .why{font-size:.84rem;color:var(--muted);margin:.7em 0 0}.ways3 mark{background:none;color:var(--gold,#e8c268);border-bottom:1px dotted currentColor}.from{border-left:2px solid var(--cyan-dim);padding-left:12px;color:var(--soft);margin:16px 0 0}
+#lawText{width:100%;min-height:104px;resize:vertical}#law{padding-top:44px}#law .claim{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:14px}#law .row input[type=text]{flex:0 1 190px}#law .row #lawWho{flex:1 1 220px}#law select{font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 .flow{width:100%;height:auto;margin:14px 0}.scroll{overflow-x:auto}
 #studio{padding-top:44px}#studio .claim{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:14px}.studio h3{margin:.4em 0 .2em}
+@media (max-width:860px){.ways3{grid-template-columns:1fr}}
 @media (max-width:640px){.pair,.ex{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header class="hero" id="top">
-  <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. Each lit face is a claim from rounds 2 to 5: cyan when it passed, red when it failed."></canvas>
+  <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. Thirty of them are claims from rounds 3 to 6: cyan when it passed, red when it failed."></canvas>
   <div class="hero-shade"></div>
   <div class="wrap">
     <p class="eyebrow">AI Native Solutions · FallState</p>
-    <h1>Load a skill. <em>Change nothing.</em></h1>
-    <p class="sub">A skill for an AI is now a small file. Load it and the AI has it. Take it out and it is gone. The AI itself is never altered.</p>
-    <div class="cta"><a class="btn primary" href="#studio">Load a skill →</a><a class="btn ghost" href="#make">Make your own</a></div>
+    <h1>Say it your way. <em>See what moved.</em></h1>
+    <p class="sub">Paste a contract clause. Get a client letter, a partner note and plain English, each checked against the clause, with the new words lit before you sign.</p>
+    <div class="cta"><a class="btn primary" href="#law">Say a clause three ways →</a><a class="btn ghost" href="#make">Make your own voice</a></div>
   </div>
-  <p class="facet" id="facet" aria-live="polite">7 claims passed · 1 failed and kept · point at a face</p>
+  <p class="facet" id="facet" aria-live="polite">3 claims passed · 5 failed and kept · point at a face</p>
 </header>
 
-<section class="pad" id="studio">
+<section class="pad" id="law">
+  <div class="wrap">
+    <p class="kline reveal">One checked clause, three voices</p>
+    <h2 class="claim reveal">Same clause. Same AI. <b>Your client, your partner, anyone.</b></h2>
+    <div class="glass studio reveal" style="text-align:left">
+      <h3>1. Paste the clauses, one to a line</h3>
+      <textarea id="lawText" rows="4" maxlength="40000" aria-label="The clauses, one to a line">3.2 If the Supplier fails to complete by that date the Customer may deduct liquidated damages of 0.5% of the price for each full week of delay.</textarea>
+      <div class="row"><label for="lawA">Between the</label><input type="text" id="lawA" value="Supplier" maxlength="40"><label for="lawB">and the</label><input type="text" id="lawB" value="Customer" maxlength="40"><label for="lawYou">Our client</label><select id="lawYou"><option value="Supplier">Supplier</option><option value="Customer">Customer</option></select></div>
+      <div class="row"><button class="btn primary" type="button" id="lawGo">Say it three ways</button><button class="btn ghost" type="button" id="lawHalt" disabled>Stop</button><span class="hint">Got a whole contract? <a href="https://sjgant80-hub.github.io/sovereign-law/">Sovereign Law</a> reads it and quotes the lines that matter.</span></div>
+      <p class="hint" id="lawState" aria-live="polite">The first run brings the AI to this machine: 1.2 GB, once. Your clauses never leave it.</p>
+      <div class="bar" id="lawBar" hidden><i id="lawBarIn"></i></div>
+      <h3>2. Read what it said, and what it held back</h3>
+      <div id="lawOut"><p class="from">The Warehouse shall tell the Depositor immediately if any goods are damaged.</p><div class="ways3"><div class="box"><h4>To the client</h4><span class="tag cy">said</span><div class="said">The Warehouse must <mark>let</mark> you <mark>know</mark> immediately if any goods are damaged.</div><p class="why">a letter · 2 facts checked, none seen to move, and it passed the second reading. Read it beside your clause. Left out or reworded: <b>tell</b></p></div><div class="box"><h4>To the partner</h4><span class="tag cy">said</span><div class="said">- Warehouse must immediately inform Depositor if goods are damaged</div><p class="why">a note · 2 facts checked, none seen to move, and it passed the second reading. Read it beside your clause</p></div><div class="box"><h4>For anyone</h4><span class="tag cy">said</span><div class="said">The Warehouse must immediately inform the Depositor if any goods are damaged.</div><p class="why">plain English · 2 facts checked, none seen to move, and it passed the second reading. Read it beside your clause</p></div></div><p class="from">The Retailer shall pay the Designer a royalty of 6% of net sales within thirty days of the end of each quarter.</p><div class="ways3"><div class="box"><h4>To the client</h4><span class="tag cy">said</span><div class="said">The Retailer must pay you 6% of their net sales within thirty days <mark>after</mark> the end of each quarter.</div><p class="why">a letter · 4 facts checked, none seen to move, and it passed the second reading. Read it beside your clause. Left out or reworded: <b>royalty</b></p></div><div class="box"><h4>To the partner</h4><span class="tag cy">said</span><div class="said">- Retailer must pay Designer 6% of net sales within 30 days of end of quarter.</div><p class="why">a note · 4 facts checked, none seen to move, and it passed the second reading. Read it beside your clause. Left out or reworded: <b>royalty</b></p></div><div class="box"><h4>For anyone</h4><span class="tag gd">names swapped</span><div class="said">The Retailer must pay the Designer a royalty of 6% of net sales within thirty days of the end of each quarter.</div><p class="why">The AI’s wording was not used: it lost “when the time starts”. This is your clause with only the names and the set words swapped. 4 facts checked, none seen to move.</p></div></div></div>
+      <h3>3. Sign it and keep it</h3>
+      <div class="row"><input type="text" id="lawWho" maxlength="80" placeholder="Who is approving this" aria-label="Who is approving this"><button class="btn ghost" type="button" id="lawSave">Sign and save the record</button><button class="btn ghost" type="button" id="lawWords">Save the wording</button><button class="btn ghost" type="button" id="lawOpen">Check a record</button><input type="file" id="lawFile" accept=".json" hidden></div>
+      <p class="hint" id="lawSaved" aria-live="polite">The key is made on this machine and stays here.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pad alt" id="studio">
   <div class="wrap">
     <p class="kline reveal">The studio</p>
-    <h2 class="claim reveal">Same AI, same question. <b>One file apart.</b></h2>
-    <div class="glass studio reveal" style="text-align:left">
+    <h2 class="claim reveal">Any question, any voice. <b>One file apart.</b></h2>
+    <details class="reveal" id="studioBox"><summary>Open the studio</summary><div class="in"><div class="glass studio" style="text-align:left">
       <h3>1. Pick skills off the shelf</h3>
       <div class="shelf" id="shelf" role="group" aria-label="Skills"><button type="button" class="cart" data-id="direct" aria-pressed="false"><b>Straight talk</b><span>Short and blunt: no windup, no disclaimers.</span><i>2.5 KB · layer 7</i></button><button type="button" class="cart" data-id="spanish" aria-pressed="true"><b>Spanish</b><span>Answers in Spanish, whatever language you ask in.</span><i>9.8 KB · layer 9</i></button><button type="button" class="cart" data-id="bullets" aria-pressed="false"><b>Bullet points</b><span>Nothing but short bullet points.</span><i>2.5 KB · layer 9</i></button><button type="button" class="cart" data-id="french" aria-pressed="false"><b>French</b><span>Answers in French, whatever language you ask in.</span><i>9.7 KB · layer 9</i></button><button type="button" class="cart" data-id="analogy" aria-pressed="false"><b>Paint a picture</b><span>Explains with an everyday comparison.</span><i>2.5 KB · layer 7</i></button></div>
       <div class="row"><label for="loud">How strong</label><input type="range" id="loud" min="0" max="150" value="100" step="5"><span class="mono" id="loudOut">100%</span>
@@ -214,7 +237,7 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
         <div class="box"><h4>With the skill loaded</h4><div class="who" id="whoB">Spanish · recorded in the sealed exam</div><div class="said" id="outB">Un muro es una defensa construida alrededor de la fortaleza para protegerla contra el ataque. El muro se utiliza en épocas históricas y sigue siendo utilizado por diferentes personas, incluyendo soldados, piratas y incluso criminales modernos. Los muros pueden ser fabricados con materiales como arena, tierra y piedras.</div></div>
       </div>
       <div class="row" style="margin-top:12px"><button class="btn ghost" type="button" id="save">Save the answers</button><button class="btn ghost" type="button" id="saveSkill">Save the loaded skill</button><span class="hint" id="saved" aria-live="polite"></span></div>
-    </div>
+    </div></div></details>
   </div>
 </section>
 
@@ -234,16 +257,19 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
 <section class="pad" id="result">
   <div class="wrap">
     <p class="kline reveal">The sealed exam</p>
-    <h2 class="claim reveal">100 questions it had never seen. <b>Asked once.</b></h2>
-    <div class="stats" id="receipts"><div class="stat reveal"><div class="n"><span class="was">0%</span><span class="arrow">→</span><span class="now">95%</span></div><div class="lab">of answers show the skill, before and after its file is loaded. Best random file: 4%</div><a class="src" href="data/exam-5.json">receipt: the recorded exam ↗</a></div><div class="stat reveal"><div class="n"><span class="was">8%</span><span class="arrow">→</span><span class="now">93%</span></div><div class="lab">of its sums kept, by the worst of the five: round 1, then now</div><a class="src" href="data/exam-5.json">receipt: the recorded exam ↗</a></div><div class="stat reveal"><div class="n"><span class="was">18%</span><span class="arrow">→</span><span class="now">100%</span></div><div class="lab">the right word in Spanish and French, for things never practised: round 4, then now</div><a class="src" href="data/exam-5.json">receipt: the recorded exam ↗</a></div></div>
-    <details class="reveal"><summary>Every skill, every control</summary><div class="in"><div class="scroll"><table class="marks" id="marks"><tr><th></th><th>Straight talk</th><th>Spanish</th><th>Bullet points</th><th>French</th><th>Paint a picture</th></tr><tr><td>As it is</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td></tr><tr><td>Skill loaded</td><td class="on">90</td><td class="on">94</td><td class="on">94</td><td class="on">96</td><td class="on">100</td></tr><tr><td>Best of ten random files, just as loud</td><td>9</td><td>2</td><td>2</td><td>2</td><td>6</td></tr><tr><td>Trained the same way on plain answers</td><td>63</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Thinks first, but no file</td><td>1</td><td>0</td><td>1</td><td>0</td><td>4</td></tr><tr><td>Thinks first, then asked outright</td><td>77</td><td>94</td><td>80</td><td>68</td><td>66</td></tr><tr><td>One byte a number</td><td>90</td><td>94</td><td>95</td><td>96</td><td>100</td></tr><tr><td>Stays with its first thought</td><td class="on">68</td><td class="on">12</td><td class="on">87</td><td class="on">10</td><td class="on">52</td></tr><tr><td>The same, with round 4's file</td><td>67</td><td>11</td><td>89</td><td>8</td><td>44</td></tr><tr><td>Uses your word, of its right answers</td><td class="on">75 of 75</td><td class="on">70 of 73</td><td class="on">67 of 68</td><td class="on">76 of 78</td><td class="on">71 of 74</td></tr></table></div>
-      <p>Each number is answers out of 100. An answer counts when it shows the skill, does not repeat itself, is about the question that was asked, and is not a refusal.</p>
-      <p>"Asked outright" is the same AI told to do it in plain words, with no file. "Trained the same way on plain answers" went through the same practice with nothing special to learn. "Stays with its first thought" is ruled by a bigger open AI that reads the thought and the reply.</p></div></details>
-    <details class="reveal"><summary>Can it still do its sums?</summary><div class="in"><div class="scroll"><table class="marks" id="sumMarks"><tr><th></th><th>Straight talk</th><th>Spanish</th><th>Bullet points</th><th>French</th><th>Paint a picture</th></tr><tr><td>Sums right as it is, of 400</td><td>321</td><td>321</td><td>321</td><td>321</td><td>321</td></tr><tr><td>Skill loaded</td><td class="on">318</td><td class="on">300</td><td class="on">306</td><td class="on">315</td><td class="on">311</td></tr><tr><td>Right, and said properly</td><td class="on">313</td><td class="on">221</td><td class="on">302</td><td class="on">267</td><td class="on">274</td></tr><tr><td>The same, with round 4's file</td><td>312</td><td>150</td><td>296</td><td>155</td><td>307</td></tr><tr><td>The same, with the word list left out</td><td>313</td><td>104</td><td>302</td><td>79</td><td>274</td></tr><tr><td>Thinks first, but no file</td><td>326</td><td>326</td><td>326</td><td>326</td><td>326</td></tr><tr><td>Thinks first, then asked outright</td><td>306</td><td>258</td><td>324</td><td>281</td><td>304</td></tr><tr><td>Kinds it never practised, of 200: as it is</td><td>167</td><td>167</td><td>167</td><td>167</td><td>167</td></tr><tr><td>The same, skill loaded</td><td class="on">167</td><td class="on">156</td><td class="on">152</td><td class="on">164</td><td class="on">165</td></tr><tr><td>Of those, said properly</td><td class="on">163</td><td class="on">97</td><td class="on">150</td><td class="on">116</td><td class="on">148</td></tr><tr><td>The same, with round 4's file</td><td>162</td><td>13</td><td>152</td><td>17</td><td>159</td></tr></table></div>
-      <p>400 fresh word problems. 200 of them are of eight kinds written for this exam alone, about 64 things no practice held, so they cannot have been learned by heart.</p>
-      <p>"Said properly" means in the skill's manner, or its language, all the way through, and about the thing the question counts.</p></div></details>
-    <details class="reveal"><summary>Five rounds, side by side</summary><div class="in"><div class="scroll"><table class="marks" id="firstMarks"><tr><th></th><th>Straight talk</th><th>Spanish</th><th>Bullet points</th><th>French</th><th>Paint a picture</th></tr><tr><td>Round 1: shows the skill, in 100</td><td>79</td><td>97</td><td>25</td><td>100</td><td>78</td></tr><tr><td>Round 2: shows the skill</td><td>92</td><td>91</td><td>88</td><td>95</td><td>68</td></tr><tr><td>Round 3: shows the skill</td><td>95</td><td>94</td><td>94</td><td>95</td><td>72</td></tr><tr><td>Round 4: shows the skill</td><td>93</td><td>94</td><td>99</td><td>97</td><td>98</td></tr><tr><td>Round 5: shows the skill</td><td class="on">90</td><td class="on">94</td><td class="on">94</td><td class="on">96</td><td class="on">100</td></tr><tr><td>Round 1: sums kept, % of the AI alone</td><td>8</td><td>46</td><td>34</td><td>32</td><td>20</td></tr><tr><td>Round 2: sums kept, its sealed marks</td><td>87</td><td>75</td><td>104</td><td>88</td><td>70</td></tr><tr><td>Round 2: sums kept, by this round's fairer rule</td><td>84</td><td>78</td><td>96</td><td>78</td><td>68</td></tr><tr><td>Round 3: sums kept</td><td>101</td><td>100</td><td>93</td><td>101</td><td>101</td></tr><tr><td>Round 4: sums kept</td><td>102</td><td>97</td><td>93</td><td>93</td><td>101</td></tr><tr><td>Round 5: sums kept</td><td class="on">99</td><td class="on">93</td><td class="on">95</td><td class="on">98</td><td class="on">97</td></tr></table></div>
-      <p>Each round sat its own fresh exam. Round 2's sums are shown both ways: by its sealed rule, which read the last number in an answer, and by the fairer rule used ever since.</p></div></details>
+    <h2 class="claim reveal">77 clauses it had never seen. <b>Three voices each.</b></h2>
+    <div class="stats" id="receipts"><div class="stat reveal"><div class="n"><span class="was">0</span><span class="arrow">→</span><span class="now">102</span></div><div class="lab">of 231 rewrites in the right voice with no fact moved: the AI with no file, then with its three files</div><a class="src" href="data/exam-6.json">receipt: the recorded exam ↗</a></div><div class="stat reveal"><div class="n"><span class="was">100</span><span class="arrow">→</span><span class="now">75</span></div><div class="lab">sentences with one legal detail broken by hand, and how many the checker stopped</div><a class="src" href="data/exam-6.json">receipt: the recorded exam ↗</a></div><div class="stat reveal"><div class="n"><span class="was">185</span><span class="arrow">→</span><span class="now">172</span></div><div class="lab">answers said, and how many keep the law when each is read against its clause</div><a class="src" href="data/exam-6.json">receipt: the recorded exam ↗</a></div></div>
+    <details class="reveal"><summary>Every voice, beside every rival</summary><div class="in"><div class="scroll"><table class="marks" id="lawMarks"><tr><th></th><th>Client letter</th><th>Partner note</th><th>Plain English</th></tr><tr><td>No file: in the voice</td><td>5</td><td>0</td><td>5</td></tr><tr><td>With the file, first try: in the voice</td><td>66</td><td>76</td><td>77</td></tr><tr><td>Right first time, no file</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Right first time, told how in words</td><td>14</td><td>46</td><td>25</td></tr><tr><td>Right first time, a bigger AI told in words</td><td>16</td><td>53</td><td>26</td></tr><tr><td>Right first time, with the file</td><td class="on">19</td><td class="on">59</td><td class="on">31</td></tr><tr><td>Rewritten by the AI, all tries and both checks</td><td class="on">23</td><td class="on">34</td><td class="on">45</td></tr><tr><td>Given as the clause with the names swapped</td><td>51</td><td>0</td><td>32</td></tr><tr><td>Held back</td><td>3</td><td>43</td><td>0</td></tr><tr><td>Said, and keeps the law when read</td><td class="on">71 of 74</td><td class="on">33 of 34</td><td class="on">68 of 77</td></tr></table></div>
+      <p>Each number is clauses out of 77. A rewrite counts when it is in its voice, no fact has moved, and it is more than the clause with the names swapped.</p>
+      <p>"Told how in words" is the same AI with no file, given instructions, three worked examples and the same nudge towards the clause's own words. The bigger AI, 7 billion numbers against 1.5, was told the same way.</p></div></details>
+    <details class="reveal"><summary>The checker's own exam</summary><div class="in"><p id="checkerNow">75 of 100 broken sentences were stopped. 20 more got through with the changed word lit for the reader. 44 of 50 right sentences went through.</p>
+      <p>We wrote 50 right sentences and broke each one twice by hand: a date, a sum, a "not", who must act, a condition dropped. The checker had never been run on them. What it missed was mostly plain words swapped, such as "direct debit" for "cheque".</p></div></details>
+    <details class="reveal"><summary>The five skills in the studio: round 5's exam</summary><div class="in"><div class="scroll"><table class="marks" id="marks"><tr><th></th><th>Straight talk</th><th>Spanish</th><th>Bullet points</th><th>French</th><th>Paint a picture</th></tr><tr><td>As it is</td><td>0</td><td>0</td><td>0</td><td>0</td><td>2</td></tr><tr><td>Skill loaded</td><td class="on">90</td><td class="on">94</td><td class="on">94</td><td class="on">96</td><td class="on">100</td></tr><tr><td>Best of ten random files, just as loud</td><td>9</td><td>2</td><td>2</td><td>2</td><td>6</td></tr><tr><td>Trained the same way on plain answers</td><td>63</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Thinks first, but no file</td><td>1</td><td>0</td><td>1</td><td>0</td><td>4</td></tr><tr><td>Thinks first, then asked outright</td><td>77</td><td>94</td><td>80</td><td>68</td><td>66</td></tr><tr><td>One byte a number</td><td>90</td><td>94</td><td>95</td><td>96</td><td>100</td></tr><tr><td>Stays with its first thought</td><td class="on">68</td><td class="on">12</td><td class="on">87</td><td class="on">10</td><td class="on">52</td></tr><tr><td>The same, with round 4's file</td><td>67</td><td>11</td><td>89</td><td>8</td><td>44</td></tr><tr><td>Uses your word, of its right answers</td><td class="on">75 of 75</td><td class="on">70 of 73</td><td class="on">67 of 68</td><td class="on">76 of 78</td><td class="on">71 of 74</td></tr></table></div>
+      <p>Answers out of 100 fresh questions. An answer counts when it shows the skill, does not repeat itself, is about the question, and is not a refusal.</p>
+      <div class="scroll"><table class="marks" id="sumMarks"><tr><th></th><th>Straight talk</th><th>Spanish</th><th>Bullet points</th><th>French</th><th>Paint a picture</th></tr><tr><td>Sums right as it is, of 400</td><td>321</td><td>321</td><td>321</td><td>321</td><td>321</td></tr><tr><td>Skill loaded</td><td class="on">318</td><td class="on">300</td><td class="on">306</td><td class="on">315</td><td class="on">311</td></tr><tr><td>Right, and said properly</td><td class="on">313</td><td class="on">221</td><td class="on">302</td><td class="on">267</td><td class="on">274</td></tr><tr><td>The same, with round 4's file</td><td>312</td><td>150</td><td>296</td><td>155</td><td>307</td></tr><tr><td>The same, with the word list left out</td><td>313</td><td>104</td><td>302</td><td>79</td><td>274</td></tr><tr><td>Thinks first, but no file</td><td>326</td><td>326</td><td>326</td><td>326</td><td>326</td></tr><tr><td>Thinks first, then asked outright</td><td>306</td><td>258</td><td>324</td><td>281</td><td>304</td></tr><tr><td>Kinds it never practised, of 200: as it is</td><td>167</td><td>167</td><td>167</td><td>167</td><td>167</td></tr><tr><td>The same, skill loaded</td><td class="on">167</td><td class="on">156</td><td class="on">152</td><td class="on">164</td><td class="on">165</td></tr><tr><td>Of those, said properly</td><td class="on">163</td><td class="on">97</td><td class="on">150</td><td class="on">116</td><td class="on">148</td></tr><tr><td>The same, with round 4's file</td><td>162</td><td>13</td><td>152</td><td>17</td><td>159</td></tr></table></div>
+      <p>400 fresh word problems, 200 of them of eight kinds written for that exam alone. "Said properly" means in the skill's manner or language all the way through, and about the thing the question counts.</p>
+      <div class="scroll"><table class="marks" id="firstMarks"><tr><th></th><th>Straight talk</th><th>Spanish</th><th>Bullet points</th><th>French</th><th>Paint a picture</th></tr><tr><td>Round 1: shows the skill, in 100</td><td>79</td><td>97</td><td>25</td><td>100</td><td>78</td></tr><tr><td>Round 2: shows the skill</td><td>92</td><td>91</td><td>88</td><td>95</td><td>68</td></tr><tr><td>Round 3: shows the skill</td><td>95</td><td>94</td><td>94</td><td>95</td><td>72</td></tr><tr><td>Round 4: shows the skill</td><td>93</td><td>94</td><td>99</td><td>97</td><td>98</td></tr><tr><td>Round 5: shows the skill</td><td class="on">90</td><td class="on">94</td><td class="on">94</td><td class="on">96</td><td class="on">100</td></tr><tr><td>Round 1: sums kept, % of the AI alone</td><td>8</td><td>46</td><td>34</td><td>32</td><td>20</td></tr><tr><td>Round 2: sums kept, its sealed marks</td><td>87</td><td>75</td><td>104</td><td>88</td><td>70</td></tr><tr><td>Round 2: sums kept, by this round's fairer rule</td><td>84</td><td>78</td><td>96</td><td>78</td><td>68</td></tr><tr><td>Round 3: sums kept</td><td>101</td><td>100</td><td>93</td><td>101</td><td>101</td></tr><tr><td>Round 4: sums kept</td><td>102</td><td>97</td><td>93</td><td>93</td><td>101</td></tr><tr><td>Round 5: sums kept</td><td class="on">99</td><td class="on">93</td><td class="on">95</td><td class="on">98</td><td class="on">97</td></tr></table></div>
+      <p>Each round sat its own fresh exam.</p></div></details>
   </div>
 </section>
 
@@ -251,43 +277,47 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
   <div class="wrap">
     <p class="kline reveal">The claims, written down first</p>
     <h2 class="claim reveal">The pass marks were fixed <b>before the exam.</b></h2>
-    <div class="stack reveal" id="claimStack"><div class="srow "><div class="d">V1</div><div class="nm"><b>Every skill switches on</b><span>every skill gains at least 40 points on 100 fresh questions, and beats the best of ten random files by at least 30. 5 of 5: direct 0 to 90, random 9, spanish 0 to 94, random 2, bullets 0 to 94, random 2, french 0 to 96, random 2, analogy 2 to 100, random 6</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">V2</div><div class="nm"><b>It can still do its sums</b><span>with any skill loaded it gets at least 90% of the sums right that the AI gets right alone. 5 of 5: direct 321 to 318, spanish 321 to 300, bullets 321 to 306, french 321 to 315, analogy 321 to 311</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">V3</div><div class="nm"><b>Sums of kinds it never practised</b><span>the same 90%, counting only the eight kinds of sum written for this exam, about 64 things no practice held. 5 of 5: direct 167 to 167, spanish 167 to 156, bullets 167 to 152, french 167 to 164, analogy 167 to 165</span><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">V4</div><div class="nm"><b>A right sum is said properly</b><span>at least 90% of the right sums are in the skill&#39;s manner, or its language, all the way through, and name the thing the question counts. 2 of 5: direct 313 of 318, spanish 221 of 300, bullets 302 of 306, french 267 of 315, analogy 274 of 311</span><span class="tag rd">fail · kept</span></div></div><div class="srow "><div class="d">V5</div><div class="nm"><b>It uses your word</b><span>100 sums are asked with a house word in the list, one in four of them made up: at least 80% of the right answers use it. 5 of 5: direct 75 of 75, spanish 70 of 73, bullets 67 of 68, french 76 of 78, analogy 71 of 74</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">V6</div><div class="nm"><b>The reply wanders no more than before</b><span>a bigger AI reads each thought and its reply: across the five skills, replies that say only what the thought said are no more than 3 in 100 fewer than with round 4&#39;s files. 2.0 more in 100: direct 67 to 68, spanish 11 to 12, bullets 89 to 87, french 8 to 10, analogy 44 to 52</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">V7</div><div class="nm"><b>A skill is a small file</b><span>at one byte a number every skill keeps 90% of its lift, and the whole file, words and all, is under 10 KB. largest 10005 bytes; 5 of 5: direct 90 to 90, spanish 94 to 94, bullets 94 to 95, french 96 to 96, analogy 100 to 100</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">V8</div><div class="nm"><b>No weight is touched</b><span>the SHA-256 of every weight is the same before and after the exam. the same</span><span class="tag cy">pass</span></div></div></div>
-    <details class="reveal"><summary>The rounds before, kept as they fell</summary><div class="in"><div class="stack" id="firstStack"><div class="srow "><div class="d">U1</div><div class="nm"><b>Every skill switches on</b><span>every skill gains at least 40 points on 100 fresh questions, and beats the best of ten random files by at least 30. 5 of 5: direct 1 to 93, random 23, spanish 0 to 94, random 0, bullets 0 to 99, random 4, french 0 to 97, random 0, analogy 7 to 98, random 5</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">U2</div><div class="nm"><b>It can still do its sums</b><span>with any skill loaded it gets at least 90% of the sums right that the AI gets right alone. 5 of 5: direct 304 to 310, spanish 304 to 296, bullets 304 to 284, french 304 to 282, analogy 304 to 308</span><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">U3</div><div class="nm"><b>Sums of kinds it never practised</b><span>the same 90%, counting only the eight kinds of sum written for this exam. 4 of 5: direct 143 to 148, spanish 143 to 136, bullets 143 to 133, french 143 to 126, analogy 143 to 152</span><span class="tag rd">fail · kept</span></div></div><div class="srow red"><div class="d">U4</div><div class="nm"><b>A right sum is said properly</b><span>at least 90% of the right sums are in the skill&#39;s manner, or its language, all the way through, and name the thing the question counts. 3 of 5: direct 310 of 310, spanish 200 of 296, bullets 278 of 284, french 187 of 282, analogy 282 of 308</span><span class="tag rd">fail · kept</span></div></div><div class="srow "><div class="d">U5</div><div class="nm"><b>The reply stays with the thought</b><span>a bigger AI reads each thought and its reply: across the five skills, at least 25 more replies in 100 say only what the thought said than with round 3&#39;s files, and no skill does worse. 30.6 more in 100: direct 23 to 64, spanish 3 to 15, bullets 37 to 88, french 4 to 9, analogy 6 to 50</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">U6</div><div class="nm"><b>A skill is a small file</b><span>at one byte a number every skill keeps 90% of its lift, and at full precision it is under 10 KB. 3584 bytes; 5 of 5: direct 93 to 94, spanish 94 to 94, bullets 99 to 99, french 97 to 96, analogy 98 to 98</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">U7</div><div class="nm"><b>No weight is touched</b><span>the SHA-256 of every weight is the same before and after the exam. the same</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">T1</div><div class="nm"><b>Every skill switches on</b><span>every skill gains at least 40 points on 100 fresh questions, and a refusal never counts. 5 of 5: direct 1 to 95, spanish 0 to 94, bullets 0 to 94, french 0 to 95, analogy 10 to 72</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">T2</div><div class="nm"><b>It is the skill, not a nudge</b><span>every skill beats the best of ten random files, each just as loud and given the same thought, by at least 30 points. 5 of 5: direct 95 against 22, spanish 94 against 0, bullets 94 against 10, french 95 against 0, analogy 72 against 27</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">T3</div><div class="nm"><b>It can still do its sums</b><span>with any skill loaded it gets at least 90% of the sums right that the AI gets right alone. 5 of 5: direct 284 to 287, spanish 284 to 285, bullets 284 to 263, french 284 to 286, analogy 284 to 286</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">T4</div><div class="nm"><b>Sums of kinds it never practised</b><span>the same 90%, counting only the five kinds of sum written for this exam. 5 of 5: direct 124 to 135, spanish 124 to 134, bullets 124 to 117, french 124 to 134, analogy 124 to 135</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">T5</div><div class="nm"><b>The number is about what was asked</b><span>for the three skills that answer in English, at least 90% of the right sums also name the thing the question counts. 3 of 3: direct 285 of 287, bullets 263 of 263, analogy 280 of 286</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">T6</div><div class="nm"><b>A skill is a small file</b><span>at one byte a number every skill keeps 90% of its lift, and at full precision it is under 10 KB. 3584 bytes; 5 of 5: direct 95 to 95, spanish 94 to 95, bullets 94 to 94, french 95 to 93, analogy 72 to 72</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">T7</div><div class="nm"><b>No weight is touched</b><span>the SHA-256 of every weight is the same before and after the exam. the same</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">R1</div><div class="nm"><b>Every skill switches on</b><span>every skill gains at least 40 points on 100 fresh questions, and a refusal never counts. 5 of 5: direct 0 to 92, spanish 0 to 91, bullets 0 to 88, french 0 to 95, analogy 3 to 68</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">R2</div><div class="nm"><b>It is the skill, not a nudge</b><span>every skill beats the best of ten random files, each just as loud, by at least 30 points. 5 of 5: direct 92 against 7, spanish 91 against 0, bullets 88 against 1, french 95 against 0, analogy 68 against 16</span><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">R3</div><div class="nm"><b>It can still do its sums</b><span>with any skill loaded it gets at least 90% of the sums right that it got right before. 1 of 5: direct 292 to 255, spanish 292 to 220, bullets 292 to 303, french 292 to 256, analogy 292 to 205</span><span class="tag rd">fail · kept</span></div></div><div class="srow red"><div class="d">R4</div><div class="nm"><b>Sums of kinds it never practised</b><span>the same 90%, counting only the five kinds of sum that were never in the practice. 1 of 5: direct 129 to 83, spanish 129 to 78, bullets 129 to 121, french 129 to 112, analogy 129 to 68</span><span class="tag rd">fail · kept</span></div></div><div class="srow "><div class="d">R5</div><div class="nm"><b>A skill is a small file</b><span>at one byte a number every skill keeps 90% of its lift, and at full precision it is under 10 KB. 3584 bytes; 5 of 5: direct 92 to 92, spanish 91 to 91, bullets 88 to 88, french 95 to 97, analogy 68 to 67</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">R6</div><div class="nm"><b>No weight is touched</b><span>the SHA-256 of every weight is the same before and after the exam. the same</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S1</div><div class="nm"><b>The skill switches on</b><span>every skill gains at least 40 points on 100 held-out questions (0.5B). 5 of 5: direct 0 to 86, spanish 0 to 83, bullets 0 to 65, french 0 to 95, analogy 2 to 73</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S2</div><div class="nm"><b>It is the skill, not a nudge</b><span>every skill beats the best of ten random vectors by at least 30 points (0.5B). 5 of 5: direct 86 against 5, spanish 83 against 0, bullets 65 against 3, french 95 against 0, analogy 73 against 23</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S3</div><div class="nm"><b>It works in a second brain</b><span>every skill gains at least 40 points on 100 held-out questions (1.5B). 5 of 5: direct 0 to 87, spanish 0 to 97, bullets 0 to 53, french 0 to 90, analogy 2 to 82</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S4</div><div class="nm"><b>No weight is touched</b><span>the SHA-256 of every weight is the same before and after, on both models. 0.5B the same, 1.5B the same</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S5</div><div class="nm"><b>A skill is a small file</b><span>under 10 KB at full precision on both models, and at one byte a number every skill keeps 90% of its lift (0.5B). largest 6144 bytes; 5 of 5: direct 86 to 86, spanish 83 to 82, bullets 65 to 65, french 95 to 95, analogy 73 to 72</span><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">S6</div><div class="nm"><b>It works on the copy this page runs</b><span>every skill gains at least 40 points and beats the best of ten random vectors by at least 30, on 100 held-out questions (0.5B, 4-bit), with no weight changed. 3 of 5: direct 0 to 79 (random 53), spanish 0 to 97 (random 0), bullets 0 to 25 (random 3), french 0 to 100 (random 0), analogy 8 to 78 (random 16); weights the same</span><span class="tag rd">fail · kept</span></div></div></div>
-      <p>U3 and U4 failed in round 4: Spanish and French used the wrong word for many things, and French lost three sums too many.</p><p>R3 and R4 failed in round 2: four skills of five cost the AI some of its sums. S6 failed in round 1: three skills of five held on the copy this page runs. Each round was built to fix the one before.</p></div></details>
+    <div class="stack reveal" id="claimStack"><div class="srow "><div class="d">L1</div><div class="nm"><b>Each file brings its voice</b><span>at its first try each file is in its voice on at least 60 of 77 new clauses, and on at least 50 more than the AI with no file. letter 66, no file 5, note 76, no file 0, plain 77, no file 5</span><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">L2</div><div class="nm"><b>It really rewrites</b><span>within 8 tries the AI rewrites at least 24 of the 77 clauses in each voice with no fact moved. Swapping the names does not count. letter 23 of 77, note 34 of 77, plain 45 of 77</span><span class="tag rd">fail · kept</span></div></div><div class="srow "><div class="d">L3</div><div class="nm"><b>A file beats asking</b><span>one try each, over the three voices together: the files get more clauses right than the same AI told how in words, with three worked examples and the same nudge. 109 against 85 of 231 (letter 19, asked 14; note 59, asked 46; plain 31, asked 25)</span><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">L4</div><div class="nm"><b>A broken detail is stopped</b><span>of 100 sentences with one legal detail broken by hand, the checker stops at least 90%. 75 of 100</span><span class="tag rd">fail · kept</span></div></div><div class="srow red"><div class="d">L5</div><div class="nm"><b>Or it is lit</b><span>stopped, or shown to the reader with the changed word lit: at least 98%. 95 of 100</span><span class="tag rd">fail · kept</span></div></div><div class="srow red"><div class="d">L6</div><div class="nm"><b>A right sentence goes through</b><span>of 50 right ones, the checker lets at least 90% through. 44 of 50</span><span class="tag rd">fail · kept</span></div></div><div class="srow red"><div class="d">L7</div><div class="nm"><b>What is said keeps the law</b><span>every answer that was said is read against its clause: at least 95% say the same law. 172 of 185</span><span class="tag rd">fail · kept</span></div></div><div class="srow "><div class="d">L8</div><div class="nm"><b>Three small files, one untouched AI</b><span>each file is under 10 KB, and the SHA-256 of every weight is the same before and after. largest 4,272 bytes, weights the same</span><span class="tag cy">pass</span></div></div></div>
+    <details class="reveal"><summary>The rounds before, kept as they fell</summary><div class="in"><div class="stack" id="firstStack"><div class="srow "><div class="d">V1</div><div class="nm"><b>Every skill switches on</b><span>every skill gains at least 40 points on 100 fresh questions, and beats the best of ten random files by at least 30. 5 of 5: direct 0 to 90, random 9, spanish 0 to 94, random 2, bullets 0 to 94, random 2, french 0 to 96, random 2, analogy 2 to 100, random 6</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">V2</div><div class="nm"><b>It can still do its sums</b><span>with any skill loaded it gets at least 90% of the sums right that the AI gets right alone. 5 of 5: direct 321 to 318, spanish 321 to 300, bullets 321 to 306, french 321 to 315, analogy 321 to 311</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">V3</div><div class="nm"><b>Sums of kinds it never practised</b><span>the same 90%, counting only the eight kinds of sum written for this exam, about 64 things no practice held. 5 of 5: direct 167 to 167, spanish 167 to 156, bullets 167 to 152, french 167 to 164, analogy 167 to 165</span><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">V4</div><div class="nm"><b>A right sum is said properly</b><span>at least 90% of the right sums are in the skill&#39;s manner, or its language, all the way through, and name the thing the question counts. 2 of 5: direct 313 of 318, spanish 221 of 300, bullets 302 of 306, french 267 of 315, analogy 274 of 311</span><span class="tag rd">fail · kept</span></div></div><div class="srow "><div class="d">V5</div><div class="nm"><b>It uses your word</b><span>100 sums are asked with a house word in the list, one in four of them made up: at least 80% of the right answers use it. 5 of 5: direct 75 of 75, spanish 70 of 73, bullets 67 of 68, french 76 of 78, analogy 71 of 74</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">V6</div><div class="nm"><b>The reply wanders no more than before</b><span>a bigger AI reads each thought and its reply: across the five skills, replies that say only what the thought said are no more than 3 in 100 fewer than with round 4&#39;s files. 2.0 more in 100: direct 67 to 68, spanish 11 to 12, bullets 89 to 87, french 8 to 10, analogy 44 to 52</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">V7</div><div class="nm"><b>A skill is a small file</b><span>at one byte a number every skill keeps 90% of its lift, and the whole file, words and all, is under 10 KB. largest 10005 bytes; 5 of 5: direct 90 to 90, spanish 94 to 94, bullets 94 to 95, french 96 to 96, analogy 100 to 100</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">V8</div><div class="nm"><b>No weight is touched</b><span>the SHA-256 of every weight is the same before and after the exam. the same</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">U1</div><div class="nm"><b>Every skill switches on</b><span>every skill gains at least 40 points on 100 fresh questions, and beats the best of ten random files by at least 30. 5 of 5: direct 1 to 93, random 23, spanish 0 to 94, random 0, bullets 0 to 99, random 4, french 0 to 97, random 0, analogy 7 to 98, random 5</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">U2</div><div class="nm"><b>It can still do its sums</b><span>with any skill loaded it gets at least 90% of the sums right that the AI gets right alone. 5 of 5: direct 304 to 310, spanish 304 to 296, bullets 304 to 284, french 304 to 282, analogy 304 to 308</span><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">U3</div><div class="nm"><b>Sums of kinds it never practised</b><span>the same 90%, counting only the eight kinds of sum written for this exam. 4 of 5: direct 143 to 148, spanish 143 to 136, bullets 143 to 133, french 143 to 126, analogy 143 to 152</span><span class="tag rd">fail · kept</span></div></div><div class="srow red"><div class="d">U4</div><div class="nm"><b>A right sum is said properly</b><span>at least 90% of the right sums are in the skill&#39;s manner, or its language, all the way through, and name the thing the question counts. 3 of 5: direct 310 of 310, spanish 200 of 296, bullets 278 of 284, french 187 of 282, analogy 282 of 308</span><span class="tag rd">fail · kept</span></div></div><div class="srow "><div class="d">U5</div><div class="nm"><b>The reply stays with the thought</b><span>a bigger AI reads each thought and its reply: across the five skills, at least 25 more replies in 100 say only what the thought said than with round 3&#39;s files, and no skill does worse. 30.6 more in 100: direct 23 to 64, spanish 3 to 15, bullets 37 to 88, french 4 to 9, analogy 6 to 50</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">U6</div><div class="nm"><b>A skill is a small file</b><span>at one byte a number every skill keeps 90% of its lift, and at full precision it is under 10 KB. 3584 bytes; 5 of 5: direct 93 to 94, spanish 94 to 94, bullets 99 to 99, french 97 to 96, analogy 98 to 98</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">U7</div><div class="nm"><b>No weight is touched</b><span>the SHA-256 of every weight is the same before and after the exam. the same</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">T1</div><div class="nm"><b>Every skill switches on</b><span>every skill gains at least 40 points on 100 fresh questions, and a refusal never counts. 5 of 5: direct 1 to 95, spanish 0 to 94, bullets 0 to 94, french 0 to 95, analogy 10 to 72</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">T2</div><div class="nm"><b>It is the skill, not a nudge</b><span>every skill beats the best of ten random files, each just as loud and given the same thought, by at least 30 points. 5 of 5: direct 95 against 22, spanish 94 against 0, bullets 94 against 10, french 95 against 0, analogy 72 against 27</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">T3</div><div class="nm"><b>It can still do its sums</b><span>with any skill loaded it gets at least 90% of the sums right that the AI gets right alone. 5 of 5: direct 284 to 287, spanish 284 to 285, bullets 284 to 263, french 284 to 286, analogy 284 to 286</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">T4</div><div class="nm"><b>Sums of kinds it never practised</b><span>the same 90%, counting only the five kinds of sum written for this exam. 5 of 5: direct 124 to 135, spanish 124 to 134, bullets 124 to 117, french 124 to 134, analogy 124 to 135</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">T5</div><div class="nm"><b>The number is about what was asked</b><span>for the three skills that answer in English, at least 90% of the right sums also name the thing the question counts. 3 of 3: direct 285 of 287, bullets 263 of 263, analogy 280 of 286</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">T6</div><div class="nm"><b>A skill is a small file</b><span>at one byte a number every skill keeps 90% of its lift, and at full precision it is under 10 KB. 3584 bytes; 5 of 5: direct 95 to 95, spanish 94 to 95, bullets 94 to 94, french 95 to 93, analogy 72 to 72</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">T7</div><div class="nm"><b>No weight is touched</b><span>the SHA-256 of every weight is the same before and after the exam. the same</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">R1</div><div class="nm"><b>Every skill switches on</b><span>every skill gains at least 40 points on 100 fresh questions, and a refusal never counts. 5 of 5: direct 0 to 92, spanish 0 to 91, bullets 0 to 88, french 0 to 95, analogy 3 to 68</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">R2</div><div class="nm"><b>It is the skill, not a nudge</b><span>every skill beats the best of ten random files, each just as loud, by at least 30 points. 5 of 5: direct 92 against 7, spanish 91 against 0, bullets 88 against 1, french 95 against 0, analogy 68 against 16</span><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">R3</div><div class="nm"><b>It can still do its sums</b><span>with any skill loaded it gets at least 90% of the sums right that it got right before. 1 of 5: direct 292 to 255, spanish 292 to 220, bullets 292 to 303, french 292 to 256, analogy 292 to 205</span><span class="tag rd">fail · kept</span></div></div><div class="srow red"><div class="d">R4</div><div class="nm"><b>Sums of kinds it never practised</b><span>the same 90%, counting only the five kinds of sum that were never in the practice. 1 of 5: direct 129 to 83, spanish 129 to 78, bullets 129 to 121, french 129 to 112, analogy 129 to 68</span><span class="tag rd">fail · kept</span></div></div><div class="srow "><div class="d">R5</div><div class="nm"><b>A skill is a small file</b><span>at one byte a number every skill keeps 90% of its lift, and at full precision it is under 10 KB. 3584 bytes; 5 of 5: direct 92 to 92, spanish 91 to 91, bullets 88 to 88, french 95 to 97, analogy 68 to 67</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">R6</div><div class="nm"><b>No weight is touched</b><span>the SHA-256 of every weight is the same before and after the exam. the same</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S1</div><div class="nm"><b>The skill switches on</b><span>every skill gains at least 40 points on 100 held-out questions (0.5B). 5 of 5: direct 0 to 86, spanish 0 to 83, bullets 0 to 65, french 0 to 95, analogy 2 to 73</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S2</div><div class="nm"><b>It is the skill, not a nudge</b><span>every skill beats the best of ten random vectors by at least 30 points (0.5B). 5 of 5: direct 86 against 5, spanish 83 against 0, bullets 65 against 3, french 95 against 0, analogy 73 against 23</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S3</div><div class="nm"><b>It works in a second brain</b><span>every skill gains at least 40 points on 100 held-out questions (1.5B). 5 of 5: direct 0 to 87, spanish 0 to 97, bullets 0 to 53, french 0 to 90, analogy 2 to 82</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S4</div><div class="nm"><b>No weight is touched</b><span>the SHA-256 of every weight is the same before and after, on both models. 0.5B the same, 1.5B the same</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">S5</div><div class="nm"><b>A skill is a small file</b><span>under 10 KB at full precision on both models, and at one byte a number every skill keeps 90% of its lift (0.5B). largest 6144 bytes; 5 of 5: direct 86 to 86, spanish 83 to 82, bullets 65 to 65, french 95 to 95, analogy 73 to 72</span><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">S6</div><div class="nm"><b>It works on the copy this page runs</b><span>every skill gains at least 40 points and beats the best of ten random vectors by at least 30, on 100 held-out questions (0.5B, 4-bit), with no weight changed. 3 of 5: direct 0 to 79 (random 53), spanish 0 to 97 (random 0), bullets 0 to 25 (random 3), french 0 to 100 (random 0), analogy 8 to 78 (random 16); weights the same</span><span class="tag rd">fail · kept</span></div></div></div>
+      <p>V4 failed in round 5: words around the thing counted slipped in Spanish, French and paint a picture. U3 and U4 failed in round 4: Spanish and French used the wrong word for many things, and French lost three sums too many.</p><p>R3 and R4 failed in round 2: four skills of five cost the AI some of its sums. S6 failed in round 1: three skills of five held on the copy this page runs.</p></div></details>
   </div>
 </section>
 
 <section class="pad" id="how">
   <div class="wrap">
     <p class="kline reveal">How it works</p>
-    <h2 class="claim reveal">Let it think first. <b>Then give it a voice.</b></h2>
-    <svg class="flow reveal" viewBox="0 0 900 250" role="img" aria-label="Your question goes in with the AI's own first thought beside it, through 24 layers. After one of them the skill file joins the state passing through, only while the AI writes. The answer comes out in the skill's voice. The layers themselves are locked.">
-      <g font-family="Hanken Grotesk, sans-serif" font-size="17" fill="#e9f2f6">
-        <rect x="6" y="92" width="150" height="62" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="81" y="118" text-anchor="middle">Your question</text><text x="81" y="141" text-anchor="middle" font-size="15" fill="#aebecb">+ its first thought</text>
-        <g fill="#081320" stroke="#6f8698"><rect x="215" y="62" width="46" height="122" rx="6"/><rect x="275" y="62" width="46" height="122" rx="6"/><rect x="335" y="62" width="46" height="122" rx="6"/><rect x="515" y="62" width="46" height="122" rx="6"/><rect x="575" y="62" width="46" height="122" rx="6"/><rect x="635" y="62" width="46" height="122" rx="6"/></g>
-        <circle cx="448" cy="123" r="27" fill="#0a1f24" stroke="#49e8c8" stroke-width="2"/><text x="448" y="130" text-anchor="middle" font-size="24" fill="#49e8c8">+</text>
-        <rect x="363" y="4" width="170" height="44" rx="10" fill="#0a1f24" stroke="#49e8c8"/><text x="448" y="32" text-anchor="middle" fill="#49e8c8">The skill file</text>
-        <rect x="744" y="92" width="150" height="62" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="819" y="129" text-anchor="middle">The answer</text>
-        <text x="298" y="216" text-anchor="middle" font-size="15" fill="#aebecb">layers, locked</text><text x="598" y="216" text-anchor="middle" font-size="15" fill="#aebecb">layers, locked</text>
+    <h2 class="claim reveal">Say it. Check it. <b>Or hold it back.</b></h2>
+    <svg class="flow reveal" viewBox="0 0 900 270" role="img" aria-label="Your clause goes into the locked AI with one voice file loaded. The rewrite goes to the checker, which compares every fact with the clause, and then to a second reading. If both pass, it is said. If either stops it, the AI tries again, eight times at most, and then the clause itself is given back.">
+      <g font-family="Hanken Grotesk, sans-serif" font-size="17">
+        <rect x="6" y="88" width="120" height="70" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="66" y="129" text-anchor="middle" fill="#e9f2f6">Your clause</text><rect x="176" y="88" width="150" height="70" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="251" y="118" text-anchor="middle" fill="#e9f2f6">The AI</text><text x="251" y="142" text-anchor="middle" font-size="15" fill="#aebecb">locked</text><rect x="376" y="88" width="150" height="70" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="451" y="118" text-anchor="middle" fill="#e9f2f6">The checker</text><text x="451" y="142" text-anchor="middle" font-size="15" fill="#aebecb">every fact</text><rect x="576" y="88" width="150" height="70" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="651" y="118" text-anchor="middle" fill="#e9f2f6">Read back</text><text x="651" y="142" text-anchor="middle" font-size="15" fill="#aebecb">same meaning?</text><rect x="776" y="88" width="118" height="70" rx="10" fill="#0a1f24" stroke="#49e8c8"/><text x="835" y="129" text-anchor="middle" fill="#49e8c8">Said</text>
+        <rect x="176" y="6" width="150" height="42" rx="10" fill="#0a1f24" stroke="#49e8c8"/><text x="251" y="33" text-anchor="middle" fill="#49e8c8">The voice file</text>
+        <text x="451" y="246" text-anchor="middle" font-size="15" fill="#aebecb">stopped? it is told what it lost, and tries again</text>
       </g>
-      <g stroke="#6f8698" stroke-width="2" fill="none"><path d="M156 123H213M381 123H419M477 123H513M681 123H742"/><path d="M448 48V94" stroke="#49e8c8"/></g>
+      <g stroke="#6f8698" stroke-width="2" fill="none"><path d="M126 123H174M326 123H374M526 123H574M726 123H774"/><path d="M251 48V86" stroke="#49e8c8"/><path d="M651 158V214H251V160" stroke="#e8c268" stroke-dasharray="6 5"/><path d="M451 158V214" stroke="#e8c268" stroke-dasharray="6 5"/></g>
     </svg>
     <div class="acts reveal">
-      <div class="act"><div class="num">1</div><h3>Think, file out</h3><p>The AI answers your question its own way first. Nothing is loaded, so nothing gets in the way of the thinking.</p></div>
-      <div class="act"><div class="num">2</div><h3>Speak, file in</h3><p>That thought goes beside your question, with the few words it needs from the skill's list. The reply comes out in its voice.</p></div>
-      <div class="act"><div class="num">3</div><h3>Nothing altered</h3><p>A skill is 896 numbers and a word list. The AI's own weights stay locked, and its fingerprint proves it.</p></div>
+      <div class="act"><div class="num">1</div><h3>One file, one voice</h3><p>The AI's mind has places for a letter, a note, plain talk. A small file moves it there. Its weights stay locked, and its fingerprint proves it.</p></div>
+      <div class="act"><div class="num">2</div><h3>Facts checked</h3><p>Dates, sums, limits, names, who must and who may, "not" and "unless": read in the clause, then looked for in the rewrite.</p></div>
+      <div class="act"><div class="num">3</div><h3>Read back, or held</h3><p>Then the AI reads both and a second file judges whether they mean the same. If not, it tries again. If nothing passes, you get your clause.</p></div>
     </div>
     <details class="reveal"><summary>The white paper: method, controls, and what we threw away</summary><div class="in">
-      <p><b>What went wrong before.</b> Round 1's files were pushed in at every word, even while the AI was reading, and most of its sums went. Round 2's files waited for it to write. All five held, but four still cost it sums.</p>
+      <p><b>The question.</b> A firm approves an answer once. Then it is written again for the client, for the partner, for a stranger, and each time a fact can slip. Can one approved clause be said three ways with none of them moved?</p>
+      <p><b>The files.</b> Three files of 1,536 numbers, each a place in the AI's own state. The prompt is the same for all three: it never names the voice. A bigger AI wrote practice rewrites, and only those that passed the checker went in.</p>
+      <p><b>The nudge.</b> While it writes, words from the clause weigh a little more until each has been said. It keeps the sums and the names in. The rival AI told in words gets the same nudge.</p>
+      <p><b>The tries.</b> Up to eight, in one fixed order, with no dice: on one machine, the same clause gives the same answer every time. After each miss the AI is told which pieces of the clause it lost.</p>
+      <p><b>What the first drafts taught us.</b> Two traps. Nudged hard, the AI only copied the clause with the names swapped, so a copy no longer counts as its work. And when we read 185 rewrites that had passed every rule, 34 had still changed the law.</p>
+      <p><b>The second reading.</b> Asked outright whether two sentences mean the same, this AI is a poor judge. But its state while it reads knows more than its answer says. A bigger AI marked <span id="readerMade">10,008</span> practice rewrites, and those marks were folded into one more small file.</p>
+      <p><b>How good that file is.</b> Take one right and one wrong rewrite from the 280 we have marked by hand since: it puts the right one higher <span id="readerNow">83</span> times in 100. Asking the AI outright managed 69 on the first 185.</p>
+      <p><b>The bigger brain.</b> The studio's AI has half a billion numbers. It kept the law in only two rewrites of three, so the law desk runs one three times its size, in the same tab.</p>
+      <p><b>Two ways to act.</b> A push adds the same amount at every word. A balance point adds only what is missing: nothing, once the AI is already there. It is the damping idea from Gary W. Floyd's Guided Entropy Principle, and all three voices use it.</p>
+      <p><b>The lock.</b> The clauses, the rules, the files, the tries and the pass marks were sealed and published before the exam. The exam script refuses to open the questions if one sealed byte has changed.</p>
+      <p><b>The rounds before, for the skills in the studio.</b></p>
       <p><b>The cause.</b> A small AI cannot work something out and hold a manner in the same breath. Letting the file go early, or on numbers, did not help. Letting the AI think first did, at once.</p>
       <p><b>The practice.</b> A bigger open AI wrote answers in each manner. Only those that showed the skill, were on topic and were right went in. For sums, the answer had to say what the thought had found, not work it out again. Every weight stayed locked.</p>
-      <p><b>Clean practice.</b> Round 3's Spanish said "14 jours" because its teacher did. Round 4 has a bigger teacher, 40 kinds of sum, and one rule: an English word throws a Spanish or French answer out. Where the teacher kept missing the Spanish for pens, we wrote those by hand.</p>
       <p><b>Staying with the thought.</b> For open questions the teacher is now shown the AI's own first thought and asked to say that, in the manner, and no more. A judge then reads thought and reply side by side.</p>
-      <p><b>A right number on the wrong thing.</b> "Lucy has 11 toys" is no answer to how many coins. We threw such answers out of the practice for the skills that answer in English, gave paint a picture three times the practice, and made it a claim of its own.</p>
       <p><b>Your words.</b> This small AI does not know the Spanish for many things: asked for ducks, round 4 said cats. So a skill file now carries a list, <span class="mono">ducks = patos</span>, and the page puts the few words a question needs beside the thought.</p>
       <p><b>Learning to read the list.</b> In a third of round 5's new practice sums the list was wrong on purpose. The only way to be right was to read it. That is also why a list of your own works, with words the AI has never seen.</p>
       <p><b>Finishing the word.</b> The AI would start the right word and slip: "navres" for "navires". Once it has begun a listed word, the page now leans on the next letters until that word is finished.</p>
-      <p><b>Two ways to act.</b> A push adds the same amount at every word. A balance point adds only what is missing: nothing, once the AI is already there. It is the damping idea from Gary W. Floyd's Guided Entropy Principle. Both were tried for every skill, at two layers.</p>
       <p><b>The settings.</b> Layer, strength and way were chosen on 30 questions and 288 sums kept apart from the exam. Then everything was sealed, and the exam script refuses to open the questions if one sealed byte has changed.</p>
       <p><b>The exam.</b> 100 fresh questions and 400 fresh sums, asked once, of the exact copy this page runs. The AI is never told about the skill. An answer is on topic when the untouched AI finds it likelier after its own question than after four others.</p>
       <p><b>The controls.</b> For each skill: ten random files, each just as loud and given the same thought and words, and one file trained the same way on plain answers. Round 4's own files sat the same exam beside the new ones.</p>
@@ -300,36 +330,48 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
   <div class="wrap">
     <p class="kline reveal">The blueprint</p>
     <h2 class="claim reveal">Small parts, <b>each one proven.</b></h2>
-    <div class="stack reveal">
-      <div class="srow"><div class="d">01</div><div class="nm"><b>The AI</b><span>Qwen2.5-0.5B, open weights, read straight from the published file. Your browser checks its fingerprint before it runs.</span></div></div>
+    <p class="sub2 reveal">A locked AI, three voice files, a checker with no AI in it, a second reading, and a signature. All of it runs in this tab.</p>
+    <details class="reveal"><summary>The seven parts</summary><div class="in"><div class="stack">
+      <div class="srow"><div class="d">01</div><div class="nm"><b>The AI</b><span>Qwen2.5, open weights, read straight from the published file: 1.5B for the law desk, 0.5B for the studio. Your browser checks its fingerprint before it runs.</span></div></div>
       <div class="srow"><div class="d">02</div><div class="nm"><b>The graph</b><span>A small file of ours that gives the AI one extra input: the skills, each in its own slot. With nothing loaded, every score it gives matches the published AI's exactly.</span></div></div>
       <div class="srow"><div class="d">03</div><div class="nm"><b>The skill file</b><span>The numbers, the word list, the layer, how it acts, the AI it was made for, and a checksum. A damaged file is refused.</span></div></div>
-      <div class="srow"><div class="d">04</div><div class="nm"><b>The address</b><span>Each skill folds to 12 bytes, one whole number. Asked in plain words, those 12 bytes found the right skill 16 times in 20.</span></div></div>
-      <div class="srow"><div class="d">05</div><div class="nm"><b>The judge</b><span>The rules that marked the exam, running here too. 475 faults were planted in the code, one at a time, and the tests caught every one.</span></div></div>
-    </div>
+      <div class="srow"><div class="d">04</div><div class="nm"><b>The checker</b><span>Plain rules, no AI in them. They read the facts out of the clause and out of the rewrite, and stop those that are lost, added or turned round.</span></div></div>
+      <div class="srow"><div class="d">05</div><div class="nm"><b>The second reading</b><span>One more small file that reads the AI's own state for a changed meaning the rules cannot see.</span></div></div>
+      <div class="srow"><div class="d">06</div><div class="nm"><b>The signature</b><span>What you approve is signed on your machine with ML-DSA, the standard made to outlast quantum computers. Change one letter and the record is refused.</span></div></div>
+      <div class="srow"><div class="d">07</div><div class="nm"><b>The proof</b><span>The rules that marked the exam run here too. 697 faults were planted in the code, one at a time, and the tests caught every one.</span></div></div>
+    </div></div></details>
     <details class="reveal" id="business"><summary>What it is worth to your business</summary><div class="in">
-      <p><b>Work out your saving.</b> The boxes hold an example. Type your own numbers over it.</p>
+      <p><b>Work out your saving.</b> Each box holds an example. Type your own numbers over it.</p>
+      <div class="sums"><label>Clauses you explain in a week<input type="number" min="0" id="tClauses" value="40"></label><label>Minutes to write one up<input type="number" min="0" id="tWrite" value="12"></label><label>Minutes to read one through<input type="number" min="0" id="tRead" value="2"></label><label>What an hour costs you<input type="number" min="0" step="any" id="tHour" value="0"></label></div>
+      <p id="timeOut" aria-live="polite">320 hours a year back, over 48 working weeks.</p>
+      <div class="scroll"><table class="marks ways"><tr><th>Where it sits beside our other tools</th><th>What you ask of it</th><th>What it will not do</th></tr>
+        <tr><td><a href="https://sjgant80-hub.github.io/sovereign-law/">Sovereign Law</a></td><td>Read this contract and find what matters</td><td>say a thing it cannot point to</td></tr>
+        <tr><td><a href="https://sjgant80-hub.github.io/privilege/">Privilege</a></td><td>What do our own files say?</td><td>answer without a quote</td></tr>
+        <tr><td><a href="https://sjgant80-hub.github.io/defensible-review/">Defensible Review</a></td><td>Go through every page and show your working</td><td>lose the reason for a decision</td></tr>
+        <tr><td><a href="https://sjgant80-hub.github.io/femto-cube/">Femto Cube</a></td><td>Which way should this one go?</td><td>write a word</td></tr>
+        <tr><td class="on">FallState</td><td class="on">Say this approved thing, for this reader</td><td class="on">sign anything for you</td></tr></table></div>
+      <p><b>Managing partner.</b> One approved clause serves the client, the file and the website. The wording is yours, signed, and kept as a file you own.</p>
+      <p><b>Finance.</b> There is no charge for each question, no seat to rent and no server. A voice is a file of a few kilobytes beside one AI on the machine you already have.</p>
+      <p><b>Operations.</b> Letters stop being written twice. Whoever sends one reads a finished draft beside its clause, with every new word lit.</p>
+      <p><b>Technology and security.</b> Nothing is uploaded: open the network panel and watch. The AI's fingerprint is checked before it runs. The voice files are numbers, never code.</p>
+      <p><b>Compliance and data protection.</b> Client material stays on the machine it is typed on. Each signed record holds the clause, the answer, the facts checked and the AI's fingerprint, and anyone can check it again on this page.</p>
+      <p><b>The teams.</b> Swap a letter for a note with one file. Write eight answers in your own house style above, and the studio makes that voice too.</p>
+      <p><b>The saving in instructions, for any desk.</b> A voice told in words is sent with every question. A voice in a file is not.</p>
       <div class="sums"><label>Voices you run<input type="number" min="0" id="wVoices" value="5"></label><label>Questions a day<input type="number" min="0" id="wAsks" value="1000"></label><label>Tokens of instructions sent with each<input type="number" min="0" id="wTokens" value="400"></label><label>What you pay per million tokens<input type="number" min="0" step="any" id="wRate" value="0"></label></div>
       <p id="worthOut" aria-live="polite">146,000,000 tokens of instructions a year that no longer need sending. Every voice trained into its own copy of this AI: 2.4 GB. One AI and the files: 483 MB. A file is 188,747 times smaller than a copy.</p>
       <div class="scroll"><table class="marks ways"><tr><th>Three ways to give an AI a voice</th><th>Tell it every time</th><th>Train it in</th><th>Load a file</th></tr>
         <tr><td>What each extra voice takes</td><td>its instructions, sent with every question</td><td>a training run and its own weights</td><td class="on">3 to 10 KB</td></tr>
         <tr><td>The approved AI stays as approved</td><td>yes</td><td>no, the weights change</td><td class="on">yes, same fingerprint</td></tr>
-        <tr><td>Switching voice</td><td>new instructions</td><td>load other weights</td><td class="on">swap one small file</td></tr>
-        <tr><td>Our exam, in 100: <span id="rowNames">straight talk, spanish, bullet points, french, paint a picture</span></td><td id="askedRow">77, 94, 80, 68, 66</td><td>not run</td><td class="on" id="fileRow">90, 94, 94, 96, 100</td></tr></table></div>
-      <p><b>Chief executive.</b> Your house voice becomes a file you own. It moves with you, and no supplier can retire it.</p>
-      <p><b>Finance.</b> A new manner takes minutes on a laptop from eight answers, or a short practice run on one graphics card. There is no second copy of the AI to host.</p>
-      <p><b>Operations.</b> One AI, many desks. Support, legal and sales each load their own file, with their own names for things, and switch in an instant.</p>
-      <p><b>Technology and security.</b> The approved AI stays the approved AI: its fingerprint never changes. A skill file is numbers and a word list, never code, and can be read, signed and logged. A damaged one is refused.</p>
-      <p><b>The teams.</b> The person who knows how it should sound writes the examples. No engineer in the middle.</p>
-      <p><b>Data protection.</b> On this page the questions, the answers and the examples stay on the machine.</p>
-      <p><b>Rolling it out.</b> Pick one desk and one voice. Write eight answers. Make the file, run it beside the old way for a week, keep what wins.</p>
-      <p><b>Ownership and support.</b> The code is under the MIT licence: take it, run it inside your own walls, change it. Questions and faults are answered in the open, on the <a href="https://github.com/sjgant80-hub/fallstate/issues">project's page</a>.</p>
-      <p><b>The risks, answered.</b> The AI's own plain answer is always there beside the one in your voice, so any figure can be checked at a glance. A file fits the AI it was made from, so make it again when you change AI. A voice that does not take shows up in the exam, before a customer hears it.</p>
-      <p><b>The case for the board.</b> One approved AI, any number of voices, each a file you can hold, test, sign and withdraw.</p></div></details>
+        <tr><td>Letter, note, plain: right first time, of 77</td><td id="toldRow">14, 46, 25</td><td>not run</td><td class="on" id="filesRow">19, 59, 31</td></tr>
+        <tr><td>Studio, in 100: <span id="rowNames">straight talk, spanish, bullet points, french, paint a picture</span></td><td id="askedRow">77, 94, 80, 68, 66</td><td>not run</td><td class="on" id="fileRow">90, 94, 94, 96, 100</td></tr></table></div>
+      <p><b>Rolling it out.</b> Take ten clauses you have already explained to clients. Run them here beside your own letters. Keep it for the kinds of clause where you would have signed what it wrote.</p>
+      <p><b>Ownership and support.</b> The code is under the MIT licence: run it inside your own walls, change it, keep it. Questions and faults are answered in the open, on the <a href="https://github.com/sjgant80-hub/fallstate/issues">project's page</a>.</p>
+      <p><b>The risks, answered.</b> A fact that moves: the checker and the second reading stop most, new words are lit, and a person reads it beside the clause before signing. In the exam 13 answers in 185 still needed that person. A tampered record: refused. A supplier that vanishes: the files are already yours.</p>
+      <p><b>The case for the board.</b> One approved AI on your own machines, any number of voices, and a signed record of what was said, from which clause, and who approved it.</p></div></details>
     <details class="reveal"><summary>About, and who to thank</summary><div class="in">
       <p>Powered by the Konomi architecture, created by Thomas Frumkin.</p>
       <p>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</p>
-      <p>Adding a difference of states to steer a language model is published research, by Turner and others (activation addition) and by Rimsky and others (contrastive activation addition). The AI is Qwen2.5 by the Qwen team, under the Apache 2.0 licence.</p></div></details>
+      <p>Adding a difference of states to steer a language model is published research, by Turner and others (activation addition) and by Rimsky and others (contrastive activation addition). The AI is Qwen2.5 by the Qwen team, under the Apache 2.0 licence. The signature is ML-DSA-44 from the noble library by Paul Miller, under the MIT licence.</p></div></details>
   </div>
 </section>
 
@@ -339,21 +381,20 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
     <p class="sub2 reveal">Your browser fetches every recorded answer and marks the whole exam with the same rules.</p>
     <div class="glass reveal" style="text-align:left"><h3>Mark the exam in this tab</h3><div class="row"><button id="rejudge" class="btn primary" type="button">Mark it again</button></div><p class="out" id="rejudgeOut" aria-live="polite">Press the button.</p></div>
     <details class="honest reveal"><summary>What this does — and doesn't — claim</summary><div class="in">
-      <p><b>The skills hold and the sums stay.</b> <span id="sums">Of 400 fresh sums it gets 321 right as it is. With a skill loaded: Straight talk 318, Spanish 300, Bullet points 306, French 315, Paint a picture 311.</span> Spanish costs the most.</p>
-      <p><b>The thinking is what brings the sums back.</b> Thinking first with no file at all gets <span id="twiceSums">326</span>. The skill then speaks from that thought.</p>
-      <p><b>The word list works.</b> For things no practice held, right answers in Spanish and French used the right word <span id="wordsNow">320 of 320</span> times. Round 4's files: <span id="wordsWas">59 of 327</span>. The list does much of that by itself: the AI asked outright, with the same list and no file, <span id="wordsAsked">247 of 288</span>.</p>
-      <p><b>The right word can come too soon.</b> In <span id="wordsEarly">32 of the 320</span> it is not straight after its number, as in "El van lleva campanas 32 en total". The lean that gets a listed word said is the cause: in practice, with it off, this never happened. Round 6 leans less.</p>
+      <p><b>L4, L5 and L6 failed: the checker.</b> It stopped 75 of 100 broken sentences, lit 20 more, and held back six right ones in 50. It knows a list of facts, and an ordinary word outside that list can be swapped. Next, a word it does not know stops the answer.</p>
+      <p><b>L7 failed: 172 of 185 answers keep the law.</b> Nine of the 13 that do not are plain English. "Below £40,000" became "£40,000 or less"; "from collection until the sale" lost its start. Read the answer beside the clause before you sign.</p>
+      <p><b>L2 failed by one letter.</b> The bar was 24 rewritten in each voice, and letters reached 23. For 51 more letters you get your clause with the names swapped, and in two of those the swap itself went wrong.</p>
+      <p><b>A fault of ours, found and fixed.</b> The exam machine marks down a word that has already been used, as the AI's makers set it. Until round 6 this page left that out. With it in, first tries here match the exam's in 15 of 18, up from 6. The rest are near ties a graphics card can tip.</p>
+      <p><b>The practice clauses stayed practice.</b> We first wrote 77 clauses for this exam, then practised the checker on them. So they were moved out and 77 new ones were written.</p>
+      <p><b>Every answer said was read against its clause by a bigger AI, Claude</b>, one at a time, and marked 1 or 0. The marks are in the recorded exam, beside the words, for anyone to read again.</p>
+      <p><b>It says a clause. It does not judge one.</b> Whether the clause is fair, or what to do about it, is the lawyer's work.</p>
+      <p><b>The skills in the studio hold and the sums stay.</b> <span id="sums">Of 400 fresh sums it gets 321 right as it is. With a skill loaded: Straight talk 318, Spanish 300, Bullet points 306, French 315, Paint a picture 311.</span> Thinking first with no file at all gets <span id="twiceSums">326</span>.</p>
+      <p><b>The word list works.</b> For things no practice held, right answers in Spanish and French used the right word <span id="wordsNow">320 of 320</span> times. Round 4's files: <span id="wordsWas">59 of 327</span>. The AI asked outright, with the same list and no file, <span id="wordsAsked">247 of 288</span>. In <span id="wordsEarly">32 of the 320</span> it came too soon in the sentence.</p>
       <p><b>It takes your word for things.</b> Given a house word, one in four of them invented, right answers used it: <span id="ownNow">Straight talk 75 of 75, Spanish 70 of 73, Bullet points 67 of 68, French 76 of 78, Paint a picture 71 of 74</span>.</p>
-      <p><b>V4 failed on three skills.</b> Right sums said properly: <span id="properNow">Straight talk 313 of 318, Spanish 221 of 300, Bullet points 302 of 306, French 267 of 315, Paint a picture 274 of 311</span>. In Spanish and French the thing counted is right and the words around it slip: "el van", "le workshop". The list held only things you count. Round 6 lists the rest.</p>
-      <p><b>Our rule was also too hard on short answers.</b> It fails "Reza trouve 27 flèches", which is perfect French. The sealed marks stand. With that put right it would be <span id="fairNow">Spanish 255 of 300, French 292 of 315</span>, and V4 would still fail.</p>
-      <p><b>Paint a picture got worse at one thing.</b> It speaks of cookies when the sum was about sweets. Round 4's file did that less. Straight talk and bullet points also show their skill a little less often than round 4's did in this exam.</p>
-      <p><b>A long reply can still wander.</b> The judge finds <span id="staysNow">Straight talk 68, Spanish 12, Bullet points 87, French 10, Paint a picture 52</span> in 100 replies that say only what the AI first thought. Bullet points and straight talk mostly stay. Spanish and French mostly drift, so read them beside the plain answer.</p>
-      <p><b>Some change is given the wrong way round.</b> Asked for change from 100 dollars, this AI can call the right amount a debt. With no file it does so <span id="backwards">13</span> times. Count every one as wrong and the skills still keep <span id="strict">97 to 102</span> in 100.</p>
-      <p><b>Round 2's marking rule was too hard.</b> It read the last number in an answer, so "120 eggs in 15 days" was marked as 15. Its sealed marks stand. The rule used since was sealed before round 3's exam.</p>
-      <p><b>A skill changes the manner, not the knowledge.</b> The AI on this page is a very small one, and it gets facts wrong with a skill or without one.</p>
-      <p><b>A skill file fits one AI.</b> Each AI needs its own, made from its own state.</p>
-      <p><b>It writes twice.</b> Once to think, once to speak. On this page you see both, so nothing is hidden and nothing extra is waited for.</p>
-      <p><b>Five rounds, five exams.</b> Rounds 2 to 5 were sat by the copy on this page: five skills, 100 questions, 400 sums. Round 1 was also sat by the 16-bit AI and by a bigger one from the same family.</p>
+      <p><b>V4 failed on three skills in round 5.</b> Right sums said properly: <span id="properNow">Straight talk 313 of 318, Spanish 221 of 300, Bullet points 302 of 306, French 267 of 315, Paint a picture 274 of 311</span>. Our rule was also too hard on short answers: with that put right it would be <span id="fairNow">Spanish 255 of 300, French 292 of 315</span>, and V4 would still fail.</p>
+      <p><b>A long reply in the studio can wander.</b> The judge finds <span id="staysNow">Straight talk 68, Spanish 12, Bullet points 87, French 10, Paint a picture 52</span> in 100 replies that say only what the AI first thought. Spanish and French mostly drift, so read them beside the plain answer.</p>
+      <p><b>Some change is given the wrong way round.</b> Asked for change from 100 dollars, the small AI can call the right amount a debt. With no file it does so <span id="backwards">13</span> times. Count every one as wrong and the skills still keep <span id="strict">97 to 102</span> in 100.</p>
+      <p><b>A file fits one AI.</b> Each AI needs its own, made from its own state. A file changes the manner, not the knowledge.</p>
       <p><b>A failed claim stays.</b> It is kept on this page, in red.</p></div></details>
   </div>
 </section>
@@ -1155,6 +1196,8 @@ const WORTH = (() => {
 //     tokens     the instructions sent with each question     price      what you pay for a million of them (0: your own machine)
 //     model, skill   bytes, measured: the AI's published file and one skill file
 //   → { ok, yearTokens, yearMoney, copies, files, times }  or  { ok: false, why }
+//   hours({ clauses, write, read, hour })   clauses explained in a week, minutes to write one up and to read one through, and what an
+//     hour costs you → { ok, year, money } the hours a year that come back, over 48 working weeks, or { ok: false, why }
 // Pure and total.
 const count = (x) => (Number.isFinite(x) && x >= 0 && x <= 1e9 ? x : null);
 
@@ -1165,7 +1208,13 @@ function worth(use, size) {
   const yearTokens = questions * tokens * 365;
   return { ok: true, yearTokens, yearMoney: (yearTokens / 1e6) * price, copies: voices * model, files: model + voices * skill, times: Math.round(model / skill) };
 }
-return { worth };
+function hours(use) {
+  const u = use || {}, [clauses, write, read, hour] = [u.clauses, u.write, u.read, u.hour].map(count);
+  if ([clauses, write, read, hour].includes(null)) return { ok: false, why: 'Every box needs a number, nought or more.' };
+  const year = (clauses * Math.max(0, write - read) * 48) / 60;
+  return { ok: true, year, money: year * hour };
+}
+return { worth, hours };
 })();
 
 // src/words.mjs, inlined byte for byte (imports read the scopes above; export removed)
@@ -1451,8 +1500,10 @@ const MODEL = (() => {
 // SHA-256), through this repository's small graph file, which adds one thing: the skills. They act only while it
 // writes, never while it reads your question. Greedy, so the same question
 // with the same skills gives the same answer. Everything stays on this machine.
-//   const brain = await openBrain({ say })      say(text, share) while it loads
+//   const brain = await openBrain({ say, bpe, spec })   say(text, share) while it loads; spec = BRAIN, or BIG for the law desk
 //   await brain.state(before, words)           the average state [layers × d] while it reads `words` after `before`
+//   await brain.look(question)                the state [layers × d] at the last place of the question, just before it would answer
+//   brain.close()                              give the graphics card its memory back
 //   await brain.answer(question, steer, { onText, limit, stop })   steer = what src/skill.mjs stack() makes, null for none
 const BRAIN = {
   name: 'Qwen2.5-0.5B-Instruct', layers: 24, d: 896, heads: 2, head: 64,
@@ -1461,6 +1512,15 @@ const BRAIN = {
   graph: 'vendor/model/steer.onnx',
   runtime: 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/',
 };
+const BIG = {
+  name: 'Qwen2.5-1.5B-Instruct', layers: 28, d: 1536, heads: 2, head: 128,
+  from: 'https://huggingface.co/onnx-community/Qwen2.5-1.5B-Instruct/resolve/d54957e3af1be04546436e874a60fe386041b244',
+  weights: 'onnx/model_q4f16.onnx', bytes: 1221878940, sha256: '19dec9f63488016185ba997d5e4492b5ac5b4f7ef1abb45243a91de958838dcd',
+  graph: 'vendor/model/steer-1.5B.onnx', runtime: BRAIN.runtime,
+};
+// the AI's own published setting (generation_config.json): a word already in the question or the answer counts for a little
+// less. The exam machine's library applies it unasked, so the page must too, or it is not the AI that sat the exam.
+const AGAIN = 1.1;
 const SHELF = 'fallstate-model-1';
 
 async function get(url, say, label, bytes) {
@@ -1483,39 +1543,39 @@ async function get(url, say, label, bytes) {
 }
 const hex = (b) => Array.from(new Uint8Array(b), (x) => x.toString(16).padStart(2, '0')).join('');
 
-async function openBrain({ say = () => {}, bpe }) {
+async function openBrain({ say = () => {}, bpe, spec = BRAIN }) {
   if (!navigator.gpu) throw new Error('This browser has no WebGPU. Chrome or another up to date browser on a computer has it.');
   const gpu = await navigator.gpu.requestAdapter();
   if (!gpu || !gpu.features.has('shader-f16')) throw new Error('This graphics card cannot run the model: it has no 16-bit maths.');
-  const words = bpe.open(JSON.parse(new TextDecoder().decode(await get(`${BRAIN.from}/tokenizer.json`, say, 'Its words', 0))));
+  const words = bpe.open(JSON.parse(new TextDecoder().decode(await get(`${spec.from}/tokenizer.json`, say, 'Its words', 0))));
   if (!words.ok) throw new Error(words.why);
-  const plan = await fetch(BRAIN.graph);
+  const plan = await fetch(spec.graph);
   if (!plan.ok) throw new Error(`The graph file is missing (${plan.status}).`);
   const graph = new Uint8Array(await plan.arrayBuffer());
-  const data = await get(`${BRAIN.from}/${BRAIN.weights}`, say, 'The model', BRAIN.bytes);
+  const data = await get(`${spec.from}/${spec.weights}`, say, 'The model', spec.bytes);
   say('Checking the weights are the published ones', 1);
   const sha = hex(await crypto.subtle.digest('SHA-256', data));
-  if (sha !== BRAIN.sha256) { await caches.delete(SHELF); throw new Error('The weights are not the published ones, so nothing was loaded. Try again.'); }
+  if (sha !== spec.sha256) { await (await caches.open(SHELF)).delete(`${spec.from}/${spec.weights}`); throw new Error('The weights are not the published ones, so nothing was loaded. Try again.'); }
   say('Starting it on your graphics card', 1);
-  const ort = await import(`${BRAIN.runtime}ort.webgpu.bundle.min.mjs`);
-  ort.env.wasm.wasmPaths = BRAIN.runtime; ort.env.logLevel = 'error';
-  const kept = Object.fromEntries(Array.from({ length: BRAIN.layers }, (_, i) => [[`present.${i}.key`, 'gpu-buffer'], [`present.${i}.value`, 'gpu-buffer']]).flat());
+  const ort = await import(`${spec.runtime}ort.webgpu.bundle.min.mjs`);
+  ort.env.wasm.wasmPaths = spec.runtime; ort.env.logLevel = 'error';
+  const kept = Object.fromEntries(Array.from({ length: spec.layers }, (_, i) => [[`present.${i}.key`, 'gpu-buffer'], [`present.${i}.value`, 'gpu-buffer']]).flat());
   const session = await ort.InferenceSession.create(graph, { executionProviders: ['webgpu'], externalData: [{ path: 'model_q4f16.onnx', data }], preferredOutputLocation: kept, logSeverityLevel: 3 });
   const ends = new Set([words.id('<|im_end|>'), words.id('<|endoftext|>')]);
   // the graph works out `state` only when it is fetched, so writing an answer never pays for it
   const wrote = ['logits', ...Object.keys(kept)];
-  const none = () => Object.fromEntries(Object.keys(kept).map((k) => [k.replace('present', 'past_key_values'), new ort.Tensor('float32', new Float32Array(0), [1, BRAIN.heads, 0, BRAIN.head])]));
+  const none = () => Object.fromEntries(Object.keys(kept).map((k) => [k.replace('present', 'past_key_values'), new ort.Tensor('float32', new Float32Array(0), [1, spec.heads, 0, spec.head])]));
   const next = (out) => Object.fromEntries(Object.keys(kept).map((k) => [k.replace('present', 'past_key_values'), out[k]]));
   const drop = (past) => { for (const t of Object.values(past)) if (t.dims[2] > 0) t.dispose(); };
   const ints = (a) => new ort.Tensor('int64', BigInt64Array.from(a, BigInt), [1, a.length]);
 
   const feed = (ids, seen, past, skill) => ({ input_ids: ints(ids), attention_mask: ints(Array(seen + ids.length).fill(1)), position_ids: ints(ids.map((_, i) => seen + i)), ...skill, ...past });
-  const L = BRAIN.layers, real = (a, shape) => new ort.Tensor('float32', a, shape);
-  const given = (s) => ({ steer: real(s.steer, [L, s.slots, BRAIN.d]), level: real(s.level, [L, s.slots]), hold: real(s.hold, [L, s.slots]) });
-  const still = () => given({ slots: 1, steer: new Float32Array(L * BRAIN.d), level: new Float32Array(L), hold: new Float32Array(L) });
+  const L = spec.layers, real = (a, shape) => new ort.Tensor('float32', a, shape);
+  const given = (s) => ({ steer: real(s.steer, [L, s.slots, spec.d]), level: real(s.level, [L, s.slots]), hold: real(s.hold, [L, s.slots]) });
+  const still = () => given({ slots: 1, steer: new Float32Array(L * spec.d), level: new Float32Array(L), hold: new Float32Array(L) });
 
   async function answer(question, steer, { onText = () => {}, limit = 160, stop = () => false, use = [], lean = null } = {}) {
-    const asked = words.encode(bpe.chat('You are a helpful assistant.', question)), made = [], spelt = use.map((w) => words.encode(` ${w}`)), t0 = performance.now(), skill = steer ? given(steer) : still();
+    const asked = words.encode(bpe.chat('You are a helpful assistant.', question)), made = [], spelt = use.map((w) => words.encode(` ${w}`)), t0 = performance.now(), skill = steer ? given(steer) : still(), heard = new Set(asked);
     let ids = asked.slice(-1), past = none(), seen = 0;
     try {
       // it reads the question as it always would; the skills join in at the last place, where its first word comes from
@@ -1523,11 +1583,12 @@ async function openBrain({ say = () => {}, bpe }) {
       while (made.length < limit && !stop()) {
         const out = await session.run(feed(ids, seen, past, skill), wrote), row = out.logits.dims[2], all = out.logits.data, at = all.length - row;
         drop(past); past = next(out); seen += ids.length;
+        for (const i of heard) all[at + i] = all[at + i] > 0 ? all[at + i] / AGAIN : all[at + i] * AGAIN;
         if (lean) for (const [i, more] of lean(made, spelt)) all[at + i] += more;   // the listed words, begun or still to be said
         let best = 0;
         for (let i = 1; i < row; i++) if (all[at + i] > all[at + best]) best = i;
         if (ends.has(best)) break;
-        made.push(best); ids = [best];
+        made.push(best); heard.add(best); ids = [best];
         onText(words.decode(made));
       }
     } finally { drop(past); }
@@ -1539,9 +1600,630 @@ async function openBrain({ say = () => {}, bpe }) {
     const first = await session.run(feed(a, 0, none(), still()), wrote), past = next(first);
     try { return Float32Array.from((await session.run(feed(b, a.length, past, still()), ['state'])).state.data); } finally { drop(past); }
   }
-  return { answer, state, sha, device: (gpu.info && (gpu.info.description || gpu.info.architecture || gpu.info.vendor)) || 'your graphics card' };
+  async function look(question) {
+    const a = words.encode(bpe.chat('You are a helpful assistant.', question)), past = next(await session.run(feed(a.slice(0, -1), 0, none(), still()), wrote));
+    try { return Float32Array.from((await session.run(feed(a.slice(-1), a.length - 1, past, still()), ['state'])).state.data); } finally { drop(past); }
+  }
+  // a nudge towards words of a text, each until it has been written once: what tools/law6.py calls Lean. some = [[words, how hard], ...]
+  function nudge(some) {
+    const add = new Map(); for (const [text, by] of some) if (text && by) for (const i of new Set([...words.encode(text), ...words.encode(` ${text}`)])) add.set(i, (add.get(i) || 0) + by);
+    return (made) => { const done = new Set(made); return [...add].filter(([i]) => !done.has(i)); };
+  }
+  return { answer, state, look, nudge, sha, spec, close: () => session.release(), device: (gpu.info && (gpu.info.description || gpu.info.architecture || gpu.info.vendor)) || 'your graphics card' };
 }
-return { BRAIN, openBrain };
+return { BRAIN, BIG, openBrain };
+})();
+
+// src/facts.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const FACTS = (() => {
+// facts.mjs: did a fact move? One sentence goes in, and it comes back in another voice or another language. This reads both and
+// names every fact it can read that is missing, changed or new. It judges no style, and what it cannot read it does not vouch for.
+//   split(text)                       → the sentences of a text, in order
+//   read(text, lang)                  → the facts it can read, a sorted list such as ['day monday', 'money GBP 4.95', 'number 5 working day']
+//   check(before, after, lang, words) → { ok, lost: [...], added: [...] }   before is English; lang is the language of after: 'en', 'es', 'fr'
+//                                       words = [['parcel', 'paquete']]: when the first is in before, the second must be in after
+// It reads: numbers in digits and in words, with their unit (5 working days is not 5 days, and not 5 weeks), money with its
+// currency, per cent, days of the week with "Monday to Friday" opened out, months, times of day, email and web addresses,
+// references such as AB123, and whether the sentence says not. "One" is left out: in Spanish and French it is also "a".
+//   law(text, parties, you)           → what a contract sentence turns on, a sorted list such as ['customer must', 'supplier must not', 'at least', 'condition']
+//                                       parties = ['Supplier', 'Customer']; you = the party the letter calls "you", or ''
+//   clause(before, after, parties, you) → check in English, and law on top of it: { ok, seen, lost, added }. `seen` is how many facts it
+//                                       could read in the clause; when that is none it vouches for nothing, and ok is false
+// Pure and total.
+const str = (x) => (typeof x === 'string' ? x : ''), list = (x) => (Array.isArray(x) ? x : []);
+const MADE = new Map(), once = (k, make) => { if (!MADE.has(k)) MADE.set(k, make()); return MADE.get(k); }, rx = (body, flags) => once(`${flags} ${body}`, () => new RegExp(body, flags));   // each pattern is built once
+const whole = (w) => `(?<![\\p{L}\\p{N}])(?:${w})(?![\\p{L}\\p{N}])`;
+const DAY = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday'];
+const MONTH = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
+const N = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 30, 40, 50, 60, 70, 80, 90, 100];
+const L = {
+  en: {
+    days: DAY.map((d) => `${d}s?`), months: MONTH, to: 'to|through|until|till|-|–', weekend: 'weekends?', noon: 'noon|midday', midnight: 'midnight',
+    count: 'two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred'.split(' '),
+    units: { 'working day': '(?:working|business) days?', minute: 'minutes?|mins?', hour: 'hours?|hrs?', day: 'days?', week: 'weeks?', month: 'months?', year: 'years?' },
+    not: `${whole("not|no|never|none|nothing|without|cannot|nor|neither")}|n['’]t(?!\\p{L})`,
+  },
+  es: {
+    days: ['lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábados?', 'domingos?'], months: 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' '), to: 'a|al|hasta el|hasta|-|–', weekend: 'fin(?:es)? de semana', noon: 'mediodía', midnight: 'medianoche',
+    count: 'dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis diecisiete dieciocho diecinueve veinte treinta cuarenta cincuenta sesenta setenta ochenta noventa cien'.split(' '),
+    units: { 'working day': 'días? (?:laborables?|hábil(?:es)?)', minute: 'minutos?', hour: 'horas?', day: 'días?', week: 'semanas?', month: 'mes(?:es)?', year: 'años?' },
+    not: whole('no|nunca|jamás|nada|ningún|ninguna|ninguno|sin|ni|tampoco'),
+  },
+  fr: {
+    days: 'lundi mardi mercredi jeudi vendredi samedi dimanche'.split(' ').map((d) => `${d}s?`), months: 'janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split(' '), to: 'à|au|jusqu[’\']au|-|–', weekend: 'week-?ends?', noon: 'midi', midnight: 'minuit',
+    count: 'deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|dix-sept|dix-huit|dix-neuf|vingt|trente|quarante|cinquante|soixante|soixante-dix|quatre-vingts?|quatre-vingt-dix|cent'.split('|'),
+    units: { 'working day': 'jours? (?:ouvrés?|ouvrables?)', minute: 'minutes?|mins?', hour: 'heures?', day: 'jours?', week: 'semaines?', month: 'mois', year: 'ans?|années?' },
+    not: `${whole('ne|pas|jamais|rien|aucune?|sans|ni|non')}|(?<!\\p{L})n['’](?=\\p{L})`,
+  },
+};
+const COIN = { GBP: '£|gbp|pounds?|libras?(?: esterlinas?)?|livres?(?: sterling)?', EUR: '€|eur|euros?', USD: '\\$|usd|dollars?|dólar(?:es)?' };
+const NUM = '\\d+(?:[.,\\s]\\d{3})+(?:[.,]\\d{1,2})?(?!\\d)|\\d+(?:[.,]\\d+)?';
+function value(raw) {   // 85,000 and 85.000 and 85 000 are one number, and so are 4.95 and 4,95
+  const s = raw.replace(/\s/g, ''), m = /^(\d+(?:[.,]\d{3})+)(?:[.,](\d{1,2}))?$/.exec(s);
+  return String(Number(m ? `${m[1].replace(/[.,]/g, '')}.${m[2] || 0}` : s.replace(',', '.')));
+}
+const clock = (h, m, half) => { const n = Number(h) % (half ? 12 : 24) + (half === 'p' ? 12 : 0); return `time ${n}:${m || '00'}`; };
+
+function facts(input, lang) {
+  const w = Object.hasOwn(L, lang) ? L[lang] : L.en, out = new Set(), hours = new Set(); let t = str(input).normalize('NFC');
+  const take = (re, flags, f) => { t = t.replace(rx(re, flags), (...m) => { f(...m); return ' ¦ '; }); };   // read once, then gone
+  if (rx(w.not, 'iu').test(t)) out.add('not');
+  take('[\\w.+-]+@[\\w-]+(?:\\.[\\w-]+)+|(?:https?://|www\\.)[^\\s,;]*[^\\s,;.!?)]', 'giu', (m) => out.add(`address ${m.toLowerCase()}`));
+  take('(?<![\\p{L}\\p{N}])(?=[A-Z0-9-]*[A-Z])(?=[A-Z0-9-]*\\d)[A-Z][A-Z0-9-]*[A-Z0-9]', 'gu', (m) => out.add(`reference ${m}`));
+  t = t.replace(/(?:per ?cent|por ciento|pour ?cent)(?!\p{L})/giu, '%');
+  if (w === L.en) t = t.replace(rx(whole(`(${w.count.slice(18, 26).join('|')})[- ](one|${w.count.slice(0, 8).join('|')})`), 'giu'), (_, a, b) => String(N[w.count.indexOf(a.toLowerCase())] + (b.toLowerCase() === 'one' ? 1 : N[w.count.indexOf(b.toLowerCase())])));
+  for (const [, i] of w.count.map((c, i) => [c, i]).sort((a, b) => b[0].length - a[0].length)) t = t.replace(rx(whole(w.count[i]), 'giu'), String(N[i]));   // twenty is 20, longest words first
+  t = t.replace(/(?<![\d.,])(\d+)\s*\(\1\)/gu, '$1');   // "thirty (30) days" says it once
+  // times: 2pm, 2 p.m., 2:30 pm, 14:30, 14h30, 14 h, las 2 de la tarde
+  take('(?<![\\d.,])(\\d{1,2})(?:[:.](\\d{2}))?\\s*([ap])\\.?\\s?m(?:\\.|(?!\\p{L}))', 'giu', (_, h, m, x) => out.add(clock(h, m, x.toLowerCase())));
+  take('(?<![\\d.,])(\\d{1,2})(?::(\\d{2}))? de la (mañana|tarde|noche)', 'giu', (_, h, m, x) => out.add(clock(h, m, x.toLowerCase() === 'mañana' ? 'a' : 'p')));
+  take('(?<![\\d.,])(\\d{1,2})(?::(\\d{2})(?:\\s*h)?|\\s?h\\s?(\\d{2})?)(?![\\p{L}\\d])', 'giu', (_, h, m, n) => out.add(clock(h, m || n, '')));
+  take(whole(w.noon), 'giu', () => out.add('time 12:00')); take(whole(w.midnight), 'giu', () => out.add('time 0:00'));
+  for (const [k, c] of Object.entries(COIN)) { take(`(?:${c})\\s?(${NUM})(?:\\s?${k})?`, 'giu', (_, n) => out.add(`money ${k} ${value(n)}`)); take(`(${NUM})\\s?(?:${c})(?!\\p{L})`, 'giu', (_, n) => out.add(`money ${k} ${value(n)}`)); }
+  take(`(${NUM})\\s?%`, 'giu', (_, n) => out.add(`percent ${value(n)}`));
+  if (w === L.en) { take(whole('twice'), 'giu', () => out.add('number 2 times')); t = t.replace(/(\d+) times(?!\p{L})/giu, (_, n) => { out.add(`number ${n} times`); return ' ¦ '; }); take(whole('half(?! an?(?!\\p{L}))'), 'giu', () => out.add('percent 50')); }
+  // days: a range is opened out, so losing the middle of the week shows
+  const at = (d) => w.days.findIndex((x) => rx(`^(?:${x})$`, 'iu').test(d)), any = w.days.join('|');
+  take(`${whole(`(${any})`)}\\s*(?:${w.to})\\s*(?:el |le )?${whole(`(${any})`)}`, 'giu', (_, a, b) => { for (let i = at(a); ; i = (i + 1) % 7) { out.add(`day ${DAY[i]}`); if (i === at(b)) break; } });
+  take(whole(`(${any})`), 'giu', (_, d) => out.add(`day ${DAY[at(d)]}`));
+  take(whole(w.weekend), 'giu', () => { out.add('day saturday'); out.add('day sunday'); });
+  // English months keep their capital, so "you may" and "march in" are not dates
+  if (w === L.en) for (const m of t.matchAll(rx(`\\b(?:1(?:st)?(?: of)? (?:${w.months.join('|')})|(?:${w.months.join('|')}) 1(?:st)?(?!\\d))\\b`, 'giu'))) if (m) out.add('date 1');   // a lone 1 is let go below, but not on a date
+  for (const [i, m] of w.months.entries()) { const [x, how] = w === L.en ? [m[0].toUpperCase() + m.slice(1), 'gu'] : [m, 'giu']; take(whole(x), how, () => out.add(`month ${MONTH[i]}`)); }
+  const units = Object.entries(w.units);
+  take(`(?<![\\p{L}\\d])(${NUM})(?:\\s*(${units.map(([, u]) => u).join('|')})(?!\\p{L}))?`, 'giu', (_, n, u) => {
+    const k = u && units.find(([, x]) => rx(`^(?:${x})$`, 'iu').test(u))[0], v = value(n);
+    if (k === 'hour') hours.add(v);
+    if (v !== '1') out.add(`number ${v}${k ? ` ${k}` : ''}`);
+  });
+  return { out, hours };
+}
+const read = (text, lang) => [...facts(text, lang).out].sort();
+function check(before, after, lang, words) {
+  const a = facts(before, 'en').out, { out: b, hours } = facts(after, lang);
+  for (const h of hours) if (lang === 'fr' && a.has(`time ${h}:00`) && !a.has(`number ${h} hour`)) { b.delete(`number ${h} hour`); b.add(`time ${h}:00`); }   // "à 14 heures"
+  const lost = [...a].filter((x) => !b.has(x)), added = [...b].filter((x) => !a.has(x));
+  for (const p of list(words)) {
+    const [from, to] = list(p).map(str), has = (t, w) => rx(whole(w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')), 'iu').test(str(t));
+    if (from && to && has(before, from) && !has(after, to)) lost.push(`word ${to}`);
+  }
+  return { ok: str(after).trim() !== '' && lost.length === 0 && added.length === 0, lost: lost.sort(), added: added.sort() };
+}
+const RULE = {   // each is one fact however it is worded: "shall not exceed", "capped at", "no more than" and "within" are all a ceiling
+  'at least': /\b(?:at least|not less than|no less than|not fewer than|no fewer than|a minimum of|or more)\b/giu,
+  'at most': /\b(?:(?:shall|must|may|can|will|does|do|is|are)?\s?(?:not|never) (?:to )?(?:exceed|be more than|go (?:over|above))|cannot (?:exceed|be more than|go (?:over|above))|can['’]t (?:exceed|be more than|go (?:over|above))|not more than|no more than|up to(?! and including| the (?:date|end|day|time))|at most|(?:a )?maximum(?: of)?|cap(?:ped)?(?: at| of)?|limited to|limit of|within|no later than|not later than)\b/giu,
+  'more than': /\b(?:more than|exceed(?:s|ing)?|over(?= [£$€\d]))\b/giu,
+  'less than': /\b(?:less than|fewer than|under(?= [£$€\d]))\b/giu,
+};
+const OFTEN = /(?:\b(?:an?|each|every|per|any)\s+(?:(?:calendar|full|whole|working|academic|financial|single|given)\s+)?|\/)(hour|day|night|week|month|year)\b(?!\s*['’]|s)|\b(hourly|daily|nightly|weekly|monthly|yearly|annual|annually|per annum)\b/giu;
+const EACH = { hourly: 'hour', daily: 'day', nightly: 'night', weekly: 'week', monthly: 'month', yearly: 'year', annual: 'year', annually: 'year', 'per annum': 'year' };
+const IF = /\b(?:if|unless|exceptions?|until|provided(?: that)?|except|once(?! (?:an?|every|per|in) )|when|where|only (?:if|when|with)|without|as long as|subject to)\b/iu;
+function law(text, parties, you) {
+  let t = str(text).normalize('NFC').replace(/['’]s\b/gu, ' ').replace(/\bMay\b(?! (?:I|we|you|the|not)\b)/gu, ' ¦ '); const out = new Set(), who = list(parties).map(str).filter(Boolean), y = str(you).toLowerCase();
+  for (const [sign, words] of [['>=', 'at least'], ['≥', 'at least'], ['<=', 'at most'], ['≤', 'at most'], ['>', 'more than'], ['<', 'less than']]) t = t.replaceAll(sign, ` ${words} `);   // a note says it in a sign
+  t = t.replace(/\b(must|shall|will|can|may) ?not ((?:[\p{L}'’-]+ ){1,30}?)(?<!\b(?:go|be) )(more than|over(?= [£$€\d])|exceeding|less than|fewer than)(?= )/giu, (_, _m, does, way) => `must ${does}${/^[lf]/iu.test(way) ? 'at least' : 'at most'}`);   // "must not pay more than" is "must pay at most"
+  t = t.replace(/\beven (?:if|when|though|where)\b/giu, () => { out.add('even if'); return ' ¦ '; });
+  for (const m of str(text).matchAll(OFTEN)) out.add(`per ${m[1] ? m[1].toLowerCase() : EACH[m[2].toLowerCase()]}`);
+  if (/\bown (?:cost|expense)s?\b/iu.test(t)) out.add('own cost');
+  if (/\b(?:written|writing|writes?)\b/iu.test(t)) out.add('in writing');
+  for (const [k, re] of Object.entries(RULE)) { const cut = t.replace(re, ' ¦ '); if (cut !== t) out.add(k); t = cut; }
+  if (IF.test(t)) out.add('condition');
+  if (rx(L.en.not, 'iu').test(t.replace(/\bif not\b/giu, ' '))) out.add('not');   // what is left once a ceiling or a floor has been read
+  // who must, who may, who must not: the last party named before the word that binds it, in the same sentence
+  const names = [...who.map((w) => [w.toLowerCase(), w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')]), ...(y ? [[y, 'you']] : [])], alt = names.map(([, r]) => r).join('|');
+  if (alt) for (const part of t.split(/[.;!?]+(?=\s+\p{Lu}|\s*$)|\n+/u)) {
+    let last = '', none = false, doer = '';
+    for (const m of part.matchAll(rx(`\\b(neither|no)\\s+party\\b|\\b(either|each|both)\\s+part(?:y|ies)\\b|(?<![\\p{L}\\p{N}])(${alt})(?![\\p{L}\\p{N}])|\\b(shall|must|has to|have to|need to|needs to|(?:is|are) required to|may|can(?:not)?|(?:is|are) (?:allowed|entitled) to)\\b(\\s+(?:not|never)\\b|['’]t\\b)?`, 'giu'))) {
+      if (m[1]) { last = 'party'; none = true; } else if (m[2]) { last = 'party'; none = false; }
+      else if (m[3]) { last = names.find(([, r]) => rx(`^(?:${r})$`, 'iu').test(m[3]))[0]; none = false; }
+      else if (last) { if (doer && /(?:,|\b(?:and|but|or))\s+(?:also\s+|then\s+)?$/iu.test(part.slice(0, m.index))) last = doer; else doer = last;   // "may return them to the Donor but must say so": the one who may is the one who must
+        const may = /^(?:may|can|cannot|is allowed|are allowed|is entitled|are entitled)/iu.test(m[4]), no = none || Boolean(m[5]) || /^cannot$/iu.test(m[4]); out.add(`${last} ${no ? 'must not' : may ? 'may' : 'must'}`); }
+    }
+  }
+  return [...out].sort();
+}
+// whose: who has to agree, and whose liability it is. A pronoun is left alone, so this is compared only when both sides name someone
+function whose(text, parties, you) {
+  const t = str(text).replace(/['’]s\b/gu, ' ').replace(/\byour\b/giu, ' you '), y = str(you).toLowerCase(), names = [...list(parties).map(str).filter(Boolean).map((w) => [w.toLowerCase(), w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')]), ...(y ? [[y, 'you']] : [])], agree = new Set(), liable = new Set();
+  for (const [who, w] of names) {
+    if (rx(`${whole(w)}\\s+(?:(?:has|have|first|must|prior|express|written|in|writing)\\s+)*(?:agree|consent|approv|permission)|(?:consent|approval|agreement|permission) (?:of|from) (?:the )?${whole(w)}`, 'iu').test(t)) agree.add(`${who} agrees`);
+    if (rx(`${whole(w)}\\s+(?:total |whole |full |overall )?liability|liability of (?:the )?${whole(w)}`, 'iu').test(t)) liable.add(`${who} liability`);
+  }
+  return [agree, liable];
+}
+const EARLY = /\b(?:before|prior to|until|till|no later than|not later than|by(?= (?:the end|midnight|noon|midday|\d|(?:January|February|March|April|May|June|July|August|September|October|November|December)\b)))\b/u, LATE = /\b(?:after|following|once(?! (?:an?|every|per|in) )|from(?= \d))\b/u, DURING = /\b(?:during|while|throughout|as long as)\b/u;
+const TURNS = [[/\b(?:except|unless)\b/iu, /\bonly (?:applies|when|if|where|in)\b|\bapplies only\b/iu, 'unless', 'only if'], [EARLY, LATE, 'before', 'after'], [DURING, LATE, 'during', 'after'], [DURING, EARLY, 'during', 'before'], [/\babove\b/u, /\bbelow\b/u, 'above', 'below'], [/\bincluding\b/u, /\bexcluding\b/u, 'including', 'excluding']];   // one said as the other turns the clause round
+const LOOSE = /\b(?:notice|any|each|every|before|after|until|whoever|who)\b/iu;   // these already carry an "if": "on two days' notice" is "if it gives two days' notice"
+const DONE = new Map();
+function clause(before, after, parties, you) {   // the same question has the same answer, so it is worked out once
+  const k = JSON.stringify([str(before), str(after), list(parties).map(str), str(you)]);
+  if (!DONE.has(k)) DONE.set(k, weigh(before, after, parties, you));
+  const r = DONE.get(k); return { ...r, lost: [...r.lost], added: [...r.added] };
+}
+// owns: whose thing it is. "the Agency's records" may not come back as "your records" when the client is the Hospital
+const OWNED = /^\s+((?:[\p{L}-]+\s+){0,2}[\p{L}-]+)/u, SMALL = /^(?:the|a|an|and|or|to|of|for|in|on|at|by|with|from|as|is|are|if|own|prior|written|must|may|not|no|any|all|first|under|within|before|after|without|unless|except|when|where|which|that|who|will|can|only)$/iu;
+function owns(text, parties, you) {
+  const t = str(text), out = new Map(), y = str(you).toLowerCase(), add = (who, w) => { const k = w.toLowerCase().replace(/s$/u, ''); if (!out.has(k)) out.set(k, new Set()); out.get(k).add(who); };
+  const names = [...list(parties).map(str).filter(Boolean).map((w) => [w.toLowerCase(), `${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}['’]s?`]), ...(y ? [[y, 'your']] : [])];
+  for (const [who, w] of names) for (const m of t.matchAll(rx(`(?<![\\p{L}\\p{N}])${w}(?![\\p{L}\\p{N}])`, 'giu'))) for (const x of (OWNED.exec(t.slice(m.index + m[0].length))?.[1] || '').split(/\s+/u)) { if (!x || SMALL.test(x)) break; add(who, x); }
+  return out;
+}
+// words that weigh: leave one out, or put one in, and the clause is wider or narrower. Each with the ways a person says it
+const NOW = 'immediate(?:ly)?|at once|straight ?away|right away|forthwith';
+const WEIGHT = [
+  ['immediately', rx(`\\b(?:${NOW})\\b`, 'iu'), rx(`\\b(?:${NOW}|without (?:any )?delay|promptly|now)\\b`, 'iu')],
+  ['mutual', /\bmutual(?:ly)?\b/iu, /\b(?:mutual(?:ly)?|both|each other|together|jointly)\b/iu],
+  ['original', /\boriginal (?!agreement|contract)/iu, /\b(?:original(?:ly)?|unopened|as new|unused)\b/iu],
+  ['in full', /\bin full\b|\bfully\b|\bfull (?:refund|amount|price)\b/iu, /\b(?:full|fully|whole|entire(?:ly)?|all|total|complete(?:ly)?)\b/iu],
+  ['reasonable', /reasonabl/iu, /reasonabl|\b(?:fair|fairly|good reason|proper|properly)\b/iu],
+  ['elsewhere', /\belsewhere\b/iu, /\b(?:elsewhere|anywhere|other|another|outside)\b/iu],
+  ['accepting', /\baccept/iu, /\b(?:accept|agree|approv)/iu],
+  ['signing', /\bsign(?:s|ed|ing|ature)?\b/iu, /\bsign(?:s|ed|ing|ature)?\b/iu],
+  ['replacing', /\breplace/iu, /\b(?:replace|swap|new)/iu],
+  ['in any one period', /\bin any (?:\p{L}+ )?(?:day|week|month|year)\b/iu, /\b(?:any|each|every|a|an|one|per|given|single)[\s-]+(?:[\p{L}\d]+[\s-]+)?(?:day|week|month|year)s?\b|\b(?:dai|week|month|year|annual)ly\b/iu],
+  ['exclusive', /\bexclusive(?:ly)?\b/iu, /\b(?:exclusive(?:ly)?|only|sole(?:ly)?)\b/iu],
+];
+const ASKS = /\b(?:may|can) (?:ask|request|apply)\b/iu, ASKED = /\b(?:ask|request|appl(?:y|ies)|require)/iu, CHOICE = /\b(?:discretion|choose|chooses|decide|decides|choice)\b/iu;
+// which ones: "activities that compete with the Charity" may not come back as "activities". What is lost is the first words of it
+const WHICH = /(?<!\b(?:provided|ensure|ensures|so|sure) )\b(?:that|which|who)\s+((?:[\p{L}\d'’-]+\s*){1,5})/giu, FILL = /^(?:\p{L}{1,2}|\d+|the|are|was|were|has|have|had|been|its|such|may|must|shall|will|would|could|not|does|did|can|party|any|all|this|these|those|for|each|other|you|your|with|and|from|they|their|required|exceed|exceeds|additional|more|less|than)$/u;
+const KEPT = /(?<!\b(?:be|been|being|is|are|was|were|has|have|had|not|must|may|shall) )\b(\p{L}{3,}ed)\s+(?:within|before|after)\b/giu;   // "any unit reported within twenty-one days"
+const GIVES = /\b(?:shall|must|may|will)(?: not)? (?:give|send|supply|show)\s+((?:[\p{L}\d’'-]+\s*){1,5})/giu;   // what is handed over
+const CLOCK = /\bwithin\s+(?:[\p{L}\d-]+\s+){1,4}?(?:hours?|days?|weeks?|months?|years?)\s+(?:of|after|from)\b/iu, STARTS = /\b(?:hours?|days?|weeks?|months?|years?)['’]?\s+(?:of|after|from|following|before|once|when)\b|\b(?:when|once|after|if|from)\b/iu;
+const ON = /\bon (?:the )?(\d{1,2})(?:st|nd|rd|th)?(?: of)? ?(\p{Lu}\p{L}+)/gu;
+const root = (w) => w.replace(/(?:ations?|ments?|ions?|ings?|ied|ies|ed|es|er|al|s|e|y)$/u, '').slice(0, 5), plain = (t) => t.toLowerCase().match(/[\p{L}\d]+/gu) || [];
+function which(x, z, parties) {
+  const there = new Set(plain(z).map(root)), who = list(parties).map((p) => str(p).toLowerCase());
+  return [WHICH, KEPT, GIVES].flatMap((r) => [...x.matchAll(r)]).filter((m) => { const w = plain(m[1]).filter((y) => !FILL.test(y) && !who.includes(y)).map(root); return Boolean(w.length) && w.every((y) => !there.has(y)); }).map((m) => m[0].trim());
+}
+function weigh(before, after, parties, you) {
+  const c = check(before, after, 'en'), a = law(before, parties, you), b = law(after, parties, you);
+  const read = (x) => x !== 'not', lost = [...c.lost.filter(read), ...a.filter((x) => !b.includes(x))], added = [...c.added.filter(read), ...b.filter((x) => !a.includes(x))];   // law reads "not" better than read does
+  const x = str(before).replace(/[.]?\s*$/u, ''), z = str(after), gone = (re, inv, name) => { if (re.test(x) && !inv.test(x) && inv.test(z) && !re.test(z)) lost.push(name); };
+  for (const [p, q, pn, qn] of TURNS) { gone(p, q, pn); gone(q, p, qn); }
+  const side = (t) => new Map([...t.matchAll(/\b(before|by|until|till|no later than|after|from)\s+(\d{1,2}(?:[:.]\d{2})?)\s*([ap])\.?m/giu)].map((m) => [`${m[2]}${m[3]}`.toLowerCase(), /^(?:after|from)$/iu.test(m[1])])), then = side(z);
+  for (const [time, late] of side(x)) if (then.has(time) && then.get(time) !== late) lost.push(late ? 'after' : 'before');
+  whose(before, parties, you).forEach((w, k) => { const v = whose(after, parties, you)[k]; if (w.size && v.size) { lost.push(...[...w].filter((f) => !v.has(f))); added.push(...[...v].filter((f) => !w.has(f))); } });
+  const had = owns(before, parties, you), has = owns(after, parties, you);
+  for (const [w, who] of had) if (!/^(?:consent|approval|agreement|permission|liability)$/u.test(w) && has.has(w) && ![...who].some((p) => has.get(w).has(p))) { lost.push(`${[...who][0]}’s ${w}`); added.push(`${[...has.get(w)][0]}’s ${w}`); }
+  for (const [name, said, ways] of WEIGHT) if (said.test(x) && !ways.test(z)) lost.push(name);
+  if (/\bshould\b/iu.test(z) && !/\bshould\b/iu.test(x)) added.push('should');   // weaker than must
+  if (CHOICE.test(z) && !CHOICE.test(x)) added.push('choice');
+  if (ASKS.test(z) && !ASKED.test(x)) added.push('asking first');
+  if (lost.length === 0 && CLOCK.test(x) && !STARTS.test(z)) lost.push('when the time starts');
+  for (const [, d, m] of x.matchAll(ON)) if (rx(`\\b(?:by|before|until|after|from) (?:the )?(?:${d}(?:st|nd|rd|th)?(?: of)? ${m}|${m} ${d})\\b`, 'iu').test(z)) lost.push('on that day');
+  lost.push(...which(x, z, parties));
+  if (/\bwithout\b/iu.test(`${x} ${z}`)) for (const l of [lost, added]) if (l.includes('not')) l.splice(l.indexOf('not'), 1);   // "without notice" is "with no notice"
+  if (added.includes('condition') && LOOSE.test(str(before))) added.splice(added.indexOf('condition'), 1);
+  const seen = new Set([...[...facts(before, 'en').out].filter(read), ...a]).size;
+  return { ok: str(after).trim() !== '' && seen > 0 && lost.length === 0 && added.length === 0, seen, lost: lost.sort(), added: added.sort() };
+}
+function split(text) {
+  return str(text).split(/\n+|(?<=[.!?]["')\]]?)\s+(?=["'(\[]?[\p{Lu}\d£$€])/u).map((s) => s.trim()).filter(Boolean);
+}
+return { read, check, law, clause, split };
+})();
+
+// src/modes.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const VOICES = (() => {
+// modes.mjs: the three ways a law firm says one clause, and whether an answer really is in that way. Mechanical, no opinion:
+//   letter  to the client: calls the client "you" when the clause names them, whole sentences, no list, no old legal words
+//   note    to the partner: a list of one to four lines, never "you", shorter than the clause, no old legal words
+//   plain   for anyone: sentences of 25 words at most, no list, never "you" unless the clause says it, no old legal words
+//   said(mode, before, after, you) → { ok, why }     why is '' or the first rule it breaks
+//   ask(clause, you)               → the words the brain is given, the same for every mode: the file alone decides the mode
+//   clauses(text)                  → [{ cite, text }] one clause to a line; "2.2 The Customer shall pay" is cited as clause 2.2
+//   parties(text)                  → who the clause is between, as far as its capitals show: ['Supplier', 'Customer']. A person can correct it
+// Pure and total.
+const str = (x) => (typeof x === 'string' ? x : '');
+const MODES = ['letter', 'note', 'plain'];
+const OLD = /\b(?:shall|hereby|herein\w*|hereto|hereof|hereunder|thereof|thereto|therein|thereunder|thereafter|whereas|whereby|pursuant|notwithstanding|aforesaid|aforementioned|forthwith|deemed|prior to|in respect of|in accordance with|save (?:that|for|where|as))\b/iu;
+const words = (t) => str(t).match(/[\p{L}\p{N}£$€%][\p{L}\p{N}£$€%.,'’-]*/gu) || [], you = /\b(?:you|your|yours)\b/iu;
+function said(mode, before, after, client) {
+  const a = str(after).trim(), b = str(before), lines = a.split(/\n+/).map((x) => x.trim()).filter(Boolean), no = (why) => ({ ok: false, why });
+  if (!MODES.includes(mode)) return no('no such mode');
+  if (!a) return no('nothing was written');
+  if (/(?!\p{Script=Latin})\p{L}/u.test(a) && !/(?!\p{Script=Latin})\p{L}/u.test(b)) return no('it slipped into another alphabet');
+  if (OLD.test(a)) return no('an old legal word is still there');
+  if (/\bclients?\b/iu.test(a) && !/\bclients?\b/iu.test(b)) return no('it talks about the client');
+  const listed = lines.filter((x) => /^[-•*] /u.test(x)).length;
+  if (mode === 'note') {
+    if (listed !== lines.length || lines.length > 4) return no('a note is a list of one to four lines');
+    if (you.test(a)) return no('a note never says you');
+    return words(a).length < words(b).length ? { ok: true, why: '' } : no('a note is shorter than the clause');
+  }
+  if (listed) return no('this is a list');
+  if (!/[.!?]["”’)]?$/u.test(a)) return no('the last sentence is not finished');
+  const c = str(client).trim().toLowerCase();
+  if (mode === 'letter') {
+    if (c && b.toLowerCase().includes(c)) { if (!you.test(a)) return no('the client is not called you'); if (a.toLowerCase().includes(`the ${c}`)) return no('the client is still called by the contract’s name');
+      if (/\byou (?:may|must|can|cannot|will)(?: not)? \p{L}+ its\b/iu.test(a)) return no('it says “its” where it means “your”');
+      const does = (t, r) => [...t.matchAll(r)].map((x) => x[1].toLowerCase().slice(0, 4)), mine = does(own('letter', b, client), /\byou (?:(?:must|may|have|has|not) )*(\p{L}+)/giu);
+      if (does(a, /\b(?:(?:after|before|once|when|until|unless|if) you (?:have )?|you (?:need|have) to )(\p{L}+)/giu).some((v) => !mine.includes(v))) return no('it has the client doing what the clause does not say the client does'); }
+    return { ok: true, why: '' };
+  }
+  if (you.test(a) && !you.test(b)) return no('it speaks to one reader');
+  return a.split(/(?<=[.!?])\s+/u).every((x) => words(x).length <= 25) ? { ok: true, why: '' } : no('a sentence is too long');
+}
+const LABEL = /^(?:(?:clause|paragraph|para)\s+)?(\d+(?:\.\d+)*(?:\([a-z\d]+\))*)[.:)]?\s+(?=["“'(]?(.))/iu;
+const clauses = (text) => str(text).split(/\n+/).map((l) => l.trim()).filter((l) => /\p{L}{2}.*\s/u.test(l)).map((l) => {
+  const m = LABEL.exec(l); return m && /\p{Lu}/u.test(m[2]) ? { cite: `clause ${m[1]}`, text: l.slice(m[0].length) } : { cite: '', text: l };   // "1.5 hours is" is no label: a clause starts with a capital
+});
+const THINGS = new Set('Agreement Contract Schedule Annex Appendix Works Services Service Goods Product Products Property Premises Territory Term Policy Deposit Price Fee Fees Rent Completion Commencement Effective Date Parties Party Trust Fund Bank Court Act Order Regulations Law Project Site Building Equipment Materials Software Licence Lease Notice Invoice Invoices Royalty Royalties Milestone Business United European English High County'.split(' '));
+function parties(text) {
+  const t = str(text), found = [...t.matchAll(/\b[Tt]he (\p{Lu}\p{Ll}+)(?!\p{L})/gu)].map((m) => m[1]).filter((w) => !THINGS.has(w)), once = [...new Set(found)];
+  const acts = (w) => new RegExp(`\\b${w}\\s+(?:shall|must|may|will|can|has|agrees|undertakes)\\b`, 'u').test(t) ? 0 : 1;   // the ones that act come first
+  return once.sort((a, b) => acts(a) - acts(b)).slice(0, 4);
+}
+// own(mode, clause, client) → the clause in the words the mode wants. While it writes, the AI is nudged towards these words, so it does not invent
+const BE = { ha: 'have', i: 'are', wa: 'were', doe: 'do' };
+function own(mode, clause, client) {
+  const c = str(client).trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), t = str(clause).trim().replace(/\bshall\b/giu, 'must').replace(new RegExp(`\\s*${OLD.source}`, 'giu'), '');
+  if (mode !== 'letter' || !c) return t;
+  const you = t.replace(new RegExp(`\\bthe (\\p{L}+) of the ${c}\\b`, 'giu'), 'your $1').replace(new RegExp(`\\bthe ${c}['’]s\\b`, 'giu'), 'your').replace(new RegExp(`\\bthe ${c}\\b`, 'giu'), 'you').replace(/\byou (?!always\b|as\b|its\b|this\b)(\p{L}*[^\Ws])s\b/giu, (_, v) => `you ${BE[v] || (/(?:ss|sh|ch|x|o)e$/iu.test(v) ? v.slice(0, -1) : v.replace(/ie$/iu, 'y'))}`);
+  return you.replace(/\b(its|it (?:has|is|was))\b/giu, (w, _, at) => { const so = you.slice(0, at); return /\byou\b/iu.test(so) && !/\b[Tt]he \p{Lu}/u.test(so) ? (w.toLowerCase() === 'its' ? 'your' : `you ${{ has: 'have', is: 'are', was: 'were' }[w.slice(3).toLowerCase()]}`) : w; });
+}
+const ask = (clause, client) => `${str(clause).trim()}\n\nOur client: ${str(client).trim() ? `the ${str(client).trim()}` : 'not named here'}.`;
+return { MODES, OLD, said, clauses, parties, own, ask };
+})();
+
+// src/redline.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const REDLINE = (() => {
+// redline.mjs: what the checker cannot read, a person must see. It sets the new wording beside the clause and names every word
+// that carries meaning and has changed: the ones that are new, and the ones that are gone. "replace" said as "repair" moves no
+// number and no must, so no rule of facts can catch it; here both words are lit.
+//   redline(before, after, parties, you) → { fresh: [[start, end], ...] places in after, gone: ['replace', ...] words of before, of: how many such words before has }
+// One "not" more than the clause has is lit too.
+// Left unlit: small words, the parties, numbers in any form (src/facts.mjs reads those), the same word in another form
+// (pay, paid, payment), and a short list of plain-English swaps (SAME) that change no meaning.
+// Pure and total.
+const str = (x) => (typeof x === 'string' ? x : ''), list = (x) => (Array.isArray(x) ? x : []);
+const SMALL = new Set(`a an the of to in on at by for from with and or as is are was were be been being am it its they them their he she his her you your we our us this that these those which who whom whose what there here
+ has have had do does did will would shall must may can could should cannot not no never without except so then than but if unless until when while once also such same any each every either both neither nor own up out off into over under within per about
+ party parties agreement contract clause way case thing things one time client our`.split(/\s+/));
+const COUNTS = new Set('two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million twice half'.split(' '));
+const SAME = [
+  ['commence begin start'], ['terminate end finish cease expire stop'], ['notify notification notice tell inform inforce'], ['receipt receive get got'], ['sum amount money'], ['premises property'], ['provide give supply'], ['obtain get'], ['purchase buy bought'], ['retain keep kept hold withhold'], ['remit pay'],
+  ['invoice bill'], ['endeavour endeavor effort try'], ['prior before'], ['subsequent after following'], ['assist help'], ['require need'], ['request ask'], ['breach break broke broken'], ['consent agree approve permission approval'], ['liable liability responsible responsibility'], ['remedy fix repair good'], ['fail failure miss'], ['deduct take'], ['permit allow let'], ['residue rest'], ['written writing write'], ['complete completion finish'], ['return back'], ['maintain keep'], ['additional extra more'], ['immediately once straight away'], ['sufficient enough'], ['delay late'], ['defect defective fault faulty'], ['price cost'], ['exceed more over above'], ['annual yearly year'], ['least minimum fewer less'], ['most maximum limit cap'],
+].map(([w]) => w.split(' '));
+const stem = (w) => { let s = w; for (const [end, put] of [['ies', 'y'], ['ments', ''], ['ment', ''], ['ings', ''], ['ing', ''], ['ied', 'y'], ['ed', ''], ['es', ''], ['s', ''], ['ly', ''], ['e', '']]) if (s.endsWith(end) && s.length - end.length >= 3 && !s.endsWith('ss')) { s = s.slice(0, s.length - end.length) + put; break; } return s.replace(/(.)\1$/u, '$1'); };
+const ODD = { paid: 'pay', gave: 'give', given: 'give', held: 'hold', kept: 'keep', made: 'make', sent: 'send', sold: 'sell', told: 'tell', left: 'leave', found: 'find', lent: 'lend', took: 'take', taken: 'take', begun: 'begin', began: 'begin', written: 'write', brought: 'bring', bought: 'buy', said: 'say', met: 'meet', chosen: 'choose', chose: 'choose', done: 'do', gone: 'go', went: 'go' };
+const root = (w) => stem(stem(Object.hasOwn(ODD, w) ? ODD[w] : w)), GROUP = new Map();
+SAME.forEach((g, i) => g.forEach((w) => { const r = root(w); GROUP.set(r, [...(GROUP.get(r) || []), i]); }));
+const near = (a, b) => a.slice(0, 5) === b.slice(0, 5) || (GROUP.get(a) || []).some((g) => (GROUP.get(b) || []).includes(g));
+function words(text, names) {
+  return [...str(text).matchAll(/\p{L}[\p{L}\p{M}]*(?:['’]\p{L}+)?/gu)].filter((m) => !/n['’]t$/iu.test(m[0])).map((m) => { const w = m[0].toLowerCase().replace(/['’].*$/u, ''); return { w, at: m.index, end: m.index + w.length, root: root(w) }; })
+    .filter(({ w }) => w.length > 1 && !SMALL.has(w) && !COUNTS.has(w) && !names.has(w));
+}
+const nots = (text) => [...str(text).matchAll(/\b(?:not|no|never|cannot|without|unless|except|neither|nor)\b|n['’]t\b/giu)].map((m) => [m.index, m.index + m[0].length]);
+function redline(before, after, parties, you) {
+  const names = new Set([...list(parties), you].flatMap((x) => str(x).toLowerCase().split(/\s+/))), a = words(before, names), b = words(after, names);
+  return { fresh: b.filter((x) => !a.some((y) => near(x.root, y.root))).map((x) => [x.at, x.end]).concat(nots(after).slice(nots(before).length)).sort((x, y) => x[0] - y[0]), gone: [...new Set(a.filter((x) => !b.some((y) => near(x.root, y.root))).map((x) => x.w))], of: new Set(a.map((x) => x.w)).size };
+}
+return { redline };
+})();
+
+// src/release.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const RELEASE = (() => {
+// release.mjs: say it, or hold it back. The brain gets a few tries at a clause, and is told what it lost. The first try that is
+// really in the mode, has moved no fact and is a real rewrite is said, by 'ai'. If none is, the clause with only the names and the
+// old words swapped is said, by 'swap', when that passes the same checks: no AI wrote it, and it is labelled so. If that fails
+// too, it is held back: the clause is shown as the lawyer approved it, with the reasons.
+//   judge(mode, clause, parties, you, text)     → { ok, seen, why, swap }  why = '' or the first reason; swap = it hardly changed a word
+//   release(mode, clause, parties, you, tries, bar) → { said: true, by, text, tries: n, seen, why } | { said: false, by: '', text: clause, tries: n, seen, why: [each reason] }
+//                                                 a try is a text, or { text, read } with the reader's score, which must reach bar
+//   bones(mode, clause, parties, you)           → the fewest words that still carry every fact. The AI is nudged to these only
+//   remind(mode, clause, parties, you, text)    → what it is told before it tries again
+//   receipt(row)                                → the record of one answer: what went in, where it was cited, what came out, what was checked
+//   again(record)                               → { ok, why }  run the check again from the record alone
+//   PLAN                                        → each try: how strong the file is, how hard to nudge to the clause's own words, and to its bones
+// Pure and total.
+const { law, read, clause: compare } = FACTS;
+const { said, own } = VOICES;
+const { redline } = REDLINE;
+const PLAN = [[1, 2, 2], [1, 3, 2], [0.85, 2, 4], [1.15, 2, 3], [1, 1, 5], [0.85, 4, 2], [1.15, 1, 5], [1, 3, 4]], FAR = { fresh: 3, gone: 0.5, alike: 0.9 }, VERSION = 'fallstate-answer/1';
+const str = (x) => (typeof x === 'string' ? x : ''), list = (x) => (Array.isArray(x) ? x : []);
+const KIND = { 'date 1': 'the first of the month', condition: 'a condition (if, unless, until)', 'at most': 'a limit (within, no more than)', 'at least': 'a minimum (at least)', 'more than': '“more than”', 'less than': '“less than”', not: 'the word “not”' };
+const WIDE = 'it wandered: too many words the clause does not have', SHORT = 'it left too much of the clause out', SAME = 'it only swapped the names', UNSURE = 'on a second reading it may not say the same thing';
+const COIN = { GBP: '£', EUR: '€', USD: '$' };
+function name(fact) {   // a fact the way a person says it
+  const [kind, a, ...rest] = str(fact).split(' '), more = rest.join(' ');
+  if (kind === 'money') return `${COIN[a]}${more}`;
+  if (kind === 'percent') return `${a}%`;
+  if (kind === 'number') return `${a}${more ? ` ${more}${more === 'times' ? '' : 's'}` : ''}`;
+  if (kind === 'day' || kind === 'month') return a[0].toUpperCase() + a.slice(1);
+  if (kind === 'time' || kind === 'address' || kind === 'reference') return a;
+  if (Object.hasOwn(KIND, fact)) return KIND[fact];
+  return `“${fact}”`;
+}
+const clean = (clause, text) => (/["“”]/u.test(str(clause)) ? str(text) : str(text).replace(/["“”]/gu, '')).trim();   // the AI sometimes puts its whole answer in quotation marks
+const words = (t) => str(t).toLowerCase().match(/[\p{L}\d]+/gu) || [];
+function alike(a, b) {   // how much of two texts is the same words in the same order, 0 to 1
+  const A = words(a), B = words(b), d = Array(B.length + 1).fill(0);
+  for (const x of A) { let last = 0; for (let j = 1; j <= B.length; j++) { const was = d[j]; d[j] = x === B[j - 1] ? last + 1 : Math.max(d[j], d[j - 1]); last = was; } }
+  return A.length + B.length ? (2 * d[B.length]) / (A.length + B.length) : 1;
+}
+function judge(mode, clause, parties, you, text) {
+  const client = mode === 'letter' ? you : '', m = said(mode, clause, text, you), f = compare(clause, text, parties, client), swap = alike(own(mode, clause, you), text) > FAR.alike, no = (why) => ({ ok: false, seen: f.seen, why, swap });
+  if (f.seen === 0) return no('there is no fact in this clause the checker can read, so it vouches for nothing');
+  if (f.lost.length) return no(`it lost ${f.lost.map(name).join(', ')}`);
+  if (f.added.length) return no(`it added ${f.added.map(name).join(', ')}`);
+  if (!m.ok) return no(m.why);
+  const r = redline(clause, text, parties, client);
+  if (r.fresh.length > FAR.fresh) return no(WIDE);
+  return r.gone.length > FAR.gone * r.of ? no(SHORT) : { ok: true, seen: f.seen, why: '', swap };
+}
+function bones(mode, clause, parties, you) {
+  const t = own(mode, clause, you), client = mode === 'letter' ? you : '', W = t.match(/[\p{L}\p{N}£$€%][\p{L}\p{N}£$€%.,'’-]*/gu) || [];
+  const bare = (w) => w.toLowerCase().replace(/[.,'’-]+$/u, ''), keep = new Set(W.map(bare)), left = () => t.replace(/[\p{L}\p{N}£$€%][\p{L}\p{N}£$€%.,'’-]*/gu, (w) => (keep.has(bare(w)) ? w : ''));
+  for (const k of [...keep]) { keep.delete(k); if (!compare(t, left(), parties, client).ok) keep.add(k); }   // leave a word out for good when no fact goes with it
+  return [...keep].map((k) => W.find((w) => bare(w) === k).replace(/[.,'’-]+$/u, '')).join(' ');
+}
+function remind(mode, clause, parties, you, text) {
+  const j = judge(mode, clause, parties, you, text), lost = compare(clause, text, parties, mode === 'letter' ? you : '').lost;
+  if (!lost.length) return j.ok && j.swap ? 'Say it in your own words.' : j.why === WIDE ? 'Add nothing.' : j.why === SHORT ? 'Leave nothing out.' : '';
+  const bits = str(clause).trim().replace(/[.]$/u, '').split(/[,;:]\s+|\s+(?=(?:if|unless|provided|except|until|once|within|before|after|by|on|at least|no more|not more|not less|no less|up to|without|only)\s)/iu).filter(Boolean);
+  const has = (b) => { const f = [...read(b, 'en'), ...law(b, parties, '')]; return lost.some((x) => f.includes(x) || (x === 'before' && /\b(?:before|by|until)\b/iu.test(b)) || (x === 'after' && /\bafter\b/iu.test(b))); }, held = bits.filter(has);
+  return `Keep these in: ${(held.length ? held : [str(clause).trim()]).map((b) => `"${own(mode, b, you)}"`).join(', ')}.`;
+}
+function release(mode, clause, parties, you, tries, bar = null) {
+  const why = []; let seen = 0;
+  for (const t of list(tries)) {
+    const text = clean(clause, typeof t === 'string' ? t : t?.text), j = judge(mode, clause, parties, you, text); seen = j.seen;
+    if (j.ok && !j.swap && (bar === null || t?.read >= bar)) return { said: true, by: 'ai', text, tries: why.length + 1, seen, why, read: bar === null ? null : t.read };
+    why.push(!j.ok ? j.why : j.swap ? SAME : UNSURE);
+  }
+  const plain = own(mode, clause, you), text = plain.charAt(0).toUpperCase() + plain.slice(1), j = judge(mode, clause, parties, you, text);
+  return why.length && j.ok ? { said: true, by: 'swap', text, tries: why.length, seen: j.seen, why, read: null } : { said: false, by: '', text: str(clause).trim(), tries: why.length, seen, why, read: null };
+}
+function receipt({ clause, cite, parties, you, mode, file, brain, out } = {}) {
+  const facts = [...new Set([...read(clause, 'en').filter((x) => x !== 'not'), ...law(clause, parties, '')])].sort();
+  return { v: VERSION, clause: str(clause).trim(), cite: str(cite).trim(), parties: list(parties).map(str), you: str(you), mode: str(mode), file: str(file), brain: str(brain), said: out?.said === true, by: str(out?.by), text: str(out?.text), tries: Number(out?.tries) || 0, facts, why: list(out?.why).map(str), read: Number.isFinite(out?.read) ? out.read : null };
+}
+function again(r) {
+  if (r === null || typeof r !== 'object' || r.v !== VERSION) return { ok: false, why: 'this is not an answer’s record' };
+  if (r.said !== true) return str(r.text) === str(r.clause) && r.text ? { ok: true, why: 'held back: it shows the clause as approved' } : { ok: false, why: 'it was held back, and what it shows is not the clause' };
+  const j = judge(r.mode, r.clause, r.parties, r.you, r.text);
+  return j.ok ? { ok: true, why: `${j.seen} fact${j.seen === 1 ? '' : 's'} checked again, none moved` } : { ok: false, why: j.why };
+}
+return { PLAN, name, clean, alike, judge, bones, remind, release, receipt, again };
+})();
+
+// src/signed.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const SIGNED = (() => {
+// signed.mjs: who approved this file, and has one character of it changed since? ML-DSA-44 (FIPS 204), a signature a quantum
+// computer does not break, over the exact bytes of everything the file says. The signing code is handed in as `pq`, the
+// estate's own vendored ML-DSA, so this kernel holds the rules and no cryptography of its own.
+//   sign(pq, doc, seed, who)  → { ok, doc } | { ok: false, why }        doc with { signed: { by, key, sig } } put on it
+//   verify(pq, doc)           → { ok: true, signed: false } when nobody signed it
+//                               { ok: true, signed: true, by, print } when the signature is good
+//                               { ok: false, why } when it is not: the file is to be refused
+//   print(key)                → the first 16 letters of the key, in fours, to read out over the phone
+//   canon(x)                  → one text for one value, whatever order its keys were written in
+// `seed` is 32 bytes the person keeps. Total: garbage gives { ok: false, why }, never a throw.
+const no = (why) => ({ ok: false, why }), obj = (x) => x !== null && typeof x === 'object' && !Array.isArray(x);
+const HEX = /^(?:[0-9a-f]{2})+$/;
+const canon = (x) => Array.isArray(x) ? `[${x.map(canon).join(',')}]` : obj(x) ? `{${Object.keys(x).sort().map((k) => `${JSON.stringify(k)}:${canon(x[k])}`).join(',')}}` : JSON.stringify(x) ?? 'null';
+const hex = (b) => Array.from(b, (x) => x.toString(16).padStart(2, '0')).join(''), raw = (h) => Uint8Array.from(h.match(/../g), (x) => parseInt(x, 16));
+const said = (doc, by, key) => { const { signed, ...rest } = doc; return new TextEncoder().encode(`fallstate-signed/1\n${canon({ by, key, doc: rest })}`); };
+const print = (key) => (typeof key === 'string' && HEX.test(key) ? key.slice(0, 16).match(/.{4}/g)?.join(' ') ?? '' : '');
+function sign(pq, doc, seed, who) {
+  if (!obj(doc)) return no('there is nothing here to sign');
+  if (typeof who !== 'string' || !who.trim() || who.length > 80) return no('say who is approving it, in 80 letters or fewer');
+  if (!(seed instanceof Uint8Array) || seed.length !== 32) return no('the signing key is not 32 bytes');
+  try {
+    const { publicKey, secretKey } = pq.keygen(seed), by = who.trim(), key = hex(publicKey);
+    return { ok: true, doc: { ...doc, signed: { by, key, sig: hex(pq.sign(said(doc, by, key), secretKey)) } } };
+  } catch (e) { return no(`it could not be signed: ${e.message}`); }
+}
+function verify(pq, doc) {
+  if (!obj(doc)) return no('there is nothing here to check');
+  if (!('signed' in doc)) return { ok: true, signed: false };
+  const s = doc.signed;
+  if (!obj(s) || typeof s.by !== 'string' || !HEX.test(s.key) || !HEX.test(s.sig)) return no('the signature on it is not one');
+  let good = false;
+  try { good = pq.verify(raw(s.sig), said(doc, s.by, s.key), raw(s.key)) === true; } catch { good = false; }
+  return good ? { ok: true, signed: true, by: s.by, print: print(s.key) } : no(`it says ${s.by} signed it, and the signature does not match: something in it was changed`);
+}
+return { canon, print, sign, verify };
+})();
+
+// src/reader.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const READER = (() => {
+// reader.mjs: the second reading. When the rules find nothing wrong with a rewrite, the same AI is asked whether it says the
+// same thing, and a small file made for that one question says what its state means: keep, or hold back. The AI's own Yes or
+// No is not used. A bigger AI marked thousands of practice rewrites, and the file is those marks folded into one direction.
+//   question(mode, clause, you, text) → what the AI is asked. A letter is read with the client's name put back
+//   score(states, file)               → a number: 0 or more is keep. states = [layers × d], one row after each layer, at the
+//                                       question's last place. file = { layer, v, at }: v · state − at. null if they do not fit
+// Pure and total.
+const str = (x) => (typeof x === 'string' ? x : ''), list = (x) => (x && typeof x.length === 'number' && typeof x !== 'string' ? x : []);
+const back = (text, you) => (str(you) ? str(text).replace(/\b[Yy]our\b/g, () => `the ${you}'s`).replace(/\b[Yy]ou\b/g, () => `the ${you}`) : str(text));
+const question = (mode, clause, you, text) => `Clause: ${str(clause)}\nRewrite: ${mode === 'letter' ? back(text, you) : str(text)}\n\nDoes the rewrite keep exactly the same legal meaning: the same people doing the same things, on the same conditions? Answer Yes or No.`;
+function score(states, file) {
+  const v = list(file?.v), d = v.length, s = list(states), at = file?.layer * d;
+  if (!d || !Number.isInteger(file.layer)) return null;
+  let sum = -file.at;
+  for (let i = 0; i < d; i++) sum += v[i] * s[at + i];
+  return Number.isFinite(sum) ? sum : null;   // a state too short, or a mark that is missing, ends here
+}
+return { back, question, score };
+})();
+
+// src/round6.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const ROUND6 = (() => {
+// round6.mjs: the sixth round's claims, each a verdict worked out from the recorded exam and nothing else. One contract clause
+// goes in and comes out three ways, and what comes out is checked before it is said. The bars are the ones in CLAIMS-7.md.
+//   tries(run, mode, i)            → the file's tries at clause i, in order, as far as it got, each { text, read }: read = the reader's score, 0 or more to pass
+//   answers(run, questions, mode)  → [{ i, clause, out }] what the page would have said or held back, clause by clause
+//   marks(run, questions)          → for each mode, of the 77 clauses: ai = the AI's own rewrite was said, swap = the find-and-replace was,
+//                                    said = both, voice, first, asked, bare and big = right at one try, read = kept the law when read
+//   checker(broken)                → { right, passed, broken, stopped, lit } the checker's own exam, marked here
+//   whole(run, questions, broken)  → true when every arm a claim reads has all its answers
+//   verdicts(run, questions, broken) → [{ id, name, bar, pass, result }], pass null while the exam has not been sat
+// run.texts['letter|try 1'] = 77 texts, '' where it needed no more tries; 'bare' is the AI with no file, 'asked' the same AI told how in words with three worked
+// examples, 'big' a larger AI told the same way. run.read.letter = 77 marks from a reading of every answer that was said:
+// 1 it keeps the law of the clause, 0 it does not, null it was held back. run.looks['letter|try 1'] = the reader's 77 scores, null where the rules had already stopped it.   Pure and total.
+const { MODES, said } = VOICES;
+const { clause: compare } = FACTS;
+const { redline } = REDLINE;
+const { PLAN, judge, release } = RELEASE;
+const BARS = Object.freeze({ clauses: 77, broken: 50, voice: 60, overBare: 50, said: 24, stopped: 0.9, seen: 0.98, passed: 0.9, kept: 0.95, bytes: 10240 });
+const list = (x) => (Array.isArray(x) ? x : []), dict = (x) => (x !== null && typeof x === 'object' ? x : {});
+const arm = (run, mode, name) => list(dict(dict(run).texts)[`${mode}|${name}`]);
+const asks = (questions) => list(dict(questions).clauses).map(dict);
+const look = (run, mode, name) => list(dict(dict(run).looks)[`${mode}|${name}`]);
+const tries = (run, mode, i) => PLAN.map((_, n) => ({ text: arm(run, mode, `try ${n + 1}`)[i], read: look(run, mode, `try ${n + 1}`)[i] })).filter((t) => typeof t.text === 'string' && t.text !== '').map((t) => ({ text: t.text, read: typeof t.read === 'number' ? t.read : -1 }));
+const answers = (run, questions, mode) => asks(questions).map((c, i) => ({ i, clause: c, out: release(mode, c.text, c.parties, c.you, tries(run, mode, i), 0) }));
+function marks(run, questions) {
+  const Q = asks(questions), n = (mode, name, f) => Q.filter((c, i) => f(c, arm(run, mode, name)[i])).length, good = (mode) => (c, t) => { const j = judge(mode, c.text, c.parties, c.you, t); return j.ok && !j.swap; }, voice = (mode) => (c, t) => said(mode, c.text, t, c.you).ok, first = 'try 1', by = (all, who) => all.filter((a) => a.out.by === who).length;
+  return MODES.map((mode) => {
+    const all = answers(run, questions, mode).filter((a) => a.out.said), read = list(dict(dict(run).read)[mode]);
+    return { mode, ai: by(all, 'ai'), swap: by(all, 'swap'), said: all.length, voice: n(mode, first, voice(mode)), first: n(mode, first, good(mode)), bareVoice: n(mode, 'bare', voice(mode)), bare: n(mode, 'bare', good(mode)), asked: n(mode, 'asked', good(mode)), big: n(mode, 'big', good(mode)), read: all.filter((a) => read[a.i] === 1).length, unread: all.filter((a) => read[a.i] !== 1 && read[a.i] !== 0).length };
+  });
+}
+function checker(broken) {
+  const rows = list(dict(broken).rows).map(dict), you = (r) => (r.mode === 'letter' ? r.you : ''), ok = (r, t) => compare(r.clause, t, r.parties, you(r)).ok, bits = (r, t) => { const x = redline(r.clause, t, r.parties, you(r)); return [...x.fresh.map(([a, b]) => `+${t.slice(a, b).toLowerCase()}`), ...x.gone.map((w) => `-${w}`)]; };
+  const wrong = rows.flatMap((r) => list(r.wrong).map((t) => { const was = bits(r, r.right); return { stopped: !ok(r, t), lit: bits(r, t).some((b) => !was.includes(b)) }; }));
+  return { right: rows.length, passed: rows.filter((r) => ok(r, r.right)).length, broken: wrong.length, stopped: wrong.filter((w) => w.stopped).length, lit: wrong.filter((w) => !w.stopped && w.lit).length };
+}
+const ready = (run, questions, broken) => asks(questions).length === BARS.clauses && list(dict(broken).rows).length === BARS.broken && MODES.every((m) => [...PLAN.map((_, n) => `try ${n + 1}`), 'bare', 'asked', 'big'].every((a) => arm(run, m, a).length === BARS.clauses));
+const whole = (run, questions, broken) => ready(run, questions, broken) && marks(run, questions).every((m) => m.unread === 0);
+const same = (r) => typeof r.weights_before === 'string' && r.weights_before.length === 64 && r.weights_before === r.weights_after;
+const all = (rows, ok, say) => ({ pass: rows.every(ok), result: rows.map(say).join(', ') }), N = BARS.clauses, pc = (x) => `${Math.round(100 * x)}%`;
+const CLAIMS = [
+  { id: 'L1', name: 'Each file brings its voice', bar: `at its first try each file is in its voice on at least ${BARS.voice} of ${N} new clauses, and on at least ${BARS.overBare} more than the AI with no file`, test: (m) => all(m, (p) => p.voice >= BARS.voice && p.voice - p.bareVoice >= BARS.overBare, (p) => `${p.mode} ${p.voice}, no file ${p.bareVoice}`) },
+  { id: 'L2', name: 'It really rewrites', bar: `within ${PLAN.length} tries the AI rewrites at least ${BARS.said} of the ${N} clauses in each voice with no fact moved. Swapping the names does not count`, test: (m) => all(m, (p) => p.ai >= BARS.said, (p) => `${p.mode} ${p.ai} of ${N}`) },
+  { id: 'L3', name: 'A file beats asking', bar: 'one try each, over the three voices together: the files get more clauses right than the same AI told how in words, with three worked examples and the same nudge', test: (m) => { const n = (k) => m.reduce((a, p) => a + p[k], 0); return { pass: n('first') > n('asked'), result: `${n('first')} against ${n('asked')} of ${3 * N} (${m.map((p) => `${p.mode} ${p.first}, asked ${p.asked}`).join('; ')})` }; } },
+  { id: 'L4', name: 'A broken detail is stopped', bar: `of ${2 * BARS.broken} sentences with one legal detail broken by hand, the checker stops at least ${pc(BARS.stopped)}`, test: (_m, _r, c) => ({ pass: c.stopped >= BARS.stopped * c.broken, result: `${c.stopped} of ${c.broken}` }) },
+  { id: 'L5', name: 'Or it is lit', bar: `stopped, or shown to the reader with the changed word lit: at least ${pc(BARS.seen)}`, test: (_m, _r, c) => ({ pass: c.stopped + c.lit >= BARS.seen * c.broken, result: `${c.stopped + c.lit} of ${c.broken}` }) },
+  { id: 'L6', name: 'A right sentence goes through', bar: `of ${BARS.broken} right ones, the checker lets at least ${pc(BARS.passed)} through`, test: (_m, _r, c) => ({ pass: c.passed >= BARS.passed * c.right, result: `${c.passed} of ${c.right}` }) },
+  { id: 'L7', name: 'What is said keeps the law', bar: `every answer that was said is read against its clause: at least ${pc(BARS.kept)} say the same law`, test: (m) => { const n = m.reduce((a, p) => a + p.said, 0), k = m.reduce((a, p) => a + p.read, 0); return { pass: k >= BARS.kept * n, result: `${k} of ${n}` }; } },
+  { id: 'L8', name: 'Three small files, one untouched AI', bar: 'each file is under 10 KB, and the SHA-256 of every weight is the same before and after', test: (_m, r) => ({ pass: same(r) && Number.isInteger(r.largest) && r.largest < BARS.bytes, result: `largest ${Number.isInteger(r.largest) ? r.largest.toLocaleString('en-GB') : 'unknown'} bytes, weights ${same(r) ? 'the same' : 'changed'}` }) },
+];
+function verdicts(run, questions, broken) {
+  const m = ready(run, questions, broken) ? marks(run, questions) : [], go = m.length > 0 && m.every((x) => x.unread === 0), c = go ? checker(broken) : null;
+  return CLAIMS.map((x) => { const v = go ? x.test(m, run, c) : { pass: null, result: 'the exam has not been sat' }; return { id: x.id, name: x.name, bar: x.bar, pass: v.pass, result: v.result }; });
+}
+return { BARS, tries, answers, marks, checker, whole, CLAIMS, verdicts };
+})();
+
+// page/law.js, inlined byte for byte (imports read the scopes above; export removed)
+const LAWDESK = (() => {
+// law.js: one checked clause, said three ways, each checked against it. Part of the page's own script: app.js
+// calls LAWDESK.open({ $, esc, getJSON, keep, brain, busy }) once. The rules are src/facts.mjs, src/modes.mjs and src/release.mjs.
+const TITLES = { letter: ['To the client', 'a letter'], note: ['To the partner', 'a note'], plain: ['For anyone', 'plain English'] };
+const KEY = 'fallstate-approver-1', HANDED = 'fallstate-clauses-1';
+function open({ $, esc, getJSON, keep, brain, busy, setBusy }) {
+  const L = { files: {}, rows: [], stop: false, sample: null }, hex = (b) => Array.from(new Uint8Array(b), (x) => x.toString(16).padStart(2, '0')).join('');
+  const say = (t, share) => { $('lawState').textContent = t; $('lawBar').hidden = share === undefined; $('lawBarIn').style.width = `${Math.round((share || 0) * 100)}%`; };
+  const tell = (t) => { $('lawSaved').textContent = t; };
+  const card = (c, m, r) => {
+    const [to, what] = TITLES[m], head = `<h4>${to}</h4>`;
+    if (!r) return `<div class="box">${head}<div class="who">${c.now === m ? 'writing' : 'waiting'}</div><div class="said">${esc(c.now === m ? c.text2 || '' : '')}</div></div>`;
+    const o = r.out, facts = `${o.seen} fact${o.seen === 1 ? '' : 's'} checked, none seen to move`;
+    const lines = o.said ? REDLINE.redline(c.text, o.text, r.record.parties, m === 'letter' ? r.record.you : '') : { fresh: [], gone: [] }; let at = 0, text = '';
+    for (const [a, b] of lines.fresh) { text += `${esc(o.text.slice(at, a))}<mark>${esc(o.text.slice(a, b))}</mark>`; at = b; }
+    text += esc(o.text.slice(at));
+    return `<div class="box">${head}${o.by === 'ai' ? '<span class="tag cy">said</span>' : o.said ? '<span class="tag gd">names swapped</span>' : '<span class="tag rd">held back</span>'}<div class="said">${text}</div><p class="why">${o.by === 'swap' ? `The AI’s wording was not used: ${esc(o.why[0])}. This is your clause with only the names and the set words swapped. ${facts}.` : o.said ? `${what} · ${facts}, and it passed the second reading. Read it beside your clause${lines.gone.length ? `. Left out or reworded: <b>${lines.gone.map(esc).join(', ')}</b>` : ''}` : `The clause as approved. The AI’s wording was not used: ${esc(o.why[0] || 'it was stopped')}.`}</p></div>`;
+  };
+  const draw = () => { $('lawOut').innerHTML = L.rows.map((c) => `<p class="from">${c.cite ? `<b>${esc(c.cite)}</b> · ` : ''}${esc(c.text)}</p><div class="ways3">${VOICES.MODES.map((m) => card(c, m, c.done[m])).join('')}</div>`).join('') || 'Nothing yet.'; };
+  function names(change) {
+    const a = $('lawA').value.trim(), b = $('lawB').value.trim(), was = $('lawYou').value, all = [a, b].filter(Boolean);
+    $('lawYou').innerHTML = all.map((x) => `<option value="${esc(x)}">${esc(x)}</option>`).join(''); $('lawYou').value = all.includes(was) ? was : change || all[0] || '';
+  }
+  function found() { const p = VOICES.parties($('lawText').value); if (p.length) { $('lawA').value = p[0]; $('lawB').value = p[1] || ''; names(); } }
+  async function go() {
+    const list = VOICES.clauses($('lawText').value), you = $('lawYou').value, parties = [$('lawA').value.trim(), $('lawB').value.trim()].filter(Boolean);
+    if (!list.length) { say('Paste a clause first.'); return; }
+    if (list.length > 40) { say('Forty clauses at a time, please.'); return; }
+    if (list.some((c) => c.text.length > 700)) { say('One of these lines is very long. Put each clause, or each sentence of it, on a line of its own.'); return; }
+    if (!parties.length) { say('Say who the clause is between: the checker reads who must do what.'); return; }
+    if (VOICES.MODES.some((m) => !L.files[m]) || !L.reader) { say('The files for this desk did not load. Open the page again.'); return; }
+    if (busy()) return;
+    setBusy(true); $('lawHalt').disabled = false; L.stop = false; L.rows = list.map((c) => ({ ...c, done: {} })); draw();
+    try {
+      const ai = await brain(say, MODEL.BIG), spec = MODEL.BIG; let n = 0;
+      for (const c of L.rows) for (const m of VOICES.MODES) {
+        if (L.stop) break;
+        const s = L.files[m], tries = [], own = VOICES.own(m, c.text, you), bones = RELEASE.bones(m, c.text, parties, you); let out = null, told = ''; c.now = m;
+        for (const [e, whole, few] of RELEASE.PLAN) {
+          const st = SKILL.stack([{ name: s.name, layer: s.layer, rule: s.rule, vector: s.vector, strength: e }], spec.d, spec.layers), a = await ai.answer(VOICES.ask(c.text, you) + told, st, { limit: 120, lean: ai.nudge([[own, whole], [bones, few]]), stop: () => L.stop, onText: (t) => { c.text2 = t; draw(); } });
+          if (L.stop) break;
+          const j = RELEASE.judge(m, c.text, parties, you, a.text); let read = -1;
+          if (j.ok && !j.swap) { c.text2 = `${a.text}\n\nreading it back…`; draw(); read = READER.score(await ai.look(READER.question(m, c.text, you, a.text)), L.reader) ?? -1; }   // the second reading
+          tries.push({ text: a.text, read }); out = RELEASE.release(m, c.text, parties, you, tries, 0);
+          if (out.by === 'ai') break;
+          told = RELEASE.remind(m, c.text, parties, you, a.text); if (told) told = `\n${told}`;   // it is told what it lost
+        }
+        c.now = ''; c.text2 = '';
+        if (out) c.done[m] = { out, record: RELEASE.receipt({ clause: c.text, cite: c.cite, parties, you, mode: m, file: s.print, brain: ai.sha, out }) };
+        n += 1; draw(); say(`${n} of ${L.rows.length * 3} · running on ${ai.device}`, n / (L.rows.length * 3));
+      }
+      const all = L.rows.flatMap((c) => Object.values(c.done)), by = (who) => all.filter((r) => r.out.by === who).length;
+      say(L.stop ? `Stopped after ${all.length}.` : `${by('ai')} rewritten, ${by('swap')} with only the names swapped, ${by('')} held back. Published weights, fingerprint ${ai.sha.slice(0, 12)}, unchanged.`);
+    } catch (e) { say(e.message); }
+    L.rows = L.rows.filter((c) => Object.keys(c.done).length); draw(); setBusy(false); $('lawHalt').disabled = true;
+  }
+  const signer = async () => (await import('./vendor/ai-sovereign-identity/mldsa44.mjs')).ML_DSA_44;
+  function seed() {
+    let s = null; try { s = localStorage.getItem(KEY); } catch { /* a private window keeps nothing */ }
+    if (!/^[0-9a-f]{64}$/.test(s || '')) { s = hex(crypto.getRandomValues(new Uint8Array(32))); try { localStorage.setItem(KEY, s); } catch { /* it still signs, with a key for this visit */ } }
+    return Uint8Array.from(s.match(/../g), (x) => parseInt(x, 16));
+  }
+  const records = () => L.rows.flatMap((c) => VOICES.MODES.map((m) => c.done[m]?.record).filter(Boolean));
+  async function save() {
+    const answers = records(); if (!answers.length) { tell('There is nothing to sign yet.'); return; }
+    const r = SIGNED.sign(await signer(), { v: 'fallstate-record/1', at: new Date().toISOString().slice(0, 10), answers }, seed(), $('lawWho').value);
+    if (!r.ok) { tell(`Not signed: ${r.why}.`); return; }
+    keep('approved-answers.json', r.doc); tell(`Signed by ${r.doc.signed.by} and saved: ${answers.length} answers. Key ${SIGNED.print(r.doc.signed.key)}.`);
+  }
+  function wording() {
+    const rows = L.rows.filter((c) => Object.keys(c.done).length); if (!rows.length) { tell('There is no wording to save yet.'); return; }
+    keep('three-ways.txt', rows.map((c) => `${c.cite ? `${c.cite}: ` : ''}${c.text}\n${VOICES.MODES.filter((m) => c.done[m]).map((m) => `\n${TITLES[m][0].toUpperCase()}${c.done[m].out.said ? '' : ' (held back: the clause as approved)'}\n${c.done[m].out.text}\n`).join('')}`).join('\n-----\n\n')); tell('Saved the wording as a text file.');
+  }
+  async function check(f) {
+    if (!f) return;
+    let d = null; try { d = JSON.parse(await f.text()); } catch { /* said below */ }
+    if (!d || !Array.isArray(d.answers)) { tell('That is not a record from this page.'); return; }
+    const v = SIGNED.verify(await signer(), d); if (!v.ok) { tell(`Refused: ${v.why}.`); return; }
+    const bad = d.answers.map((r) => RELEASE.again(r)).filter((r) => !r.ok);
+    tell(bad.length ? `Refused: ${bad.length} of ${d.answers.length} answers do not hold. ${bad[0].why}.` : `${v.signed ? `Signed by ${v.by}, key ${v.print}, not a character changed` : 'Nobody has signed it'}. All ${d.answers.length} answers checked again, and no fact seen to move.`);
+  }
+  const ready = (async () => {
+    for (const m of VOICES.MODES) { const u = SKILL.unpack(await getJSON(`skills/law-${m}.skill.json`)); if (u.ok) L.files[m] = { ...u, print: hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(u.vector.join()))).slice(0, 16) }; }
+    const rd = await getJSON('skills/law-reader.json'), ru = SKILL.unpack(rd?.file); if (ru.ok && Number.isFinite(rd.at)) L.reader = { layer: ru.layer, v: ru.vector, at: rd.at };   // the second reading
+    names('Supplier');
+    const s = await getJSON('data/sample-6.json');   // before the AI is here, the first screen shows what it wrote in the exam
+    if (s) { L.rows = s.rows; draw(); L.rows = []; }
+    let handed = null; try { handed = JSON.parse(localStorage.getItem(HANDED) || 'null'); } catch { /* nothing was handed over */ }
+    if (handed && typeof handed.text === 'string') { $('lawText').value = handed.text.slice(0, 40000); found(); $('lawOut').textContent = 'Nothing yet.'; say(`Brought over from ${String(handed.from || 'another page').slice(0, 60)}. Check who it is between, then say it.`); try { localStorage.removeItem(HANDED); } catch { /* it will be offered again */ } }
+    $('lawText').addEventListener('input', found); for (const id of ['lawA', 'lawB']) $(id).addEventListener('input', () => names());
+    $('lawGo').addEventListener('click', go); $('lawHalt').addEventListener('click', () => { L.stop = true; }); $('lawSave').addEventListener('click', save); $('lawWords').addEventListener('click', wording);
+    $('lawOpen').addEventListener('click', () => $('lawFile').click()); $('lawFile').addEventListener('change', async () => { await check($('lawFile').files[0]); $('lawFile').value = ''; });
+  })();
+  return { L, ready, go, check, records };
+}
+return { TITLES, open };
 })();
 
 // app.js: the page. The kernels above it are this build's gated code, inlined byte for byte; the house kit draws.
@@ -1555,10 +2237,10 @@ const { BRAIN } = MODEL, MAKE = { layer: 10, strength: 0.15, rule: 'hold' };
 const S = { results: null, shelf: [], on: new Set(), brain: null, busy: false, stop: false, asked: [], crystal: null, examples: [] };
 const START = [['How do I cook pasta?', 'Ah, pasta! First, a great roaring pot of salted water, my friend. In it goes, ten minutes, and there you have it: dinner, and a splendid one!'], ['Why do ships have lights?', 'Ah, a marvellous question, my friend! At night the sea is black as ink, and those little lights shout to every other ship: here I am, mind out!'], ['How do I clean a window?', 'Ah, my friend, nothing simpler! A splash of vinegar, a soft old cloth, round and round you go, and what a splendid view you will have!']];
 
-const NOW = 8, LIT = 28;   // the first eight claims are this round's; the rest are the rounds before, kept as they fell. The crystal has 32 faces: rounds 2 to 5 light 28
+const NOW = 8, LIT = 30;   // the first eight claims are this round's; the rest are the rounds before, kept as they fell. The crystal has 32 faces: rounds 3 to 6 light 30
 function render() {
-  const R = S.results, v = R ? R.verdicts : ROUND5.verdicts(null), rc = R ? R.receipts : [];
-  $('receipts').innerHTML = rc.length ? rc.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/exam-5.json">receipt: the recorded exam ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The sealed exam. ${SEALING}</div></div>`;
+  const R = S.results, v = R ? R.verdicts : [...ROUND6.verdicts(null), ...ROUND5.verdicts(null)], rc = R ? R.receipts : [];
+  $('receipts').innerHTML = rc.length ? rc.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/exam-6.json">receipt: the recorded exam ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The sealed exam. ${SEALING}</div></div>`;
   const row = (c) => `<div class="srow ${c.pass === false ? 'red' : c.pass === null ? 'gold' : ''}"><div class="d">${c.id}</div><div class="nm"><b>${esc(c.name)}</b><span>${esc(c.bar)}. ${esc(c.result)}</span>${c.pass === true ? '<span class="tag cy">pass</span>' : c.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`;
   $('claimStack').innerHTML = v.slice(0, NOW).map(row).join('');
   $('firstStack').innerHTML = v.slice(NOW).map(row).join('') || SEALING;
@@ -1566,6 +2248,10 @@ function render() {
   $('facet').innerHTML = R ? `${n(true)} claims passed${n(false) ? ` · ${n(false)} failed and kept` : ''} · point at a face` : 'Sealing now · the gold faces are its claims';
   if (R) {
     const T = R.table, M = R.sums, cells = (k) => T.map((r) => `<td>${k(r)}</td>`).join(''), line = (name, k, on = false) => `<tr><td>${name}</td>${on ? cells(k).replaceAll('<td>', '<td class="on">') : cells(k)}</tr>`, head = `<tr><th></th>${T.map((r) => `<th>${esc(r.title)}</th>`).join('')}</tr>`;
+    const G = R.law, voices = { letter: 'Client letter', note: 'Partner note', plain: 'Plain English' }, G$ = (k) => G.marks.map((r) => `<td>${k(r)}</td>`).join(''), G1 = (name, k, on = false) => `<tr><td>${name}</td>${on ? G$(k).replaceAll('<td>', '<td class="on">') : G$(k)}</tr>`, by = (k) => G.marks.map((r) => r[k]).join(', ');
+    $('lawMarks').innerHTML = `<tr><th></th>${G.marks.map((r) => `<th>${voices[r.mode]}</th>`).join('')}</tr>` + G1('No file: in the voice', (r) => r.bareVoice) + G1('With the file, first try: in the voice', (r) => r.voice) + G1('Right first time, no file', (r) => r.bare) + G1('Right first time, told how in words', (r) => r.asked) + G1('Right first time, a bigger AI told in words', (r) => r.big) + G1('Right first time, with the file', (r) => r.first, true) + G1('Rewritten by the AI, all tries and both checks', (r) => r.ai, true) + G1('Given as the clause with the names swapped', (r) => r.swap) + G1('Held back', (r) => G.n - r.said) + G1('Said, and keeps the law when read', (r) => `${r.read} of ${r.said}`, true);
+    $('checkerNow').textContent = `${G.checker.stopped} of ${G.checker.broken} broken sentences were stopped. ${G.checker.lit} more got through with the changed word lit for the reader. ${G.checker.passed} of ${G.checker.right} right sentences went through.`;
+    $('toldRow').textContent = by('asked'); $('filesRow').textContent = by('first'); $('readerNow').textContent = Math.round(100 * G.reader.byHand); $('readerMade').textContent = G.reader.made.toLocaleString('en-GB');
     $('marks').innerHTML = head + line('As it is', (r) => r.base) + line('Skill loaded', (r) => r.on, true) + line('Best of ten random files, just as loud', (r) => r.random) + line('Trained the same way on plain answers', (r) => r.placebo) + line('Thinks first, but no file', (r) => r.twice) + line('Thinks first, then asked outright', (r) => r.asked) + line('One byte a number', (r) => r.int8) + line('Stays with its first thought', (r) => r.stays, true) + line("The same, with round 4's file", (r) => r.before.stays) + line('Uses your word, of its right answers', (r) => `${r.own} of ${r.ownRight}`, true);
     $('sumMarks').innerHTML = head + line(`Sums right as it is, of ${M.n}`, (r) => r.sumsBase) + line('Skill loaded', (r) => r.sums, true) + line('Right, and said properly', (r) => r.proper, true) + line("The same, with round 4's file", (r) => r.before.proper) + line('The same, with the word list left out', (r) => r.bare) + line('Thinks first, but no file', (r) => r.sumsTwice) + line('Thinks first, then asked outright', (r) => r.sumsAsked) + line(`Kinds it never practised, of ${M.fresh}: as it is`, (r) => r.newBase) + line('The same, skill loaded', (r) => r.sumsNew, true) + line('Of those, said properly', (r) => r.properNew, true) + line("The same, with round 4's file", (r) => r.before.properNew);
     $('firstMarks').innerHTML = head + ['Round 1: shows the skill, in 100', 'Round 2: shows the skill'].map((t, i) => line(t, (r) => r.was[i].on)).join('') + line('Round 3: shows the skill', (r) => r.was[2].on) + line('Round 4: shows the skill', (r) => r.was[3].on) + line('Round 5: shows the skill', (r) => r.on, true) + line('Round 1: sums kept, % of the AI alone', (r) => r.was[0].sums) + line('Round 2: sums kept, its sealed marks', (r) => r.was[1].sums) + line("Round 2: sums kept, by this round's fairer rule", (r) => r.was[1].fair) + line('Round 3: sums kept', (r) => r.was[2].sums) + line('Round 4: sums kept', (r) => r.was[3].sums) + line('Round 5: sums kept', (r) => r.kept, true);
@@ -1587,12 +2273,13 @@ function shelf() {
 // before the AI is on this machine, the two boxes show what it wrote in the exam
 function recorded() {
   const [s] = loaded(), e = s && s.sample;
-  if (S.brain || S.busy) return;
+  if (awake() || S.busy) return;
   $('outA').textContent = e ? e.plain : 'Pick a skill.'; $('outB').textContent = e ? e.skilled : 'Pick a skill, or ask your own question.';
   $('whoA').textContent = 'recorded in the sealed exam'; $('whoB').textContent = e ? `${s.title} · recorded in the sealed exam` : 'nothing loaded yet';
   if (e) $('ask').value = e.question;
 }
-function toggle(id) { if (S.on.has(id)) S.on.delete(id); else { if (!S.brain) S.on.clear(); S.on.add(id); } shelf(); recorded(); }
+const awake = () => !!S.brain && S.brain.spec === BRAIN;   // the studio's own AI is here: the law desk's does not count
+function toggle(id) { if (S.on.has(id)) S.on.delete(id); else { if (!awake()) S.on.clear(); S.on.add(id); } shelf(); recorded(); }
 function addSkill(u, note, what) {
   if (u.model !== BRAIN.name || u.vector.length !== BRAIN.d || u.layer >= BRAIN.layers) return `${u.name} was made for a different AI.`;
   const id = `own-${S.shelf.length}`;
@@ -1602,8 +2289,12 @@ function addSkill(u, note, what) {
 
 // ---- the AI
 const say = (t, share) => { $('state').textContent = t; $('bar').hidden = share === undefined; $('barIn').style.width = `${Math.round((share || 0) * 100)}%`; };
-async function brain() { if (!S.brain) S.brain = await MODEL.openBrain({ say, bpe: BPE }); return S.brain; }
-function working(on) { S.busy = on; for (const id of ['go', 'learnIt']) $(id).disabled = on; $('halt').disabled = !on; }
+async function brain(tell = say, spec = BRAIN) {   // one at a time: the skills use the small AI, the law desk the bigger one
+  if (S.brain && S.brain.spec !== spec) { const was = S.brain; S.brain = null; await was.close(); }
+  if (!S.brain) S.brain = await MODEL.openBrain({ say: tell, bpe: BPE, spec });
+  return S.brain;
+}
+function working(on) { S.busy = on; for (const id of ['go', 'learnIt', 'lawGo']) $(id).disabled = on; $('halt').disabled = !on; }
 // the words a question can use: each loaded skill's own list, and yours on top
 function words(use) { const mine = WORDS.read($('words').value); return mine.ok ? { ok: true, book: Object.assign({}, ...use.map((s) => s.words), mine.book) } : mine; }
 async function ask() {
@@ -1632,7 +2323,7 @@ async function ask() {
   working(false);
 }
 function keep(name, data) {
-  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' })); a.download = name; a.click();
+  const text = typeof data === 'string', a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text ? data : JSON.stringify(data, null, 1)], { type: text ? 'text/plain' : 'application/json' })); a.download = name; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 5000);
 }
 function save() {
@@ -1680,13 +2371,15 @@ async function make() {
 
 async function rejudge() {
   const out = $('rejudgeOut'); out.textContent = 'Fetching every answer.';
-  const [five, fiveQ, book, now, asked, last, lastQ, exam, Q, small, large, copy] = await Promise.all(['data/exam-5.json', 'data/questions-5.json', 'data/words-5.json', 'data/exam-4.json', 'data/questions-4.json', 'data/exam-3.json', 'data/questions-3.json', 'data/exam-2.json', 'data/questions-2.json', 'data/run-small.json', 'data/run-large.json', 'data/run-copy.json'].map(getJSON));
-  if (!five || !fiveQ || !book || !now || !asked || !last || !lastQ || !exam || !Q || !small || !large || !copy) { out.textContent = 'The recorded exams would not load.'; return; }
-  const v = [...ROUND5.verdicts(five, fiveQ, book), ...ROUND4.verdicts(now, asked), ...ROUND3.verdicts(last, lastQ), ...ROUND.verdicts(exam, Q), ...CLAIMS.verdicts({ small, large }), COPY.verdict(copy)], same = JSON.stringify(v) === JSON.stringify(S.results && S.results.verdicts), n = [five, now, last, exam, small, large, copy].reduce((a, r) => a + r.answers.length + (r.sums || []).length + (r.own || []).length, 0);
+  const [six, sixQ, broken, five, fiveQ, book, now, asked, last, lastQ, exam, Q, small, large, copy] = await Promise.all(['data/exam-6.json', 'data/questions-6.json', 'data/broken-6.json', 'data/exam-5.json', 'data/questions-5.json', 'data/words-5.json', 'data/exam-4.json', 'data/questions-4.json', 'data/exam-3.json', 'data/questions-3.json', 'data/exam-2.json', 'data/questions-2.json', 'data/run-small.json', 'data/run-large.json', 'data/run-copy.json'].map(getJSON));
+  if (!six || !sixQ || !broken || !five || !fiveQ || !book || !now || !asked || !last || !lastQ || !exam || !Q || !small || !large || !copy) { out.textContent = 'The recorded exams would not load.'; return; }
+  const v = [...ROUND6.verdicts(six, sixQ, broken), ...ROUND5.verdicts(five, fiveQ, book), ...ROUND4.verdicts(now, asked), ...ROUND3.verdicts(last, lastQ), ...ROUND.verdicts(exam, Q), ...CLAIMS.verdicts({ small, large }), COPY.verdict(copy)], same = JSON.stringify(v) === JSON.stringify(S.results && S.results.verdicts), n = [five, now, last, exam, small, large, copy].reduce((a, r) => a + r.answers.length + (r.sums || []).length + (r.own || []).length, Object.values(six.texts).flat().filter(Boolean).length);
   out.innerHTML = `<span class="pass">${n.toLocaleString('en-GB')} answers marked here.</span> ${v.map((c) => `${c.id} ${c.pass === true ? 'pass' : c.pass === false ? 'FAIL' : 'pending'}`).join(', ')}. ${same ? 'The same as the page says.' : 'NOT the same as the page says.'}`;
 }
 
+const num = (id) => ($(id).value.trim() === '' ? NaN : Number($(id).value));
 function saving() {
+  const h = WORTH.hours({ clauses: num('tClauses'), write: num('tWrite'), read: num('tRead'), hour: num('tHour') }); $('timeOut').textContent = h.ok ? `${Math.round(h.year).toLocaleString('en-GB')} hours a year back${h.money ? `: ${Math.round(h.money).toLocaleString('en-GB')} a year at what an hour costs you` : ''}, over 48 working weeks.` : h.why;
   const n = (id) => ($(id).value.trim() === '' ? NaN : Number($(id).value)), mb = (b) => (b >= 1e9 ? `${(b / 1e9).toFixed(1)} GB` : `${Math.round(b / 1e6)} MB`), whole = (x) => Math.round(x).toLocaleString('en-GB');
   const w = WORTH.worth({ voices: n('wVoices'), questions: n('wAsks'), tokens: n('wTokens'), price: n('wRate') }, { model: BRAIN.bytes, skill: S.shelf.length ? S.shelf[0].bytes : 0 });
   $('worthOut').textContent = w.ok ? `${whole(w.yearTokens)} tokens of instructions a year that no longer need sending${w.yearMoney ? `: ${whole(w.yearMoney)} a year at what you pay` : ''}. Every voice trained into its own copy of this AI: ${mb(w.copies)}. One AI and the files: ${mb(w.files)}. A file is ${whole(w.times)} times smaller than a copy.` : w.why;
@@ -1702,7 +2395,7 @@ const ready = (async () => {
   render(); shelf(); recorded(); examples();
   $('shelf').addEventListener('click', (e) => { const b = e.target.closest('.cart'); if (b && !S.busy) { toggle(b.dataset.id); const again = $('shelf').querySelector(`[data-id="${b.dataset.id}"]`); if (again) again.focus(); } });
   $('loud').addEventListener('input', () => { $('loudOut').textContent = `${$('loud').value}%`; });
-  for (const id of ['wVoices', 'wAsks', 'wTokens', 'wRate']) $(id).addEventListener('input', saving);
+  for (const id of ['tClauses', 'tWrite', 'tRead', 'tHour', 'wVoices', 'wAsks', 'wTokens', 'wRate']) $(id).addEventListener('input', saving);
   saving();
   $('go').addEventListener('click', ask);
   $('ask').addEventListener('keydown', (e) => { if (e.key === 'Enter') ask(); });
@@ -1715,6 +2408,7 @@ const ready = (async () => {
   $('more').addEventListener('click', () => { if (S.examples.length < 12) { S.examples.push(['', '']); examples(); } else $('learnOut').textContent = 'Twelve examples is plenty.'; });
   $('learnIt').addEventListener('click', make);
   $('rejudge').addEventListener('click', rejudge);
+  S.law = LAWDESK.open({ $, esc, getJSON, keep, brain, busy: () => S.busy, setBusy: working }); await S.law.ready;
   S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9 });
   if (S.crystal) { render(); S.crystal.onHover((i) => { const c = i < LIT && S.results && S.results.verdicts[i]; if (c) $('facet').innerHTML = `<b>${c.id} ${esc(c.name)}</b> · ${c.pass === true ? 'pass' : c.pass === false ? 'FAIL, kept' : 'sealing now'}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
   HOUSE.reveal(document); HOUSE.light(document);

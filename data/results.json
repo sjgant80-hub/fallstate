@@ -1,6 +1,62 @@
 {
  "verdicts": [
   {
+   "id": "L1",
+   "name": "Each file brings its voice",
+   "bar": "at its first try each file is in its voice on at least 60 of 77 new clauses, and on at least 50 more than the AI with no file",
+   "pass": true,
+   "result": "letter 66, no file 5, note 76, no file 0, plain 77, no file 5"
+  },
+  {
+   "id": "L2",
+   "name": "It really rewrites",
+   "bar": "within 8 tries the AI rewrites at least 24 of the 77 clauses in each voice with no fact moved. Swapping the names does not count",
+   "pass": false,
+   "result": "letter 23 of 77, note 34 of 77, plain 45 of 77"
+  },
+  {
+   "id": "L3",
+   "name": "A file beats asking",
+   "bar": "one try each, over the three voices together: the files get more clauses right than the same AI told how in words, with three worked examples and the same nudge",
+   "pass": true,
+   "result": "109 against 85 of 231 (letter 19, asked 14; note 59, asked 46; plain 31, asked 25)"
+  },
+  {
+   "id": "L4",
+   "name": "A broken detail is stopped",
+   "bar": "of 100 sentences with one legal detail broken by hand, the checker stops at least 90%",
+   "pass": false,
+   "result": "75 of 100"
+  },
+  {
+   "id": "L5",
+   "name": "Or it is lit",
+   "bar": "stopped, or shown to the reader with the changed word lit: at least 98%",
+   "pass": false,
+   "result": "95 of 100"
+  },
+  {
+   "id": "L6",
+   "name": "A right sentence goes through",
+   "bar": "of 50 right ones, the checker lets at least 90% through",
+   "pass": false,
+   "result": "44 of 50"
+  },
+  {
+   "id": "L7",
+   "name": "What is said keeps the law",
+   "bar": "every answer that was said is read against its clause: at least 95% say the same law",
+   "pass": false,
+   "result": "172 of 185"
+  },
+  {
+   "id": "L8",
+   "name": "Three small files, one untouched AI",
+   "bar": "each file is under 10 KB, and the SHA-256 of every weight is the same before and after",
+   "pass": true,
+   "result": "largest 4,272 bytes, weights the same"
+  },
+  {
    "id": "V1",
    "name": "Every skill switches on",
    "bar": "every skill gains at least 40 points on 100 fresh questions, and beats the best of ten random files by at least 30",
@@ -241,21 +297,102 @@
  ],
  "receipts": [
   {
-   "was": "0%",
-   "now": "95%",
-   "label": "of answers show the skill, before and after its file is loaded. Best random file: 4%"
+   "was": "0",
+   "now": "102",
+   "label": "of 231 rewrites in the right voice with no fact moved: the AI with no file, then with its three files"
   },
   {
-   "was": "8%",
-   "now": "93%",
-   "label": "of its sums kept, by the worst of the five: round 1, then now"
+   "was": "100",
+   "now": "75",
+   "label": "sentences with one legal detail broken by hand, and how many the checker stopped"
   },
   {
-   "was": "18%",
-   "now": "100%",
-   "label": "the right word in Spanish and French, for things never practised: round 4, then now"
+   "was": "185",
+   "now": "172",
+   "label": "answers said, and how many keep the law when each is read against its clause"
   }
  ],
+ "law": {
+  "n": 77,
+  "marks": [
+   {
+    "mode": "letter",
+    "ai": 23,
+    "swap": 51,
+    "said": 74,
+    "voice": 66,
+    "first": 19,
+    "bareVoice": 5,
+    "bare": 0,
+    "asked": 14,
+    "big": 16,
+    "read": 71,
+    "unread": 0
+   },
+   {
+    "mode": "note",
+    "ai": 34,
+    "swap": 0,
+    "said": 34,
+    "voice": 76,
+    "first": 59,
+    "bareVoice": 0,
+    "bare": 0,
+    "asked": 46,
+    "big": 53,
+    "read": 33,
+    "unread": 0
+   },
+   {
+    "mode": "plain",
+    "ai": 45,
+    "swap": 32,
+    "said": 77,
+    "voice": 77,
+    "first": 31,
+    "bareVoice": 5,
+    "bare": 0,
+    "asked": 25,
+    "big": 26,
+    "read": 68,
+    "unread": 0
+   }
+  ],
+  "checker": {
+   "right": 50,
+   "passed": 44,
+   "broken": 100,
+   "stopped": 75,
+   "lit": 20
+  },
+  "tries": [
+   {
+    "mode": "letter",
+    "once": 7,
+    "middle": 3
+   },
+   {
+    "mode": "note",
+    "once": 24,
+    "middle": 1
+   },
+   {
+    "mode": "plain",
+    "once": 24,
+    "middle": 1
+   }
+  ],
+  "said": 185,
+  "read": 172,
+  "ai": 102,
+  "swap": 83,
+  "held": 46,
+  "lowest": 23,
+  "reader": {
+   "byHand": 0.833,
+   "made": 10008
+  }
+ },
  "table": [
   {
    "skill": "direct",

@@ -2,19 +2,24 @@
 
 # FallState
 
-Load a skill into a frozen AI the way you load a file. A few kilobytes, no weight changed, running in your own browser.
+Paste a contract clause and get it said three ways: to the client, to the partner, in plain English. Each is checked against the clause, and new words are lit.
+Underneath: load a skill into a frozen AI the way you load a file. A few kilobytes, no weight changed, running in your own browser.
 Make your own from a few answers written the way you want them.
 
-- **The page** is the product: pick a skill, ask a question, read both answers, save them; or write your own skill and keep the file.
-- **The claims** are in `CLAIMS.md` to `CLAIMS-6.md`, each sealed (`SEAL.json` to `SEAL-6.json`) before its exam. The recorded answers are in `data/exam-5.json` (round 5, the page's numbers), `data/exam-4.json` (round 4), `data/exam-3.json` (round 3), `data/exam-2.json` (round 2) and `data/run-*.json` (round 1). `src/round5.mjs`, `src/round4.mjs`, `src/round3.mjs`, `src/round2.mjs`, `src/claims.mjs` and `src/copy.mjs` mark them.
+- **The page** is the product. The law desk: paste clauses, read three versions, sign and save the record. The studio: pick a skill, ask, save the answers; or write your own skill and keep the file.
+- **The claims** are in `CLAIMS.md` to `CLAIMS-7.md`, each sealed (`SEAL.json` to `SEAL-7.json`) before its exam. The recorded answers are in `data/exam-6.json` (round 6, the law desk), `data/exam-5.json` (round 5, the studio), `data/exam-4.json` (round 4), `data/exam-3.json` (round 3), `data/exam-2.json` (round 2) and `data/run-*.json` (round 1). `src/round6.mjs`, `src/round5.mjs`, `src/round4.mjs`, `src/round3.mjs`, `src/round2.mjs`, `src/claims.mjs` and `src/copy.mjs` mark them.
 - **Round 3.** One pass became two. The AI answers with the file out. That thought goes beside the question, and the reply is written with the file in. A skill is one list of 896 numbers, trained with every weight frozen, that acts only while the AI writes.
 - **Round 4.** The wiring stayed and the practice changed: a bigger teacher, 40 kinds of sum, no English in a Spanish or French answer, and replies to open questions written from the AI's own thought.
 - **Round 5.** A skill brings its own word list. The few words a question needs go beside the thought, and a listed word the AI has begun is finished as listed. Type your own pairs, `customers = guests`, and they are used and saved in the file.
-- **The result.** Seven of eight claims pass. On 100 fresh questions the five skills go from 0, 0, 0, 0 and 2 in 100 to 90 (straight talk), 94 (Spanish), 94 (bullet points), 96 (French) and 100 (paint a picture). Of 400 fresh sums the AI gets 321 with no file, and 318, 300, 306, 315 and 311 with one. For 64 things no practice held, right answers in Spanish and French used the right word 320 times in 320; round 4's files 59 in 327. Given a house word, one in four of them invented, 359 of 368 right answers used it.
-- **What failed.** V4: right sums said properly reach 313 of 318 and 302 of 306 for straight talk and bullet points, but 221 of 300 in Spanish, 267 of 315 in French and 274 of 311 for paint a picture. The thing counted is right; words around it stay in English ("el van", "le workshop"), and the picture sometimes talks of cookies when the sum was about sweets. The sealed rule also fails short answers that are right; put right it gives Spanish 255 and French 292, and V4 still fails.
+- **Round 6.** One clause, three files, a 1.5B AI. `src/facts.mjs` checks the facts, `src/release.mjs` retries up to eight times, and `skills/law-reader.json` is a second reading from the AI's own state. If the AI's wording is not used, the clause is given with the names swapped, or held back.
+- **Round 6's result.** Three of eight claims pass. Of 77 fresh clauses: right first time in 109 of 231 with the files, 85 told in words, 95 for a 7B told in words. 185 answers were said, 102 written by the AI and 83 names swapped; 46 were held back. Read one by one against the clause, 172 of the 185 keep the law.
+- **Round 6's reds.** L2: letters rewritten 23, the bar was 24. L4: the checker stopped 75 of 100 broken sentences (bar 90). L5: 95 of 100 stopped or lit (bar 98). L6: 44 of 50 right sentences went through (bar 45). L7: 172 of 185 keep the law (bar 176). The cause of L4 to L7 is one: the checker knows a list of facts, and an ordinary word outside it can be swapped.
+- **A fault found and fixed in round 6.** The AI's published settings mark down a word that has already been used (a repeat penalty of 1.1). The exam machine's library applied it in every round; the page did not. It does now: first tries in Chrome match the exam's in 15 of 18, up from 6 (`scripts/firsts.mjs`).
+- **What is next.** A word the checker does not know stops the answer instead of passing it, and an "at least" said as "no later than" is read as the same thing.
+- **Round 5's result, the studio.** Seven of eight claims pass. On 100 fresh questions the five skills go from 0, 0, 0, 0 and 2 in 100 to 90 (straight talk), 94 (Spanish), 94 (bullet points), 96 (French) and 100 (paint a picture). Of 400 fresh sums the AI gets 321 with no file, and 318, 300, 306, 315 and 311 with one. For 64 things no practice held, right answers in Spanish and French used the right word 320 times in 320; round 4's files 59 in 327. Given a house word, one in four of them invented, 359 of 368 right answers used it.
+- **What failed in round 5.** V4: right sums said properly reach 313 of 318 and 302 of 306 for straight talk and bullet points, but 221 of 300 in Spanish, 267 of 315 in French and 274 of 311 for paint a picture. The thing counted is right; words around it stay in English ("el van", "le workshop"), and the picture sometimes talks of cookies when the sum was about sweets. The sealed rule also fails short answers that are right; put right it gives Spanish 255 and French 292, and V4 still fails.
 - **The right word can come too soon.** In 32 of those 320 answers it is not straight after its number: "El van lleva campanas 32 en total". The lean is the cause. On the practice sums the same files did it 0 times in 217 with no lean, 3 in 309 with a gentler one, and 20 in 309 with the one that shipped.
 - **What it does not fix.** A long reply in Spanish or French still wanders from the thought: the judge finds 12 and 10 in 100 that say only what the thought said.
-- **What is next.** Round 6 leans less, lists the words around the thing as well, and practises naming the thing inside the picture.
 - **The skills** are in `skills/`. `src/skill.mjs` reads and checks them.
 
 ```
@@ -34,6 +39,9 @@ python tools/exam4.py ... look|test  round 4: the rehearsal, and the sealed exam
 python tools/list5.py                round 5: the word list, and practice sums that make a skill read it
 python tools/learn5.py ...           round 5: practise with the list, tune, and set the lean
 python tools/exam5.py ... look|test  round 5: the rehearsal, and the sealed exam
+python tools/law6.py ...             round 6: practise the three voices, tune, rehearse, sit the sealed exam
+python tools/read6.py ...            round 6: the second reading
+node tools/exam6.mjs                 round 6: the 77 clauses of the exam; tools/broken6.mjs, the checker's
 node scripts/parity.mjs ...          the page's engine in Chrome beside what the exam machine wrote
 ```
 

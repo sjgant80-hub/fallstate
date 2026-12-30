@@ -9,10 +9,10 @@ const { BRAIN } = MODEL, MAKE = { layer: 10, strength: 0.15, rule: 'hold' };
 const S = { results: null, shelf: [], on: new Set(), brain: null, busy: false, stop: false, asked: [], crystal: null, examples: [] };
 const START = [['How do I cook pasta?', 'Ah, pasta! First, a great roaring pot of salted water, my friend. In it goes, ten minutes, and there you have it: dinner, and a splendid one!'], ['Why do ships have lights?', 'Ah, a marvellous question, my friend! At night the sea is black as ink, and those little lights shout to every other ship: here I am, mind out!'], ['How do I clean a window?', 'Ah, my friend, nothing simpler! A splash of vinegar, a soft old cloth, round and round you go, and what a splendid view you will have!']];
 
-const NOW = 8, LIT = 28;   // the first eight claims are this round's; the rest are the rounds before, kept as they fell. The crystal has 32 faces: rounds 2 to 5 light 28
+const NOW = 8, LIT = 30;   // the first eight claims are this round's; the rest are the rounds before, kept as they fell. The crystal has 32 faces: rounds 3 to 6 light 30
 function render() {
-  const R = S.results, v = R ? R.verdicts : ROUND5.verdicts(null), rc = R ? R.receipts : [];
-  $('receipts').innerHTML = rc.length ? rc.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/exam-5.json">receipt: the recorded exam ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The sealed exam. ${SEALING}</div></div>`;
+  const R = S.results, v = R ? R.verdicts : [...ROUND6.verdicts(null), ...ROUND5.verdicts(null)], rc = R ? R.receipts : [];
+  $('receipts').innerHTML = rc.length ? rc.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/exam-6.json">receipt: the recorded exam ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The sealed exam. ${SEALING}</div></div>`;
   const row = (c) => `<div class="srow ${c.pass === false ? 'red' : c.pass === null ? 'gold' : ''}"><div class="d">${c.id}</div><div class="nm"><b>${esc(c.name)}</b><span>${esc(c.bar)}. ${esc(c.result)}</span>${c.pass === true ? '<span class="tag cy">pass</span>' : c.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`;
   $('claimStack').innerHTML = v.slice(0, NOW).map(row).join('');
   $('firstStack').innerHTML = v.slice(NOW).map(row).join('') || SEALING;
@@ -20,6 +20,10 @@ function render() {
   $('facet').innerHTML = R ? `${n(true)} claims passed${n(false) ? ` · ${n(false)} failed and kept` : ''} · point at a face` : 'Sealing now · the gold faces are its claims';
   if (R) {
     const T = R.table, M = R.sums, cells = (k) => T.map((r) => `<td>${k(r)}</td>`).join(''), line = (name, k, on = false) => `<tr><td>${name}</td>${on ? cells(k).replaceAll('<td>', '<td class="on">') : cells(k)}</tr>`, head = `<tr><th></th>${T.map((r) => `<th>${esc(r.title)}</th>`).join('')}</tr>`;
+    const G = R.law, voices = { letter: 'Client letter', note: 'Partner note', plain: 'Plain English' }, G$ = (k) => G.marks.map((r) => `<td>${k(r)}</td>`).join(''), G1 = (name, k, on = false) => `<tr><td>${name}</td>${on ? G$(k).replaceAll('<td>', '<td class="on">') : G$(k)}</tr>`, by = (k) => G.marks.map((r) => r[k]).join(', ');
+    $('lawMarks').innerHTML = `<tr><th></th>${G.marks.map((r) => `<th>${voices[r.mode]}</th>`).join('')}</tr>` + G1('No file: in the voice', (r) => r.bareVoice) + G1('With the file, first try: in the voice', (r) => r.voice) + G1('Right first time, no file', (r) => r.bare) + G1('Right first time, told how in words', (r) => r.asked) + G1('Right first time, a bigger AI told in words', (r) => r.big) + G1('Right first time, with the file', (r) => r.first, true) + G1('Rewritten by the AI, all tries and both checks', (r) => r.ai, true) + G1('Given as the clause with the names swapped', (r) => r.swap) + G1('Held back', (r) => G.n - r.said) + G1('Said, and keeps the law when read', (r) => `${r.read} of ${r.said}`, true);
+    $('checkerNow').textContent = `${G.checker.stopped} of ${G.checker.broken} broken sentences were stopped. ${G.checker.lit} more got through with the changed word lit for the reader. ${G.checker.passed} of ${G.checker.right} right sentences went through.`;
+    $('toldRow').textContent = by('asked'); $('filesRow').textContent = by('first'); $('readerNow').textContent = Math.round(100 * G.reader.byHand); $('readerMade').textContent = G.reader.made.toLocaleString('en-GB');
     $('marks').innerHTML = head + line('As it is', (r) => r.base) + line('Skill loaded', (r) => r.on, true) + line('Best of ten random files, just as loud', (r) => r.random) + line('Trained the same way on plain answers', (r) => r.placebo) + line('Thinks first, but no file', (r) => r.twice) + line('Thinks first, then asked outright', (r) => r.asked) + line('One byte a number', (r) => r.int8) + line('Stays with its first thought', (r) => r.stays, true) + line("The same, with round 4's file", (r) => r.before.stays) + line('Uses your word, of its right answers', (r) => `${r.own} of ${r.ownRight}`, true);
     $('sumMarks').innerHTML = head + line(`Sums right as it is, of ${M.n}`, (r) => r.sumsBase) + line('Skill loaded', (r) => r.sums, true) + line('Right, and said properly', (r) => r.proper, true) + line("The same, with round 4's file", (r) => r.before.proper) + line('The same, with the word list left out', (r) => r.bare) + line('Thinks first, but no file', (r) => r.sumsTwice) + line('Thinks first, then asked outright', (r) => r.sumsAsked) + line(`Kinds it never practised, of ${M.fresh}: as it is`, (r) => r.newBase) + line('The same, skill loaded', (r) => r.sumsNew, true) + line('Of those, said properly', (r) => r.properNew, true) + line("The same, with round 4's file", (r) => r.before.properNew);
     $('firstMarks').innerHTML = head + ['Round 1: shows the skill, in 100', 'Round 2: shows the skill'].map((t, i) => line(t, (r) => r.was[i].on)).join('') + line('Round 3: shows the skill', (r) => r.was[2].on) + line('Round 4: shows the skill', (r) => r.was[3].on) + line('Round 5: shows the skill', (r) => r.on, true) + line('Round 1: sums kept, % of the AI alone', (r) => r.was[0].sums) + line('Round 2: sums kept, its sealed marks', (r) => r.was[1].sums) + line("Round 2: sums kept, by this round's fairer rule", (r) => r.was[1].fair) + line('Round 3: sums kept', (r) => r.was[2].sums) + line('Round 4: sums kept', (r) => r.was[3].sums) + line('Round 5: sums kept', (r) => r.kept, true);
@@ -41,12 +45,13 @@ function shelf() {
 // before the AI is on this machine, the two boxes show what it wrote in the exam
 function recorded() {
   const [s] = loaded(), e = s && s.sample;
-  if (S.brain || S.busy) return;
+  if (awake() || S.busy) return;
   $('outA').textContent = e ? e.plain : 'Pick a skill.'; $('outB').textContent = e ? e.skilled : 'Pick a skill, or ask your own question.';
   $('whoA').textContent = 'recorded in the sealed exam'; $('whoB').textContent = e ? `${s.title} · recorded in the sealed exam` : 'nothing loaded yet';
   if (e) $('ask').value = e.question;
 }
-function toggle(id) { if (S.on.has(id)) S.on.delete(id); else { if (!S.brain) S.on.clear(); S.on.add(id); } shelf(); recorded(); }
+const awake = () => !!S.brain && S.brain.spec === BRAIN;   // the studio's own AI is here: the law desk's does not count
+function toggle(id) { if (S.on.has(id)) S.on.delete(id); else { if (!awake()) S.on.clear(); S.on.add(id); } shelf(); recorded(); }
 function addSkill(u, note, what) {
   if (u.model !== BRAIN.name || u.vector.length !== BRAIN.d || u.layer >= BRAIN.layers) return `${u.name} was made for a different AI.`;
   const id = `own-${S.shelf.length}`;
@@ -56,7 +61,11 @@ function addSkill(u, note, what) {
 
 // ---- the AI
 const say = (t, share) => { $('state').textContent = t; $('bar').hidden = share === undefined; $('barIn').style.width = `${Math.round((share || 0) * 100)}%`; };
-async function brain(tell = say) { if (!S.brain) S.brain = await MODEL.openBrain({ say: tell, bpe: BPE }); return S.brain; }
+async function brain(tell = say, spec = BRAIN) {   // one at a time: the skills use the small AI, the law desk the bigger one
+  if (S.brain && S.brain.spec !== spec) { const was = S.brain; S.brain = null; await was.close(); }
+  if (!S.brain) S.brain = await MODEL.openBrain({ say: tell, bpe: BPE, spec });
+  return S.brain;
+}
 function working(on) { S.busy = on; for (const id of ['go', 'learnIt', 'lawGo']) $(id).disabled = on; $('halt').disabled = !on; }
 // the words a question can use: each loaded skill's own list, and yours on top
 function words(use) { const mine = WORDS.read($('words').value); return mine.ok ? { ok: true, book: Object.assign({}, ...use.map((s) => s.words), mine.book) } : mine; }
@@ -134,13 +143,15 @@ async function make() {
 
 async function rejudge() {
   const out = $('rejudgeOut'); out.textContent = 'Fetching every answer.';
-  const [five, fiveQ, book, now, asked, last, lastQ, exam, Q, small, large, copy] = await Promise.all(['data/exam-5.json', 'data/questions-5.json', 'data/words-5.json', 'data/exam-4.json', 'data/questions-4.json', 'data/exam-3.json', 'data/questions-3.json', 'data/exam-2.json', 'data/questions-2.json', 'data/run-small.json', 'data/run-large.json', 'data/run-copy.json'].map(getJSON));
-  if (!five || !fiveQ || !book || !now || !asked || !last || !lastQ || !exam || !Q || !small || !large || !copy) { out.textContent = 'The recorded exams would not load.'; return; }
-  const v = [...ROUND5.verdicts(five, fiveQ, book), ...ROUND4.verdicts(now, asked), ...ROUND3.verdicts(last, lastQ), ...ROUND.verdicts(exam, Q), ...CLAIMS.verdicts({ small, large }), COPY.verdict(copy)], same = JSON.stringify(v) === JSON.stringify(S.results && S.results.verdicts), n = [five, now, last, exam, small, large, copy].reduce((a, r) => a + r.answers.length + (r.sums || []).length + (r.own || []).length, 0);
+  const [six, sixQ, broken, five, fiveQ, book, now, asked, last, lastQ, exam, Q, small, large, copy] = await Promise.all(['data/exam-6.json', 'data/questions-6.json', 'data/broken-6.json', 'data/exam-5.json', 'data/questions-5.json', 'data/words-5.json', 'data/exam-4.json', 'data/questions-4.json', 'data/exam-3.json', 'data/questions-3.json', 'data/exam-2.json', 'data/questions-2.json', 'data/run-small.json', 'data/run-large.json', 'data/run-copy.json'].map(getJSON));
+  if (!six || !sixQ || !broken || !five || !fiveQ || !book || !now || !asked || !last || !lastQ || !exam || !Q || !small || !large || !copy) { out.textContent = 'The recorded exams would not load.'; return; }
+  const v = [...ROUND6.verdicts(six, sixQ, broken), ...ROUND5.verdicts(five, fiveQ, book), ...ROUND4.verdicts(now, asked), ...ROUND3.verdicts(last, lastQ), ...ROUND.verdicts(exam, Q), ...CLAIMS.verdicts({ small, large }), COPY.verdict(copy)], same = JSON.stringify(v) === JSON.stringify(S.results && S.results.verdicts), n = [five, now, last, exam, small, large, copy].reduce((a, r) => a + r.answers.length + (r.sums || []).length + (r.own || []).length, Object.values(six.texts).flat().filter(Boolean).length);
   out.innerHTML = `<span class="pass">${n.toLocaleString('en-GB')} answers marked here.</span> ${v.map((c) => `${c.id} ${c.pass === true ? 'pass' : c.pass === false ? 'FAIL' : 'pending'}`).join(', ')}. ${same ? 'The same as the page says.' : 'NOT the same as the page says.'}`;
 }
 
+const num = (id) => ($(id).value.trim() === '' ? NaN : Number($(id).value));
 function saving() {
+  const h = WORTH.hours({ clauses: num('tClauses'), write: num('tWrite'), read: num('tRead'), hour: num('tHour') }); $('timeOut').textContent = h.ok ? `${Math.round(h.year).toLocaleString('en-GB')} hours a year back${h.money ? `: ${Math.round(h.money).toLocaleString('en-GB')} a year at what an hour costs you` : ''}, over 48 working weeks.` : h.why;
   const n = (id) => ($(id).value.trim() === '' ? NaN : Number($(id).value)), mb = (b) => (b >= 1e9 ? `${(b / 1e9).toFixed(1)} GB` : `${Math.round(b / 1e6)} MB`), whole = (x) => Math.round(x).toLocaleString('en-GB');
   const w = WORTH.worth({ voices: n('wVoices'), questions: n('wAsks'), tokens: n('wTokens'), price: n('wRate') }, { model: BRAIN.bytes, skill: S.shelf.length ? S.shelf[0].bytes : 0 });
   $('worthOut').textContent = w.ok ? `${whole(w.yearTokens)} tokens of instructions a year that no longer need sending${w.yearMoney ? `: ${whole(w.yearMoney)} a year at what you pay` : ''}. Every voice trained into its own copy of this AI: ${mb(w.copies)}. One AI and the files: ${mb(w.files)}. A file is ${whole(w.times)} times smaller than a copy.` : w.why;
@@ -156,7 +167,7 @@ const ready = (async () => {
   render(); shelf(); recorded(); examples();
   $('shelf').addEventListener('click', (e) => { const b = e.target.closest('.cart'); if (b && !S.busy) { toggle(b.dataset.id); const again = $('shelf').querySelector(`[data-id="${b.dataset.id}"]`); if (again) again.focus(); } });
   $('loud').addEventListener('input', () => { $('loudOut').textContent = `${$('loud').value}%`; });
-  for (const id of ['wVoices', 'wAsks', 'wTokens', 'wRate']) $(id).addEventListener('input', saving);
+  for (const id of ['tClauses', 'tWrite', 'tRead', 'tHour', 'wVoices', 'wAsks', 'wTokens', 'wRate']) $(id).addEventListener('input', saving);
   saving();
   $('go').addEventListener('click', ask);
   $('ask').addEventListener('keydown', (e) => { if (e.key === 'Enter') ask(); });

@@ -19,8 +19,8 @@ export const NAME = 'Qwen2.5-0.5B-Instruct';
 export const holds = (r) => r.on - r.base >= BARS.lift && r.on - r.random >= BARS.overRandom;
 const share = (a, b) => Math.round((100 * a) / b);
 
-// the sixth round: what the page shows of it. three = the clauses shown before the AI is here, picked by number and not by how well they came out
-export const SHOWN = [36, 0, 44];
+// the sixth round: what the page shows of it. the clauses shown before the AI is here are two we picked: one rewritten in all three voices, one where plain English is only the names swapped
+export const SHOWN = [67, 0];
 export function law(run, questions, broken) {
   const m = marks6(run, questions), c = checker(broken), N = questions.clauses.length, sum = (k) => m.reduce((a, r) => a + r[k], 0), low = (k) => Math.min(...m.map((r) => r[k]));
   const tries = m.map((r) => { const a = told(run, questions, r.mode).filter((x) => x.out.by === 'ai').map((x) => x.out.tries).sort((x, y) => x - y); return { mode: r.mode, once: a.filter((x) => x === 1).length, middle: a[Math.floor(a.length / 2)] ?? 0 }; });

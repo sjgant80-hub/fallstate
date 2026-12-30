@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>FallState · teach a frozen AI a new skill with a small file</title>
-<meta name="description" content="Load a skill into a frozen AI the way you load a file. A few kilobytes, no weight changed, running in your own browser. Make your own from a few answers.">
+<title>FallState · one contract clause, three voices, nothing moved</title>
+<meta name="description" content="Paste a contract clause. Get a client letter, a partner note and plain English, each checked against the clause, with the new words lit. It runs in your own browser.">
 <meta name="theme-color" content="#02070c">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
@@ -32,13 +32,13 @@
 </head>
 <body>
 <header class="hero" id="top">
-  <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. Each lit face is a claim from rounds 2 to 5: cyan when it passed, red when it failed."></canvas>
+  <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. Thirty of them are claims from rounds 3 to 6: cyan when it passed, red when it failed."></canvas>
   <div class="hero-shade"></div>
   <div class="wrap">
     <p class="eyebrow">AI Native Solutions · FallState</p>
-    <h1>Load a skill. <em>Change nothing.</em></h1>
-    <p class="sub">A skill for an AI is now a small file. Load it and the AI has it. Take it out and it is gone. The AI itself is never altered.</p>
-    <div class="cta"><a class="btn primary" href="#studio">Load a skill →</a><a class="btn ghost" href="#make">Make your own</a></div>
+    <h1>Say it your way. <em>See what moved.</em></h1>
+    <p class="sub">Paste a contract clause. Get a client letter, a partner note and plain English, each checked against the clause, with the new words lit before you sign.</p>
+    <div class="cta"><a class="btn primary" href="#law">Say a clause three ways →</a><a class="btn ghost" href="#make">Make your own voice</a></div>
   </div>
   <p class="facet" id="facet" aria-live="polite">Sealing now.</p>
 </header>
@@ -51,8 +51,8 @@
       <h3>1. Paste the clauses, one to a line</h3>
       <textarea id="lawText" rows="4" maxlength="40000" aria-label="The clauses, one to a line">3.2 If the Supplier fails to complete by that date the Customer may deduct liquidated damages of 0.5% of the price for each full week of delay.</textarea>
       <div class="row"><label for="lawA">Between the</label><input type="text" id="lawA" value="Supplier" maxlength="40"><label for="lawB">and the</label><input type="text" id="lawB" value="Customer" maxlength="40"><label for="lawYou">Our client</label><select id="lawYou"><option value="Supplier">Supplier</option><option value="Customer">Customer</option></select></div>
-      <div class="row"><button class="btn primary" type="button" id="lawGo">Say it three ways</button><button class="btn ghost" type="button" id="lawHalt" disabled>Stop</button></div>
-      <p class="hint" id="lawState" aria-live="polite">The first run brings the AI to this machine, once. Your clauses never leave it.</p>
+      <div class="row"><button class="btn primary" type="button" id="lawGo">Say it three ways</button><button class="btn ghost" type="button" id="lawHalt" disabled>Stop</button><span class="hint">Got a whole contract? <a href="https://sjgant80-hub.github.io/sovereign-law/">Sovereign Law</a> reads it and quotes the lines that matter.</span></div>
+      <p class="hint" id="lawState" aria-live="polite">The first run brings the AI to this machine: 1.2 GB, once. Your clauses never leave it.</p>
       <div class="bar" id="lawBar" hidden><i id="lawBarIn"></i></div>
       <h3>2. Read what it said, and what it held back</h3>
       <div id="lawOut">Nothing yet.</div>
@@ -66,8 +66,8 @@
 <section class="pad alt" id="studio">
   <div class="wrap">
     <p class="kline reveal">The studio</p>
-    <h2 class="claim reveal">Same AI, same question. <b>One file apart.</b></h2>
-    <div class="glass studio reveal" style="text-align:left">
+    <h2 class="claim reveal">Any question, any voice. <b>One file apart.</b></h2>
+    <details class="reveal" id="studioBox"><summary>Open the studio</summary><div class="in"><div class="glass studio" style="text-align:left">
       <h3>1. Pick skills off the shelf</h3>
       <div class="shelf" id="shelf" role="group" aria-label="Skills">Loading the shelf.</div>
       <div class="row"><label for="loud">How strong</label><input type="range" id="loud" min="0" max="150" value="100" step="5"><span class="mono" id="loudOut">100%</span>
@@ -82,7 +82,7 @@
         <div class="box"><h4>With the skill loaded</h4><div class="who" id="whoB">recorded in the sealed exam</div><div class="said" id="outB">Pick a skill.</div></div>
       </div>
       <div class="row" style="margin-top:12px"><button class="btn ghost" type="button" id="save">Save the answers</button><button class="btn ghost" type="button" id="saveSkill">Save the loaded skill</button><span class="hint" id="saved" aria-live="polite"></span></div>
-    </div>
+    </div></div></details>
   </div>
 </section>
 
@@ -102,16 +102,19 @@
 <section class="pad" id="result">
   <div class="wrap">
     <p class="kline reveal">The sealed exam</p>
-    <h2 class="claim reveal">100 questions it had never seen. <b>Asked once.</b></h2>
+    <h2 class="claim reveal">77 clauses it had never seen. <b>Three voices each.</b></h2>
     <div class="stats" id="receipts">Sealing now.</div>
-    <details class="reveal"><summary>Every skill, every control</summary><div class="in"><div class="scroll"><table class="marks" id="marks"></table></div>
-      <p>Each number is answers out of 100. An answer counts when it shows the skill, does not repeat itself, is about the question that was asked, and is not a refusal.</p>
-      <p>"Asked outright" is the same AI told to do it in plain words, with no file. "Trained the same way on plain answers" went through the same practice with nothing special to learn. "Stays with its first thought" is ruled by a bigger open AI that reads the thought and the reply.</p></div></details>
-    <details class="reveal"><summary>Can it still do its sums?</summary><div class="in"><div class="scroll"><table class="marks" id="sumMarks"></table></div>
-      <p>400 fresh word problems. 200 of them are of eight kinds written for this exam alone, about 64 things no practice held, so they cannot have been learned by heart.</p>
-      <p>"Said properly" means in the skill's manner, or its language, all the way through, and about the thing the question counts.</p></div></details>
-    <details class="reveal"><summary>Five rounds, side by side</summary><div class="in"><div class="scroll"><table class="marks" id="firstMarks"></table></div>
-      <p>Each round sat its own fresh exam. Round 2's sums are shown both ways: by its sealed rule, which read the last number in an answer, and by the fairer rule used ever since.</p></div></details>
+    <details class="reveal"><summary>Every voice, beside every rival</summary><div class="in"><div class="scroll"><table class="marks" id="lawMarks"></table></div>
+      <p>Each number is clauses out of 77. A rewrite counts when it is in its voice, no fact has moved, and it is more than the clause with the names swapped.</p>
+      <p>"Told how in words" is the same AI with no file, given instructions, three worked examples and the same nudge towards the clause's own words. The bigger AI, 7 billion numbers against 1.5, was told the same way.</p></div></details>
+    <details class="reveal"><summary>The checker's own exam</summary><div class="in"><p id="checkerNow">Sealing now.</p>
+      <p>We wrote 50 right sentences and broke each one twice by hand: a date, a sum, a "not", who must act, a condition dropped. The checker had never been run on them. What it missed was mostly plain words swapped, such as "direct debit" for "cheque".</p></div></details>
+    <details class="reveal"><summary>The five skills in the studio: round 5's exam</summary><div class="in"><div class="scroll"><table class="marks" id="marks"></table></div>
+      <p>Answers out of 100 fresh questions. An answer counts when it shows the skill, does not repeat itself, is about the question, and is not a refusal.</p>
+      <div class="scroll"><table class="marks" id="sumMarks"></table></div>
+      <p>400 fresh word problems, 200 of them of eight kinds written for that exam alone. "Said properly" means in the skill's manner or language all the way through, and about the thing the question counts.</p>
+      <div class="scroll"><table class="marks" id="firstMarks"></table></div>
+      <p>Each round sat its own fresh exam.</p></div></details>
   </div>
 </section>
 
@@ -121,41 +124,45 @@
     <h2 class="claim reveal">The pass marks were fixed <b>before the exam.</b></h2>
     <div class="stack reveal" id="claimStack">Sealing now.</div>
     <details class="reveal"><summary>The rounds before, kept as they fell</summary><div class="in"><div class="stack" id="firstStack">Sealing now.</div>
-      <p>U3 and U4 failed in round 4: Spanish and French used the wrong word for many things, and French lost three sums too many.</p><p>R3 and R4 failed in round 2: four skills of five cost the AI some of its sums. S6 failed in round 1: three skills of five held on the copy this page runs. Each round was built to fix the one before.</p></div></details>
+      <p>V4 failed in round 5: words around the thing counted slipped in Spanish, French and paint a picture. U3 and U4 failed in round 4: Spanish and French used the wrong word for many things, and French lost three sums too many.</p><p>R3 and R4 failed in round 2: four skills of five cost the AI some of its sums. S6 failed in round 1: three skills of five held on the copy this page runs.</p></div></details>
   </div>
 </section>
 
 <section class="pad" id="how">
   <div class="wrap">
     <p class="kline reveal">How it works</p>
-    <h2 class="claim reveal">Let it think first. <b>Then give it a voice.</b></h2>
-    <svg class="flow reveal" viewBox="0 0 900 250" role="img" aria-label="Your question goes in with the AI's own first thought beside it, through 24 layers. After one of them the skill file joins the state passing through, only while the AI writes. The answer comes out in the skill's voice. The layers themselves are locked.">
-      <g font-family="Hanken Grotesk, sans-serif" font-size="17" fill="#e9f2f6">
-        <rect x="6" y="92" width="150" height="62" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="81" y="118" text-anchor="middle">Your question</text><text x="81" y="141" text-anchor="middle" font-size="15" fill="#aebecb">+ its first thought</text>
-        <g fill="#081320" stroke="#6f8698"><rect x="215" y="62" width="46" height="122" rx="6"/><rect x="275" y="62" width="46" height="122" rx="6"/><rect x="335" y="62" width="46" height="122" rx="6"/><rect x="515" y="62" width="46" height="122" rx="6"/><rect x="575" y="62" width="46" height="122" rx="6"/><rect x="635" y="62" width="46" height="122" rx="6"/></g>
-        <circle cx="448" cy="123" r="27" fill="#0a1f24" stroke="#49e8c8" stroke-width="2"/><text x="448" y="130" text-anchor="middle" font-size="24" fill="#49e8c8">+</text>
-        <rect x="363" y="4" width="170" height="44" rx="10" fill="#0a1f24" stroke="#49e8c8"/><text x="448" y="32" text-anchor="middle" fill="#49e8c8">The skill file</text>
-        <rect x="744" y="92" width="150" height="62" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="819" y="129" text-anchor="middle">The answer</text>
-        <text x="298" y="216" text-anchor="middle" font-size="15" fill="#aebecb">layers, locked</text><text x="598" y="216" text-anchor="middle" font-size="15" fill="#aebecb">layers, locked</text>
+    <h2 class="claim reveal">Say it. Check it. <b>Or hold it back.</b></h2>
+    <svg class="flow reveal" viewBox="0 0 900 270" role="img" aria-label="Your clause goes into the locked AI with one voice file loaded. The rewrite goes to the checker, which compares every fact with the clause, and then to a second reading. If both pass, it is said. If either stops it, the AI tries again, eight times at most, and then the clause itself is given back.">
+      <g font-family="Hanken Grotesk, sans-serif" font-size="17">
+        <rect x="6" y="88" width="120" height="70" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="66" y="129" text-anchor="middle" fill="#e9f2f6">Your clause</text><rect x="176" y="88" width="150" height="70" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="251" y="118" text-anchor="middle" fill="#e9f2f6">The AI</text><text x="251" y="142" text-anchor="middle" font-size="15" fill="#aebecb">locked</text><rect x="376" y="88" width="150" height="70" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="451" y="118" text-anchor="middle" fill="#e9f2f6">The checker</text><text x="451" y="142" text-anchor="middle" font-size="15" fill="#aebecb">every fact</text><rect x="576" y="88" width="150" height="70" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="651" y="118" text-anchor="middle" fill="#e9f2f6">Read back</text><text x="651" y="142" text-anchor="middle" font-size="15" fill="#aebecb">same meaning?</text><rect x="776" y="88" width="118" height="70" rx="10" fill="#0a1f24" stroke="#49e8c8"/><text x="835" y="129" text-anchor="middle" fill="#49e8c8">Said</text>
+        <rect x="176" y="6" width="150" height="42" rx="10" fill="#0a1f24" stroke="#49e8c8"/><text x="251" y="33" text-anchor="middle" fill="#49e8c8">The voice file</text>
+        <text x="451" y="246" text-anchor="middle" font-size="15" fill="#aebecb">stopped? it is told what it lost, and tries again</text>
       </g>
-      <g stroke="#6f8698" stroke-width="2" fill="none"><path d="M156 123H213M381 123H419M477 123H513M681 123H742"/><path d="M448 48V94" stroke="#49e8c8"/></g>
+      <g stroke="#6f8698" stroke-width="2" fill="none"><path d="M126 123H174M326 123H374M526 123H574M726 123H774"/><path d="M251 48V86" stroke="#49e8c8"/><path d="M651 158V214H251V160" stroke="#e8c268" stroke-dasharray="6 5"/><path d="M451 158V214" stroke="#e8c268" stroke-dasharray="6 5"/></g>
     </svg>
     <div class="acts reveal">
-      <div class="act"><div class="num">1</div><h3>Think, file out</h3><p>The AI answers your question its own way first. Nothing is loaded, so nothing gets in the way of the thinking.</p></div>
-      <div class="act"><div class="num">2</div><h3>Speak, file in</h3><p>That thought goes beside your question, with the few words it needs from the skill's list. The reply comes out in its voice.</p></div>
-      <div class="act"><div class="num">3</div><h3>Nothing altered</h3><p>A skill is 896 numbers and a word list. The AI's own weights stay locked, and its fingerprint proves it.</p></div>
+      <div class="act"><div class="num">1</div><h3>One file, one voice</h3><p>The AI's mind has places for a letter, a note, plain talk. A small file moves it there. Its weights stay locked, and its fingerprint proves it.</p></div>
+      <div class="act"><div class="num">2</div><h3>Facts checked</h3><p>Dates, sums, limits, names, who must and who may, "not" and "unless": read in the clause, then looked for in the rewrite.</p></div>
+      <div class="act"><div class="num">3</div><h3>Read back, or held</h3><p>Then the AI reads both and a second file judges whether they mean the same. If not, it tries again. If nothing passes, you get your clause.</p></div>
     </div>
     <details class="reveal"><summary>The white paper: method, controls, and what we threw away</summary><div class="in">
-      <p><b>What went wrong before.</b> Round 1's files were pushed in at every word, even while the AI was reading, and most of its sums went. Round 2's files waited for it to write. All five held, but four still cost it sums.</p>
+      <p><b>The question.</b> A firm approves an answer once. Then it is written again for the client, for the partner, for a stranger, and each time a fact can slip. Can one approved clause be said three ways with none of them moved?</p>
+      <p><b>The files.</b> Three files of 1,536 numbers, each a place in the AI's own state. The prompt is the same for all three: it never names the voice. A bigger AI wrote practice rewrites, and only those that passed the checker went in.</p>
+      <p><b>The nudge.</b> While it writes, words from the clause weigh a little more until each has been said. It keeps the sums and the names in. The rival AI told in words gets the same nudge.</p>
+      <p><b>The tries.</b> Up to eight, in one fixed order, with no dice: on one machine, the same clause gives the same answer every time. After each miss the AI is told which pieces of the clause it lost.</p>
+      <p><b>What the first drafts taught us.</b> Two traps. Nudged hard, the AI only copied the clause with the names swapped, so a copy no longer counts as its work. And when we read 185 rewrites that had passed every rule, 34 had still changed the law.</p>
+      <p><b>The second reading.</b> Asked outright whether two sentences mean the same, this AI is a poor judge. But its state while it reads knows more than its answer says. A bigger AI marked <span id="readerMade">thousands of</span> practice rewrites, and those marks were folded into one more small file.</p>
+      <p><b>How good that file is.</b> Take one right and one wrong rewrite from the 280 we have marked by hand since: it puts the right one higher <span id="readerNow">—</span> times in 100. Asking the AI outright managed 69 on the first 185.</p>
+      <p><b>The bigger brain.</b> The studio's AI has half a billion numbers. It kept the law in only two rewrites of three, so the law desk runs one three times its size, in the same tab.</p>
+      <p><b>Two ways to act.</b> A push adds the same amount at every word. A balance point adds only what is missing: nothing, once the AI is already there. It is the damping idea from Gary W. Floyd's Guided Entropy Principle, and all three voices use it.</p>
+      <p><b>The lock.</b> The clauses, the rules, the files, the tries and the pass marks were sealed and published before the exam. The exam script refuses to open the questions if one sealed byte has changed.</p>
+      <p><b>The rounds before, for the skills in the studio.</b></p>
       <p><b>The cause.</b> A small AI cannot work something out and hold a manner in the same breath. Letting the file go early, or on numbers, did not help. Letting the AI think first did, at once.</p>
       <p><b>The practice.</b> A bigger open AI wrote answers in each manner. Only those that showed the skill, were on topic and were right went in. For sums, the answer had to say what the thought had found, not work it out again. Every weight stayed locked.</p>
-      <p><b>Clean practice.</b> Round 3's Spanish said "14 jours" because its teacher did. Round 4 has a bigger teacher, 40 kinds of sum, and one rule: an English word throws a Spanish or French answer out. Where the teacher kept missing the Spanish for pens, we wrote those by hand.</p>
       <p><b>Staying with the thought.</b> For open questions the teacher is now shown the AI's own first thought and asked to say that, in the manner, and no more. A judge then reads thought and reply side by side.</p>
-      <p><b>A right number on the wrong thing.</b> "Lucy has 11 toys" is no answer to how many coins. We threw such answers out of the practice for the skills that answer in English, gave paint a picture three times the practice, and made it a claim of its own.</p>
       <p><b>Your words.</b> This small AI does not know the Spanish for many things: asked for ducks, round 4 said cats. So a skill file now carries a list, <span class="mono">ducks = patos</span>, and the page puts the few words a question needs beside the thought.</p>
       <p><b>Learning to read the list.</b> In a third of round 5's new practice sums the list was wrong on purpose. The only way to be right was to read it. That is also why a list of your own works, with words the AI has never seen.</p>
       <p><b>Finishing the word.</b> The AI would start the right word and slip: "navres" for "navires". Once it has begun a listed word, the page now leans on the next letters until that word is finished.</p>
-      <p><b>Two ways to act.</b> A push adds the same amount at every word. A balance point adds only what is missing: nothing, once the AI is already there. It is the damping idea from Gary W. Floyd's Guided Entropy Principle. Both were tried for every skill, at two layers.</p>
       <p><b>The settings.</b> Layer, strength and way were chosen on 30 questions and 288 sums kept apart from the exam. Then everything was sealed, and the exam script refuses to open the questions if one sealed byte has changed.</p>
       <p><b>The exam.</b> 100 fresh questions and 400 fresh sums, asked once, of the exact copy this page runs. The AI is never told about the skill. An answer is on topic when the untouched AI finds it likelier after its own question than after four others.</p>
       <p><b>The controls.</b> For each skill: ten random files, each just as loud and given the same thought and words, and one file trained the same way on plain answers. Round 4's own files sat the same exam beside the new ones.</p>
@@ -168,36 +175,48 @@
   <div class="wrap">
     <p class="kline reveal">The blueprint</p>
     <h2 class="claim reveal">Small parts, <b>each one proven.</b></h2>
-    <div class="stack reveal">
-      <div class="srow"><div class="d">01</div><div class="nm"><b>The AI</b><span>Qwen2.5-0.5B, open weights, read straight from the published file. Your browser checks its fingerprint before it runs.</span></div></div>
+    <p class="sub2 reveal">A locked AI, three voice files, a checker with no AI in it, a second reading, and a signature. All of it runs in this tab.</p>
+    <details class="reveal"><summary>The seven parts</summary><div class="in"><div class="stack">
+      <div class="srow"><div class="d">01</div><div class="nm"><b>The AI</b><span>Qwen2.5, open weights, read straight from the published file: 1.5B for the law desk, 0.5B for the studio. Your browser checks its fingerprint before it runs.</span></div></div>
       <div class="srow"><div class="d">02</div><div class="nm"><b>The graph</b><span>A small file of ours that gives the AI one extra input: the skills, each in its own slot. With nothing loaded, every score it gives matches the published AI's exactly.</span></div></div>
       <div class="srow"><div class="d">03</div><div class="nm"><b>The skill file</b><span>The numbers, the word list, the layer, how it acts, the AI it was made for, and a checksum. A damaged file is refused.</span></div></div>
-      <div class="srow"><div class="d">04</div><div class="nm"><b>The address</b><span>Each skill folds to 12 bytes, one whole number. Asked in plain words, those 12 bytes found the right skill 16 times in 20.</span></div></div>
-      <div class="srow"><div class="d">05</div><div class="nm"><b>The judge</b><span>The rules that marked the exam, running here too. <!--G--> faults were planted in the code, one at a time, and the tests caught every one.</span></div></div>
-    </div>
+      <div class="srow"><div class="d">04</div><div class="nm"><b>The checker</b><span>Plain rules, no AI in them. They read the facts out of the clause and out of the rewrite, and stop those that are lost, added or turned round.</span></div></div>
+      <div class="srow"><div class="d">05</div><div class="nm"><b>The second reading</b><span>One more small file that reads the AI's own state for a changed meaning the rules cannot see.</span></div></div>
+      <div class="srow"><div class="d">06</div><div class="nm"><b>The signature</b><span>What you approve is signed on your machine with ML-DSA, the standard made to outlast quantum computers. Change one letter and the record is refused.</span></div></div>
+      <div class="srow"><div class="d">07</div><div class="nm"><b>The proof</b><span>The rules that marked the exam run here too. <!--G--> faults were planted in the code, one at a time, and the tests caught every one.</span></div></div>
+    </div></div></details>
     <details class="reveal" id="business"><summary>What it is worth to your business</summary><div class="in">
-      <p><b>Work out your saving.</b> The boxes hold an example. Type your own numbers over it.</p>
+      <p><b>Work out your saving.</b> Each box holds an example. Type your own numbers over it.</p>
+      <div class="sums"><label>Clauses you explain in a week<input type="number" min="0" id="tClauses" value="40"></label><label>Minutes to write one up<input type="number" min="0" id="tWrite" value="12"></label><label>Minutes to read one through<input type="number" min="0" id="tRead" value="2"></label><label>What an hour costs you<input type="number" min="0" step="any" id="tHour" value="0"></label></div>
+      <p id="timeOut" aria-live="polite">Working it out.</p>
+      <div class="scroll"><table class="marks ways"><tr><th>Where it sits beside our other tools</th><th>What you ask of it</th><th>What it will not do</th></tr>
+        <tr><td><a href="https://sjgant80-hub.github.io/sovereign-law/">Sovereign Law</a></td><td>Read this contract and find what matters</td><td>say a thing it cannot point to</td></tr>
+        <tr><td><a href="https://sjgant80-hub.github.io/privilege/">Privilege</a></td><td>What do our own files say?</td><td>answer without a quote</td></tr>
+        <tr><td><a href="https://sjgant80-hub.github.io/defensible-review/">Defensible Review</a></td><td>Go through every page and show your working</td><td>lose the reason for a decision</td></tr>
+        <tr><td><a href="https://sjgant80-hub.github.io/femto-cube/">Femto Cube</a></td><td>Which way should this one go?</td><td>write a word</td></tr>
+        <tr><td class="on">FallState</td><td class="on">Say this approved thing, for this reader</td><td class="on">sign anything for you</td></tr></table></div>
+      <p><b>Managing partner.</b> One approved clause serves the client, the file and the website. The wording is yours, signed, and kept as a file you own.</p>
+      <p><b>Finance.</b> There is no charge for each question, no seat to rent and no server. A voice is a file of a few kilobytes beside one AI on the machine you already have.</p>
+      <p><b>Operations.</b> Letters stop being written twice. Whoever sends one reads a finished draft beside its clause, with every new word lit.</p>
+      <p><b>Technology and security.</b> Nothing is uploaded: open the network panel and watch. The AI's fingerprint is checked before it runs. The voice files are numbers, never code.</p>
+      <p><b>Compliance and data protection.</b> Client material stays on the machine it is typed on. Each signed record holds the clause, the answer, the facts checked and the AI's fingerprint, and anyone can check it again on this page.</p>
+      <p><b>The teams.</b> Swap a letter for a note with one file. Write eight answers in your own house style above, and the studio makes that voice too.</p>
+      <p><b>The saving in instructions, for any desk.</b> A voice told in words is sent with every question. A voice in a file is not.</p>
       <div class="sums"><label>Voices you run<input type="number" min="0" id="wVoices" value="5"></label><label>Questions a day<input type="number" min="0" id="wAsks" value="1000"></label><label>Tokens of instructions sent with each<input type="number" min="0" id="wTokens" value="400"></label><label>What you pay per million tokens<input type="number" min="0" step="any" id="wRate" value="0"></label></div>
       <p id="worthOut" aria-live="polite">Working it out.</p>
       <div class="scroll"><table class="marks ways"><tr><th>Three ways to give an AI a voice</th><th>Tell it every time</th><th>Train it in</th><th>Load a file</th></tr>
         <tr><td>What each extra voice takes</td><td>its instructions, sent with every question</td><td>a training run and its own weights</td><td class="on">3 to 10 KB</td></tr>
         <tr><td>The approved AI stays as approved</td><td>yes</td><td>no, the weights change</td><td class="on">yes, same fingerprint</td></tr>
-        <tr><td>Switching voice</td><td>new instructions</td><td>load other weights</td><td class="on">swap one small file</td></tr>
-        <tr><td>Our exam, in 100: <span id="rowNames">sealing now</span></td><td id="askedRow">sealing now</td><td>not run</td><td class="on" id="fileRow">sealing now</td></tr></table></div>
-      <p><b>Chief executive.</b> Your house voice becomes a file you own. It moves with you, and no supplier can retire it.</p>
-      <p><b>Finance.</b> A new manner takes minutes on a laptop from eight answers, or a short practice run on one graphics card. There is no second copy of the AI to host.</p>
-      <p><b>Operations.</b> One AI, many desks. Support, legal and sales each load their own file, with their own names for things, and switch in an instant.</p>
-      <p><b>Technology and security.</b> The approved AI stays the approved AI: its fingerprint never changes. A skill file is numbers and a word list, never code, and can be read, signed and logged. A damaged one is refused.</p>
-      <p><b>The teams.</b> The person who knows how it should sound writes the examples. No engineer in the middle.</p>
-      <p><b>Data protection.</b> On this page the questions, the answers and the examples stay on the machine.</p>
-      <p><b>Rolling it out.</b> Pick one desk and one voice. Write eight answers. Make the file, run it beside the old way for a week, keep what wins.</p>
-      <p><b>Ownership and support.</b> The code is under the MIT licence: take it, run it inside your own walls, change it. Questions and faults are answered in the open, on the <a href="https://github.com/sjgant80-hub/fallstate/issues">project's page</a>.</p>
-      <p><b>The risks, answered.</b> The AI's own plain answer is always there beside the one in your voice, so any figure can be checked at a glance. A file fits the AI it was made from, so make it again when you change AI. A voice that does not take shows up in the exam, before a customer hears it.</p>
-      <p><b>The case for the board.</b> One approved AI, any number of voices, each a file you can hold, test, sign and withdraw.</p></div></details>
+        <tr><td>Letter, note, plain: right first time, of 77</td><td id="toldRow">sealing now</td><td>not run</td><td class="on" id="filesRow">sealing now</td></tr>
+        <tr><td>Studio, in 100: <span id="rowNames">sealing now</span></td><td id="askedRow">sealing now</td><td>not run</td><td class="on" id="fileRow">sealing now</td></tr></table></div>
+      <p><b>Rolling it out.</b> Take ten clauses you have already explained to clients. Run them here beside your own letters. Keep it for the kinds of clause where you would have signed what it wrote.</p>
+      <p><b>Ownership and support.</b> The code is under the MIT licence: run it inside your own walls, change it, keep it. Questions and faults are answered in the open, on the <a href="https://github.com/sjgant80-hub/fallstate/issues">project's page</a>.</p>
+      <p><b>The risks, answered.</b> A fact that moves: the checker and the second reading stop most, new words are lit, and a person reads it beside the clause before signing. In the exam 13 answers in 185 still needed that person. A tampered record: refused. A supplier that vanishes: the files are already yours.</p>
+      <p><b>The case for the board.</b> One approved AI on your own machines, any number of voices, and a signed record of what was said, from which clause, and who approved it.</p></div></details>
     <details class="reveal"><summary>About, and who to thank</summary><div class="in">
       <p>Powered by the Konomi architecture, created by Thomas Frumkin.</p>
       <p>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</p>
-      <p>Adding a difference of states to steer a language model is published research, by Turner and others (activation addition) and by Rimsky and others (contrastive activation addition). The AI is Qwen2.5 by the Qwen team, under the Apache 2.0 licence.</p></div></details>
+      <p>Adding a difference of states to steer a language model is published research, by Turner and others (activation addition) and by Rimsky and others (contrastive activation addition). The AI is Qwen2.5 by the Qwen team, under the Apache 2.0 licence. The signature is ML-DSA-44 from the noble library by Paul Miller, under the MIT licence.</p></div></details>
   </div>
 </section>
 
@@ -207,21 +226,20 @@
     <p class="sub2 reveal">Your browser fetches every recorded answer and marks the whole exam with the same rules.</p>
     <div class="glass reveal" style="text-align:left"><h3>Mark the exam in this tab</h3><div class="row"><button id="rejudge" class="btn primary" type="button">Mark it again</button></div><p class="out" id="rejudgeOut" aria-live="polite">Press the button.</p></div>
     <details class="honest reveal"><summary>What this does — and doesn't — claim</summary><div class="in">
-      <p><b>The skills hold and the sums stay.</b> <span id="sums">Sealing now.</span> Spanish costs the most.</p>
-      <p><b>The thinking is what brings the sums back.</b> Thinking first with no file at all gets <span id="twiceSums">—</span>. The skill then speaks from that thought.</p>
-      <p><b>The word list works.</b> For things no practice held, right answers in Spanish and French used the right word <span id="wordsNow">—</span> times. Round 4's files: <span id="wordsWas">—</span>. The list does much of that by itself: the AI asked outright, with the same list and no file, <span id="wordsAsked">—</span>.</p>
-      <p><b>The right word can come too soon.</b> In <span id="wordsEarly">—</span> it is not straight after its number, as in "El van lleva campanas 32 en total". The lean that gets a listed word said is the cause: in practice, with it off, this never happened. Round 6 leans less.</p>
+      <p><b>L4, L5 and L6 failed: the checker.</b> It stopped 75 of 100 broken sentences, lit 20 more, and held back six right ones in 50. It knows a list of facts, and an ordinary word outside that list can be swapped. Next, a word it does not know stops the answer.</p>
+      <p><b>L7 failed: 172 of 185 answers keep the law.</b> Nine of the 13 that do not are plain English. "Below £40,000" became "£40,000 or less"; "from collection until the sale" lost its start. Read the answer beside the clause before you sign.</p>
+      <p><b>L2 failed by one letter.</b> The bar was 24 rewritten in each voice, and letters reached 23. For 51 more letters you get your clause with the names swapped, and in two of those the swap itself went wrong.</p>
+      <p><b>A fault of ours, found and fixed.</b> The exam machine marks down a word that has already been used, as the AI's makers set it. Until round 6 this page left that out. With it in, first tries here match the exam's in 15 of 18, up from 6. The rest are near ties a graphics card can tip.</p>
+      <p><b>The practice clauses stayed practice.</b> We first wrote 77 clauses for this exam, then practised the checker on them. So they were moved out and 77 new ones were written.</p>
+      <p><b>Every answer said was read against its clause by a bigger AI, Claude</b>, one at a time, and marked 1 or 0. The marks are in the recorded exam, beside the words, for anyone to read again.</p>
+      <p><b>It says a clause. It does not judge one.</b> Whether the clause is fair, or what to do about it, is the lawyer's work.</p>
+      <p><b>The skills in the studio hold and the sums stay.</b> <span id="sums">Sealing now.</span> Thinking first with no file at all gets <span id="twiceSums">—</span>.</p>
+      <p><b>The word list works.</b> For things no practice held, right answers in Spanish and French used the right word <span id="wordsNow">—</span> times. Round 4's files: <span id="wordsWas">—</span>. The AI asked outright, with the same list and no file, <span id="wordsAsked">—</span>. In <span id="wordsEarly">—</span> it came too soon in the sentence.</p>
       <p><b>It takes your word for things.</b> Given a house word, one in four of them invented, right answers used it: <span id="ownNow">—</span>.</p>
-      <p><b>V4 failed on three skills.</b> Right sums said properly: <span id="properNow">—</span>. In Spanish and French the thing counted is right and the words around it slip: "el van", "le workshop". The list held only things you count. Round 6 lists the rest.</p>
-      <p><b>Our rule was also too hard on short answers.</b> It fails "Reza trouve 27 flèches", which is perfect French. The sealed marks stand. With that put right it would be <span id="fairNow">—</span>, and V4 would still fail.</p>
-      <p><b>Paint a picture got worse at one thing.</b> It speaks of cookies when the sum was about sweets. Round 4's file did that less. Straight talk and bullet points also show their skill a little less often than round 4's did in this exam.</p>
-      <p><b>A long reply can still wander.</b> The judge finds <span id="staysNow">—</span> in 100 replies that say only what the AI first thought. Bullet points and straight talk mostly stay. Spanish and French mostly drift, so read them beside the plain answer.</p>
-      <p><b>Some change is given the wrong way round.</b> Asked for change from 100 dollars, this AI can call the right amount a debt. With no file it does so <span id="backwards">—</span> times. Count every one as wrong and the skills still keep <span id="strict">—</span> in 100.</p>
-      <p><b>Round 2's marking rule was too hard.</b> It read the last number in an answer, so "120 eggs in 15 days" was marked as 15. Its sealed marks stand. The rule used since was sealed before round 3's exam.</p>
-      <p><b>A skill changes the manner, not the knowledge.</b> The AI on this page is a very small one, and it gets facts wrong with a skill or without one.</p>
-      <p><b>A skill file fits one AI.</b> Each AI needs its own, made from its own state.</p>
-      <p><b>It writes twice.</b> Once to think, once to speak. On this page you see both, so nothing is hidden and nothing extra is waited for.</p>
-      <p><b>Five rounds, five exams.</b> Rounds 2 to 5 were sat by the copy on this page: five skills, 100 questions, 400 sums. Round 1 was also sat by the 16-bit AI and by a bigger one from the same family.</p>
+      <p><b>V4 failed on three skills in round 5.</b> Right sums said properly: <span id="properNow">—</span>. Our rule was also too hard on short answers: with that put right it would be <span id="fairNow">—</span>, and V4 would still fail.</p>
+      <p><b>A long reply in the studio can wander.</b> The judge finds <span id="staysNow">—</span> in 100 replies that say only what the AI first thought. Spanish and French mostly drift, so read them beside the plain answer.</p>
+      <p><b>Some change is given the wrong way round.</b> Asked for change from 100 dollars, the small AI can call the right amount a debt. With no file it does so <span id="backwards">—</span> times. Count every one as wrong and the skills still keep <span id="strict">—</span> in 100.</p>
+      <p><b>A file fits one AI.</b> Each AI needs its own, made from its own state. A file changes the manner, not the knowledge.</p>
       <p><b>A failed claim stays.</b> It is kept on this page, in red.</p></div></details>
   </div>
 </section>

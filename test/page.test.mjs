@@ -36,3 +36,9 @@ test('the genome cell tells the seed\'s good run from its bad one', async () => 
   assert.equal(await judge(null), 'refused'); assert.equal(await inLane(seed.boundary.inLane), true); assert.equal(await inLane(seed.boundary.outOfLane), false);
   assert.ok(seed.purpose.length >= 20 && seed.purpose.length <= 400);
 });
+
+test('the page picks its words by the rule the exam machine used: a word already used counts for a little less', () => {
+  const brain = readFileSync(new URL('../page/brain.js', import.meta.url), 'utf8');
+  assert.match(brain, /const AGAIN = 1\.1;/); assert.match(brain, /heard = new Set\(asked\)/); assert.match(brain, /heard\.add\(best\)/);
+  assert.ok(brain.indexOf('of heard)') < brain.indexOf('if (lean) for'), 'the nudge comes after it, as in the exam');
+});
