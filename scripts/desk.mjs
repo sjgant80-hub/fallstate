@@ -10,7 +10,7 @@ const srv = createServer((q, r) => { const f = '.' + decodeURIComponent(q.url.sp
 await new Promise((ok) => srv.listen(0, '127.0.0.1', ok));
 const b = await openChrome({ width: 1200, height: 900 }), rows = [];
 try {
-  const p = await b.page(`http://127.0.0.1:${srv.address().port}/`); await p.sleep(2000);
+  const p = await b.page(`http://127.0.0.1:${srv.address().port}/desk.html`); await p.sleep(2000);
   if (existsSync('out/onnx15/onnx/model_q4f16.onnx')) await p.eval("window.__build.MODEL.BIG.from='/out/onnx15'");
   for (const i of pick) {
     const c = Q.clauses[i], set = (id, v) => p.eval(`(()=>{ const e=document.getElementById('${id}'); e.value=${JSON.stringify(v)}; e.dispatchEvent(new Event('input')); })()`), t0 = Date.now();

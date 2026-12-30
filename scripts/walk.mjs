@@ -1,4 +1,5 @@
-// walk.mjs: use the page the way a visitor does, in Google Chrome, headless, with a throwaway profile. Every button,
+// walk.mjs: use the law desk's page (desk.html) the way a visitor does. The shelf of jobs has its own walk, shelf.mjs.
+// It runs, in Google Chrome, headless, with a throwaway profile. Every button,
 // the real model, a skill made from typed answers, files saved and opened, a phone-sized screen, and no errors.
 //   node scripts/walk.mjs                     this folder, reading the weights from out/onnx when they are there
 //   node scripts/walk.mjs --url <live url>    the published page, which downloads the model as a visitor would
@@ -11,6 +12,7 @@ const T = { html: 'text/html; charset=utf-8', js: 'text/javascript', mjs: 'text/
 const srv = createServer((q, r) => { let f = '.' + decodeURIComponent(q.url.split('?')[0]); if (f.endsWith('/')) f += 'index.html'; if (!existsSync(f) || !statSync(f).isFile()) { r.writeHead(404); r.end(); return; } r.writeHead(200, { 'content-type': T[f.split('.').pop()] || 'application/octet-stream', 'content-length': statSync(f).size }); createReadStream(f).pipe(r); });
 let url = live, n = 0, bad = 0;
 if (!live) { await new Promise((ok) => srv.listen(0, '127.0.0.1', ok)); url = `http://127.0.0.1:${srv.address().port}/`; }
+url = new URL('desk.html', url).href;
 const ok = (name, pass, say = '') => { n += 1; if (!pass) bad += 1; console.log(`${pass ? '  ok ' : ' BAD '} ${name}${say ? ` · ${String(say).slice(0, 150).replace(/\n/g, ' / ')}` : ''}`); };
 mkdirSync('out/shots', { recursive: true });
 const b = await openChrome({ width: 1360, height: 900 });

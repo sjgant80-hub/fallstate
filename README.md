@@ -2,15 +2,22 @@
 
 # FallState
 
-Paste a contract clause and get it said three ways: to the client, to the partner, in plain English. Each is checked against the clause, and new words are lit.
-Underneath: load a skill into a frozen AI the way you load a file. A few kilobytes, no weight changed, running in your own browser.
-Make your own from a few answers written the way you want them.
+**Teach your AI a new job with a 5 KB file.** One small AI does five office jobs and runs on your own computer. Click in a cartridge and it changes jobs on the spot.
+
+| Right first time, of 300 | |
+| --- | --- |
+| **Ours, with a cartridge** | **201** |
+| An AI over four times its size, told in words | 178 |
+| The same small AI, told in words | 153 |
+
+Type what happened once. Get the customer reply, the complaint answer, the text, the board summary and the to-do list. Then open the law desk and get a contract clause said three ways.
 
 - **The page** is the product. The law desk: paste clauses, read three versions, sign and save the record. The studio: pick a skill, ask, save the answers; or write your own skill and keep the file.
 - **The claims** are in `CLAIMS.md` to `CLAIMS-7.md`, each sealed (`SEAL.json` to `SEAL-7.json`) before its exam. The recorded answers are in `data/exam-6.json` (round 6, the law desk), `data/exam-5.json` (round 5, the studio), `data/exam-4.json` (round 4), `data/exam-3.json` (round 3), `data/exam-2.json` (round 2) and `data/run-*.json` (round 1). `src/round6.mjs`, `src/round5.mjs`, `src/round4.mjs`, `src/round3.mjs`, `src/round2.mjs`, `src/claims.mjs` and `src/copy.mjs` mark them.
 - **Round 3.** One pass became two. The AI answers with the file out. That thought goes beside the question, and the reply is written with the file in. A skill is one list of 896 numbers, trained with every weight frozen, that acts only while the AI writes.
 - **Round 4.** The wiring stayed and the practice changed: a bigger teacher, 40 kinds of sum, no English in a Spanish or French answer, and replies to open questions written from the AI's own thought.
 - **Round 5.** A skill brings its own word list. The few words a question needs go beside the thought, and a listed word the AI has begun is finished as listed. Type your own pairs, `customers = guests`, and they are used and saved in the file.
+- **Round 7, the shelf of jobs.** Five of nine claims pass, on 60 fresh sets of notes sealed in `SEAL-8.json` and written down in `CLAIMS-8.md`. Every answer is in `data/exam-7.json`. J2: the to-do list got 39, the bar was 42. J5: 111 of 120 broken answers stopped, the bar was 114. J6: 13 of 40 right answers in a person's own words went through, the bar was 34. J7: 207 of 241 passing answers were true in every detail, the bar was 217. The cause of J6: the checker learned its words from the AI's answers, so a person's "booking", "order" or "Mon" looks new to it. That is round 8.
 - **Round 6.** One clause, three files, a 1.5B AI. `src/facts.mjs` checks the facts, `src/release.mjs` retries up to eight times, and `skills/law-reader.json` is a second reading from the AI's own state. If the AI's wording is not used, the clause is given with the names swapped, or held back.
 - **Round 6's result.** Three of eight claims pass. Of 77 fresh clauses: right first time in 109 of 231 with the files, 85 told in words, 95 for a 7B told in words. 185 answers were said, 102 written by the AI and 83 names swapped; 46 were held back. Read one by one against the clause, 172 of the 185 keep the law.
 - **Round 6's reds.** L2: letters rewritten 23, the bar was 24. L4: the checker stopped 75 of 100 broken sentences (bar 90). L5: 95 of 100 stopped or lit (bar 98). L6: 44 of 50 right sentences went through (bar 45). L7: 172 of 185 keep the law (bar 176). The cause of L4 to L7 is one: the checker knows a list of facts, and an ordinary word outside it can be swapped.

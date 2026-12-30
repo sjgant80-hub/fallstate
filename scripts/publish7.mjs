@@ -14,8 +14,8 @@ export function results(run, questions, stock, practice) {
   const m = marks(run, questions, stock), c = checker(questions, stock), sum = (k) => m.reduce((a, r) => a + r[k], 0), all = ORDER.length * questions.notes.length;
   return { verdicts: verdicts(run, questions, stock, questions), marks: m, checker: c, largest: run.largest, practice, reader: run.reader, receipts: [
     { was: `${sum('asked')}`, now: `${sum('first')}`, label: `right first time, of ${all}: the same AI told how in words, then with a cartridge` },
-    { was: `${c.broken}`, now: `${c.stopped}`, label: 'answers with one meaning broken, by an examiner that never saw the rules, and how many the checker stopped' },
-    { was: `${sum('usable')}`, now: `${sum('read')}`, label: 'answers that passed, and how many are true to the notes when each one is read' } ] };
+    { was: `${sum('big')}`, now: `${sum('first')}`, label: `right first time, of ${all}: an AI over four times the size told how in words, then ours with a cartridge` },
+    { was: `${sum('bareShape')}`, now: `${sum('shape')}`, label: `times it did the right job, of ${all}: no cartridge, then with one. Nobody tells it which job` } ] };
 }
 if (process.argv[1] && process.argv[1].endsWith('publish7.mjs')) {
   const from = process.argv[2] || 'out/pod7', Q = read('data/questions-7.json'), stock = read('data/words-7.json'), seal = createHash('sha256').update(readFileSync('SEAL-8.json')).digest('hex');

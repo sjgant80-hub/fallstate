@@ -2,33 +2,39 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { page, KERNELS, body } from '../scripts/make-page.mjs';
+import { page, PAGES, body } from '../scripts/make-page.mjs';
 import STANDARD from '../vendor/house/standard.mjs';
 import { judge, inLane } from '../genome/cell.mjs';
 
 const root = new URL('..', import.meta.url), ROOT = fileURLToPath(root).replace(/[\\/]$/, '');
 const read = (p) => readFileSync(new URL(p, root), 'utf8').split('\r\n').join('\n');
-const html = read('index.html'), seed = JSON.parse(read('seed.json'));
+const NAMES = Object.keys(PAGES), html = Object.fromEntries(NAMES.map((n) => [n, read(n)])), seed = JSON.parse(read('seed.json'));
 
-test('index.html is exactly the build of page/ and the kernels, baked from the recorded run', async () => {
-  assert.equal(html, await page(ROOT), 'run node scripts/make-page.mjs');
+test('each page is exactly the build of page/ and the kernels, baked from the recorded runs', async () => {
+  for (const n of NAMES) assert.ok(html[n] === await page(ROOT, n), `${n}: run node scripts/make-page.mjs`);
 });
 
 test('every kernel is inlined byte for byte', () => {
-  for (const [ns, file] of KERNELS) assert.ok(html.includes(`const ${ns} = (() => {\n${body(read(file), file).code}\n`), `${file} is not inlined as built`);
+  for (const n of NAMES) for (const [ns, file] of PAGES[n].kernels) assert.ok(html[n].includes(`const ${ns} = (() => {\n${body(read(file), file).code}\n`), `${file} is not inlined in ${n} as built`);
 });
 
-test('the page meets the house standard: the ship gate', () => {
-  const r = STANDARD.check(html);
-  assert.equal(r.pass, true, r.rules.filter((x) => !x.pass).map((x) => `${x.id} ${x.name}: ${x.why}`).join(' | '));
+test('each page meets the house standard: the ship gate', () => {
+  for (const n of NAMES) { const r = STANDARD.check(html[n]); assert.equal(r.pass, true, `${n}: ${r.rules.filter((x) => !x.pass).map((x) => `${x.id} ${x.name}: ${x.why}`).join(' | ')}`); }
 });
 
 test('nothing on the page is dead: every button is wired, every link on the page has somewhere to go', () => {
-  const template = read('page/template.html'), app = read('page/app.js') + read('page/law.js'), ids = [...template.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+  for (const n of NAMES) {
+  const template = read(PAGES[n].template), app = read(PAGES[n].app) + read('page/law.js'), ids = [...template.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
   for (const m of template.matchAll(/<button[^>]*\sid="([^"]+)"/g)) assert.ok(app.includes(`$('${m[1]}').addEventListener('click'`), `the button #${m[1]} does nothing`);
   for (const m of template.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(m[1]), `a link goes to #${m[1]}, which is not on the page`);
-  const visible = html.slice(html.indexOf('<body>'), html.indexOf('<script type="module">'));
-  for (const m of visible.matchAll(/href="([^"#][^"]*)"/g)) if (!/^https?:/.test(m[1])) assert.ok(existsSync(new URL(m[1], root)), `a link goes to ${m[1]}, which is not in the repository`);
+  const visible = html[n].slice(html[n].indexOf('<body>'), html[n].indexOf('<script type="module">'));
+  for (const m of visible.matchAll(/href="([^"#][^"]*)"/g)) if (!/^https?:/.test(m[1])) assert.ok(existsSync(new URL(m[1].split('#')[0], root)), `a link goes to ${m[1]}, which is not in the repository`);
+  }
+});
+
+test('a link to where the law desk used to be goes to where it is now', () => {
+  const ids = [...read('page/template.html').matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]), moved = /\^#\(\?:([a-z|]+)\)\$/.exec(read('page/shelf.js'))[1].split('|');
+  assert.ok(moved.includes('law')); for (const id of moved) assert.ok(ids.includes(id), id); for (const m of read('page/shelf.html').matchAll(/desk\.html#(\w+)/g)) assert.ok(ids.includes(m[1]), m[1]);
 });
 
 test('the genome cell tells the seed\'s good run from its bad one', async () => {

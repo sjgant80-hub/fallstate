@@ -6,7 +6,8 @@
 //   await brain.state(before, words)           the average state [layers × d] while it reads `words` after `before`
 //   await brain.look(question)                the state [layers × d] at the last place of the question, just before it would answer
 //   brain.close()                              give the graphics card its memory back
-//   await brain.answer(question, steer, { onText, limit, stop })   steer = what src/skill.mjs stack() makes, null for none
+//   await brain.answer(question, steer, { onText, limit, stop, only, again, begun })   steer = what src/skill.mjs stack() makes, null for none
+//       only = the words it can write (src/jobs.mjs fence); every other word is shut out. again = the repeat penalty, AGAIN when not said. begun = the start of its answer, to carry on from
 export const BRAIN = {
   name: 'Qwen2.5-0.5B-Instruct', layers: 24, d: 896, heads: 2, head: 64,
   from: 'https://huggingface.co/onnx-community/Qwen2.5-0.5B-Instruct/resolve/22942cb7d7ba4cc81bb4673549ca4d4614469b5e',
@@ -76,8 +77,8 @@ export async function openBrain({ say = () => {}, bpe, spec = BRAIN }) {
   const given = (s) => ({ steer: real(s.steer, [L, s.slots, spec.d]), level: real(s.level, [L, s.slots]), hold: real(s.hold, [L, s.slots]) });
   const still = () => given({ slots: 1, steer: new Float32Array(L * spec.d), level: new Float32Array(L), hold: new Float32Array(L) });
 
-  async function answer(question, steer, { onText = () => {}, limit = 160, stop = () => false, use = [], lean = null } = {}) {
-    const asked = words.encode(bpe.chat('You are a helpful assistant.', question)), made = [], spelt = use.map((w) => words.encode(` ${w}`)), t0 = performance.now(), skill = steer ? given(steer) : still(), heard = new Set(asked);
+  async function answer(question, steer, { onText = () => {}, limit = 160, stop = () => false, use = [], lean = null, only = null, again = AGAIN, begun = '' } = {}) {
+    const asked = words.encode(bpe.chat('You are a helpful assistant.', question) + begun), made = [], spelt = use.map((w) => words.encode(` ${w}`)), t0 = performance.now(), skill = steer ? given(steer) : still(), heard = new Set(asked), open = only && [...new Set([...only.flatMap((w) => [...words.encode(w), ...words.encode(` ${w}`)]), ...ends])];
     let ids = asked.slice(-1), past = none(), seen = 0;
     try {
       // it reads the question as it always would; the skills join in at the last place, where its first word comes from
@@ -85,10 +86,10 @@ export async function openBrain({ say = () => {}, bpe, spec = BRAIN }) {
       while (made.length < limit && !stop()) {
         const out = await session.run(feed(ids, seen, past, skill), wrote), row = out.logits.dims[2], all = out.logits.data, at = all.length - row;
         drop(past); past = next(out); seen += ids.length;
-        for (const i of heard) all[at + i] = all[at + i] > 0 ? all[at + i] / AGAIN : all[at + i] * AGAIN;
+        for (const i of heard) all[at + i] = all[at + i] > 0 ? all[at + i] / again : all[at + i] * again;
         if (lean) for (const [i, more] of lean(made, spelt)) all[at + i] += more;   // the listed words, begun or still to be said
-        let best = 0;
-        for (let i = 1; i < row; i++) if (all[at + i] > all[at + best]) best = i;
+        let best = open ? open[0] : 0;
+        if (open) { for (const i of open) if (all[at + i] > all[at + best]) best = i; } else for (let i = 1; i < row; i++) if (all[at + i] > all[at + best]) best = i;
         if (ends.has(best)) break;
         made.push(best); heard.add(best); ids = [best];
         onText(words.decode(made));

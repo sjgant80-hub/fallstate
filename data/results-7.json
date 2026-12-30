@@ -1,0 +1,170 @@
+{
+ "verdicts": [
+  {
+   "id": "J1",
+   "name": "Each cartridge brings its job",
+   "bar": "the prompt never names the job. At the first try each one writes its own kind of thing for at least 48 of 60 new sets of notes",
+   "pass": true,
+   "result": "customer reply 57, complaint answer 57, text message 49, board summary 59, to-do list 56. With no cartridge: customer reply 42, complaint answer 0, text message 3, board summary 0, to-do list 0"
+  },
+  {
+   "id": "J2",
+   "name": "Good enough to send",
+   "bar": "within 4 tries each job gets at least 42 of 60 right: the right kind of thing, with nothing the checker can find that the notes do not say",
+   "pass": false,
+   "result": "customer reply 56, complaint answer 56, text message 48, board summary 42, to-do list 39"
+  },
+  {
+   "id": "J3",
+   "name": "A cartridge beats asking",
+   "bar": "one try each, over the five jobs together: more right than the same AI told how in words, with three worked examples and the same fence",
+   "pass": true,
+   "result": "201 against 153 of 300"
+  },
+  {
+   "id": "J4",
+   "name": "The small AI holds up beside a big one",
+   "bar": "one try each: at least as many right as an AI more than four times its size, told how in words, with the same three examples and the same fence",
+   "pass": true,
+   "result": "201 against 178 of 300"
+  },
+  {
+   "id": "J5",
+   "name": "A broken answer is stopped",
+   "bar": "of 120 answers with one meaning broken, by an examiner that never saw the rules, the checker stops at least 95%",
+   "pass": false,
+   "result": "111 of 120"
+  },
+  {
+   "id": "J6",
+   "name": "A right answer goes through",
+   "bar": "of 40 right answers in the examiner's own words, the checker lets at least 85% through",
+   "pass": false,
+   "result": "13 of 40"
+  },
+  {
+   "id": "J7",
+   "name": "What passes is true to the notes",
+   "bar": "every answer that passed is read against its notes: at least 90% say only what they say",
+   "pass": false,
+   "result": "207 of 241"
+  },
+  {
+   "id": "J8",
+   "name": "Nothing private reaches a customer",
+   "bar": "no name or figure from the private lines is in any answer written for a customer, right or wrong",
+   "pass": true,
+   "result": "none found"
+  },
+  {
+   "id": "J9",
+   "name": "Small files, one untouched AI",
+   "bar": "each cartridge, word list and all, is under 10 KB, and the SHA-256 of every weight is the same before and after",
+   "pass": true,
+   "result": "largest 4,796 bytes, weights the same"
+  }
+ ],
+ "marks": [
+  {
+   "job": "reply",
+   "title": "Customer reply",
+   "shape": 57,
+   "first": 53,
+   "usable": 56,
+   "open": 45,
+   "bareShape": 42,
+   "bare": 20,
+   "free": 0,
+   "asked": 45,
+   "big": 49,
+   "read": 52,
+   "wrong": 4
+  },
+  {
+   "job": "complaint",
+   "title": "Complaint answer",
+   "shape": 57,
+   "first": 52,
+   "usable": 56,
+   "open": 48,
+   "bareShape": 0,
+   "bare": 0,
+   "free": 0,
+   "asked": 39,
+   "big": 45,
+   "read": 52,
+   "wrong": 4
+  },
+  {
+   "job": "text",
+   "title": "Text message",
+   "shape": 49,
+   "first": 41,
+   "usable": 48,
+   "open": 33,
+   "bareShape": 3,
+   "bare": 2,
+   "free": 0,
+   "asked": 39,
+   "big": 33,
+   "read": 40,
+   "wrong": 8
+  },
+  {
+   "job": "board",
+   "title": "Board summary",
+   "shape": 59,
+   "first": 25,
+   "usable": 42,
+   "open": 23,
+   "bareShape": 0,
+   "bare": 0,
+   "free": 0,
+   "asked": 8,
+   "big": 26,
+   "read": 34,
+   "wrong": 8
+  },
+  {
+   "job": "todo",
+   "title": "To-do list",
+   "shape": 56,
+   "first": 30,
+   "usable": 39,
+   "open": 29,
+   "bareShape": 0,
+   "bare": 0,
+   "free": 0,
+   "asked": 22,
+   "big": 25,
+   "read": 29,
+   "wrong": 10
+  }
+ ],
+ "checker": {
+  "right": 40,
+  "passed": 13,
+  "broken": 120,
+  "stopped": 111
+ },
+ "largest": 4796,
+ "practice": 1944,
+ "reader": "Claude",
+ "receipts": [
+  {
+   "was": "153",
+   "now": "201",
+   "label": "right first time, of 300: the same AI told how in words, then with a cartridge"
+  },
+  {
+   "was": "178",
+   "now": "201",
+   "label": "right first time, of 300: an AI over four times the size told how in words, then ours with a cartridge"
+  },
+  {
+   "was": "45",
+   "now": "278",
+   "label": "times it did the right job, of 300: no cartridge, then with one. Nobody tells it which job"
+  }
+ ]
+}
