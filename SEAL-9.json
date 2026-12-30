@@ -1,0 +1,29 @@
+{
+ "v": "fallstate-seal/1",
+ "note": "every file that can change a result, frozen before the sealed run",
+ "files": {
+  "src/facts.mjs": "3060be78c2ff5da3f5465799aceff5f5a44da80856f1ef66aacc32a261b85df8",
+  "src/truth.mjs": "16c253ae781f018420c702b39d9f6f2b4c7d0fb57c4759ee581a384534dc3909",
+  "src/jobs.mjs": "11d13f2830c1ae2d0c33151838118af8918ce6d45e546563dbad3ad1ce265dd6",
+  "src/modes.mjs": "370884e9e825b78257728fa1095d3cb25720161850d34399a326acff32d09639",
+  "src/release.mjs": "7e968843cb5538f89ef755c44109bcf2ea9aeb9d73c64f28c9ac330e0d5124a2",
+  "src/redline.mjs": "29fe5ea7f3825be9baf923fd2bab13e140eed670ef76319d577a0f70e668fe83",
+  "src/score3.mjs": "2fd2fdb3783b55c1ff4d8962a5fa536d80dbe2c4be7ea21a891ee037d947b731",
+  "src/habits.mjs": "9c91fce3b2fd43d9be259006b1e01350d3c434533392645dc1f68128e597e4fc",
+  "src/pulse.mjs": "54ea2421984186ba8335046dbbb1760ffff5edbcb051c4f05ffda617559aa574",
+  "src/wall.mjs": "80a34e63614d6a458642ee0924c2b2544c51c9ce79390f7ae42e9a34860518d3",
+  "src/clash.mjs": "55d307ffc1b0c1059387902cbb4bd2f18540d54c75c69d5e39e4c21c6c01b9cb",
+  "src/round8.mjs": "3a4db01cd6bcc819efea39aac7c3cbc0e14a8c4c663b8e10ecfa8b6f2eb7b229",
+  "CLAIMS-9.md": "a1f11bc3c3b9158175ca271016be6d87b594a0333fbd5b9cd9b82a5062e95386",
+  "tools/console8.py": "674b3d05be3d0b611a0c06b5a2f5fb86231222f95bd00a491fbacc3aee82614e",
+  "tools/judge8.mjs": "3e1b684210330b627c0054482ae781815065eea95be29c204714dfd2a0184d96",
+  "tools/jobs7.py": "4667214dec1ef06cbacbce66bb6423fa7143aab51f53d74411ddc0c7e3540683",
+  "tools/steer4.py": "532ec1c1cea1e3366f429a95b8228f4251235ab279d468947d5da95290a968c8",
+  "data/words-7.json": "6c959641c08f5b744efdfda4d57c8ba6c7c52e2b910171080e58046417f00aa9",
+  "data/files-6.json": "61ec689a301e599591181b8f2b0cf4b5d622cbe6a0bb5b52fa5f427a718847c4",
+  "data/files-7.json": "69fb6e7d193a13d087d596b70567d56251f937ed0d412b925df03c7eefdfa85d",
+  "data/files-8.json": "99cf3699db28f9c4b69c45c4e2b94a6907b511fb4de497dacd8d4adb70faa78e",
+  "data/graph-8.json": "32ab3169701524cdfd175cdb78b548a990eefc9087c8fbd451fa62b56ea00f8d",
+  "data/questions-8.json": "1123a2f017a30f6a0c00be889af2b08bac30e3d7d36165c569bc072f4fcc114c"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "repo": "sjgant80-hub/fifth-number",
+ "path": "src/cd.mjs",
+ "commit": "39ed783bfbeb26f841cc708d8f3801c69e69cfdb",
+ "note": "The number tower from the reals to the 32-part numbers. Vendored read-only, byte for byte; the hash is held by test/clash.test.mjs.",
+ "files": {
+  "cd.mjs": "09e55382e0a46bb8ac3179275017616c7266fc4cc53f70bacb5297d8dd80ff79"
+ }
+}
