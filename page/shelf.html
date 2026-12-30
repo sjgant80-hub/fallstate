@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>FallState · one AI, a shelf of jobs</title>
-<meta name="description" content="Type the facts once. One private AI in your browser writes the customer reply, the complaint answer, the text, the board summary and the to-do list. Each job is a small file.">
+<title>FallState · one AI, eight jobs at once</title>
+<meta name="description" content="Type the facts once. One private AI in your browser writes eight different jobs at the same time. Each job is a 5 KB file with a lane of its own.">
 <meta name="theme-color" content="#02070c">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
@@ -26,7 +26,8 @@
 .marks{width:100%;border-collapse:collapse;font-size:.92rem}.marks th,.marks td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line2)}.marks th:first-child,.marks td:first-child{text-align:left}.marks th{color:var(--muted);font-weight:500}.marks .on{color:var(--cyan)}.marks.ways th,.marks.ways td{text-align:left;vertical-align:top;padding-right:14px}
 .scroll{overflow-x:auto}.flow{width:100%;height:auto;margin:14px 0}.sums{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:12px 0}.sums label{display:flex;flex-direction:column;justify-content:space-between;gap:6px;font-size:.85rem;color:var(--soft)}.sums input{font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
 .next{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.next a{border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none}.next a:hover{border-color:var(--cyan)}.next b{display:block}.next span{color:var(--soft);font-size:.9rem}
-@media (max-width:980px){.shelf{grid-template-columns:repeat(4,minmax(0,1fr))}}@media (max-width:760px){.desk,.next{grid-template-columns:1fr}.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.cart[aria-pressed=true]{transform:none}}
+.lanes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}.lane{appearance:none;font:inherit;text-align:left;color:var(--ink);background:#04121a;border:1px solid var(--line);border-left:4px solid var(--hue);border-radius:10px;padding:12px 14px;cursor:pointer;display:flex;flex-direction:column;gap:8px;height:214px;overflow:hidden}.lane b{font-weight:600}.lane .said{flex:1;overflow:hidden;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.86rem;line-height:1.45;color:var(--soft)}.lane i{font:normal .72rem var(--mono);color:var(--hue)}.lane.on{border-color:var(--hue);background:#0a1f24}.lane.on .said{color:var(--ink)}.lane mark{background:#ffd9d2;color:#8a1c0c;border-radius:3px}.lane:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+@media (max-width:980px){.lanes{grid-template-columns:repeat(2,minmax(0,1fr))}.shelf{grid-template-columns:repeat(4,minmax(0,1fr))}}@media (max-width:760px){.lanes{grid-template-columns:1fr}.lane{height:auto;min-height:120px}.desk,.next{grid-template-columns:1fr}.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.cart[aria-pressed=true]{transform:none}}
 @media (prefers-reduced-motion:reduce){.cart{transition:none}}
 .wins{display:flex;flex-wrap:wrap;gap:14px 34px;margin-top:22px}.wins b{display:block;font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.1}.wins div:first-child b{color:var(--cyan,#5ee7ff)}.wins span{font-size:.92rem;opacity:.82}
 </style>
@@ -37,10 +38,10 @@
   <div class="hero-shade"></div>
   <div class="wrap">
     <p class="eyebrow">AI Native Solutions · FallState</p>
-    <h1>Teach your AI a new job <em>with a 5 KB file.</em></h1>
-    <p class="sub">One small AI, five office jobs. Click in a cartridge and it changes jobs on the spot. It runs on your own computer and beats an AI over four times its size.</p>
+    <h1>One AI. Eight jobs. <em>All at once.</em></h1>
+    <p class="sub">Each job is a 5 KB file. One small AI writes all eight answers side by side, on your own computer, and beats an AI over four times its size.</p>
     <p class="row" style="margin-top:20px"><a class="btn primary" href="#bench">Do a job now</a></p>
-    <div class="wins" id="wins" aria-live="polite"><div><b id="winFile">·</b><span>of 300 right first time, with cartridges</span></div><div><b id="winAsked">·</b><span>of 300, the same AI told in words</span></div><div><b id="winBig">·</b><span>of 300, an AI over four times its size</span></div></div>
+    <div class="wins" id="wins" aria-live="polite"><div><b id="winFast">·</b><span>sooner, eight jobs at once instead of one by one</span></div><div><b id="winFile">·</b><span>of 300 right first time, with cartridges</span></div><div><b id="winAsked">·</b><span>of 300, the same AI told in words</span></div><div><b id="winBig">·</b><span>of 300, an AI over four times its size</span></div></div>
   </div>
   <p class="facet" id="facet" aria-live="polite">Sealing now.</p>
 </header>
@@ -61,7 +62,7 @@
             <label for="cText">A contract clause</label><textarea id="cText" rows="4" maxlength="700"></textarea>
             <div class="names"><label for="cA">Between the<input type="text" id="cA" maxlength="40"></label><label for="cB">and the<input type="text" id="cB" maxlength="40"></label></div><label for="cYou">Our client<input type="text" id="cYou" maxlength="40"></label>
           </div>
-          <div class="row" style="margin-top:14px"><button class="btn primary" type="button" id="run">Do this job</button><button class="btn ghost" type="button" id="runAll">Do all of them</button><button class="btn ghost" type="button" id="halt" disabled>Stop</button><button class="btn ghost" type="button" id="other">Other notes</button></div>
+          <div class="row" style="margin-top:14px"><button class="btn primary" type="button" id="run">Do this job</button><button class="btn ghost" type="button" id="runAll">Do all eight at once</button><button class="btn ghost" type="button" id="halt" disabled>Stop</button><button class="btn ghost" type="button" id="other">Other notes</button></div>
           <p class="hint" id="state" aria-live="polite" style="margin-top:12px">The first run brings the AI to this machine: 1.2 GB, once. What you type never leaves it.</p>
           <div class="bar" id="bar" hidden><i id="barIn"></i></div>
         </div>
@@ -74,6 +75,7 @@
           <p class="hint" id="saved" aria-live="polite" style="margin-top:10px"></p>
         </div>
       </div>
+      <div class="lanes" id="lanes" role="group" aria-label="Eight lanes: what each cartridge wrote">Customer reply, complaint answer, text message, board summary, to-do list, client letter, partner note, plain English.</div>
     </div>
   </div>
 </section>
@@ -83,6 +85,9 @@
     <p class="kline reveal">The sealed exam</p>
     <h2 class="claim reveal">Sixty sets of notes it had never seen. <b>Five jobs each.</b></h2>
     <div class="stats" id="receipts">Sealing now.</div>
+    <h2 class="claim reveal" style="margin-top:44px">Eight cartridges, eight lanes. <b>One pass.</b></h2>
+    <div class="stats" id="laneReceipts">Sealing now.</div>
+    <details class="reveal"><summary>The eight-lane claims, written down before the exam</summary><div class="in"><div class="stack" id="laneStack">Sealing now.</div><p>Twelve fresh sets of notes and contract clauses, written by a separate AI that saw neither the code nor the checker. This page sat the exam itself, in Google Chrome, on a laptop's built-in graphics. The rival is this same page doing the same eight jobs one after another. Your browser works these marks out from <a href="data/exam-9.json">the recorded exam</a>.</p></div></details>
     <details class="reveal"><summary>Every job, beside every rival</summary><div class="in"><div class="scroll"><table class="marks" id="jobMarks"></table></div>
       <p>Each number is sets of notes out of 60. An answer counts when it is that kind of thing and the checker finds nothing in it that the notes do not say.</p>
       <p>"Told in words" is the same AI with no cartridge, given written instructions and three worked examples. The bigger AI, 7 billion numbers against 1.5, was told the same way. Both had the same word fence.</p></div></details>
@@ -105,14 +110,17 @@
     <div class="acts reveal">
       <div class="act"><div class="num">1</div><h3>A cartridge, not a copy</h3><p>Every way this AI can write is already a place in its mind. A cartridge holds one place. Load it, and the AI writes from there.</p></div>
       <div class="act"><div class="num">2</div><h3>Fenced to your notes</h3><p>While it writes, it can only pick words from your notes and the job's own short list. The names, sums and dates come from you.</p></div>
-      <div class="act"><div class="num">3</div><h3>Checked, or marked</h3><p>Figures, dates, who does what, done or still to do. Anything that differs from your notes is lit in red, with the reason.</p></div>
+      <div class="act"><div class="num">3</div><h3>A lane for every job</h3><p>Your notes are read once. Then all eight answers are written side by side, each lane holding its own cartridge. When one finishes, the next in line takes its place.</p></div>
+      <div class="act"><div class="num">4</div><h3>Checked, or marked</h3><p>Figures, dates, who does what, done or still to do. Anything that differs from your notes is lit in red, with the reason.</p></div>
     </div>
-    <details class="reveal"><summary>Start here: four steps</summary><div class="in"><p><b>1.</b> Type who the customer is, and the facts, one to a line. Short plain sentences work best.</p><p><b>2.</b> Put anything the customer must not see in the box marked for us only.</p><p><b>3.</b> Pick a cartridge and press Do this job, or do all of them. Use Complaint answer for a real complaint.</p><p><b>4.</b> Read it. Change any word you like: the checker reads your changes too. Then copy it, or save the lot.</p></div></details>
+    <details class="reveal"><summary>Start here: four steps</summary><div class="in"><p><b>1.</b> Type who the customer is, and the facts, one to a line. Short plain sentences work best.</p><p><b>2.</b> Put anything the customer must not see in the box marked for us only.</p><p><b>3.</b> Press Do all eight at once, and add a contract clause on a law cartridge for the last three. Or pick one cartridge and press Do this job. Use Complaint answer for a real complaint.</p><p><b>4.</b> Read it. Change any word you like: the checker reads your changes too. Then copy it, or save the lot.</p></div></details>
     <details class="reveal"><summary>The white paper: method, rivals, and what we threw away</summary><div class="in" id="paperText">
       <p><b>The question.</b> Can one small AI that never changes do many office jobs, each chosen by loading a small file, and do them better than being told how in words?</p>
       <p><b>The cartridges.</b> Each is 1,536 numbers: one place in the AI's own state, and how it is held there. The prompt is the same for every job and never names it. Every weight stayed locked while the numbers were practised.</p>
       <p><b>The practice.</b> A bigger open AI made up <span id="nPractice">thousands of</span> sets of office notes in 40 trades, then did each job from them. Only answers that passed the checker went in.</p>
       <p><b>The cause we went after.</b> Round 6's checker knew a list of facts, so a plain word outside the list could be swapped: "direct debit" became "cheque". This checker is the other way up. A word it cannot find in the notes, or in the job's own list, stops the answer.</p>
+      <p><b>The lanes.</b> Every lane is one answer, with its own cartridge, its own fence and its own second tries. What the questions share is read once and copied across on the graphics card. A lane that finishes is given to the next answer waiting, so none of them sits idle.</p>
+      <p><b>Neighbours change nothing.</b> A graphics chip rounds, so the order it adds in can turn a word that was a near tie. Here every question sits at the same place and is read in the same blocks of 32 words, every answer starts on the same line, and at least four rows run. Swap the other seven jobs and a lane's scores stay the same to the last digit.</p>
       <p><b>The fence.</b> The same list works while the AI writes. Words outside it are shut out before each one is picked. The rivals in the exam were given the same fence, so the comparison is about the cartridge.</p>
       <p><b>The private box.</b> A job for a customer is never given the private lines. It cannot leak what it was not told.</p>
       <p><b>A place can be held two ways.</b> A push adds the same amount at every word. A balance point adds only what is missing. The second is the damping idea in Gary W. Floyd's Guided Entropy Principle.</p>
@@ -147,7 +155,7 @@
       <p><b>The case for the board.</b> One approved AI, on your own machines, that takes on a new job for a few kilobytes and shows what it checked.</p></div></details>
     <details class="reveal"><summary>The blueprint: seven parts</summary><div class="in"><div class="stack">
       <div class="srow"><div class="d">01</div><div class="nm"><b>The AI</b><span>Qwen2.5-1.5B, open weights, read straight from the published file. Your browser checks its fingerprint before it runs.</span></div></div>
-      <div class="srow"><div class="d">02</div><div class="nm"><b>The graph</b><span>A small file of ours that gives the AI one extra input: the cartridge.</span></div></div>
+      <div class="srow"><div class="d">02</div><div class="nm"><b>The graph</b><span>A small file of ours that gives the AI eight lanes, and each lane its own cartridge. With one lane and nothing in it, every score is the published AI's, to the last digit.</span></div></div>
       <div class="srow"><div class="d">03</div><div class="nm"><b>The cartridge</b><span>The numbers, the layer, how they act, the job's word list and a checksum. A damaged one is refused.</span></div></div>
       <div class="srow"><div class="d">04</div><div class="nm"><b>The fence</b><span>Works out every word the job may use from your notes, and shuts out the rest while the AI writes.</span></div></div>
       <div class="srow"><div class="d">05</div><div class="nm"><b>The checker</b><span>Plain rules with no AI in them. The same ones marked the exam, and they read your own edits as you type.</span></div></div>

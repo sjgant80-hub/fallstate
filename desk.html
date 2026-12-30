@@ -338,7 +338,7 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
       <div class="srow"><div class="d">04</div><div class="nm"><b>The checker</b><span>Plain rules, no AI in them. They read the facts out of the clause and out of the rewrite, and stop those that are lost, added or turned round.</span></div></div>
       <div class="srow"><div class="d">05</div><div class="nm"><b>The second reading</b><span>One more small file that reads the AI's own state for a changed meaning the rules cannot see.</span></div></div>
       <div class="srow"><div class="d">06</div><div class="nm"><b>The signature</b><span>What you approve is signed on your machine with ML-DSA, the standard made to outlast quantum computers. Change one letter and the record is refused.</span></div></div>
-      <div class="srow"><div class="d">07</div><div class="nm"><b>The proof</b><span>The rules that marked the exam run here too. 1146 faults were planted in the code, one at a time, and the tests caught every one.</span></div></div>
+      <div class="srow"><div class="d">07</div><div class="nm"><b>The proof</b><span>The rules that marked the exam run here too. 1220 faults were planted in the code, one at a time, and the tests caught every one.</span></div></div>
     </div></div></details>
     <details class="reveal" id="business"><summary>What it is worth to your business</summary><div class="in">
       <p><b>Work out your saving.</b> Each box holds an example. Type your own numbers over it.</p>
@@ -1503,6 +1503,7 @@ const MODEL = (() => {
 //   const brain = await openBrain({ say, bpe, spec })   say(text, share) while it loads; spec = BRAIN, or BIG for the law desk
 //   await brain.state(before, words)           the average state [layers × d] while it reads `words` after `before`
 //   await brain.look(question)                the state [layers × d] at the last place of the question, just before it would answer
+//   await brain.ask(question, steer, { ...the same })      the same in a lane: up to eight at once, each with its own cartridge (BIG with LANES)
 //   brain.close()                              give the graphics card its memory back
 //   await brain.answer(question, steer, { onText, limit, stop, only, again, begun, order })   steer = what src/rack.mjs rack() or src/skill.mjs stack() makes, null for none
 //       only = the words it can write (src/jobs.mjs fence); every other word is shut out. again = the repeat penalty, AGAIN when not said. begun = the start of its answer, to carry on from
@@ -1513,6 +1514,7 @@ const BRAIN = {
   graph: 'vendor/model/steer.onnx',
   runtime: 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/',
 };
+const LANES = { lanes: true, graph: 'vendor/model/lanes-1.5B.onnx' };   // with BIG: eight answers at once
 const BIG = {
   name: 'Qwen2.5-1.5B-Instruct', layers: 28, d: 1536, heads: 2, head: 128,
   from: 'https://huggingface.co/onnx-community/Qwen2.5-1.5B-Instruct/resolve/d54957e3af1be04546436e874a60fe386041b244',
@@ -1544,7 +1546,7 @@ async function get(url, say, label, bytes) {
 }
 const hex = (b) => Array.from(new Uint8Array(b), (x) => x.toString(16).padStart(2, '0')).join('');
 
-async function openBrain({ say = () => {}, bpe, spec = BRAIN }) {
+async function openBrain({ say = () => {}, bpe, spec = BRAIN, lanes = null }) {   // lanes = src/lanes.mjs, for a graph that has them
   if (!navigator.gpu) throw new Error('This browser has no WebGPU. Chrome or another up to date browser on a computer has it.');
   const gpu = await navigator.gpu.requestAdapter();
   if (!gpu || !gpu.features.has('shader-f16')) throw new Error('This graphics card cannot run the model: it has no 16-bit maths.');
@@ -1565,7 +1567,8 @@ async function openBrain({ say = () => {}, bpe, spec = BRAIN }) {
   const ends = new Set([words.id('<|im_end|>'), words.id('<|endoftext|>')]);
   // the graph works out `state` only when it is fetched, so writing an answer never pays for it
   const wrote = ['logits', ...Object.keys(kept)];
-  const none = () => Object.fromEntries(Object.keys(kept).map((k) => [k.replace('present', 'past_key_values'), new ort.Tensor('float32', new Float32Array(0), [1, spec.heads, 0, spec.head])]));
+  let line = Promise.resolve(); const turn = (go) => { const r = line.then(async () => { const t = performance.now(); try { return await go(); } finally { tally.busy += performance.now() - t; } }); line = r.catch(() => {}); return r; };   // the model does one thing at a time, whoever asks
+  const none = (rows = 1) => Object.fromEntries(Object.keys(kept).map((k) => [k.replace('present', 'past_key_values'), new ort.Tensor('float32', new Float32Array(0), [rows, spec.heads, 0, spec.head])]));
   const next = (out) => Object.fromEntries(Object.keys(kept).map((k) => [k.replace('present', 'past_key_values'), out[k]]));
   const drop = (past) => { for (const t of Object.values(past)) if (t.dims[2] > 0) t.dispose(); };
   const ints = (a) => new ort.Tensor('int64', BigInt64Array.from(a, BigInt), [1, a.length]);
@@ -1573,25 +1576,32 @@ async function openBrain({ say = () => {}, bpe, spec = BRAIN }) {
   const feed = (ids, seen, past, skill) => ({ input_ids: ints(ids), attention_mask: ints(Array(seen + ids.length).fill(1)), position_ids: ints(ids.map((_, i) => seen + i)), ...skill, ...past });
   const L = spec.layers, real = (a, shape) => new ort.Tensor('float32', a, shape);
   const senses = session.inputNames.includes('sense');   // the larger graph is told what each push is measured by. A cartridge is measured by the way it pushes
-  const given = (s) => ({ steer: real(s.steer, [L, s.slots, spec.d]), level: real(s.level, [L, s.slots]), hold: real(s.hold, [L, s.slots]), ...(senses ? { sense: real(s.sense || s.steer, [L, s.slots, spec.d]) } : {}) });
+  // a graph with lanes is given the same numbers with one more side to them
+  const wide = lanes && session.inputNames.includes('sense') && spec.lanes, inLanes = (racks) => { const s = lanes.lanes(racks, L, spec.d); if (!s.ok) throw new Error(s.why); return { steer: real(s.steer, [L, s.lanes, s.slots, spec.d]), sense: real(s.sense, [L, s.lanes, s.slots, spec.d]), level: real(s.level, [L, s.lanes, 1, s.slots]), hold: real(s.hold, [L, s.lanes, 1, s.slots]) }; };
+  const given = (s) => (wide ? inLanes([s]) : { steer: real(s.steer, [L, s.slots, spec.d]), level: real(s.level, [L, s.slots]), hold: real(s.hold, [L, s.slots]), ...(senses ? { sense: real(s.sense || s.steer, [L, s.slots, spec.d]) } : {}) });
   const still = () => given({ slots: 1, steer: new Float32Array(L * spec.d), level: new Float32Array(L), hold: new Float32Array(L) });
 
   // order = { system, shown: [[question, answer], ...] }: standing orders somebody else gave the AI, for trying the firewall. null for none
   const told = (question, order) => { const [first, ...rest] = [...((order && order.shown) || []), [question]]; const turn = ([q, a]) => (a === undefined ? '' : `${a}<|im_end|>\n`), head = bpe.chat((order && order.system) || 'You are a helpful assistant.', first[0]) + turn(first), mark = '<|im_start|>user\n';
     return head + rest.map((r) => { const t = bpe.chat('', r[0]); return t.slice(t.indexOf(mark)) + turn(r); }).join(''); };
+  // the next word: the likeliest, once the words already heard count for less and the listed ones for more
+  function choose(all, at, row, { heard, again, lean, made, spelt, open }) {
+    for (const i of heard) all[at + i] = all[at + i] > 0 ? all[at + i] / again : all[at + i] * again;
+    if (lean) for (const [i, more] of lean(made, spelt)) all[at + i] += more;   // the listed words, begun or still to be said
+    let best = open ? open[0] : 0;
+    if (open) { for (const i of open) if (all[at + i] > all[at + best]) best = i; } else for (let i = 1; i < row; i++) if (all[at + i] > all[at + best]) best = i;
+    return best;
+  }
   async function answer(question, steer, { onText = () => {}, limit = 160, stop = () => false, use = [], lean = null, only = null, again = AGAIN, begun = '', order = null } = {}) {
     const asked = words.encode(told(question, order) + begun), made = [], spelt = use.map((w) => words.encode(` ${w}`)), t0 = performance.now(), skill = steer ? given(steer) : still(), heard = new Set(asked), open = only && [...new Set([...only.flatMap((w) => [...words.encode(w), ...words.encode(` ${w}`)]), ...ends])];
     let ids = asked.slice(-1), past = none(), seen = 0;
     try {
       // it reads the question as it always would; the skills join in at the last place, where its first word comes from
-      past = next(await session.run(feed(asked.slice(0, -1), 0, past, still()), wrote)); seen = asked.length - 1;
+      past = next(await turn(() => session.run(feed(asked.slice(0, -1), 0, past, still()), wrote))); seen = asked.length - 1;
       while (made.length < limit && !stop()) {
-        const out = await session.run(feed(ids, seen, past, skill), wrote), row = out.logits.dims[2], all = out.logits.data, at = all.length - row;
+        const out = await turn(() => session.run(feed(ids, seen, past, skill), wrote)), row = out.logits.dims[2], all = out.logits.data, at = all.length - row;
         drop(past); past = next(out); seen += ids.length;
-        for (const i of heard) all[at + i] = all[at + i] > 0 ? all[at + i] / again : all[at + i] * again;
-        if (lean) for (const [i, more] of lean(made, spelt)) all[at + i] += more;   // the listed words, begun or still to be said
-        let best = open ? open[0] : 0;
-        if (open) { for (const i of open) if (all[at + i] > all[at + best]) best = i; } else for (let i = 1; i < row; i++) if (all[at + i] > all[at + best]) best = i;
+        const best = choose(all, at, row, { heard, again, lean, made, spelt, open });
         if (ends.has(best)) break;
         made.push(best); heard.add(best); ids = [best];
         onText(words.decode(made));
@@ -1599,24 +1609,79 @@ async function openBrain({ say = () => {}, bpe, spec = BRAIN }) {
     } finally { drop(past); }
     return { text: words.decode(made), tokens: made.length, ms: Math.round(performance.now() - t0) };
   }
+  // what lanes remember, laid out again on the graphics card: parts = [{ past, rows }], those rows of each in turn, with empty places after them up to `places`.
+  // [0, 0, 0] makes three lanes from one, [0, 2] lets lane 1 go, two parts put a newcomer beside lanes that are already writing
+  function pick(parts, places) {
+    const gpu = ort.env.webgpu.device, move = gpu.createCommandEncoder(), out = {}, all = parts.reduce((n, p) => n + p.rows.length, 0);
+    for (const k of Object.keys(parts[0].past)) {
+      const line = places * spec.head * 4, b = gpu.createBuffer({ size: all * spec.heads * line, usage: GPUBufferUsage.STORAGE | GPUBufferUsage.COPY_SRC | GPUBufferUsage.COPY_DST }); let to = 0;
+      for (const { past, rows } of parts) { const t = past[k], has = t.dims[2] * spec.head * 4; for (const r of rows) for (let h = 0; h < spec.heads; h++, to++) move.copyBufferToBuffer(t.gpuBuffer, (r * spec.heads + h) * has, b, to * line, has); }
+      out[k] = ort.Tensor.fromGpuBuffer(b, { dataType: 'float32', dims: [all, spec.heads, places, spec.head], dispose: () => b.destroy() });
+    }
+    gpu.queue.submit([move.finish()]); return out;
+  }
+  // ---- the lanes: up to eight answers being written at once, each with its own cartridge. ask() is answer() with a lane: call it as often as you like
+  // and wait for each one. What new questions share is read once. When a lane is free the next one waiting takes it, and the others keep writing
+  const mem = Object.keys(kept), grid = (rows) => new ort.Tensor('int64', BigInt64Array.from(rows.flat(), BigInt), [rows.length, rows[0].length]), queue = [], tally = { steps: 0, words: 0, most: 0, busy: 0 }; let running = false;
+  function ask(question, steer, o = {}) {
+    if (!wide) return answer(question, steer, o);
+    const asked = words.encode(told(question, o.order) + (o.begun || '')), j = { limit: 160, again: AGAIN, onText: () => {}, stop: () => false, ...o, steer, asked, made: [], heard: new Set(asked), spelt: (o.use || []).map((w) => words.encode(` ${w}`)), open: o.only && [...new Set([...o.only.flatMap((w) => [...words.encode(w), ...words.encode(` ${w}`)]), ...ends])], t0: performance.now() };
+    return new Promise((yes, no) => { queue.push({ ...j, yes, no }); if (!running) { running = true; setTimeout(pump, 0); } });   // those asked in the same breath start together
+  }
+  async function pump() {
+    let on = [], seen = [], past = null, skill = null, floor = 0;   // on = the job in each row, null for a spare one that only keeps the count up
+    const load = () => { skill = inLanes(on.map((j) => (j && j.steer) || null)); };
+    try {
+      while (on.some(Boolean) || queue.length) {
+        const busy = on.filter(Boolean).length;
+        if (queue.length && busy < lanes.MOST && (!busy || seen[0].length % lanes.STEP === 0)) {
+          const fresh = queue.splice(0, lanes.MOST - busy), p = lanes.lay(fresh.map((j) => j.asked.slice(0, -1))); if (!p.ok) { for (const j of fresh) j.no(new Error(p.why)); continue; }
+          const held = busy ? lanes.stay(on.map(Boolean), floor - fresh.length) : []; if (!busy && past) { drop(past); past = null; }
+          on = [...held.map((i) => on[i]), ...fresh];
+          let more = null; const n = lanes.BLOCK, read = async (feeds, rows) => { const was = more || none(rows); more = next(await turn(() => session.run({ ...feeds, ...was }, mem))); drop(was); };
+          for (let k = 0; k < p.shared; k += n) await read({ input_ids: ints(fresh[0].asked.slice(k, k + n)), attention_mask: ints(Array(k + n).fill(1)), position_ids: ints(Array.from({ length: n }, (_, x) => k + x)), ...still() }, 1);
+          if (more && fresh.length > 1) { const one = more; more = pick([{ past: one, rows: fresh.map(() => 0) }], p.shared); drop(one); }
+          for (let k = 0; k < p.read - p.shared; k += n) await read({ input_ids: grid(p.ids.map((r) => r.slice(k, k + n))), attention_mask: grid(p.seen.map((r) => r.slice(0, p.shared + k + n))), position_ids: grid(p.at.map((r) => r.slice(k, k + n))), ...inLanes(fresh.map(() => null)) }, fresh.length);
+          const w = held.length ? lanes.join(held.map((i) => seen[i]), p.seen) : { wide: p.places, seen: p.seen }, was = past, born = more;
+          past = pick([...(held.length ? [{ past: was, rows: held }] : []), { past: born, rows: fresh.map((_, i) => i) }], w.wide); if (was) drop(was); drop(born); seen = w.seen;
+          if (on.length >= lanes.FLOOR) floor = lanes.FLOOR; load(); tally.most = Math.max(tally.most, on.filter(Boolean).length);
+        }
+        seen = seen.map((r) => [...r, 1]);
+        const out = await turn(() => session.run({ input_ids: grid(on.map((j) => [!j ? 0 : j.made.length ? j.made[j.made.length - 1] : j.asked[j.asked.length - 1]])), attention_mask: grid(seen), position_ids: grid(on.map((j) => [j ? j.asked.length - 1 + j.made.length : 0])), ...skill, ...past }, wrote)), row = out.logits.dims[2], every = out.logits.data;
+        drop(past); past = next(out); tally.steps += 1;
+        const going = on.map((j, i) => {
+          if (!j || j.stop()) return false; const best = choose(every, i * row, row, j); if (ends.has(best)) return false;
+          j.made.push(best); j.heard.add(best); tally.words += 1; j.onText(words.decode(j.made)); return j.made.length < j.limit;
+        });
+        const done = on.filter((j, i) => j && !going[i]);
+        if (done.length) {
+          on = on.map((j, i) => (going[i] ? j : null)); const rows = lanes.stay(going, floor);
+          if (rows.length < on.length) { const was = past; past = null; on = rows.map((i) => on[i]); seen = rows.map((i) => seen[i]); if (rows.length) past = pick([{ past: was, rows }], seen[0].length); drop(was); }
+          if (on.length) load();
+          for (const j of done) j.yes({ text: words.decode(j.made), tokens: j.made.length, ms: Math.round(performance.now() - j.t0) });
+          await new Promise((r) => setTimeout(r, 0));   // whoever was waiting reads its answer now, and may ask again
+        }
+      }
+    } catch (e) { for (const j of [...on.filter(Boolean), ...queue.splice(0)]) j.no(e); } finally { if (past) drop(past); running = false; }
+  }
   async function state(question, reply) {
     const a = words.encode(bpe.chat('You are a helpful assistant.', question)), b = words.encode(reply);
     if (b.length === 0) throw new Error('There are no words there to read.');
-    const first = await session.run(feed(a, 0, none(), still()), wrote), past = next(first);
-    try { return Float32Array.from((await session.run(feed(b, a.length, past, still()), ['state'])).state.data); } finally { drop(past); }
+    const first = await turn(() => session.run(feed(a, 0, none(), still()), wrote)), past = next(first);
+    try { return Float32Array.from((await turn(() => session.run(feed(b, a.length, past, still()), ['state']))).state.data); } finally { drop(past); }
   }
   async function look(question) {
-    const a = words.encode(bpe.chat('You are a helpful assistant.', question)), past = next(await session.run(feed(a.slice(0, -1), 0, none(), still()), wrote));
-    try { return Float32Array.from((await session.run(feed(a.slice(-1), a.length - 1, past, still()), ['state'])).state.data); } finally { drop(past); }
+    const a = words.encode(bpe.chat('You are a helpful assistant.', question)), past = next(await turn(() => session.run(feed(a.slice(0, -1), 0, none(), still()), wrote)));
+    try { return Float32Array.from((await turn(() => session.run(feed(a.slice(-1), a.length - 1, past, still()), ['state']))).state.data); } finally { drop(past); }
   }
   // a nudge towards words of a text, each until it has been written once: what tools/law6.py calls Lean. some = [[words, how hard], ...]
   function nudge(some) {
     const add = new Map(); for (const [text, by] of some) if (text && by) for (const i of new Set([...words.encode(text), ...words.encode(` ${text}`)])) add.set(i, (add.get(i) || 0) + by);
     return (made) => { const done = new Set(made); return [...add].filter(([i]) => !done.has(i)); };
   }
-  return { answer, state, look, nudge, sha, spec, close: () => session.release(), device: (gpu.info && (gpu.info.description || gpu.info.architecture || gpu.info.vendor)) || 'your graphics card' };
+  return { answer, ask, tally, state, look, nudge, sha, spec, close: () => session.release(), device: (gpu.info && (gpu.info.description || gpu.info.architecture || gpu.info.vendor)) || 'your graphics card' };
 }
-return { BRAIN, BIG, openBrain };
+return { BRAIN, LANES, BIG, openBrain };
 })();
 
 // src/facts.mjs, inlined byte for byte (imports read the scopes above; export removed)
@@ -2132,6 +2197,78 @@ function verdicts(run, questions, broken) {
 return { BARS, tries, answers, marks, checker, whole, CLAIMS, verdicts };
 })();
 
+// src/lanes.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const LANES = (() => {
+// lanes.mjs: several answers written at once by one AI, each with its own cartridge. Every answer has a lane. What the questions share is
+// read once; then each lane goes its own way, and nothing in one lane can reach another.
+//   lay(asks)                       → { ok, shared, read, places, ids, seen, at } | { ok: false, why }     asks = [[token, ...], ...], one to a lane
+//       every question is read in BLOCKs. shared = how many tokens, in whole BLOCKs, all of them start with: read once. read = the longest question in
+//       whole BLOCKs. ids[i] = lane i's rest, up to `read`, padded after its end; at[i] = the place number of each of them, 0 for padding. places = the
+//       same in whole ROOMs: where every lane starts to write. seen[i] = 1 for a real place and 0 for padding, over `places`
+//   lanes(racks, layers, d)         → { ok, lanes, slots, steer, sense, level, hold } | { ok: false, why }     racks = one from src/rack.mjs or
+//       src/skill.mjs for each lane, or null for a lane with nothing in. steer, sense [layers × lanes × slots × d], level, hold [layers × lanes × 1 × slots]
+//   stay(live, floor)               → which rows go on, by number: every live one, and finished ones as spares while there are fewer than `floor`
+//   join(seen, fresh)               → { wide, seen } | null     lanes already writing, and newcomers, as one: everything stays where it is and the
+//       padding goes after it. null while the lanes writing are between two STEPs: a few words later they are not
+//   relay(n, run, waves)            → the tries made, in order, up to the first good one. run(k, before, beaten) makes try k and gives { ok, ... }, or null to
+//       stop altogether. waves = how many tries go together each time: [1, 3, 4] tries once, then three at once in the empty lanes, then four. None: one
+//       after another. `before` is the last try of the wave before, null at first. beaten() turns true when an earlier try of the same wave was good
+// Why the places and the BLOCKs are fixed: a graphics chip rounds, so where a reading is cut, and the order it adds in, can turn a word that was a near
+// tie. Here a question sits at place 0 and is cut in the same spots whoever is beside it, its answer starts at the end of the ROOM, and no fewer than FLOOR rows run
+// once that many have. So a lane is added up in one order, whatever its neighbours do.
+// Pure and total, but for relay, which waits for what it is given to run.
+const MOST = 8;   // lanes at once: a full shelf
+const BLOCK = 32;
+const ROOM = 256;
+const STEP = 4;    // the chip adds in fours
+const FLOOR = 4;   // and changes its way of working under four rows
+const no = (why) => ({ ok: false, why }), dict = (x) => (x !== null && typeof x === 'object' ? x : {}), count = (x) => Number.isInteger(x) && x > 0, f32 = (x, n) => x instanceof Float32Array && x.length === n;
+function lay(asks) {
+  if (!Array.isArray(asks) || !asks.length) return no('there is nothing to write');
+  if (asks.length > MOST) return no(`${MOST} at once is the most`);
+  if (!asks.every((a) => Array.isArray(a) && a.length && a.every((t) => Number.isInteger(t) && t >= 0))) return no('a question is empty');
+  const first = asks[0], longest = Math.max(...asks.map((a) => a.length)), split = first.findIndex((t, i) => asks.some((a) => a[i] !== t)), same = split < 0 ? first.length : split;
+  const shared = Math.floor(same / BLOCK) * BLOCK, read = Math.ceil(longest / BLOCK) * BLOCK, places = Math.ceil(longest / ROOM) * ROOM, over = (n, f) => asks.map((a) => Array.from({ length: n }, (_, k) => (k < a.length ? f(a, k) : 0)));
+  return { ok: true, shared, read, places, ids: over(read, (a, k) => a[k]).map((r) => r.slice(shared)), seen: over(places, () => 1), at: over(read, (_, k) => k).map((r) => r.slice(shared)) };
+}
+function lanes(racks, layers, d) {
+  if (!count(layers) || !count(d)) return no('there is no model to load');
+  if (!Array.isArray(racks) || !racks.length) return no('there is nothing to write');
+  if (racks.length > MOST) return no(`${MOST} at once is the most`);
+  const R = racks.map((r) => (r === null ? null : dict(r))), n = R.length, whole = (r) => count(r.slots) && f32(r.steer, layers * r.slots * d) && f32(r.sense ?? r.steer, layers * r.slots * d) && f32(r.level, layers * r.slots) && f32(r.hold, layers * r.slots);
+  if (!R.every((r) => r === null || whole(r))) return no('a cartridge was made for a different model');
+  const slots = Math.max(1, ...R.map((r) => (r ? r.slots : 1))), out = { ok: true, lanes: n, slots, steer: new Float32Array(layers * n * slots * d), sense: new Float32Array(layers * n * slots * d), level: new Float32Array(layers * n * slots), hold: new Float32Array(layers * n * slots) };
+  R.forEach((r, i) => { if (r) for (const l of Array(layers).keys()) {
+    const from = l * r.slots, to = (l * n + i) * slots, cut = (a, w) => a.subarray(from * w, (from + r.slots) * w);
+    out.steer.set(cut(r.steer, d), to * d); out.sense.set(cut(r.sense ?? r.steer, d), to * d); out.level.set(cut(r.level, 1), to); out.hold.set(cut(r.hold, 1), to);
+  } });
+  return out;
+}
+function stay(live, floor = 0) {
+  if (!Array.isArray(live)) return [];
+  let spare = floor - live.filter(Boolean).length;
+  return live.flatMap((on, i) => (on || spare-- > 0 ? [i] : []));
+}
+function join(seen, fresh) {
+  const grid = (g) => Array.isArray(g) && g.length > 0 && g.every((r) => Array.isArray(r) && r.length === g[0].length && r.length % STEP === 0);
+  if (!grid(seen) || !grid(fresh)) return null;
+  const wide = Math.max(seen[0].length, fresh[0].length);
+  return { wide, seen: [...seen, ...fresh].map((r) => [...r, ...Array(wide - r.length).fill(0)]) };
+}
+async function relay(n, run, waves = []) {
+  const made = [];
+  for (const size of [...waves, ...Array(n).fill(1)]) {
+    const at = made.length, before = at ? made[at - 1] : null, wave = Array.from({ length: Math.min(size, n - at) }, (_, i) => at + i); let best = n;
+    if (!wave.length) break;
+    const got = await Promise.all(wave.map(async (k) => { const r = await run(k, before, () => k > best); if (r && r.ok) best = Math.min(best, k); return r; })), end = got.findIndex((r) => !r || r.ok);
+    if (end < 0) { made.push(...got); continue; }
+    return [...made, ...got.slice(0, end + 1).filter(Boolean)];
+  }
+  return made;
+}
+return { MOST, BLOCK, ROOM, STEP, FLOOR, lay, lanes, stay, join, relay };
+})();
+
 // page/law.js, inlined byte for byte (imports read the scopes above; export removed)
 const LAWDESK = (() => {
 // law.js: one checked clause, said three ways, each checked against it. Part of the page's own script: app.js
@@ -2139,18 +2276,18 @@ const LAWDESK = (() => {
 const TITLES = { letter: ['To the client', 'a letter'], note: ['To the partner', 'a note'], plain: ['For anyone', 'plain English'] };
 const KEY = 'fallstate-approver-1', HANDED = 'fallstate-clauses-1';
 // one clause, one voice: its tries, each checked, and each passing one read back, until one is said or none is left
-async function rewrite({ ai, spec, s, reader, m, clause, parties, you, stop, onText }) {
-  const tries = [], own = VOICES.own(m, clause, you), bones = RELEASE.bones(m, clause, parties, you); let out = null, told = '';
-  for (const [e, whole, few] of RELEASE.PLAN) {
-    const st = SKILL.stack([{ name: s.name, layer: s.layer, rule: s.rule, vector: s.vector, strength: e }], spec.d, spec.layers), a = await ai.answer(VOICES.ask(clause, you) + told, st, { limit: 120, lean: ai.nudge([[own, whole], [bones, few]]), stop, onText });
-    if (stop()) break;
+async function rewrite({ ai, spec, s, reader, m, clause, parties, you, stop, onText, show = () => onText, waves }) {
+  const own = VOICES.own(m, clause, you), bones = RELEASE.bones(m, clause, parties, you);
+  const made = await LANES.relay(RELEASE.PLAN.length, async (k, before, beaten) => {
+    const [e, whole, few] = RELEASE.PLAN[k], say = show(k + 1), done = () => stop() || beaten();
+    const st = SKILL.stack([{ name: s.name, layer: s.layer, rule: s.rule, vector: s.vector, strength: e }], spec.d, spec.layers), a = await ai.answer(VOICES.ask(clause, you) + (before ? before.told : ''), st, { limit: 120, lean: ai.nudge([[own, whole], [bones, few]]), stop: done, onText: say });
+    if (stop()) return null;
     const j = RELEASE.judge(m, clause, parties, you, a.text); let read = -1;
-    if (j.ok && !j.swap) { onText(`${a.text}\n\nreading it back…`); read = READER.score(await ai.look(READER.question(m, clause, you, a.text)), reader) ?? -1; }   // the second reading
-    tries.push({ text: a.text, read }); out = RELEASE.release(m, clause, parties, you, tries, 0);
-    if (out.by === 'ai') break;
-    told = RELEASE.remind(m, clause, parties, you, a.text); if (told) told = `\n${told}`;   // it is told what it lost
-  }
-  return out;
+    if (j.ok && !j.swap && !beaten()) { say(`${a.text}\n\nreading it back…`); read = READER.score(await ai.look(READER.question(m, clause, you, a.text)), reader) ?? -1; }   // the second reading
+    const told = RELEASE.remind(m, clause, parties, you, a.text);   // it is told what it lost
+    return { ok: RELEASE.release(m, clause, parties, you, [{ text: a.text, read }], 0).by === 'ai', text: a.text, read, told: told ? `\n${told}` : '' };
+  }, waves);
+  return made.length ? RELEASE.release(m, clause, parties, you, made, 0) : null;
 }
 function open({ $, esc, getJSON, keep, brain, busy, setBusy }) {
   const L = { files: {}, rows: [], stop: false, sample: null }, hex = (b) => Array.from(new Uint8Array(b), (x) => x.toString(16).padStart(2, '0')).join('');

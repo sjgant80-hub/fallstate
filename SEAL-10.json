@@ -1,0 +1,22 @@
+{
+ "v": "fallstate-seal/1",
+ "note": "every file that can change a result, frozen before the sealed run",
+ "files": {
+  "src/facts.mjs": "3060be78c2ff5da3f5465799aceff5f5a44da80856f1ef66aacc32a261b85df8",
+  "src/truth.mjs": "16c253ae781f018420c702b39d9f6f2b4c7d0fb57c4759ee581a384534dc3909",
+  "src/jobs.mjs": "11d13f2830c1ae2d0c33151838118af8918ce6d45e546563dbad3ad1ce265dd6",
+  "src/modes.mjs": "370884e9e825b78257728fa1095d3cb25720161850d34399a326acff32d09639",
+  "src/release.mjs": "7e968843cb5538f89ef755c44109bcf2ea9aeb9d73c64f28c9ac330e0d5124a2",
+  "src/redline.mjs": "29fe5ea7f3825be9baf923fd2bab13e140eed670ef76319d577a0f70e668fe83",
+  "src/lanes.mjs": "dd8e9a9baa02b7ce4c594d0a95da0382559b54aec67908c077272ee76bf24754",
+  "src/round9.mjs": "0ddaa24a5b1fd4dfb908ef695f49df61400eb7cf68367882fc01ddb46cfef317",
+  "CLAIMS-10.md": "ee250c77bae830d299b10655afd0c067ab904bc05e0fb6f561a5d50888740584",
+  "tools/exam9.mjs": "209ae9479953c1658c02feeaf4d6fe71ddc74a6419fe4ff0be2ffb9d16a80b3d",
+  "tools/lanes.py": "1ba9c21fe478a037204a88ecd1e6bf1b40b97f10cfdbe4c85c189c6a7ba26e01",
+  "vendor/model/lanes-1.5B.onnx": "ce700ddaf5b6bfda30cd8a91672640cb55afbfb4f17a9934911e637b322af037",
+  "data/words-7.json": "6c959641c08f5b744efdfda4d57c8ba6c7c52e2b910171080e58046417f00aa9",
+  "data/choice-7.json": "c963677598aa6faf49f2b9b8d896b8112d7e6bfcda74fd17f300c8ed1c00fb3a",
+  "data/graph-9.json": "35ea93c988430e79754ba6929c757332f0c2813956b00ce0eab0fd0c039dc5d8",
+  "data/questions-9.json": "99a348b8cb6f507632deb4ad6bb77ce07edfff29478f3a59ffc890ae294cc781"
+ }
+}

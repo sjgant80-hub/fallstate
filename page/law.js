@@ -3,18 +3,18 @@
 export const TITLES = { letter: ['To the client', 'a letter'], note: ['To the partner', 'a note'], plain: ['For anyone', 'plain English'] };
 const KEY = 'fallstate-approver-1', HANDED = 'fallstate-clauses-1';
 // one clause, one voice: its tries, each checked, and each passing one read back, until one is said or none is left
-export async function rewrite({ ai, spec, s, reader, m, clause, parties, you, stop, onText }) {
-  const tries = [], own = VOICES.own(m, clause, you), bones = RELEASE.bones(m, clause, parties, you); let out = null, told = '';
-  for (const [e, whole, few] of RELEASE.PLAN) {
-    const st = SKILL.stack([{ name: s.name, layer: s.layer, rule: s.rule, vector: s.vector, strength: e }], spec.d, spec.layers), a = await ai.answer(VOICES.ask(clause, you) + told, st, { limit: 120, lean: ai.nudge([[own, whole], [bones, few]]), stop, onText });
-    if (stop()) break;
+export async function rewrite({ ai, spec, s, reader, m, clause, parties, you, stop, onText, show = () => onText, waves }) {
+  const own = VOICES.own(m, clause, you), bones = RELEASE.bones(m, clause, parties, you);
+  const made = await LANES.relay(RELEASE.PLAN.length, async (k, before, beaten) => {
+    const [e, whole, few] = RELEASE.PLAN[k], say = show(k + 1), done = () => stop() || beaten();
+    const st = SKILL.stack([{ name: s.name, layer: s.layer, rule: s.rule, vector: s.vector, strength: e }], spec.d, spec.layers), a = await ai.answer(VOICES.ask(clause, you) + (before ? before.told : ''), st, { limit: 120, lean: ai.nudge([[own, whole], [bones, few]]), stop: done, onText: say });
+    if (stop()) return null;
     const j = RELEASE.judge(m, clause, parties, you, a.text); let read = -1;
-    if (j.ok && !j.swap) { onText(`${a.text}\n\nreading it back…`); read = READER.score(await ai.look(READER.question(m, clause, you, a.text)), reader) ?? -1; }   // the second reading
-    tries.push({ text: a.text, read }); out = RELEASE.release(m, clause, parties, you, tries, 0);
-    if (out.by === 'ai') break;
-    told = RELEASE.remind(m, clause, parties, you, a.text); if (told) told = `\n${told}`;   // it is told what it lost
-  }
-  return out;
+    if (j.ok && !j.swap && !beaten()) { say(`${a.text}\n\nreading it back…`); read = READER.score(await ai.look(READER.question(m, clause, you, a.text)), reader) ?? -1; }   // the second reading
+    const told = RELEASE.remind(m, clause, parties, you, a.text);   // it is told what it lost
+    return { ok: RELEASE.release(m, clause, parties, you, [{ text: a.text, read }], 0).by === 'ai', text: a.text, read, told: told ? `\n${told}` : '' };
+  }, waves);
+  return made.length ? RELEASE.release(m, clause, parties, you, made, 0) : null;
 }
 export function open({ $, esc, getJSON, keep, brain, busy, setBusy }) {
   const L = { files: {}, rows: [], stop: false, sample: null }, hex = (b) => Array.from(new Uint8Array(b), (x) => x.toString(16).padStart(2, '0')).join('');

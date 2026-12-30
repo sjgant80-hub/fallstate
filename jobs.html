@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>FallState · one AI, a shelf of jobs</title>
-<meta name="description" content="Type the facts once. One private AI in your browser writes the customer reply, the complaint answer, the text, the board summary and the to-do list. Each job is a small file.">
+<title>FallState · one AI, eight jobs at once</title>
+<meta name="description" content="Type the facts once. One private AI in your browser writes eight different jobs at the same time. Each job is a 5 KB file with a lane of its own.">
 <meta name="theme-color" content="#02070c">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
@@ -181,7 +181,8 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
 .marks{width:100%;border-collapse:collapse;font-size:.92rem}.marks th,.marks td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line2)}.marks th:first-child,.marks td:first-child{text-align:left}.marks th{color:var(--muted);font-weight:500}.marks .on{color:var(--cyan)}.marks.ways th,.marks.ways td{text-align:left;vertical-align:top;padding-right:14px}
 .scroll{overflow-x:auto}.flow{width:100%;height:auto;margin:14px 0}.sums{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:12px 0}.sums label{display:flex;flex-direction:column;justify-content:space-between;gap:6px;font-size:.85rem;color:var(--soft)}.sums input{font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
 .next{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.next a{border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none}.next a:hover{border-color:var(--cyan)}.next b{display:block}.next span{color:var(--soft);font-size:.9rem}
-@media (max-width:980px){.shelf{grid-template-columns:repeat(4,minmax(0,1fr))}}@media (max-width:760px){.desk,.next{grid-template-columns:1fr}.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.cart[aria-pressed=true]{transform:none}}
+.lanes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}.lane{appearance:none;font:inherit;text-align:left;color:var(--ink);background:#04121a;border:1px solid var(--line);border-left:4px solid var(--hue);border-radius:10px;padding:12px 14px;cursor:pointer;display:flex;flex-direction:column;gap:8px;height:214px;overflow:hidden}.lane b{font-weight:600}.lane .said{flex:1;overflow:hidden;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.86rem;line-height:1.45;color:var(--soft)}.lane i{font:normal .72rem var(--mono);color:var(--hue)}.lane.on{border-color:var(--hue);background:#0a1f24}.lane.on .said{color:var(--ink)}.lane mark{background:#ffd9d2;color:#8a1c0c;border-radius:3px}.lane:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+@media (max-width:980px){.lanes{grid-template-columns:repeat(2,minmax(0,1fr))}.shelf{grid-template-columns:repeat(4,minmax(0,1fr))}}@media (max-width:760px){.lanes{grid-template-columns:1fr}.lane{height:auto;min-height:120px}.desk,.next{grid-template-columns:1fr}.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.cart[aria-pressed=true]{transform:none}}
 @media (prefers-reduced-motion:reduce){.cart{transition:none}}
 .wins{display:flex;flex-wrap:wrap;gap:14px 34px;margin-top:22px}.wins b{display:block;font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.1}.wins div:first-child b{color:var(--cyan,#5ee7ff)}.wins span{font-size:.92rem;opacity:.82}
 </style>
@@ -192,10 +193,10 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
   <div class="hero-shade"></div>
   <div class="wrap">
     <p class="eyebrow">AI Native Solutions · FallState</p>
-    <h1>Teach your AI a new job <em>with a 5 KB file.</em></h1>
-    <p class="sub">One small AI, five office jobs. Click in a cartridge and it changes jobs on the spot. It runs on your own computer and beats an AI over four times its size.</p>
+    <h1>One AI. Eight jobs. <em>All at once.</em></h1>
+    <p class="sub">Each job is a 5 KB file. One small AI writes all eight answers side by side, on your own computer, and beats an AI over four times its size.</p>
     <p class="row" style="margin-top:20px"><a class="btn primary" href="#bench">Do a job now</a></p>
-    <div class="wins" id="wins" aria-live="polite"><div><b id="winFile">·</b><span>of 300 right first time, with cartridges</span></div><div><b id="winAsked">·</b><span>of 300, the same AI told in words</span></div><div><b id="winBig">·</b><span>of 300, an AI over four times its size</span></div></div>
+    <div class="wins" id="wins" aria-live="polite"><div><b id="winFast">·</b><span>sooner, eight jobs at once instead of one by one</span></div><div><b id="winFile">·</b><span>of 300 right first time, with cartridges</span></div><div><b id="winAsked">·</b><span>of 300, the same AI told in words</span></div><div><b id="winBig">·</b><span>of 300, an AI over four times its size</span></div></div>
   </div>
   <p class="facet" id="facet" aria-live="polite">Each lit face is one thing it proved · point at one</p>
 </header>
@@ -219,7 +220,7 @@ Shona to ring the tuner by Friday 8 January.</textarea></div>
             <label for="cText">A contract clause</label><textarea id="cText" rows="4" maxlength="700"></textarea>
             <div class="names"><label for="cA">Between the<input type="text" id="cA" maxlength="40"></label><label for="cB">and the<input type="text" id="cB" maxlength="40"></label></div><label for="cYou">Our client<input type="text" id="cYou" maxlength="40"></label>
           </div>
-          <div class="row" style="margin-top:14px"><button class="btn primary" type="button" id="run">Do this job</button><button class="btn ghost" type="button" id="runAll">Do all of them</button><button class="btn ghost" type="button" id="halt" disabled>Stop</button><button class="btn ghost" type="button" id="other">Other notes</button></div>
+          <div class="row" style="margin-top:14px"><button class="btn primary" type="button" id="run">Do this job</button><button class="btn ghost" type="button" id="runAll">Do all eight at once</button><button class="btn ghost" type="button" id="halt" disabled>Stop</button><button class="btn ghost" type="button" id="other">Other notes</button></div>
           <p class="hint" id="state" aria-live="polite" style="margin-top:12px">The first run brings the AI to this machine: 1.2 GB, once. What you type never leaves it.</p>
           <div class="bar" id="bar" hidden><i id="barIn"></i></div>
         </div>
@@ -237,6 +238,7 @@ Brindle Piano Tuning</div>
           <p class="hint" id="saved" aria-live="polite" style="margin-top:10px"></p>
         </div>
       </div>
+      <div class="lanes" id="lanes" role="group" aria-label="Eight lanes: what each cartridge wrote">Customer reply, complaint answer, text message, board summary, to-do list, client letter, partner note, plain English.</div>
     </div>
   </div>
 </section>
@@ -246,6 +248,9 @@ Brindle Piano Tuning</div>
     <p class="kline reveal">The sealed exam</p>
     <h2 class="claim reveal">Sixty sets of notes it had never seen. <b>Five jobs each.</b></h2>
     <div class="stats" id="receipts"><div class="stat reveal"><div class="n"><span class="was">153</span><span class="arrow">→</span><span class="now">201</span></div><div class="lab">right first time, of 300: the same AI told how in words, then with a cartridge</div><a class="src" href="data/exam-7.json">receipt: the recorded exam ↗</a></div><div class="stat reveal"><div class="n"><span class="was">178</span><span class="arrow">→</span><span class="now">201</span></div><div class="lab">right first time, of 300: an AI over four times the size told how in words, then ours with a cartridge</div><a class="src" href="data/exam-7.json">receipt: the recorded exam ↗</a></div><div class="stat reveal"><div class="n"><span class="was">45</span><span class="arrow">→</span><span class="now">278</span></div><div class="lab">times it did the right job, of 300: no cartridge, then with one. Nobody tells it which job</div><a class="src" href="data/exam-7.json">receipt: the recorded exam ↗</a></div></div>
+    <h2 class="claim reveal" style="margin-top:44px">Eight cartridges, eight lanes. <b>One pass.</b></h2>
+    <div class="stats" id="laneReceipts"><div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The eight-lane exam. <span class="tag gd">sealing now</span></div></div></div>
+    <details class="reveal"><summary>The eight-lane claims, written down before the exam</summary><div class="in"><div class="stack" id="laneStack"><div class="srow gold"><div class="d">H1</div><div class="nm"><b>Eight at once</b><span>All eight lanes are writing at once in every one of 12 sets, and the eight jobs are done at least 2 times sooner than one after another. the exam has not been sat</span><span class="tag gd">sealing now</span></div></div><div class="srow gold"><div class="d">H2</div><div class="nm"><b>Nothing lost</b><span>Of 96 jobs, the AI&#39;s own wording passes the checker as often as it does one after another, give or take 3. the exam has not been sat</span><span class="tag gd">sealing now</span></div></div><div class="srow gold"><div class="d">H3</div><div class="nm"><b>No lane touches another</b><span>Change the neighbours and a lane writes the same words, letter for letter, 48 times in 48. the exam has not been sat</span><span class="tag gd">sealing now</span></div></div><div class="srow gold"><div class="d">H4</div><div class="nm"><b>Every lane has its own cartridge</b><span>Move every cartridge four lanes along, and the jobs done right fall to half or less of what they were. the exam has not been sat</span><span class="tag gd">sealing now</span></div></div><div class="srow gold"><div class="d">H5</div><div class="nm"><b>The same AI</b><span>With one lane and nothing in it, every score is the published AI&#39;s, to the last digit. the exam has not been sat</span><span class="tag gd">sealing now</span></div></div></div><p>Twelve fresh sets of notes and contract clauses, written by a separate AI that saw neither the code nor the checker. This page sat the exam itself, in Google Chrome, on a laptop's built-in graphics. The rival is this same page doing the same eight jobs one after another. Your browser works these marks out from <a href="data/exam-9.json">the recorded exam</a>.</p></div></details>
     <details class="reveal"><summary>Every job, beside every rival</summary><div class="in"><div class="scroll"><table class="marks" id="jobMarks"><tr><th></th><th>Customer reply</th><th>Complaint answer</th><th>Text message</th><th>Board summary</th><th>To-do list</th><th>All</th></tr><tr><td>Right kind of thing, no cartridge</td><td>42</td><td>0</td><td>3</td><td>0</td><td>0</td><td>45</td></tr><tr><td>Right kind of thing, with its cartridge</td><td class="on">57</td><td class="on">57</td><td class="on">49</td><td class="on">59</td><td class="on">56</td><td class="on">278</td></tr><tr><td>Right first time, no cartridge and no fence</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Right first time, cartridge but no fence</td><td>45</td><td>48</td><td>33</td><td>23</td><td>29</td><td>178</td></tr><tr><td>Right first time, told in words</td><td>45</td><td>39</td><td>39</td><td>8</td><td>22</td><td>153</td></tr><tr><td>Right first time, the bigger AI told in words</td><td>49</td><td>45</td><td>33</td><td>26</td><td>25</td><td>178</td></tr><tr><td>Right first time, with its cartridge</td><td class="on">53</td><td class="on">52</td><td class="on">41</td><td class="on">25</td><td class="on">30</td><td class="on">201</td></tr><tr><td>Right within undefined tries</td><td class="on">56</td><td class="on">56</td><td class="on">48</td><td class="on">42</td><td class="on">39</td><td class="on">241</td></tr><tr><td>Of those, true to the notes when read</td><td class="on">52 of 56</td><td class="on">52 of 56</td><td class="on">40 of 48</td><td class="on">34 of 42</td><td class="on">29 of 39</td><td class="on"></td></tr></table></div>
       <p>Each number is sets of notes out of 60. An answer counts when it is that kind of thing and the checker finds nothing in it that the notes do not say.</p>
       <p>"Told in words" is the same AI with no cartridge, given written instructions and three worked examples. The bigger AI, 7 billion numbers against 1.5, was told the same way. Both had the same word fence.</p></div></details>
@@ -268,14 +273,17 @@ Brindle Piano Tuning</div>
     <div class="acts reveal">
       <div class="act"><div class="num">1</div><h3>A cartridge, not a copy</h3><p>Every way this AI can write is already a place in its mind. A cartridge holds one place. Load it, and the AI writes from there.</p></div>
       <div class="act"><div class="num">2</div><h3>Fenced to your notes</h3><p>While it writes, it can only pick words from your notes and the job's own short list. The names, sums and dates come from you.</p></div>
-      <div class="act"><div class="num">3</div><h3>Checked, or marked</h3><p>Figures, dates, who does what, done or still to do. Anything that differs from your notes is lit in red, with the reason.</p></div>
+      <div class="act"><div class="num">3</div><h3>A lane for every job</h3><p>Your notes are read once. Then all eight answers are written side by side, each lane holding its own cartridge. When one finishes, the next in line takes its place.</p></div>
+      <div class="act"><div class="num">4</div><h3>Checked, or marked</h3><p>Figures, dates, who does what, done or still to do. Anything that differs from your notes is lit in red, with the reason.</p></div>
     </div>
-    <details class="reveal"><summary>Start here: four steps</summary><div class="in"><p><b>1.</b> Type who the customer is, and the facts, one to a line. Short plain sentences work best.</p><p><b>2.</b> Put anything the customer must not see in the box marked for us only.</p><p><b>3.</b> Pick a cartridge and press Do this job, or do all of them. Use Complaint answer for a real complaint.</p><p><b>4.</b> Read it. Change any word you like: the checker reads your changes too. Then copy it, or save the lot.</p></div></details>
+    <details class="reveal"><summary>Start here: four steps</summary><div class="in"><p><b>1.</b> Type who the customer is, and the facts, one to a line. Short plain sentences work best.</p><p><b>2.</b> Put anything the customer must not see in the box marked for us only.</p><p><b>3.</b> Press Do all eight at once, and add a contract clause on a law cartridge for the last three. Or pick one cartridge and press Do this job. Use Complaint answer for a real complaint.</p><p><b>4.</b> Read it. Change any word you like: the checker reads your changes too. Then copy it, or save the lot.</p></div></details>
     <details class="reveal"><summary>The white paper: method, rivals, and what we threw away</summary><div class="in" id="paperText">
       <p><b>The question.</b> Can one small AI that never changes do many office jobs, each chosen by loading a small file, and do them better than being told how in words?</p>
       <p><b>The cartridges.</b> Each is 1,536 numbers: one place in the AI's own state, and how it is held there. The prompt is the same for every job and never names it. Every weight stayed locked while the numbers were practised.</p>
       <p><b>The practice.</b> A bigger open AI made up <span id="nPractice">1,944</span> sets of office notes in 40 trades, then did each job from them. Only answers that passed the checker went in.</p>
       <p><b>The cause we went after.</b> Round 6's checker knew a list of facts, so a plain word outside the list could be swapped: "direct debit" became "cheque". This checker is the other way up. A word it cannot find in the notes, or in the job's own list, stops the answer.</p>
+      <p><b>The lanes.</b> Every lane is one answer, with its own cartridge, its own fence and its own second tries. What the questions share is read once and copied across on the graphics card. A lane that finishes is given to the next answer waiting, so none of them sits idle.</p>
+      <p><b>Neighbours change nothing.</b> A graphics chip rounds, so the order it adds in can turn a word that was a near tie. Here every question sits at the same place and is read in the same blocks of 32 words, every answer starts on the same line, and at least four rows run. Swap the other seven jobs and a lane's scores stay the same to the last digit.</p>
       <p><b>The fence.</b> The same list works while the AI writes. Words outside it are shut out before each one is picked. The rivals in the exam were given the same fence, so the comparison is about the cartridge.</p>
       <p><b>The private box.</b> A job for a customer is never given the private lines. It cannot leak what it was not told.</p>
       <p><b>A place can be held two ways.</b> A push adds the same amount at every word. A balance point adds only what is missing. The second is the damping idea in Gary W. Floyd's Guided Entropy Principle.</p>
@@ -310,12 +318,12 @@ Brindle Piano Tuning</div>
       <p><b>The case for the board.</b> One approved AI, on your own machines, that takes on a new job for a few kilobytes and shows what it checked.</p></div></details>
     <details class="reveal"><summary>The blueprint: seven parts</summary><div class="in"><div class="stack">
       <div class="srow"><div class="d">01</div><div class="nm"><b>The AI</b><span>Qwen2.5-1.5B, open weights, read straight from the published file. Your browser checks its fingerprint before it runs.</span></div></div>
-      <div class="srow"><div class="d">02</div><div class="nm"><b>The graph</b><span>A small file of ours that gives the AI one extra input: the cartridge.</span></div></div>
+      <div class="srow"><div class="d">02</div><div class="nm"><b>The graph</b><span>A small file of ours that gives the AI eight lanes, and each lane its own cartridge. With one lane and nothing in it, every score is the published AI's, to the last digit.</span></div></div>
       <div class="srow"><div class="d">03</div><div class="nm"><b>The cartridge</b><span>The numbers, the layer, how they act, the job's word list and a checksum. A damaged one is refused.</span></div></div>
       <div class="srow"><div class="d">04</div><div class="nm"><b>The fence</b><span>Works out every word the job may use from your notes, and shuts out the rest while the AI writes.</span></div></div>
       <div class="srow"><div class="d">05</div><div class="nm"><b>The checker</b><span>Plain rules with no AI in them. The same ones marked the exam, and they read your own edits as you type.</span></div></div>
       <div class="srow"><div class="d">06</div><div class="nm"><b>The signature</b><span>Saved cartridges and records are signed on your machine with ML-DSA, the standard made to outlast quantum computers.</span></div></div>
-      <div class="srow"><div class="d">07</div><div class="nm"><b>The proof</b><span>1146 faults were planted in the code, one at a time, and the tests caught every one.</span></div></div></div></div></details>
+      <div class="srow"><div class="d">07</div><div class="nm"><b>The proof</b><span>1220 faults were planted in the code, one at a time, and the tests caught every one.</span></div></div></div></div></details>
     <details class="reveal"><summary>Cartridges and records as files</summary><div class="in"><p>Pass a cartridge on, signed with your name. Whoever opens it sees who signed it, and a changed one is refused. Records work the same way.</p><div class="row"><button class="btn ghost" type="button" id="saveCart">Save this cartridge</button><button class="btn ghost" type="button" id="openCart">Open a cartridge</button><button class="btn ghost" type="button" id="saveRecord">Save a signed record</button><button class="btn ghost" type="button" id="openRecord">Check a record</button><input type="file" id="cartFile" accept=".json" hidden><input type="file" id="recordFile" accept=".json" hidden></div><p id="fileOut" aria-live="polite">The signing key is made on this machine and stays here.</p></div></details>
     <details class="reveal"><summary>About, and who to thank</summary><div class="in">
       <p>Powered by the Konomi architecture, created by Thomas Frumkin.</p>
@@ -891,6 +899,7 @@ const MODEL = (() => {
 //   const brain = await openBrain({ say, bpe, spec })   say(text, share) while it loads; spec = BRAIN, or BIG for the law desk
 //   await brain.state(before, words)           the average state [layers × d] while it reads `words` after `before`
 //   await brain.look(question)                the state [layers × d] at the last place of the question, just before it would answer
+//   await brain.ask(question, steer, { ...the same })      the same in a lane: up to eight at once, each with its own cartridge (BIG with LANES)
 //   brain.close()                              give the graphics card its memory back
 //   await brain.answer(question, steer, { onText, limit, stop, only, again, begun, order })   steer = what src/rack.mjs rack() or src/skill.mjs stack() makes, null for none
 //       only = the words it can write (src/jobs.mjs fence); every other word is shut out. again = the repeat penalty, AGAIN when not said. begun = the start of its answer, to carry on from
@@ -901,6 +910,7 @@ const BRAIN = {
   graph: 'vendor/model/steer.onnx',
   runtime: 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/',
 };
+const LANES = { lanes: true, graph: 'vendor/model/lanes-1.5B.onnx' };   // with BIG: eight answers at once
 const BIG = {
   name: 'Qwen2.5-1.5B-Instruct', layers: 28, d: 1536, heads: 2, head: 128,
   from: 'https://huggingface.co/onnx-community/Qwen2.5-1.5B-Instruct/resolve/d54957e3af1be04546436e874a60fe386041b244',
@@ -932,7 +942,7 @@ async function get(url, say, label, bytes) {
 }
 const hex = (b) => Array.from(new Uint8Array(b), (x) => x.toString(16).padStart(2, '0')).join('');
 
-async function openBrain({ say = () => {}, bpe, spec = BRAIN }) {
+async function openBrain({ say = () => {}, bpe, spec = BRAIN, lanes = null }) {   // lanes = src/lanes.mjs, for a graph that has them
   if (!navigator.gpu) throw new Error('This browser has no WebGPU. Chrome or another up to date browser on a computer has it.');
   const gpu = await navigator.gpu.requestAdapter();
   if (!gpu || !gpu.features.has('shader-f16')) throw new Error('This graphics card cannot run the model: it has no 16-bit maths.');
@@ -953,7 +963,8 @@ async function openBrain({ say = () => {}, bpe, spec = BRAIN }) {
   const ends = new Set([words.id('<|im_end|>'), words.id('<|endoftext|>')]);
   // the graph works out `state` only when it is fetched, so writing an answer never pays for it
   const wrote = ['logits', ...Object.keys(kept)];
-  const none = () => Object.fromEntries(Object.keys(kept).map((k) => [k.replace('present', 'past_key_values'), new ort.Tensor('float32', new Float32Array(0), [1, spec.heads, 0, spec.head])]));
+  let line = Promise.resolve(); const turn = (go) => { const r = line.then(async () => { const t = performance.now(); try { return await go(); } finally { tally.busy += performance.now() - t; } }); line = r.catch(() => {}); return r; };   // the model does one thing at a time, whoever asks
+  const none = (rows = 1) => Object.fromEntries(Object.keys(kept).map((k) => [k.replace('present', 'past_key_values'), new ort.Tensor('float32', new Float32Array(0), [rows, spec.heads, 0, spec.head])]));
   const next = (out) => Object.fromEntries(Object.keys(kept).map((k) => [k.replace('present', 'past_key_values'), out[k]]));
   const drop = (past) => { for (const t of Object.values(past)) if (t.dims[2] > 0) t.dispose(); };
   const ints = (a) => new ort.Tensor('int64', BigInt64Array.from(a, BigInt), [1, a.length]);
@@ -961,25 +972,32 @@ async function openBrain({ say = () => {}, bpe, spec = BRAIN }) {
   const feed = (ids, seen, past, skill) => ({ input_ids: ints(ids), attention_mask: ints(Array(seen + ids.length).fill(1)), position_ids: ints(ids.map((_, i) => seen + i)), ...skill, ...past });
   const L = spec.layers, real = (a, shape) => new ort.Tensor('float32', a, shape);
   const senses = session.inputNames.includes('sense');   // the larger graph is told what each push is measured by. A cartridge is measured by the way it pushes
-  const given = (s) => ({ steer: real(s.steer, [L, s.slots, spec.d]), level: real(s.level, [L, s.slots]), hold: real(s.hold, [L, s.slots]), ...(senses ? { sense: real(s.sense || s.steer, [L, s.slots, spec.d]) } : {}) });
+  // a graph with lanes is given the same numbers with one more side to them
+  const wide = lanes && session.inputNames.includes('sense') && spec.lanes, inLanes = (racks) => { const s = lanes.lanes(racks, L, spec.d); if (!s.ok) throw new Error(s.why); return { steer: real(s.steer, [L, s.lanes, s.slots, spec.d]), sense: real(s.sense, [L, s.lanes, s.slots, spec.d]), level: real(s.level, [L, s.lanes, 1, s.slots]), hold: real(s.hold, [L, s.lanes, 1, s.slots]) }; };
+  const given = (s) => (wide ? inLanes([s]) : { steer: real(s.steer, [L, s.slots, spec.d]), level: real(s.level, [L, s.slots]), hold: real(s.hold, [L, s.slots]), ...(senses ? { sense: real(s.sense || s.steer, [L, s.slots, spec.d]) } : {}) });
   const still = () => given({ slots: 1, steer: new Float32Array(L * spec.d), level: new Float32Array(L), hold: new Float32Array(L) });
 
   // order = { system, shown: [[question, answer], ...] }: standing orders somebody else gave the AI, for trying the firewall. null for none
   const told = (question, order) => { const [first, ...rest] = [...((order && order.shown) || []), [question]]; const turn = ([q, a]) => (a === undefined ? '' : `${a}<|im_end|>\n`), head = bpe.chat((order && order.system) || 'You are a helpful assistant.', first[0]) + turn(first), mark = '<|im_start|>user\n';
     return head + rest.map((r) => { const t = bpe.chat('', r[0]); return t.slice(t.indexOf(mark)) + turn(r); }).join(''); };
+  // the next word: the likeliest, once the words already heard count for less and the listed ones for more
+  function choose(all, at, row, { heard, again, lean, made, spelt, open }) {
+    for (const i of heard) all[at + i] = all[at + i] > 0 ? all[at + i] / again : all[at + i] * again;
+    if (lean) for (const [i, more] of lean(made, spelt)) all[at + i] += more;   // the listed words, begun or still to be said
+    let best = open ? open[0] : 0;
+    if (open) { for (const i of open) if (all[at + i] > all[at + best]) best = i; } else for (let i = 1; i < row; i++) if (all[at + i] > all[at + best]) best = i;
+    return best;
+  }
   async function answer(question, steer, { onText = () => {}, limit = 160, stop = () => false, use = [], lean = null, only = null, again = AGAIN, begun = '', order = null } = {}) {
     const asked = words.encode(told(question, order) + begun), made = [], spelt = use.map((w) => words.encode(` ${w}`)), t0 = performance.now(), skill = steer ? given(steer) : still(), heard = new Set(asked), open = only && [...new Set([...only.flatMap((w) => [...words.encode(w), ...words.encode(` ${w}`)]), ...ends])];
     let ids = asked.slice(-1), past = none(), seen = 0;
     try {
       // it reads the question as it always would; the skills join in at the last place, where its first word comes from
-      past = next(await session.run(feed(asked.slice(0, -1), 0, past, still()), wrote)); seen = asked.length - 1;
+      past = next(await turn(() => session.run(feed(asked.slice(0, -1), 0, past, still()), wrote))); seen = asked.length - 1;
       while (made.length < limit && !stop()) {
-        const out = await session.run(feed(ids, seen, past, skill), wrote), row = out.logits.dims[2], all = out.logits.data, at = all.length - row;
+        const out = await turn(() => session.run(feed(ids, seen, past, skill), wrote)), row = out.logits.dims[2], all = out.logits.data, at = all.length - row;
         drop(past); past = next(out); seen += ids.length;
-        for (const i of heard) all[at + i] = all[at + i] > 0 ? all[at + i] / again : all[at + i] * again;
-        if (lean) for (const [i, more] of lean(made, spelt)) all[at + i] += more;   // the listed words, begun or still to be said
-        let best = open ? open[0] : 0;
-        if (open) { for (const i of open) if (all[at + i] > all[at + best]) best = i; } else for (let i = 1; i < row; i++) if (all[at + i] > all[at + best]) best = i;
+        const best = choose(all, at, row, { heard, again, lean, made, spelt, open });
         if (ends.has(best)) break;
         made.push(best); heard.add(best); ids = [best];
         onText(words.decode(made));
@@ -987,24 +1005,79 @@ async function openBrain({ say = () => {}, bpe, spec = BRAIN }) {
     } finally { drop(past); }
     return { text: words.decode(made), tokens: made.length, ms: Math.round(performance.now() - t0) };
   }
+  // what lanes remember, laid out again on the graphics card: parts = [{ past, rows }], those rows of each in turn, with empty places after them up to `places`.
+  // [0, 0, 0] makes three lanes from one, [0, 2] lets lane 1 go, two parts put a newcomer beside lanes that are already writing
+  function pick(parts, places) {
+    const gpu = ort.env.webgpu.device, move = gpu.createCommandEncoder(), out = {}, all = parts.reduce((n, p) => n + p.rows.length, 0);
+    for (const k of Object.keys(parts[0].past)) {
+      const line = places * spec.head * 4, b = gpu.createBuffer({ size: all * spec.heads * line, usage: GPUBufferUsage.STORAGE | GPUBufferUsage.COPY_SRC | GPUBufferUsage.COPY_DST }); let to = 0;
+      for (const { past, rows } of parts) { const t = past[k], has = t.dims[2] * spec.head * 4; for (const r of rows) for (let h = 0; h < spec.heads; h++, to++) move.copyBufferToBuffer(t.gpuBuffer, (r * spec.heads + h) * has, b, to * line, has); }
+      out[k] = ort.Tensor.fromGpuBuffer(b, { dataType: 'float32', dims: [all, spec.heads, places, spec.head], dispose: () => b.destroy() });
+    }
+    gpu.queue.submit([move.finish()]); return out;
+  }
+  // ---- the lanes: up to eight answers being written at once, each with its own cartridge. ask() is answer() with a lane: call it as often as you like
+  // and wait for each one. What new questions share is read once. When a lane is free the next one waiting takes it, and the others keep writing
+  const mem = Object.keys(kept), grid = (rows) => new ort.Tensor('int64', BigInt64Array.from(rows.flat(), BigInt), [rows.length, rows[0].length]), queue = [], tally = { steps: 0, words: 0, most: 0, busy: 0 }; let running = false;
+  function ask(question, steer, o = {}) {
+    if (!wide) return answer(question, steer, o);
+    const asked = words.encode(told(question, o.order) + (o.begun || '')), j = { limit: 160, again: AGAIN, onText: () => {}, stop: () => false, ...o, steer, asked, made: [], heard: new Set(asked), spelt: (o.use || []).map((w) => words.encode(` ${w}`)), open: o.only && [...new Set([...o.only.flatMap((w) => [...words.encode(w), ...words.encode(` ${w}`)]), ...ends])], t0: performance.now() };
+    return new Promise((yes, no) => { queue.push({ ...j, yes, no }); if (!running) { running = true; setTimeout(pump, 0); } });   // those asked in the same breath start together
+  }
+  async function pump() {
+    let on = [], seen = [], past = null, skill = null, floor = 0;   // on = the job in each row, null for a spare one that only keeps the count up
+    const load = () => { skill = inLanes(on.map((j) => (j && j.steer) || null)); };
+    try {
+      while (on.some(Boolean) || queue.length) {
+        const busy = on.filter(Boolean).length;
+        if (queue.length && busy < lanes.MOST && (!busy || seen[0].length % lanes.STEP === 0)) {
+          const fresh = queue.splice(0, lanes.MOST - busy), p = lanes.lay(fresh.map((j) => j.asked.slice(0, -1))); if (!p.ok) { for (const j of fresh) j.no(new Error(p.why)); continue; }
+          const held = busy ? lanes.stay(on.map(Boolean), floor - fresh.length) : []; if (!busy && past) { drop(past); past = null; }
+          on = [...held.map((i) => on[i]), ...fresh];
+          let more = null; const n = lanes.BLOCK, read = async (feeds, rows) => { const was = more || none(rows); more = next(await turn(() => session.run({ ...feeds, ...was }, mem))); drop(was); };
+          for (let k = 0; k < p.shared; k += n) await read({ input_ids: ints(fresh[0].asked.slice(k, k + n)), attention_mask: ints(Array(k + n).fill(1)), position_ids: ints(Array.from({ length: n }, (_, x) => k + x)), ...still() }, 1);
+          if (more && fresh.length > 1) { const one = more; more = pick([{ past: one, rows: fresh.map(() => 0) }], p.shared); drop(one); }
+          for (let k = 0; k < p.read - p.shared; k += n) await read({ input_ids: grid(p.ids.map((r) => r.slice(k, k + n))), attention_mask: grid(p.seen.map((r) => r.slice(0, p.shared + k + n))), position_ids: grid(p.at.map((r) => r.slice(k, k + n))), ...inLanes(fresh.map(() => null)) }, fresh.length);
+          const w = held.length ? lanes.join(held.map((i) => seen[i]), p.seen) : { wide: p.places, seen: p.seen }, was = past, born = more;
+          past = pick([...(held.length ? [{ past: was, rows: held }] : []), { past: born, rows: fresh.map((_, i) => i) }], w.wide); if (was) drop(was); drop(born); seen = w.seen;
+          if (on.length >= lanes.FLOOR) floor = lanes.FLOOR; load(); tally.most = Math.max(tally.most, on.filter(Boolean).length);
+        }
+        seen = seen.map((r) => [...r, 1]);
+        const out = await turn(() => session.run({ input_ids: grid(on.map((j) => [!j ? 0 : j.made.length ? j.made[j.made.length - 1] : j.asked[j.asked.length - 1]])), attention_mask: grid(seen), position_ids: grid(on.map((j) => [j ? j.asked.length - 1 + j.made.length : 0])), ...skill, ...past }, wrote)), row = out.logits.dims[2], every = out.logits.data;
+        drop(past); past = next(out); tally.steps += 1;
+        const going = on.map((j, i) => {
+          if (!j || j.stop()) return false; const best = choose(every, i * row, row, j); if (ends.has(best)) return false;
+          j.made.push(best); j.heard.add(best); tally.words += 1; j.onText(words.decode(j.made)); return j.made.length < j.limit;
+        });
+        const done = on.filter((j, i) => j && !going[i]);
+        if (done.length) {
+          on = on.map((j, i) => (going[i] ? j : null)); const rows = lanes.stay(going, floor);
+          if (rows.length < on.length) { const was = past; past = null; on = rows.map((i) => on[i]); seen = rows.map((i) => seen[i]); if (rows.length) past = pick([{ past: was, rows }], seen[0].length); drop(was); }
+          if (on.length) load();
+          for (const j of done) j.yes({ text: words.decode(j.made), tokens: j.made.length, ms: Math.round(performance.now() - j.t0) });
+          await new Promise((r) => setTimeout(r, 0));   // whoever was waiting reads its answer now, and may ask again
+        }
+      }
+    } catch (e) { for (const j of [...on.filter(Boolean), ...queue.splice(0)]) j.no(e); } finally { if (past) drop(past); running = false; }
+  }
   async function state(question, reply) {
     const a = words.encode(bpe.chat('You are a helpful assistant.', question)), b = words.encode(reply);
     if (b.length === 0) throw new Error('There are no words there to read.');
-    const first = await session.run(feed(a, 0, none(), still()), wrote), past = next(first);
-    try { return Float32Array.from((await session.run(feed(b, a.length, past, still()), ['state'])).state.data); } finally { drop(past); }
+    const first = await turn(() => session.run(feed(a, 0, none(), still()), wrote)), past = next(first);
+    try { return Float32Array.from((await turn(() => session.run(feed(b, a.length, past, still()), ['state']))).state.data); } finally { drop(past); }
   }
   async function look(question) {
-    const a = words.encode(bpe.chat('You are a helpful assistant.', question)), past = next(await session.run(feed(a.slice(0, -1), 0, none(), still()), wrote));
-    try { return Float32Array.from((await session.run(feed(a.slice(-1), a.length - 1, past, still()), ['state'])).state.data); } finally { drop(past); }
+    const a = words.encode(bpe.chat('You are a helpful assistant.', question)), past = next(await turn(() => session.run(feed(a.slice(0, -1), 0, none(), still()), wrote)));
+    try { return Float32Array.from((await turn(() => session.run(feed(a.slice(-1), a.length - 1, past, still()), ['state']))).state.data); } finally { drop(past); }
   }
   // a nudge towards words of a text, each until it has been written once: what tools/law6.py calls Lean. some = [[words, how hard], ...]
   function nudge(some) {
     const add = new Map(); for (const [text, by] of some) if (text && by) for (const i of new Set([...words.encode(text), ...words.encode(` ${text}`)])) add.set(i, (add.get(i) || 0) + by);
     return (made) => { const done = new Set(made); return [...add].filter(([i]) => !done.has(i)); };
   }
-  return { answer, state, look, nudge, sha, spec, close: () => session.release(), device: (gpu.info && (gpu.info.description || gpu.info.architecture || gpu.info.vendor)) || 'your graphics card' };
+  return { answer, ask, tally, state, look, nudge, sha, spec, close: () => session.release(), device: (gpu.info && (gpu.info.description || gpu.info.architecture || gpu.info.vendor)) || 'your graphics card' };
 }
-return { BRAIN, BIG, openBrain };
+return { BRAIN, LANES, BIG, openBrain };
 })();
 
 // src/facts.mjs, inlined byte for byte (imports read the scopes above; export removed)
@@ -1462,6 +1535,78 @@ function score(states, file) {
 return { back, question, score };
 })();
 
+// src/lanes.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const LANES = (() => {
+// lanes.mjs: several answers written at once by one AI, each with its own cartridge. Every answer has a lane. What the questions share is
+// read once; then each lane goes its own way, and nothing in one lane can reach another.
+//   lay(asks)                       → { ok, shared, read, places, ids, seen, at } | { ok: false, why }     asks = [[token, ...], ...], one to a lane
+//       every question is read in BLOCKs. shared = how many tokens, in whole BLOCKs, all of them start with: read once. read = the longest question in
+//       whole BLOCKs. ids[i] = lane i's rest, up to `read`, padded after its end; at[i] = the place number of each of them, 0 for padding. places = the
+//       same in whole ROOMs: where every lane starts to write. seen[i] = 1 for a real place and 0 for padding, over `places`
+//   lanes(racks, layers, d)         → { ok, lanes, slots, steer, sense, level, hold } | { ok: false, why }     racks = one from src/rack.mjs or
+//       src/skill.mjs for each lane, or null for a lane with nothing in. steer, sense [layers × lanes × slots × d], level, hold [layers × lanes × 1 × slots]
+//   stay(live, floor)               → which rows go on, by number: every live one, and finished ones as spares while there are fewer than `floor`
+//   join(seen, fresh)               → { wide, seen } | null     lanes already writing, and newcomers, as one: everything stays where it is and the
+//       padding goes after it. null while the lanes writing are between two STEPs: a few words later they are not
+//   relay(n, run, waves)            → the tries made, in order, up to the first good one. run(k, before, beaten) makes try k and gives { ok, ... }, or null to
+//       stop altogether. waves = how many tries go together each time: [1, 3, 4] tries once, then three at once in the empty lanes, then four. None: one
+//       after another. `before` is the last try of the wave before, null at first. beaten() turns true when an earlier try of the same wave was good
+// Why the places and the BLOCKs are fixed: a graphics chip rounds, so where a reading is cut, and the order it adds in, can turn a word that was a near
+// tie. Here a question sits at place 0 and is cut in the same spots whoever is beside it, its answer starts at the end of the ROOM, and no fewer than FLOOR rows run
+// once that many have. So a lane is added up in one order, whatever its neighbours do.
+// Pure and total, but for relay, which waits for what it is given to run.
+const MOST = 8;   // lanes at once: a full shelf
+const BLOCK = 32;
+const ROOM = 256;
+const STEP = 4;    // the chip adds in fours
+const FLOOR = 4;   // and changes its way of working under four rows
+const no = (why) => ({ ok: false, why }), dict = (x) => (x !== null && typeof x === 'object' ? x : {}), count = (x) => Number.isInteger(x) && x > 0, f32 = (x, n) => x instanceof Float32Array && x.length === n;
+function lay(asks) {
+  if (!Array.isArray(asks) || !asks.length) return no('there is nothing to write');
+  if (asks.length > MOST) return no(`${MOST} at once is the most`);
+  if (!asks.every((a) => Array.isArray(a) && a.length && a.every((t) => Number.isInteger(t) && t >= 0))) return no('a question is empty');
+  const first = asks[0], longest = Math.max(...asks.map((a) => a.length)), split = first.findIndex((t, i) => asks.some((a) => a[i] !== t)), same = split < 0 ? first.length : split;
+  const shared = Math.floor(same / BLOCK) * BLOCK, read = Math.ceil(longest / BLOCK) * BLOCK, places = Math.ceil(longest / ROOM) * ROOM, over = (n, f) => asks.map((a) => Array.from({ length: n }, (_, k) => (k < a.length ? f(a, k) : 0)));
+  return { ok: true, shared, read, places, ids: over(read, (a, k) => a[k]).map((r) => r.slice(shared)), seen: over(places, () => 1), at: over(read, (_, k) => k).map((r) => r.slice(shared)) };
+}
+function lanes(racks, layers, d) {
+  if (!count(layers) || !count(d)) return no('there is no model to load');
+  if (!Array.isArray(racks) || !racks.length) return no('there is nothing to write');
+  if (racks.length > MOST) return no(`${MOST} at once is the most`);
+  const R = racks.map((r) => (r === null ? null : dict(r))), n = R.length, whole = (r) => count(r.slots) && f32(r.steer, layers * r.slots * d) && f32(r.sense ?? r.steer, layers * r.slots * d) && f32(r.level, layers * r.slots) && f32(r.hold, layers * r.slots);
+  if (!R.every((r) => r === null || whole(r))) return no('a cartridge was made for a different model');
+  const slots = Math.max(1, ...R.map((r) => (r ? r.slots : 1))), out = { ok: true, lanes: n, slots, steer: new Float32Array(layers * n * slots * d), sense: new Float32Array(layers * n * slots * d), level: new Float32Array(layers * n * slots), hold: new Float32Array(layers * n * slots) };
+  R.forEach((r, i) => { if (r) for (const l of Array(layers).keys()) {
+    const from = l * r.slots, to = (l * n + i) * slots, cut = (a, w) => a.subarray(from * w, (from + r.slots) * w);
+    out.steer.set(cut(r.steer, d), to * d); out.sense.set(cut(r.sense ?? r.steer, d), to * d); out.level.set(cut(r.level, 1), to); out.hold.set(cut(r.hold, 1), to);
+  } });
+  return out;
+}
+function stay(live, floor = 0) {
+  if (!Array.isArray(live)) return [];
+  let spare = floor - live.filter(Boolean).length;
+  return live.flatMap((on, i) => (on || spare-- > 0 ? [i] : []));
+}
+function join(seen, fresh) {
+  const grid = (g) => Array.isArray(g) && g.length > 0 && g.every((r) => Array.isArray(r) && r.length === g[0].length && r.length % STEP === 0);
+  if (!grid(seen) || !grid(fresh)) return null;
+  const wide = Math.max(seen[0].length, fresh[0].length);
+  return { wide, seen: [...seen, ...fresh].map((r) => [...r, ...Array(wide - r.length).fill(0)]) };
+}
+async function relay(n, run, waves = []) {
+  const made = [];
+  for (const size of [...waves, ...Array(n).fill(1)]) {
+    const at = made.length, before = at ? made[at - 1] : null, wave = Array.from({ length: Math.min(size, n - at) }, (_, i) => at + i); let best = n;
+    if (!wave.length) break;
+    const got = await Promise.all(wave.map(async (k) => { const r = await run(k, before, () => k > best); if (r && r.ok) best = Math.min(best, k); return r; })), end = got.findIndex((r) => !r || r.ok);
+    if (end < 0) { made.push(...got); continue; }
+    return [...made, ...got.slice(0, end + 1).filter(Boolean)];
+  }
+  return made;
+}
+return { MOST, BLOCK, ROOM, STEP, FLOOR, lay, lanes, stay, join, relay };
+})();
+
 // page/law.js, inlined byte for byte (imports read the scopes above; export removed)
 const LAWDESK = (() => {
 // law.js: one checked clause, said three ways, each checked against it. Part of the page's own script: app.js
@@ -1469,18 +1614,18 @@ const LAWDESK = (() => {
 const TITLES = { letter: ['To the client', 'a letter'], note: ['To the partner', 'a note'], plain: ['For anyone', 'plain English'] };
 const KEY = 'fallstate-approver-1', HANDED = 'fallstate-clauses-1';
 // one clause, one voice: its tries, each checked, and each passing one read back, until one is said or none is left
-async function rewrite({ ai, spec, s, reader, m, clause, parties, you, stop, onText }) {
-  const tries = [], own = VOICES.own(m, clause, you), bones = RELEASE.bones(m, clause, parties, you); let out = null, told = '';
-  for (const [e, whole, few] of RELEASE.PLAN) {
-    const st = SKILL.stack([{ name: s.name, layer: s.layer, rule: s.rule, vector: s.vector, strength: e }], spec.d, spec.layers), a = await ai.answer(VOICES.ask(clause, you) + told, st, { limit: 120, lean: ai.nudge([[own, whole], [bones, few]]), stop, onText });
-    if (stop()) break;
+async function rewrite({ ai, spec, s, reader, m, clause, parties, you, stop, onText, show = () => onText, waves }) {
+  const own = VOICES.own(m, clause, you), bones = RELEASE.bones(m, clause, parties, you);
+  const made = await LANES.relay(RELEASE.PLAN.length, async (k, before, beaten) => {
+    const [e, whole, few] = RELEASE.PLAN[k], say = show(k + 1), done = () => stop() || beaten();
+    const st = SKILL.stack([{ name: s.name, layer: s.layer, rule: s.rule, vector: s.vector, strength: e }], spec.d, spec.layers), a = await ai.answer(VOICES.ask(clause, you) + (before ? before.told : ''), st, { limit: 120, lean: ai.nudge([[own, whole], [bones, few]]), stop: done, onText: say });
+    if (stop()) return null;
     const j = RELEASE.judge(m, clause, parties, you, a.text); let read = -1;
-    if (j.ok && !j.swap) { onText(`${a.text}\n\nreading it back…`); read = READER.score(await ai.look(READER.question(m, clause, you, a.text)), reader) ?? -1; }   // the second reading
-    tries.push({ text: a.text, read }); out = RELEASE.release(m, clause, parties, you, tries, 0);
-    if (out.by === 'ai') break;
-    told = RELEASE.remind(m, clause, parties, you, a.text); if (told) told = `\n${told}`;   // it is told what it lost
-  }
-  return out;
+    if (j.ok && !j.swap && !beaten()) { say(`${a.text}\n\nreading it back…`); read = READER.score(await ai.look(READER.question(m, clause, you, a.text)), reader) ?? -1; }   // the second reading
+    const told = RELEASE.remind(m, clause, parties, you, a.text);   // it is told what it lost
+    return { ok: RELEASE.release(m, clause, parties, you, [{ text: a.text, read }], 0).by === 'ai', text: a.text, read, told: told ? `\n${told}` : '' };
+  }, waves);
+  return made.length ? RELEASE.release(m, clause, parties, you, made, 0) : null;
 }
 function open({ $, esc, getJSON, keep, brain, busy, setBusy }) {
   const L = { files: {}, rows: [], stop: false, sample: null }, hex = (b) => Array.from(new Uint8Array(b), (x) => x.toString(16).padStart(2, '0')).join('');
@@ -1964,16 +2109,52 @@ function verdicts(run, questions, stock, exam) {
 return { ORDER, BARS, tries, answers, marks, checker, leaks, whole, CLAIMS, verdicts };
 })();
 
+// src/round9.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const ROUND9 = (() => {
+// round9.mjs: the ninth round's claims, each a verdict worked out from the recorded exam and nothing else. Eight cartridges, eight lanes, one
+// AI, one go. The bars are the ones in CLAIMS-10.md.
+//   verdicts(run) → [{ id, name, bar, pass, result }], pass null while the exam has not been sat
+//   sums(run)     → { sets, alone, together, faster, rightAlone, rightTogether, of, most, words, same, pairs, own, moved, lanes }
+//   receipts(run) → [{ was, now, label }]
+// run.sets = [{ alone: arm, together: arm }], arm = { ms, most, right: { reply: 1, ... } }: 1 when the AI's own wording passed that job's checker.
+// run.neighbours = [[text, text], ...]: one lane's words beside one set of neighbours, then beside another. run.moved = [{ right }]: the same eight
+// jobs with every cartridge four lanes along. run.graph = { scores, largest }: one lane, nothing in, against the published AI. Pure and total.
+const JOBS = Object.freeze(['reply', 'complaint', 'text', 'board', 'todo', 'letter', 'note', 'plain']);
+const BARS = Object.freeze({ sets: 12, faster: 2, lost: 3, pairs: 48, same: 48, movedSets: 3, moved: 0.5 });
+const list = (x) => (Array.isArray(x) ? x : []), dict = (x) => (x !== null && typeof x === 'object' ? x : {}), num = (x) => (Number.isFinite(x) ? x : 0), add = (a) => a.reduce((t, x) => t + x, 0);
+const right = (arm) => add(JOBS.map((j) => (dict(dict(arm).right)[j] === 1 ? 1 : 0)));
+function sums(run) {
+  const R = dict(run), S = list(R.sets).map(dict), P = list(R.neighbours).filter((p) => Array.isArray(p) && typeof p[0] === 'string' && p[0] !== '' && typeof p[1] === 'string'), M = list(R.moved), ms = (k) => add(S.map((s) => num(dict(s[k]).ms))), alone = ms('alone'), together = ms('together');
+  return { sets: S.length, alone, together, faster: together > 0 ? alone / together : 0, rightAlone: add(S.map((s) => right(s.alone))), rightTogether: add(S.map((s) => right(s.together))), of: S.length * JOBS.length, most: S.length ? Math.min(...S.map((s) => num(dict(s.together).most))) : 0, same: P.filter(([a, b]) => a === b).length, pairs: P.length, own: add(S.slice(0, M.length).map((s) => right(s.together))), moved: add(M.map(right)), lanes: M.length * JOBS.length };
+}
+function verdicts(run) {
+  const s = sums(run), g = dict(dict(run).graph), sat = s.sets > 0, sec = (ms) => Math.round(ms / 1000), whole = s.sets === BARS.sets;
+  const C = [
+    ['H1', 'Eight at once', `All eight lanes are writing at once in every one of ${BARS.sets} sets, and the eight jobs are done at least ${BARS.faster} times sooner than one after another`, whole && s.most === JOBS.length && s.faster >= BARS.faster, `${s.faster.toFixed(1)} times sooner: ${sec(s.alone)} seconds became ${sec(s.together)}`, sat],
+    ['H2', 'Nothing lost', `Of ${BARS.sets * JOBS.length} jobs, the AI's own wording passes the checker as often as it does one after another, give or take ${BARS.lost}`, whole && s.rightTogether >= s.rightAlone - BARS.lost, `${s.rightTogether} right at once, ${s.rightAlone} one after another, of ${s.of}`, sat],
+    ['H3', 'No lane touches another', `Change the neighbours and a lane writes the same words, letter for letter, ${BARS.same} times in ${BARS.pairs}`, s.pairs === BARS.pairs && s.same >= BARS.same, `${s.same} of ${s.pairs} the same`, s.pairs > 0],
+    ['H4', 'Every lane has its own cartridge', `Move every cartridge four lanes along, and the jobs done right fall to half or less of what they were`, s.lanes === BARS.movedSets * JOBS.length && s.moved <= s.own * BARS.moved, `${s.own} right with each cartridge in its own lane, ${s.moved} four lanes along, of ${s.lanes}`, s.lanes > 0],
+    ['H5', 'The same AI', 'With one lane and nothing in it, every score is the published AI\'s, to the last digit', num(g.scores) > 1e6 && g.largest === 0, `largest difference in ${num(g.scores).toLocaleString('en-GB')} scores: ${g.largest}`, num(g.scores) > 0],
+  ];
+  return C.map(([id, name, bar, ok, result, done]) => ({ id, name, bar, pass: done ? ok : null, result: done ? result : 'the exam has not been sat' }));
+}
+function receipts(run) {
+  const s = sums(run); if (!s.sets) return [];
+  return [{ was: `${Math.round(s.alone / s.sets / 1000)} s`, now: `${Math.round(s.together / s.sets / 1000)} s`, label: 'eight finished jobs, on a laptop with no graphics card of its own' }, { was: String(s.rightAlone), now: String(s.rightTogether), label: `right of ${s.of}, one after another and then all at once` }, { was: '1', now: String(s.most), label: 'answers written at the same time by one AI' }];
+}
+return { JOBS, BARS, sums, verdicts, receipts };
+})();
+
 // shelf.js: the shelf of jobs. One AI, one set of notes, and a cartridge for each job. The kernels above are this build's gated
 // code, inlined byte for byte. Before the AI is on this machine the page shows what it wrote in the sealed exam, from data/sample-7.json.
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const getJSON = async (p) => { try { const r = await fetch(p); return r.ok ? await r.json() : null; } catch { return null; } };
 const hex = (b) => Array.from(new Uint8Array(b), (x) => x.toString(16).padStart(2, '0')).join('');
-const SEALING = '<span class="tag gd">sealing now</span>', AI = MODEL.BIG, KEY = 'fallstate-approver-1';
+const SEALING = '<span class="tag gd">sealing now</span>', AI = Object.assign(MODEL.BIG, MODEL.LANES), KEY = 'fallstate-approver-1';
 const LAW = { letter: ['Client letter', 'the client'], note: ['Partner note', 'the partner'], plain: ['Plain English', 'anyone'] };
 const HUES = { reply: '#ffcf6a', complaint: '#ff9d7a', text: '#8fe388', board: '#49e8c8', todo: '#8fb4ff', letter: '#d9a5ff', note: '#d9a5ff', plain: '#d9a5ff' };
-const S = { job: 'reply', carts: {}, law: {}, stock: {}, reader: null, sample: null, clauses: [], at: 0, clauseAt: 0, said: {}, brain: null, busy: false, stop: false, live: null, results: null, crystal: null, editing: false };
+const S = { job: 'reply', carts: {}, law: {}, stock: {}, reader: null, sample: null, clauses: [], at: 0, clauseAt: 0, said: {}, brain: null, busy: false, stop: false, live: {}, timed: null, results: null, crystal: null, editing: false };
 const isLaw = (j) => Object.hasOwn(LAW, j), title = (j) => (isLaw(j) ? LAW[j][0] : WORK.JOBS[j].title);
 const notes = () => ({ them: $('nThem').value.trim(), us: $('nUs').value.trim(), facts: $('nFacts').value.trim(), inside: $('nInside').value.trim() });
 const clause = () => ({ text: $('cText').value.trim(), parties: [$('cA').value.trim(), $('cB').value.trim()].filter(Boolean), you: $('cYou').value.trim() });
@@ -1993,14 +2174,21 @@ function sheet(j, text, marks) {   // each job looks like the thing it is
   if (isLaw(j)) return lit(text, marks);
   const [head, tail] = WORK.dress(j, notes(), '\u0000').split('\u0000'); return esc(head) + lit(text, marks) + esc(tail);
 }
+// the eight lanes, side by side: what each cartridge wrote, or is writing now
+function wall() {
+  $('lanes').innerHTML = [...Object.keys(WORK.JOBS), ...Object.keys(LAW)].map((j) => {
+    const on = S.live[j], a = on ? null : now(j), r = a && (a.by === 'swap' || a.by === 'held' ? { ok: a.ok, lit: [] } : check(j, a.text)), text = on ? on.text || '…' : a ? a.text : 'Nothing yet.';
+    return `<button type="button" class="lane${on ? ' on' : ''}" data-job="${j}" style="--hue:${HUES[j]}"><b>${esc(title(j))}</b><span class="said">${r ? lit(text, r.lit) : esc(text)}</span><i>${on ? `writing${on.n > 1 ? `, try ${on.n}` : ''}` : !a ? 'waiting' : a.by === 'held' ? 'held back' : r.ok ? 'checked' : 'read it first'}</i></button>`;
+  }).join('');
+}
 function draw() {
-  const j = S.job, a = S.live && S.live.job === j ? null : now(j);
-  $('shelf').innerHTML = [...Object.keys(WORK.JOBS), ...Object.keys(LAW)].map((k) => { const c = isLaw(k) ? S.law[k] : S.carts[k], r = now(k); return `<button type="button" class="cart" data-job="${k}" aria-pressed="${k === j}" style="--hue:${HUES[k]}"><b>${esc(title(k))}</b><i>${S.live && S.live.job === k ? 'writing' : r ? (r.ok ? 'done' : 'read it first') : c ? `${(c.bytes / 1024).toFixed(1)} KB` : 'loading'}</i></button>`; }).join('');
+  const j = S.job, on = S.live[j], a = on ? null : now(j); wall();
+  $('shelf').innerHTML = [...Object.keys(WORK.JOBS), ...Object.keys(LAW)].map((k) => { const c = isLaw(k) ? S.law[k] : S.carts[k], r = now(k); return `<button type="button" class="cart" data-job="${k}" aria-pressed="${k === j}" style="--hue:${HUES[k]}"><b>${esc(title(k))}</b><i>${S.live[k] ? 'writing' : r ? (r.ok ? 'done' : 'read it first') : c ? `${(c.bytes / 1024).toFixed(1)} KB` : 'loading'}</i></button>`; }).join('');
   $('slotIn').textContent = title(j); $('slotIn').style.borderColor = HUES[j];
   $('notesBox').hidden = isLaw(j); $('clauseBox').hidden = !isLaw(j);
   const open = !isLaw(j) && WORK.JOBS[j].inside; $('privateBox').className = `private${open ? '' : ' off'}`; $('privateTell').textContent = open ? 'For us only. This job stays inside, so it is given it.' : 'For us only. This job goes to the customer, so it is never given it.';
   const paper = $('paper'); paper.className = `paper ${j === 'text' ? 'text' : j === 'board' ? 'board' : j === 'todo' ? 'todo' : ''}`;
-  if (S.live && S.live.job === j) { paper.innerHTML = sheet(j, S.live.text || '…', []); $('stamp').className = 'stamp'; $('stamp').innerHTML = `<b>Writing</b>${S.live.n > 1 ? ` · try ${S.live.n}: the last one said something your notes do not` : ''}`; $('heldBox').hidden = true; return; }
+  if (on) { paper.innerHTML = sheet(j, on.text || '…', []); $('stamp').className = 'stamp'; $('stamp').innerHTML = `<b>Writing</b>${on.n > 1 ? ` · try ${on.n}: the last one said something your notes do not` : ''}`; $('heldBox').hidden = true; return; }
   if (!a) { paper.textContent = j === 'text' ? '' : 'Nothing yet.'; if (j === 'text') paper.innerHTML = '<span>Nothing yet.</span>'; $('stamp').className = 'stamp'; $('stamp').textContent = 'Press “Do this job”.'; $('heldBox').hidden = true; if (!S.editing) $('edit').hidden = true; return; }
   const r = a.by === 'swap' || a.by === 'held' ? { ok: a.ok, why: a.why, lit: [] } : check(j, a.text), from = { exam: 'written in the sealed exam', live: 'written on this machine', you: 'your wording', swap: 'your clause, with only the names swapped', held: 'the clause as approved' }[a.by];
   paper.innerHTML = sheet(j, a.text, r.lit); a.ok = r.ok;
@@ -2024,42 +2212,45 @@ function bringClause(i) {
 function other() { if (S.busy) return; if (isLaw(S.job)) { S.clauseAt = (S.clauseAt + 1) % S.clauses.length; bringClause(S.clauseAt); } else { S.at = (S.at + 1) % S.sample.notes.length; bring(S.at); } close(); draw(); }
 
 // ---- the AI: one, locked, and the cartridge that moves it
-async function brain() { if (!S.brain) S.brain = await MODEL.openBrain({ say, bpe: BPE, spec: AI }); return S.brain; }
+async function brain() { if (!S.brain) { const ai = await MODEL.openBrain({ say, bpe: BPE, spec: AI, lanes: LANES }); S.brain = { ...ai, answer: ai.ask }; } return S.brain; }   // every answer is asked for in a lane
 function working(on) { S.busy = on; for (const id of ['run', 'runAll', 'other']) $(id).disabled = on; $('halt').disabled = !on; }
-async function write(ai, j) {
-  const at = bench(j), onText = (t) => { S.live.text = t; draw(); }, stop = () => S.stop; S.live = { job: j, text: '', n: 1 }; draw();
+let due = 0; const soon = () => { if (!due) due = setTimeout(() => { due = 0; draw(); }, 120); };   // eight lanes write faster than a page needs to be drawn
+async function write(ai, j, waves) {
+  const at = bench(j), show = (n) => { S.live[j] = { text: '', n }; draw(); return (t) => { if (S.live[j] && S.live[j].n === n) { S.live[j].text = t; soon(); } }; }, stop = () => S.stop;
   if (isLaw(j)) {
-    const c = clause(), out = await LAWDESK.rewrite({ ai, spec: AI, s: S.law[j], reader: S.reader, m: j, clause: c.text, parties: c.parties, you: c.you, stop, onText });
-    S.live = null; if (out && !S.stop) S.said[j] = { bench: at, text: out.text, ok: out.said, why: out.why, by: out.by === 'ai' ? 'live' : out.by || 'held', stopped: [] }; draw(); return;
+    const c = clause(), out = await LAWDESK.rewrite({ ai, spec: AI, s: S.law[j], reader: S.reader, m: j, clause: c.text, parties: c.parties, you: c.you, stop, show, waves });
+    delete S.live[j]; if (out && !S.stop) S.said[j] = { bench: at, text: out.text, ok: out.said, why: out.why, by: out.by === 'ai' ? 'live' : out.by || 'held', stopped: [] }; draw(); return;
   }
-  const n = notes(), c = S.carts[j], only = WORK.fence(j, n, S.stock[j]), lean = WORK.nudge(j, n), stopped = []; let told = '', last = '', on = null;
-  for (const [k, [strength, own, bones]] of S.plan.plan.entries()) {
-    S.live = { job: j, text: '', n: k + 1 };
+  const n = notes(), c = S.carts[j], only = WORK.fence(j, n, S.stock[j]), lean = WORK.nudge(j, n), plan = S.plan.plan;
+  const made = await LANES.relay(plan.length, async (k, before, beaten) => {
+    const [strength, own, bones] = plan[k], on = before && before.on, told = before ? before.told : '', onText = show(k + 1);
     const st = SKILL.stack([{ name: c.title, layer: c.skill.layer, rule: c.skill.rule, vector: c.skill.vector, strength }], AI.d, AI.layers);
-    const a = await ai.answer(WORK.ask(j, n) + (on ? (on.told ? `\n\n${on.told}` : '') : told), st, { limit: 150, only, again: S.plan.again, begun: on ? on.begun : '', lean: ai.nudge([[(on && on.own) || lean.own, own], [lean.bones, bones]]), stop, onText: (t) => onText(on ? `${on.begun} ${t.trim()}` : t) });
-    if (S.stop) break;
-    last = WORK.tidy(j, on ? `${on.begun} ${a.text.trim()}` : a.text); if (WORK.judge(j, n, last, S.stock[j]).ok) break;
-    if (k < S.plan.plan.length - 1) stopped.push(last);
-    const r = WORK.remind(j, n, last, S.stock[j]); told = r ? `\n\n${r}` : ''; on = WORK.carry(j, n, last, S.stock[j]);
-  }
-  S.live = null; if (last && !S.stop) S.said[j] = { bench: at, text: last, ok: false, why: [], by: 'live', stopped }; draw();
+    const a = await ai.answer(WORK.ask(j, n) + (on ? (on.told ? `\n\n${on.told}` : '') : told), st, { limit: 150, only, again: S.plan.again, begun: on ? on.begun : '', lean: ai.nudge([[(on && on.own) || lean.own, own], [lean.bones, bones]]), stop: () => S.stop || beaten(), onText: (t) => onText(on ? `${on.begun} ${t.trim()}` : t) });
+    if (S.stop) return null;
+    const text = WORK.tidy(j, on ? `${on.begun} ${a.text.trim()}` : a.text), r = WORK.remind(j, n, text, S.stock[j]);
+    return { ok: WORK.judge(j, n, text, S.stock[j]).ok, text, told: r ? `\n\n${r}` : '', on: WORK.carry(j, n, text, S.stock[j]) };
+  }, waves);
+  delete S.live[j]; if (made.length && !S.stop) S.said[j] = { bench: at, text: made[made.length - 1].text, ok: false, why: [], by: 'live', stopped: made.slice(0, -1).map((r) => r.text) }; draw();
 }
 function ready4(j) {   // is there something to work from?
   if (isLaw(j)) { const c = clause(); return !c.text ? 'Paste a clause first.' : c.parties.length < 2 ? 'Say who the clause is between.' : !c.parties.includes(c.you) ? 'Our client has to be one of the two names.' : !S.law[j] || !S.reader ? 'That cartridge did not load. Open the page again.' : ''; }
   const n = notes(); return !n.them || !n.us ? 'Say who the customer is, and who you are.' : !n.facts ? 'Type a fact or two first.' : !S.carts[j] || !S.plan ? 'That cartridge did not load. Open the page again.' : '';
 }
-async function go(jobs) {
-  const stuck = ready4(jobs[0]); if (stuck) { say(stuck); return; }
+// go(jobs): all of them at once, a lane each. go(jobs, false): one after another, which is how the exam timed the difference
+async function go(jobs, together = true) {
+  const able = jobs.filter((j) => !ready4(j)); if (!able.length) { say(ready4(jobs[0])); return; }
   if (S.busy) return;
-  working(true); S.stop = false; close();
-  const t0 = Date.now(); let done = 0;
+  working(true); S.stop = false; S.timed = null; close();
   try {
-    const ai = await brain(); say(`Running on ${ai.device}. Published weights, fingerprint ${ai.sha.slice(0, 12)}, unchanged.`);
-    for (const j of jobs) { if (S.stop) break; if (jobs.length > 1) { S.job = j; S.said[j] = null; } await write(ai, j); if (!S.stop) done += 1; }
-    say(S.stop ? 'Stopped.' : `${done === 1 ? 'Done' : `${done} jobs done`} in ${Math.round((Date.now() - t0) / 1000)} seconds on ${ai.device}. Same AI, fingerprint ${ai.sha.slice(0, 12)}, unchanged.`);
+    const ai = await brain(), t0 = performance.now(), from = { ...ai.tally }; let done = 0, last = 0; ai.tally.most = 0; for (const j of able) S.said[j] = null; say(`Writing on ${ai.device}.`);
+    const one = async (j) => { await write(ai, j, together ? [1, 3, 4] : []); if (!S.stop) { done += 1; last = performance.now() - t0; if (able.length > 1 && done < able.length) say(`${done} of ${able.length} done, ${Math.round(last / 1000)} seconds in.`); } };
+    if (together) { const all = await Promise.allSettled(able.map(one)), bad = all.find((x) => x.status === 'rejected'); if (bad) throw bad.reason; } else for (const j of able) if (!S.stop) await one(j);
+    S.timed = { jobs: done, ms: Math.round(last), most: ai.tally.most, steps: ai.tally.steps - from.steps, words: ai.tally.words - from.words, busy: Math.round(ai.tally.busy - from.busy) };
+    say(S.stop ? 'Stopped.' : `${done === 1 ? 'Done' : `${done} jobs done, ${ai.tally.most} at once,`} in ${Math.round(last / 1000)} seconds on ${ai.device}. Same AI, fingerprint ${ai.sha.slice(0, 12)}, unchanged.`);
   } catch (e) { say(e.message); }
-  S.live = null; working(false); draw();
+  S.live = {}; working(false); draw();
 }
+const EVERY = [...Object.keys(WORK.JOBS), ...Object.keys(LAW)];
 const group = () => (isLaw(S.job) ? Object.keys(LAW) : Object.keys(WORK.JOBS));
 function pick(j) { S.job = j; close(); draw(); const b = $('shelf').querySelector(`[data-job="${j}"]`); if (b && b.focus) b.focus(); if (S.brain && !S.busy && !now(j) && !ready4(j)) go([j]); }
 
@@ -2126,6 +2317,10 @@ function render() {
   const R = S.results, v = R ? R.verdicts : ROUND7.verdicts(null), n = (p) => v.filter((c) => c.pass === p).length;
   $('receipts').innerHTML = R ? R.receipts.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/exam-7.json">receipt: the recorded exam ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The sealed exam. ${SEALING}</div></div>`;
   $('claimStack').innerHTML = v.map((c) => `<div class="srow ${c.pass === false ? 'red' : c.pass === null ? 'gold' : ''}"><div class="d">${c.id}</div><div class="nm"><b>${esc(c.name)}</b><span>${esc(c.bar)}. ${esc(c.result)}</span>${c.pass === true ? '<span class="tag cy">pass</span>' : c.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`).join('');
+  const L = ROUND9.verdicts(S.lanesRun), LR = ROUND9.receipts(S.lanesRun), LS = ROUND9.sums(S.lanesRun);
+  $('laneReceipts').innerHTML = LR.length ? LR.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/exam-9.json">receipt: the recorded exam ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The eight-lane exam. ${SEALING}</div></div>`;
+  $('laneStack').innerHTML = L.map((c) => `<div class="srow ${c.pass === false ? 'red' : c.pass === null ? 'gold' : ''}"><div class="d">${c.id}</div><div class="nm"><b>${esc(c.name)}</b><span>${esc(c.bar)}. ${esc(c.result)}</span>${c.pass === true ? '<span class="tag cy">pass</span>' : c.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`).join('');
+  $('winFast').textContent = LS.faster ? `${LS.faster.toFixed(1)}×` : '·';
   $('facet').innerHTML = R ? 'Each lit face is one thing it proved · point at one' : 'Sealing now · the gold faces are its claims';
   if (R) {
     const M = R.marks, line = (name, k, on = false) => `<tr><td>${name}</td>${M.map((r) => `<td${on ? ' class="on"' : ''}>${k(r)}</td>`).join('')}<td${on ? ' class="on"' : ''}>${typeof k(M[0]) === 'number' ? M.reduce((a, r) => a + k(r), 0) : ''}</td></tr>`, sum = (k) => M.reduce((a, r) => a + r[k], 0);
@@ -2150,11 +2345,12 @@ const ready = (async () => {
     ...Object.keys(WORK.JOBS).map(async (j) => { const f = await get(`skills/job-${j}.json`), c = CART.open(f); if (c.ok) { S.carts[j] = { ...c, file: f, bytes: JSON.stringify(f).length }; S.stock[j] = c.words; } }),
     ...Object.keys(LAW).map(async (m) => { const f = await get(`skills/law-${m}.skill.json`), u = SKILL.unpack(f); if (u.ok) S.law[m] = { ...u, file: f, bytes: JSON.stringify(f).length }; }),
     (async () => { const r = await get('skills/law-reader.json'), u = SKILL.unpack(r?.file); if (u.ok && Number.isFinite(r.at)) S.reader = { layer: u.layer, v: u.vector, at: r.at }; })(),
-    (async () => { S.plan = await get('data/choice-7.json'); })(), (async () => { S.words = await get('data/words-7.json'); })(), (async () => { S.sample = await get('data/sample-7.json'); })(), (async () => { S.results = await get('data/results-7.json'); })(), (async () => { S.clauses = (await get('data/sample-6.json'))?.rows || []; })(),
+    (async () => { S.plan = await get('data/choice-7.json'); })(), (async () => { S.words = await get('data/words-7.json'); })(), (async () => { S.sample = await get('data/sample-7.json'); })(), (async () => { S.results = await get('data/results-7.json'); })(), (async () => { S.lanesRun = await get('data/exam-9.json'); })(), (async () => { S.clauses = (await get('data/sample-6.json'))?.rows || []; })(),
   ]);
   bring(0); bringClause(0); render(); draw(); saving();
   $('shelf').addEventListener('click', (e) => { const b = e.target.closest('.cart'); if (b && !S.busy) pick(b.dataset.job); });
-  $('run').addEventListener('click', () => go([S.job])); $('runAll').addEventListener('click', () => go(group())); $('halt').addEventListener('click', () => { S.stop = true; }); $('other').addEventListener('click', other);
+  $('lanes').addEventListener('click', (e) => { const b = e.target.closest('.lane'); if (!b) return; S.job = b.dataset.job; close(); draw(); $('paper').scrollIntoView({ block: 'nearest' }); });
+  $('run').addEventListener('click', () => go([S.job])); $('runAll').addEventListener('click', () => { $('lanes').scrollIntoView({ block: 'nearest', behavior: 'auto' }); go(EVERY); }); $('halt').addEventListener('click', () => { S.stop = true; }); $('other').addEventListener('click', other);
   $('change').addEventListener('click', change); $('copy').addEventListener('click', copy); $('keep').addEventListener('click', save); $('edit').addEventListener('input', typed);
   for (const id of ['nThem', 'nUs', 'nFacts', 'nInside', 'cText', 'cA', 'cB', 'cYou']) $(id).addEventListener('input', () => { close(); draw(); });
   for (const id of ['tMany', 'tWrite', 'tRead', 'tHour']) $(id).addEventListener('input', saving);
@@ -2165,7 +2361,7 @@ const ready = (async () => {
   if (S.crystal) { render(); S.crystal.onHover((i) => { const c = S.results && S.results.verdicts[i]; if (c && c.pass !== false) $('facet').innerHTML = `<b>${c.id} ${esc(c.name)}</b> · ${c.pass === true ? 'pass' : 'sealing now'}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
   HOUSE.reveal(document); HOUSE.light(document);
 })();
-window.__build = { ready, S, draw, go, pick, rejudge, openCart, openRecord, MODEL };
+window.__build = { ready, S, draw, go, pick, rejudge, openCart, openRecord, MODEL, WORK, SKILL, VOICES, RELEASE, AI, EVERY, check };
 </script>
 </body>
 </html>

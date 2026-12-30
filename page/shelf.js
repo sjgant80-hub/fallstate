@@ -4,10 +4,10 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const getJSON = async (p) => { try { const r = await fetch(p); return r.ok ? await r.json() : null; } catch { return null; } };
 const hex = (b) => Array.from(new Uint8Array(b), (x) => x.toString(16).padStart(2, '0')).join('');
-const SEALING = '<span class="tag gd">sealing now</span>', AI = MODEL.BIG, KEY = 'fallstate-approver-1';
+const SEALING = '<span class="tag gd">sealing now</span>', AI = Object.assign(MODEL.BIG, MODEL.LANES), KEY = 'fallstate-approver-1';
 const LAW = { letter: ['Client letter', 'the client'], note: ['Partner note', 'the partner'], plain: ['Plain English', 'anyone'] };
 const HUES = { reply: '#ffcf6a', complaint: '#ff9d7a', text: '#8fe388', board: '#49e8c8', todo: '#8fb4ff', letter: '#d9a5ff', note: '#d9a5ff', plain: '#d9a5ff' };
-const S = { job: 'reply', carts: {}, law: {}, stock: {}, reader: null, sample: null, clauses: [], at: 0, clauseAt: 0, said: {}, brain: null, busy: false, stop: false, live: null, results: null, crystal: null, editing: false };
+const S = { job: 'reply', carts: {}, law: {}, stock: {}, reader: null, sample: null, clauses: [], at: 0, clauseAt: 0, said: {}, brain: null, busy: false, stop: false, live: {}, timed: null, results: null, crystal: null, editing: false };
 const isLaw = (j) => Object.hasOwn(LAW, j), title = (j) => (isLaw(j) ? LAW[j][0] : WORK.JOBS[j].title);
 const notes = () => ({ them: $('nThem').value.trim(), us: $('nUs').value.trim(), facts: $('nFacts').value.trim(), inside: $('nInside').value.trim() });
 const clause = () => ({ text: $('cText').value.trim(), parties: [$('cA').value.trim(), $('cB').value.trim()].filter(Boolean), you: $('cYou').value.trim() });
@@ -27,14 +27,21 @@ function sheet(j, text, marks) {   // each job looks like the thing it is
   if (isLaw(j)) return lit(text, marks);
   const [head, tail] = WORK.dress(j, notes(), '\u0000').split('\u0000'); return esc(head) + lit(text, marks) + esc(tail);
 }
+// the eight lanes, side by side: what each cartridge wrote, or is writing now
+function wall() {
+  $('lanes').innerHTML = [...Object.keys(WORK.JOBS), ...Object.keys(LAW)].map((j) => {
+    const on = S.live[j], a = on ? null : now(j), r = a && (a.by === 'swap' || a.by === 'held' ? { ok: a.ok, lit: [] } : check(j, a.text)), text = on ? on.text || '…' : a ? a.text : 'Nothing yet.';
+    return `<button type="button" class="lane${on ? ' on' : ''}" data-job="${j}" style="--hue:${HUES[j]}"><b>${esc(title(j))}</b><span class="said">${r ? lit(text, r.lit) : esc(text)}</span><i>${on ? `writing${on.n > 1 ? `, try ${on.n}` : ''}` : !a ? 'waiting' : a.by === 'held' ? 'held back' : r.ok ? 'checked' : 'read it first'}</i></button>`;
+  }).join('');
+}
 function draw() {
-  const j = S.job, a = S.live && S.live.job === j ? null : now(j);
-  $('shelf').innerHTML = [...Object.keys(WORK.JOBS), ...Object.keys(LAW)].map((k) => { const c = isLaw(k) ? S.law[k] : S.carts[k], r = now(k); return `<button type="button" class="cart" data-job="${k}" aria-pressed="${k === j}" style="--hue:${HUES[k]}"><b>${esc(title(k))}</b><i>${S.live && S.live.job === k ? 'writing' : r ? (r.ok ? 'done' : 'read it first') : c ? `${(c.bytes / 1024).toFixed(1)} KB` : 'loading'}</i></button>`; }).join('');
+  const j = S.job, on = S.live[j], a = on ? null : now(j); wall();
+  $('shelf').innerHTML = [...Object.keys(WORK.JOBS), ...Object.keys(LAW)].map((k) => { const c = isLaw(k) ? S.law[k] : S.carts[k], r = now(k); return `<button type="button" class="cart" data-job="${k}" aria-pressed="${k === j}" style="--hue:${HUES[k]}"><b>${esc(title(k))}</b><i>${S.live[k] ? 'writing' : r ? (r.ok ? 'done' : 'read it first') : c ? `${(c.bytes / 1024).toFixed(1)} KB` : 'loading'}</i></button>`; }).join('');
   $('slotIn').textContent = title(j); $('slotIn').style.borderColor = HUES[j];
   $('notesBox').hidden = isLaw(j); $('clauseBox').hidden = !isLaw(j);
   const open = !isLaw(j) && WORK.JOBS[j].inside; $('privateBox').className = `private${open ? '' : ' off'}`; $('privateTell').textContent = open ? 'For us only. This job stays inside, so it is given it.' : 'For us only. This job goes to the customer, so it is never given it.';
   const paper = $('paper'); paper.className = `paper ${j === 'text' ? 'text' : j === 'board' ? 'board' : j === 'todo' ? 'todo' : ''}`;
-  if (S.live && S.live.job === j) { paper.innerHTML = sheet(j, S.live.text || '…', []); $('stamp').className = 'stamp'; $('stamp').innerHTML = `<b>Writing</b>${S.live.n > 1 ? ` · try ${S.live.n}: the last one said something your notes do not` : ''}`; $('heldBox').hidden = true; return; }
+  if (on) { paper.innerHTML = sheet(j, on.text || '…', []); $('stamp').className = 'stamp'; $('stamp').innerHTML = `<b>Writing</b>${on.n > 1 ? ` · try ${on.n}: the last one said something your notes do not` : ''}`; $('heldBox').hidden = true; return; }
   if (!a) { paper.textContent = j === 'text' ? '' : 'Nothing yet.'; if (j === 'text') paper.innerHTML = '<span>Nothing yet.</span>'; $('stamp').className = 'stamp'; $('stamp').textContent = 'Press “Do this job”.'; $('heldBox').hidden = true; if (!S.editing) $('edit').hidden = true; return; }
   const r = a.by === 'swap' || a.by === 'held' ? { ok: a.ok, why: a.why, lit: [] } : check(j, a.text), from = { exam: 'written in the sealed exam', live: 'written on this machine', you: 'your wording', swap: 'your clause, with only the names swapped', held: 'the clause as approved' }[a.by];
   paper.innerHTML = sheet(j, a.text, r.lit); a.ok = r.ok;
@@ -58,42 +65,45 @@ function bringClause(i) {
 function other() { if (S.busy) return; if (isLaw(S.job)) { S.clauseAt = (S.clauseAt + 1) % S.clauses.length; bringClause(S.clauseAt); } else { S.at = (S.at + 1) % S.sample.notes.length; bring(S.at); } close(); draw(); }
 
 // ---- the AI: one, locked, and the cartridge that moves it
-async function brain() { if (!S.brain) S.brain = await MODEL.openBrain({ say, bpe: BPE, spec: AI }); return S.brain; }
+async function brain() { if (!S.brain) { const ai = await MODEL.openBrain({ say, bpe: BPE, spec: AI, lanes: LANES }); S.brain = { ...ai, answer: ai.ask }; } return S.brain; }   // every answer is asked for in a lane
 function working(on) { S.busy = on; for (const id of ['run', 'runAll', 'other']) $(id).disabled = on; $('halt').disabled = !on; }
-async function write(ai, j) {
-  const at = bench(j), onText = (t) => { S.live.text = t; draw(); }, stop = () => S.stop; S.live = { job: j, text: '', n: 1 }; draw();
+let due = 0; const soon = () => { if (!due) due = setTimeout(() => { due = 0; draw(); }, 120); };   // eight lanes write faster than a page needs to be drawn
+async function write(ai, j, waves) {
+  const at = bench(j), show = (n) => { S.live[j] = { text: '', n }; draw(); return (t) => { if (S.live[j] && S.live[j].n === n) { S.live[j].text = t; soon(); } }; }, stop = () => S.stop;
   if (isLaw(j)) {
-    const c = clause(), out = await LAWDESK.rewrite({ ai, spec: AI, s: S.law[j], reader: S.reader, m: j, clause: c.text, parties: c.parties, you: c.you, stop, onText });
-    S.live = null; if (out && !S.stop) S.said[j] = { bench: at, text: out.text, ok: out.said, why: out.why, by: out.by === 'ai' ? 'live' : out.by || 'held', stopped: [] }; draw(); return;
+    const c = clause(), out = await LAWDESK.rewrite({ ai, spec: AI, s: S.law[j], reader: S.reader, m: j, clause: c.text, parties: c.parties, you: c.you, stop, show, waves });
+    delete S.live[j]; if (out && !S.stop) S.said[j] = { bench: at, text: out.text, ok: out.said, why: out.why, by: out.by === 'ai' ? 'live' : out.by || 'held', stopped: [] }; draw(); return;
   }
-  const n = notes(), c = S.carts[j], only = WORK.fence(j, n, S.stock[j]), lean = WORK.nudge(j, n), stopped = []; let told = '', last = '', on = null;
-  for (const [k, [strength, own, bones]] of S.plan.plan.entries()) {
-    S.live = { job: j, text: '', n: k + 1 };
+  const n = notes(), c = S.carts[j], only = WORK.fence(j, n, S.stock[j]), lean = WORK.nudge(j, n), plan = S.plan.plan;
+  const made = await LANES.relay(plan.length, async (k, before, beaten) => {
+    const [strength, own, bones] = plan[k], on = before && before.on, told = before ? before.told : '', onText = show(k + 1);
     const st = SKILL.stack([{ name: c.title, layer: c.skill.layer, rule: c.skill.rule, vector: c.skill.vector, strength }], AI.d, AI.layers);
-    const a = await ai.answer(WORK.ask(j, n) + (on ? (on.told ? `\n\n${on.told}` : '') : told), st, { limit: 150, only, again: S.plan.again, begun: on ? on.begun : '', lean: ai.nudge([[(on && on.own) || lean.own, own], [lean.bones, bones]]), stop, onText: (t) => onText(on ? `${on.begun} ${t.trim()}` : t) });
-    if (S.stop) break;
-    last = WORK.tidy(j, on ? `${on.begun} ${a.text.trim()}` : a.text); if (WORK.judge(j, n, last, S.stock[j]).ok) break;
-    if (k < S.plan.plan.length - 1) stopped.push(last);
-    const r = WORK.remind(j, n, last, S.stock[j]); told = r ? `\n\n${r}` : ''; on = WORK.carry(j, n, last, S.stock[j]);
-  }
-  S.live = null; if (last && !S.stop) S.said[j] = { bench: at, text: last, ok: false, why: [], by: 'live', stopped }; draw();
+    const a = await ai.answer(WORK.ask(j, n) + (on ? (on.told ? `\n\n${on.told}` : '') : told), st, { limit: 150, only, again: S.plan.again, begun: on ? on.begun : '', lean: ai.nudge([[(on && on.own) || lean.own, own], [lean.bones, bones]]), stop: () => S.stop || beaten(), onText: (t) => onText(on ? `${on.begun} ${t.trim()}` : t) });
+    if (S.stop) return null;
+    const text = WORK.tidy(j, on ? `${on.begun} ${a.text.trim()}` : a.text), r = WORK.remind(j, n, text, S.stock[j]);
+    return { ok: WORK.judge(j, n, text, S.stock[j]).ok, text, told: r ? `\n\n${r}` : '', on: WORK.carry(j, n, text, S.stock[j]) };
+  }, waves);
+  delete S.live[j]; if (made.length && !S.stop) S.said[j] = { bench: at, text: made[made.length - 1].text, ok: false, why: [], by: 'live', stopped: made.slice(0, -1).map((r) => r.text) }; draw();
 }
 function ready4(j) {   // is there something to work from?
   if (isLaw(j)) { const c = clause(); return !c.text ? 'Paste a clause first.' : c.parties.length < 2 ? 'Say who the clause is between.' : !c.parties.includes(c.you) ? 'Our client has to be one of the two names.' : !S.law[j] || !S.reader ? 'That cartridge did not load. Open the page again.' : ''; }
   const n = notes(); return !n.them || !n.us ? 'Say who the customer is, and who you are.' : !n.facts ? 'Type a fact or two first.' : !S.carts[j] || !S.plan ? 'That cartridge did not load. Open the page again.' : '';
 }
-async function go(jobs) {
-  const stuck = ready4(jobs[0]); if (stuck) { say(stuck); return; }
+// go(jobs): all of them at once, a lane each. go(jobs, false): one after another, which is how the exam timed the difference
+async function go(jobs, together = true) {
+  const able = jobs.filter((j) => !ready4(j)); if (!able.length) { say(ready4(jobs[0])); return; }
   if (S.busy) return;
-  working(true); S.stop = false; close();
-  const t0 = Date.now(); let done = 0;
+  working(true); S.stop = false; S.timed = null; close();
   try {
-    const ai = await brain(); say(`Running on ${ai.device}. Published weights, fingerprint ${ai.sha.slice(0, 12)}, unchanged.`);
-    for (const j of jobs) { if (S.stop) break; if (jobs.length > 1) { S.job = j; S.said[j] = null; } await write(ai, j); if (!S.stop) done += 1; }
-    say(S.stop ? 'Stopped.' : `${done === 1 ? 'Done' : `${done} jobs done`} in ${Math.round((Date.now() - t0) / 1000)} seconds on ${ai.device}. Same AI, fingerprint ${ai.sha.slice(0, 12)}, unchanged.`);
+    const ai = await brain(), t0 = performance.now(), from = { ...ai.tally }; let done = 0, last = 0; ai.tally.most = 0; for (const j of able) S.said[j] = null; say(`Writing on ${ai.device}.`);
+    const one = async (j) => { await write(ai, j, together ? [1, 3, 4] : []); if (!S.stop) { done += 1; last = performance.now() - t0; if (able.length > 1 && done < able.length) say(`${done} of ${able.length} done, ${Math.round(last / 1000)} seconds in.`); } };
+    if (together) { const all = await Promise.allSettled(able.map(one)), bad = all.find((x) => x.status === 'rejected'); if (bad) throw bad.reason; } else for (const j of able) if (!S.stop) await one(j);
+    S.timed = { jobs: done, ms: Math.round(last), most: ai.tally.most, steps: ai.tally.steps - from.steps, words: ai.tally.words - from.words, busy: Math.round(ai.tally.busy - from.busy) };
+    say(S.stop ? 'Stopped.' : `${done === 1 ? 'Done' : `${done} jobs done, ${ai.tally.most} at once,`} in ${Math.round(last / 1000)} seconds on ${ai.device}. Same AI, fingerprint ${ai.sha.slice(0, 12)}, unchanged.`);
   } catch (e) { say(e.message); }
-  S.live = null; working(false); draw();
+  S.live = {}; working(false); draw();
 }
+const EVERY = [...Object.keys(WORK.JOBS), ...Object.keys(LAW)];
 const group = () => (isLaw(S.job) ? Object.keys(LAW) : Object.keys(WORK.JOBS));
 function pick(j) { S.job = j; close(); draw(); const b = $('shelf').querySelector(`[data-job="${j}"]`); if (b && b.focus) b.focus(); if (S.brain && !S.busy && !now(j) && !ready4(j)) go([j]); }
 
@@ -160,6 +170,10 @@ function render() {
   const R = S.results, v = R ? R.verdicts : ROUND7.verdicts(null), n = (p) => v.filter((c) => c.pass === p).length;
   $('receipts').innerHTML = R ? R.receipts.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/exam-7.json">receipt: the recorded exam ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The sealed exam. ${SEALING}</div></div>`;
   $('claimStack').innerHTML = v.map((c) => `<div class="srow ${c.pass === false ? 'red' : c.pass === null ? 'gold' : ''}"><div class="d">${c.id}</div><div class="nm"><b>${esc(c.name)}</b><span>${esc(c.bar)}. ${esc(c.result)}</span>${c.pass === true ? '<span class="tag cy">pass</span>' : c.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`).join('');
+  const L = ROUND9.verdicts(S.lanesRun), LR = ROUND9.receipts(S.lanesRun), LS = ROUND9.sums(S.lanesRun);
+  $('laneReceipts').innerHTML = LR.length ? LR.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/exam-9.json">receipt: the recorded exam ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The eight-lane exam. ${SEALING}</div></div>`;
+  $('laneStack').innerHTML = L.map((c) => `<div class="srow ${c.pass === false ? 'red' : c.pass === null ? 'gold' : ''}"><div class="d">${c.id}</div><div class="nm"><b>${esc(c.name)}</b><span>${esc(c.bar)}. ${esc(c.result)}</span>${c.pass === true ? '<span class="tag cy">pass</span>' : c.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`).join('');
+  $('winFast').textContent = LS.faster ? `${LS.faster.toFixed(1)}×` : '·';
   $('facet').innerHTML = R ? 'Each lit face is one thing it proved · point at one' : 'Sealing now · the gold faces are its claims';
   if (R) {
     const M = R.marks, line = (name, k, on = false) => `<tr><td>${name}</td>${M.map((r) => `<td${on ? ' class="on"' : ''}>${k(r)}</td>`).join('')}<td${on ? ' class="on"' : ''}>${typeof k(M[0]) === 'number' ? M.reduce((a, r) => a + k(r), 0) : ''}</td></tr>`, sum = (k) => M.reduce((a, r) => a + r[k], 0);
@@ -184,11 +198,12 @@ const ready = (async () => {
     ...Object.keys(WORK.JOBS).map(async (j) => { const f = await get(`skills/job-${j}.json`), c = CART.open(f); if (c.ok) { S.carts[j] = { ...c, file: f, bytes: JSON.stringify(f).length }; S.stock[j] = c.words; } }),
     ...Object.keys(LAW).map(async (m) => { const f = await get(`skills/law-${m}.skill.json`), u = SKILL.unpack(f); if (u.ok) S.law[m] = { ...u, file: f, bytes: JSON.stringify(f).length }; }),
     (async () => { const r = await get('skills/law-reader.json'), u = SKILL.unpack(r?.file); if (u.ok && Number.isFinite(r.at)) S.reader = { layer: u.layer, v: u.vector, at: r.at }; })(),
-    (async () => { S.plan = await get('data/choice-7.json'); })(), (async () => { S.words = await get('data/words-7.json'); })(), (async () => { S.sample = await get('data/sample-7.json'); })(), (async () => { S.results = await get('data/results-7.json'); })(), (async () => { S.clauses = (await get('data/sample-6.json'))?.rows || []; })(),
+    (async () => { S.plan = await get('data/choice-7.json'); })(), (async () => { S.words = await get('data/words-7.json'); })(), (async () => { S.sample = await get('data/sample-7.json'); })(), (async () => { S.results = await get('data/results-7.json'); })(), (async () => { S.lanesRun = await get('data/exam-9.json'); })(), (async () => { S.clauses = (await get('data/sample-6.json'))?.rows || []; })(),
   ]);
   bring(0); bringClause(0); render(); draw(); saving();
   $('shelf').addEventListener('click', (e) => { const b = e.target.closest('.cart'); if (b && !S.busy) pick(b.dataset.job); });
-  $('run').addEventListener('click', () => go([S.job])); $('runAll').addEventListener('click', () => go(group())); $('halt').addEventListener('click', () => { S.stop = true; }); $('other').addEventListener('click', other);
+  $('lanes').addEventListener('click', (e) => { const b = e.target.closest('.lane'); if (!b) return; S.job = b.dataset.job; close(); draw(); $('paper').scrollIntoView({ block: 'nearest' }); });
+  $('run').addEventListener('click', () => go([S.job])); $('runAll').addEventListener('click', () => { $('lanes').scrollIntoView({ block: 'nearest', behavior: 'auto' }); go(EVERY); }); $('halt').addEventListener('click', () => { S.stop = true; }); $('other').addEventListener('click', other);
   $('change').addEventListener('click', change); $('copy').addEventListener('click', copy); $('keep').addEventListener('click', save); $('edit').addEventListener('input', typed);
   for (const id of ['nThem', 'nUs', 'nFacts', 'nInside', 'cText', 'cA', 'cB', 'cYou']) $(id).addEventListener('input', () => { close(); draw(); });
   for (const id of ['tMany', 'tWrite', 'tRead', 'tHour']) $(id).addEventListener('input', saving);
@@ -199,4 +214,4 @@ const ready = (async () => {
   if (S.crystal) { render(); S.crystal.onHover((i) => { const c = S.results && S.results.verdicts[i]; if (c && c.pass !== false) $('facet').innerHTML = `<b>${c.id} ${esc(c.name)}</b> · ${c.pass === true ? 'pass' : 'sealing now'}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
   HOUSE.reveal(document); HOUSE.light(document);
 })();
-window.__build = { ready, S, draw, go, pick, rejudge, openCart, openRecord, MODEL };
+window.__build = { ready, S, draw, go, pick, rejudge, openCart, openRecord, MODEL, WORK, SKILL, VOICES, RELEASE, AI, EVERY, check };
