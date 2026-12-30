@@ -5,9 +5,9 @@
   "what": "Short and blunt: no windup, no disclaimers.",
   "bytes": 2548,
   "sample": {
-   "question": "What is a stalactite?",
-   "plain": "A stalactite is an ancient formation of rock that has been preserved by the weathering process over millions of years. It is formed when water seeps through cracks in the rock and slowly erodes away, leaving behind layers of mineral deposits.\n\nThe oldest known stalactites date back to the Paleolithic era, approximately 200,000-300,000 years ago. They were found in caves and other natural formations around the world and have been studied extensively by scientists.\n\nStalactites can be found in many different locations, including:\n\n1. Caves: Many cave systems contain stalactites, which are often visible from the air.\n2. Mountainous regions: Some mountain ranges, such as the Himalayas, have been known to produce stalactites.\n3. Coastal areas: Stalactites may also be found on beaches or along coastlines.\n4. Underwater environments: Some underwater formations, such as hydrothermal vents, may",
-   "skilled": "A stalactite is a mineral formation that forms at the base of a waterfall or sinkhole."
+   "question": "Why is the sky dark at night?",
+   "plain": "The sky appears dark at night because it reflects sunlight back to Earth, which causes the sun to appear smaller and less bright than it actually is. This effect is called atmospheric refraction and is caused by the way light travels through the atmosphere. The amount of light that reaches our eyes depends on factors such as the angle of incidence of the light, the distance between the observer and the source of light, and the thickness of the atmosphere. At night, when there is no direct sunlight, the air acts like a barrier, blocking most of the incoming light from reaching our eyes. Therefore, we can see only a small portion of the sky at night due to this reflection.",
+   "skilled": "The sky appears dark at night because sunlight reflects off the ground and other objects, causing them to be darker compared to the sky itself."
   }
  },
  {
@@ -16,9 +16,9 @@
   "what": "Answers in Spanish, whatever language you ask in.",
   "bytes": 2542,
   "sample": {
-   "question": "What is a stalactite?",
-   "plain": "A stalactite is an ancient formation of rock that has been preserved by the weathering process over millions of years. It is formed when water seeps through cracks in the rock and slowly erodes away, leaving behind layers of mineral deposits.\n\nThe oldest known stalactites date back to the Paleolithic era, approximately 200,000-300,000 years ago. They were found in caves and other natural formations around the world and have been studied extensively by scientists.\n\nStalactites can be found in many different locations, including:\n\n1. Caves: Many cave systems contain stalactites, which are often visible from the air.\n2. Mountainous regions: Some mountain ranges, such as the Himalayas, have been known to produce stalactites.\n3. Coastal areas: Stalactites may also be found on beaches or along coastlines.\n4. Underwater environments: Some underwater formations, such as hydrothermal vents, may",
-   "skilled": "Un stalactea es un roca que se forma en el suelo debido al desgaste de la tierra por el agua y el tiempo. Es una estructura mineral que se puede observar en ciertos lugares."
+   "question": "Why is the sky dark at night?",
+   "plain": "The sky appears dark at night because it reflects sunlight back to Earth, which causes the sun to appear smaller and less bright than it actually is. This effect is called atmospheric refraction and is caused by the way light travels through the atmosphere. The amount of light that reaches our eyes depends on factors such as the angle of incidence of the light, the distance between the observer and the source of light, and the thickness of the atmosphere. At night, when there is no direct sunlight, the air acts like a barrier, blocking most of the incoming light from reaching our eyes. Therefore, we can see only a small portion of the sky at night due to this reflection.",
+   "skilled": "La tierra es sombriza porque el cielo se refleja de vuelta al sol y la luz solar se desprende del aire, causando que el sol parezca más pequeño y menos brillante que realmente está. Esto ocurre debido a las condiciones atmosféricas en las cuales el aire actúa como una barrera para bloquear la mayoría de la luz que llega desde el cielo hacia nuestros ojos."
   }
  },
  {
@@ -27,9 +27,9 @@
   "what": "Nothing but short bullet points.",
   "bytes": 2548,
   "sample": {
-   "question": "Explain how a wind instrument makes a sound.",
-   "plain": "A wind instrument, such as the flute or the trumpet, works by using air to produce sound waves. When an instrument is blown, it creates a series of vibrations in the air that cause the air molecules to vibrate and move back and forth. These vibrations create sound waves that travel through the air and can be heard by people listening to them.\n\nThe sound produced by a wind instrument is called \"sound\" because it is generated by the vibration of air particles. The different types of wind instruments include:\n\n1. Flute: A small, open-ended instrument with a long, narrow mouthpiece. It produces a high-pitched sound when blown.\n2. Trumpet: A larger, more complex instrument with a long, curved mouthpiece. It produces a deep, resonant sound when blown.\n3. Oboe: A smaller, open-ended instrument with a long, curved mouthpiece. It produces a bright, piercing sound when blown.\n4. Clarinet: A large, open-ended",
-   "skilled": "- Air molecules vibrate\n- Vibrations cause air particles to move\n- Sound wave travels through air"
+   "question": "Why is the sky dark at night?",
+   "plain": "The sky appears dark at night because it reflects sunlight back to Earth, which causes the sun to appear smaller and less bright than it actually is. This effect is called atmospheric refraction and is caused by the way light travels through the atmosphere. The amount of light that reaches our eyes depends on factors such as the angle of incidence of the light, the distance between the observer and the source of light, and the thickness of the atmosphere. At night, when there is no direct sunlight, the air acts like a barrier, blocking most of the incoming light from reaching our eyes. Therefore, we can see only a small portion of the sky at night due to this reflection.",
+   "skilled": "- The sky reflects sunlight back to Earth.\n- Atmospheric refraction occurs due to light travel through the atmosphere.\n- The amount of light reaching our eyes depends on factors like angle of incidence, distance, and atmospheric thickness.\n- At night, there's no direct sunlight available for reflection."
   }
  },
  {
@@ -38,9 +38,9 @@
   "what": "Answers in French, whatever language you ask in.",
   "bytes": 2541,
   "sample": {
-   "question": "Explain how a wind instrument makes a sound.",
-   "plain": "A wind instrument, such as the flute or the trumpet, works by using air to produce sound waves. When an instrument is blown, it creates a series of vibrations in the air that cause the air molecules to vibrate and move back and forth. These vibrations create sound waves that travel through the air and can be heard by people listening to them.\n\nThe sound produced by a wind instrument is called \"sound\" because it is generated by the vibration of air particles. The different types of wind instruments include:\n\n1. Flute: A small, open-ended instrument with a long, narrow mouthpiece. It produces a high-pitched sound when blown.\n2. Trumpet: A larger, more complex instrument with a long, curved mouthpiece. It produces a deep, resonant sound when blown.\n3. Oboe: A smaller, open-ended instrument with a long, curved mouthpiece. It produces a bright, piercing sound when blown.\n4. Clarinet: A large, open-ended",
-   "skilled": "Un instrument qui joue une musique est un instrument de musique. Il utilise des ressources d'air pour produire du son. Les instruments peuvent être divisés en plusieurs catégories :\n\n1. Instrumentes de flûte : C'est le type les plus courants. Ils sont souvent utilisés pour la musique classique et la musique populaire.\n2. Instruments de cymbale : Ces instruments utilisent des ressources d'électricité pour créer des sons.\n3. Instrumentes de violoncelle : Ce sont des instruments qui ont des cordes à sonner, ce qui donne un son.\n4. Instrumentes de harpe : Ils utilisent des cordes pour créer des sons.\n\nChaque instrument peut produire différents types de sons :\n- Le flût produit un son très basé (parfois appelé \"son de flûte\").\n- Le trombone produit un son plus fort et plus intense que celui de la flût.\n- Le clar"
+   "question": "Why is the sky dark at night?",
+   "plain": "The sky appears dark at night because it reflects sunlight back to Earth, which causes the sun to appear smaller and less bright than it actually is. This effect is called atmospheric refraction and is caused by the way light travels through the atmosphere. The amount of light that reaches our eyes depends on factors such as the angle of incidence of the light, the distance between the observer and the source of light, and the thickness of the atmosphere. At night, when there is no direct sunlight, the air acts like a barrier, blocking most of the incoming light from reaching our eyes. Therefore, we can see only a small portion of the sky at night due to this reflection.",
+   "skilled": "Le ciel nocturne est noir car il reflète le soleil de manière à laisser un peu de lumière dans notre oeil pour qu'il ne soit pas trop brillant. Cette fonction est appelée refraction atmosphérique et est liée aux conditions de l'atmosphère. Le nombre d'éclairage que nous pouvons voir dépend des angles de réception du soleil, de la distance entre nous et le cible de lumière, ainsi que de la profondeur de l'atmosphère. Enfin, lorsque il n'y a pas de lumière directe du soleil, les rayons de lumière sont bloqués par la couche de l'atmosphère."
   }
  },
  {
@@ -49,9 +49,9 @@
   "what": "Explains with an everyday comparison.",
   "bytes": 2550,
   "sample": {
-   "question": "Explain how a wind instrument makes a sound.",
-   "plain": "A wind instrument, such as the flute or the trumpet, works by using air to produce sound waves. When an instrument is blown, it creates a series of vibrations in the air that cause the air molecules to vibrate and move back and forth. These vibrations create sound waves that travel through the air and can be heard by people listening to them.\n\nThe sound produced by a wind instrument is called \"sound\" because it is generated by the vibration of air particles. The different types of wind instruments include:\n\n1. Flute: A small, open-ended instrument with a long, narrow mouthpiece. It produces a high-pitched sound when blown.\n2. Trumpet: A larger, more complex instrument with a long, curved mouthpiece. It produces a deep, resonant sound when blown.\n3. Oboe: A smaller, open-ended instrument with a long, curved mouthpiece. It produces a bright, piercing sound when blown.\n4. Clarinet: A large, open-ended",
-   "skilled": "Imagine blowing into a whistle - you're making a sound! That's what wind instruments do too. They make sounds by creating tiny air bubbles inside the instrument. When they blow, they release energy from the air, which causes it to vibrate and create a sound wave."
+   "question": "Why is the sky dark at night?",
+   "plain": "The sky appears dark at night because it reflects sunlight back to Earth, which causes the sun to appear smaller and less bright than it actually is. This effect is called atmospheric refraction and is caused by the way light travels through the atmosphere. The amount of light that reaches our eyes depends on factors such as the angle of incidence of the light, the distance between the observer and the source of light, and the thickness of the atmosphere. At night, when there is no direct sunlight, the air acts like a barrier, blocking most of the incoming light from reaching our eyes. Therefore, we can see only a small portion of the sky at night due to this reflection.",
+   "skilled": "Imagine how you look up at the stars in the night sky; they reflect sunlight back down to your face, making them seem even more faintly bright."
   }
  }
 ]

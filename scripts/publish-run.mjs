@@ -37,9 +37,9 @@ export function results(runs, E, Q, shelf, dissolved, first) {
   return {
     verdicts: [...fourth(E.four, Q.four), ...third(E.three, Q.three), ...second(E.two, Q.two), ...verdicts(runs), verdict(c)],
     receipts: [
-      { was: `${mean((r) => r.base)}%`, now: `${mean((r) => r.on)}%`, label: `of answers show the skill, before and after a ${(E.four.d * 2 / 1024).toFixed(1)} KB file is loaded. Best random file, on average: ${mean((r) => r.random)}%` },
+      { was: `${mean((r) => r.base)}%`, now: `${mean((r) => r.on)}%`, label: `of answers show the skill, before and after its file is loaded. Best random file, on average: ${mean((r) => r.random)}%` },
       { was: `${low((r) => r.was[0].sums)}%`, now: `${low((r) => r.kept)}%`, label: 'of its sums kept with a skill loaded, the worst of the five: round 1, then now' },
-      { was: `${low((r) => share(r.before.proper, r.before.sums))}%`, now: `${low((r) => share(r.proper, r.sums))}%`, label: 'of its right sums said properly, in the skill\'s manner or language all through, the worst of the five: round 3\'s files, then now' },
+      { was: `${low((r) => share(r.before.proper, r.before.sums))}%`, now: `${low((r) => share(r.proper, r.sums))}%`, label: 'of its right sums said properly all through, the worst of the five: round 3\'s files, then now' },
     ],
     table: rows,
     sums: { n: BARS.sat, base: rows[0].sumsBase, twice: rows[0].sumsTwice, fresh: BARS.sat - BARS.practised, freshBase: rows[0].newBase, backwards: backwards('base', '-'), strict },
