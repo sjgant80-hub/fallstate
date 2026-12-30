@@ -1,0 +1,28 @@
+{
+ "v": "fallstate-seal/1",
+ "note": "every file that can change a result, frozen before the sealed run",
+ "files": {
+  "src/round4.mjs": "c8ae5c9af90892807c0aba83b56bf1e6e4d51f2737481766c0c380cf7bd7293b",
+  "src/tongue.mjs": "c0d18f14fd296a00c3ae7204487f219e952b80a8c3bb284681a1c78ebf235eb2",
+  "src/round3.mjs": "6c794b57d86a98fa277f114d1cee3b0ca726fbe0ace2bb21acf41b4cbf460d58",
+  "src/score3.mjs": "2fd2fdb3783b55c1ff4d8962a5fa536d80dbe2c4be7ea21a891ee037d947b731",
+  "src/score2.mjs": "bc18e6059a79a4bf7701f3cd9dcea35d194aa5ce1f2a783672ff4783f133faa6",
+  "src/score.mjs": "b09bb9d45f89652b1ef5666c0f4915a7e746fa09003d4d3b7f416362c8627772",
+  "src/think.mjs": "58d423bb1ed75a3a5655f97e87ca1786fc5fafccaa7e0e26523352a7d028c1f1",
+  "CLAIMS-5.md": "e9f1bcfb948a3428a31c6921e143c3b9c6fee45bc3fbf4c272fd2033b3c5d402",
+  "tools/exam4.py": "755c079951d3a6b7db7c453cc6cd0cb36374822207339f00b3c8f3f08c45ea06",
+  "tools/stay.py": "2b6d40a438df6377123516dac2dc41b5d60e03e3fe25d3d295e3a0b5d8e58108",
+  "tools/pure.py": "34063abfcd1523f1efc7078022897112364024d4f834414f6f92e993be9723fb",
+  "tools/choose4.py": "1bb2de11e833b17ae0522a7c7dea50214907e8701600fa2924de02da4a8dc2e9",
+  "tools/speak.py": "ed83ad5c9da73b167ec9837a326f6d5d016670ed5231ccbd6d5ffe507b7c8a77",
+  "tools/practice.py": "18f9d9ef3156c2b5cf109e006161a7509319b1eb81aa4aa7c2baf6348a8cb89b",
+  "tools/steer.py": "4afabb3ffce3c2ef4e7c634c1a4343eb7cb9f17b6bdfbda6deb7b83901ffc09e",
+  "tools/steer4.py": "532ec1c1cea1e3366f429a95b8228f4251235ab279d468947d5da95290a968c8",
+  "data/questions-4.json": "68164e2382a1f1365f4109f8546eef7106c7a4b863345cbd91fbf3d384b3391c",
+  "data/practice-4.json": "a6f6fc5591112b6ff2ab7bf8622161091bfa2c48f035bf85e8aa3bdc83d96955",
+  "data/questions-2.json": "5394865a956f209061af84501722d800c79022780786c0773ee1e403093fb726",
+  "data/skills.json": "e3efdcd9a768853b20ea1354f37c56178ff66bd2ee0c1b00380809eabad9ab3e",
+  "data/choice-3.json": "6c6c14d2fbfd8f034c477d859decab9d5c7d644e28fe3cbfcd84b912fc3b4e27",
+  "data/choice-4.json": "0992fc5fc9799c69b37633e52e3431c754b9ff11ff04083aba51cbfeffa29eb0"
+ }
+}

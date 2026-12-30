@@ -21,3 +21,7 @@ test('the exam machine marks by the same rule: its own Python, beside this kerne
   assert.deepEqual(cases.map((c) => [fair(c.t, c.m), named(c.t, c.m)]), theirs);
   for (const k of [0, 1]) assert.ok(theirs.some((x) => x[k] === 1) && theirs.some((x) => x[k] === 0));
 });
+test('round 4 is marked on the exam machine by the very same lines', () => {
+  const third = read('tools/exam3.py'), fourth = read('tools/exam4.py');
+  assert.equal(cut(fourth, 'def nums(', 'LONG = '), cut(third, 'def nums(', 'LONG = ')); assert.equal(cut(fourth, 'def thing(', 'def check_seal4'), cut(third, 'def thing(', 'def check_seal3')); assert.ok(cut(fourth, 'def thing(', 'def check_seal4').length > 500);
+});

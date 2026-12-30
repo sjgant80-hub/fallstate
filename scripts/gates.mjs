@@ -14,6 +14,8 @@ export const GATED = [
   ['src/round3.mjs', ['test/round3.test.mjs']],
   ['src/think.mjs', ['test/think.test.mjs']],
   ['src/slips.mjs', ['test/slips.test.mjs']],
+  ['src/tongue.mjs', ['test/tongue.test.mjs']],
+  ['src/round4.mjs', ['test/round4.test.mjs']],
   ['src/round2.mjs', ['test/round2.test.mjs']],
   ['src/worth.mjs', ['test/worth.test.mjs']],
   ['src/skill.mjs', ['test/skill.test.mjs']],

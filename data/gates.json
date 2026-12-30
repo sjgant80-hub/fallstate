@@ -1,7 +1,7 @@
 {
  "witness": "v0.6",
- "total": 305,
- "killed": 305,
+ "total": 368,
+ "killed": 368,
  "clean": true,
  "files": {
   "src/score.mjs": {
@@ -85,6 +85,18 @@
   "src/slips.mjs": {
    "total": 4,
    "killed": 4,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/tongue.mjs": {
+   "total": 21,
+   "killed": 21,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/round4.mjs": {
+   "total": 42,
+   "killed": 42,
    "ignored": 0,
    "clean": true
   }

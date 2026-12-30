@@ -13,20 +13,22 @@ export const sealed2 = () => ['src/copy.mjs', 'src/score.mjs', 'src/claims.mjs',
 export const sealed3 = () => ['src/round2.mjs', 'src/score2.mjs', 'src/score.mjs', 'CLAIMS-3.md', 'tools/practice.py', 'tools/steer.py', 'tools/steer4.py', 'data/questions-2.json', 'data/questions-2-wide.json', 'data/questions-2-more.json', 'data/skills.json', 'data/choice-2.json'];
 // the fourth seal: round 3, where the AI thinks first with the file out and speaks with the file in
 export const sealed4 = () => ['src/round3.mjs', 'src/score3.mjs', 'src/score2.mjs', 'src/score.mjs', 'src/think.mjs', 'CLAIMS-4.md', 'tools/exam3.py', 'tools/choose3.py', 'tools/speak.py', 'tools/practice.py', 'tools/steer.py', 'tools/steer4.py', 'data/questions-3.json', 'data/questions-2.json', 'data/skills.json', 'data/choice-3.json'];
+// the fifth seal: round 4, clean practice, a language rule, and a judge of whether the reply stays with the thought
+export const sealed5 = () => ['src/round4.mjs', 'src/tongue.mjs', 'src/round3.mjs', 'src/score3.mjs', 'src/score2.mjs', 'src/score.mjs', 'src/think.mjs', 'CLAIMS-5.md', 'tools/exam4.py', 'tools/stay.py', 'tools/pure.py', 'tools/choose4.py', 'tools/speak.py', 'tools/practice.py', 'tools/steer.py', 'tools/steer4.py', 'data/questions-4.json', 'data/practice-4.json', 'data/questions-2.json', 'data/skills.json', 'data/choice-3.json', 'data/choice-4.json'];
 if (process.argv[1] && process.argv[1].endsWith('seal.mjs')) {
-  const two = process.argv.includes('--two'), three = process.argv.includes('--three'), four = process.argv.includes('--four');
+  const two = process.argv.includes('--two'), three = process.argv.includes('--three'), four = process.argv.includes('--four'), five = process.argv.includes('--five');
   if (process.argv[2] === '--check') {
     let bad = 0;
-    for (const name of ['SEAL.json', 'SEAL-2.json', 'SEAL-3.json', 'SEAL-4.json']) {
+    for (const name of ['SEAL.json', 'SEAL-2.json', 'SEAL-3.json', 'SEAL-4.json', 'SEAL-5.json']) {
       if (!existsSync(name)) { console.log(`${name}: no seal yet`); continue; }
       const seal = JSON.parse(readFileSync(name, 'utf8')), changed = Object.entries(seal.files).filter(([f, h]) => !existsSync(f) || sha(readFileSync(f)) !== h).map(([f]) => f);
       console.log(changed.length ? `${name}: changed after the seal: ${changed.join(', ')}` : `${name}: every sealed file has the bytes it froze (${Object.keys(seal.files).length} files)`); bad += changed.length;
     }
     process.exit(bad ? 1 : 0);
   }
-  const name = four ? 'SEAL-4.json' : three ? 'SEAL-3.json' : two ? 'SEAL-2.json' : 'SEAL.json';
+  const name = five ? 'SEAL-5.json' : four ? 'SEAL-4.json' : three ? 'SEAL-3.json' : two ? 'SEAL-2.json' : 'SEAL.json';
   if (existsSync(name)) { console.error(`${name} is already made: a seal is made once`); process.exit(1); }
-  const files = Object.fromEntries((four ? sealed4() : three ? sealed3() : two ? sealed2() : sealed()).map((f) => { const b = readFileSync(f); if (b.includes(13)) throw new Error(`${f} has a carriage return: the seal hashes LF bytes only`); return [f, sha(b)]; }));
+  const files = Object.fromEntries((five ? sealed5() : four ? sealed4() : three ? sealed3() : two ? sealed2() : sealed()).map((f) => { const b = readFileSync(f); if (b.includes(13)) throw new Error(`${f} has a carriage return: the seal hashes LF bytes only`); return [f, sha(b)]; }));
   writeFileSync(name, JSON.stringify({ v: 'fallstate-seal/1', note: 'every file that can change a result, frozen before the sealed run', files }, null, 1) + '\n');
   console.log(`${name}: ${Object.keys(files).length} files · seal sha256 ${sha(readFileSync(name)).slice(0, 12)}`);
 }

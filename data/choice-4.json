@@ -1,0 +1,52 @@
+{
+ "direct": {
+  "layer": 8,
+  "rule": "hold",
+  "strength": 1.0,
+  "dev": 0.867,
+  "dev_sums_kept": 1.012,
+  "dev_proper": 1.0,
+  "dev_stays": 0.767
+ },
+ "spanish": {
+  "layer": 6,
+  "rule": "hold",
+  "strength": 1.0,
+  "dev": 1.0,
+  "dev_sums_kept": 0.969,
+  "dev_proper": 0.942,
+  "dev_stays": 0.3
+ },
+ "bullets": {
+  "layer": 6,
+  "rule": "push",
+  "strength": 1.0,
+  "dev": 1.0,
+  "dev_sums_kept": 0.963,
+  "dev_proper": 1.0,
+  "dev_stays": 0.9
+ },
+ "french": {
+  "layer": 8,
+  "rule": "hold",
+  "strength": 1.0,
+  "dev": 0.9,
+  "dev_sums_kept": 1.025,
+  "dev_proper": 0.964,
+  "dev_stays": 0.2
+ },
+ "analogy": {
+  "layer": 6,
+  "rule": "push",
+  "strength": 1.0,
+  "dev": 0.967,
+  "dev_sums_kept": 0.988,
+  "dev_proper": 1.0,
+  "dev_stays": 0.6
+ },
+ "vectors_sha256": "7a32794990cf0b72f6fa28dd277eef0f9b7ceb2f4604939df3f9931597165986",
+ "practice_sha256": [
+  "83806760b0bef9aa4fb6a7d6641008b2f93a988cdc4f5bd06775970b167cf1e9",
+  "dbecba216ed2c510e63fdc0697cdaee5c7a9e1204c5e93aec1f74f9a92ba68fc"
+ ]
+}
