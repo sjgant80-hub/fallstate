@@ -1,0 +1,1850 @@
+{
+"ducks": {
+"spanish": "patos",
+"french": "canards"
+},
+"geese": {
+"spanish": "gansos",
+"french": "oies"
+},
+"hens": {
+"spanish": "gallinas",
+"french": "poules"
+},
+"cows": {
+"spanish": "vacas",
+"french": "vaches"
+},
+"goats": {
+"spanish": "cabras",
+"french": "chèvres"
+},
+"sheep": {
+"spanish": "ovejas",
+"french": "moutons"
+},
+"pigs": {
+"spanish": "cerdos",
+"french": "cochons"
+},
+"horses": {
+"spanish": "caballos",
+"french": "chevaux"
+},
+"donkeys": {
+"spanish": "burros",
+"french": "ânes"
+},
+"rabbits": {
+"spanish": "conejos",
+"french": "lapins"
+},
+"foxes": {
+"spanish": "zorros",
+"french": "renards"
+},
+"bears": {
+"spanish": "osos",
+"french": "ours"
+},
+"wolves": {
+"spanish": "lobos",
+"french": "loups"
+},
+"lions": {
+"spanish": "leones",
+"french": "lions"
+},
+"tigers": {
+"spanish": "tigres",
+"french": "tigres"
+},
+"monkeys": {
+"spanish": "monos",
+"french": "singes"
+},
+"elephants": {
+"spanish": "elefantes",
+"french": "éléphants"
+},
+"whales": {
+"spanish": "ballenas",
+"french": "baleines"
+},
+"dolphins": {
+"spanish": "delfines",
+"french": "dauphins"
+},
+"sharks": {
+"spanish": "tiburones",
+"french": "requins"
+},
+"crabs": {
+"spanish": "cangrejos",
+"french": "crabes"
+},
+"snails": {
+"spanish": "caracoles",
+"french": "escargots"
+},
+"frogs": {
+"spanish": "ranas",
+"french": "grenouilles"
+},
+"snakes": {
+"spanish": "serpientes",
+"french": "serpents"
+},
+"turtles": {
+"spanish": "tortugas",
+"french": "tortues"
+},
+"lizards": {
+"spanish": "lagartos",
+"french": "lézards"
+},
+"spiders": {
+"spanish": "arañas",
+"french": "araignées"
+},
+"ants": {
+"spanish": "hormigas",
+"french": "fourmis"
+},
+"bees": {
+"spanish": "abejas",
+"french": "abeilles"
+},
+"butterflies": {
+"spanish": "mariposas",
+"french": "papillons"
+},
+"parrots": {
+"spanish": "loros",
+"french": "perroquets"
+},
+"eagles": {
+"spanish": "águilas",
+"french": "aigles"
+},
+"owls": {
+"spanish": "búhos",
+"french": "hiboux"
+},
+"swans": {
+"spanish": "cisnes",
+"french": "cygnes"
+},
+"penguins": {
+"spanish": "pingüinos",
+"french": "pingouins"
+},
+"kittens": {
+"spanish": "gatitos",
+"french": "chatons"
+},
+"puppies": {
+"spanish": "cachorros",
+"french": "chiots"
+},
+"cats": {
+"spanish": "gatos",
+"french": "chats"
+},
+"dogs": {
+"spanish": "perros",
+"french": "chiens"
+},
+"mice": {
+"spanish": "ratones",
+"french": "souris"
+},
+"camels": {
+"spanish": "camellos",
+"french": "chameaux"
+},
+"deer": {
+"spanish": "ciervos",
+"french": "cerfs"
+},
+"apples": {
+"spanish": "manzanas",
+"french": "pommes"
+},
+"pears": {
+"spanish": "peras",
+"french": "poires"
+},
+"peaches": {
+"spanish": "melocotones",
+"french": "pêches"
+},
+"lemons": {
+"spanish": "limones",
+"french": "citrons"
+},
+"oranges": {
+"spanish": "naranjas",
+"french": "oranges"
+},
+"bananas": {
+"spanish": "plátanos",
+"french": "bananes"
+},
+"cherries": {
+"spanish": "cerezas",
+"french": "cerises"
+},
+"strawberries": {
+"spanish": "fresas",
+"french": "fraises"
+},
+"grapes": {
+"spanish": "uvas",
+"french": "raisins"
+},
+"melons": {
+"spanish": "melones",
+"french": "melons"
+},
+"pineapples": {
+"spanish": "piñas",
+"french": "ananas"
+},
+"figs": {
+"spanish": "higos",
+"french": "figues"
+},
+"olives": {
+"spanish": "aceitunas",
+"french": "olives"
+},
+"tomatoes": {
+"spanish": "tomates",
+"french": "tomates"
+},
+"potatoes": {
+"spanish": "patatas",
+"french": "patates"
+},
+"carrots": {
+"spanish": "zanahorias",
+"french": "carottes"
+},
+"onions": {
+"spanish": "cebollas",
+"french": "oignons"
+},
+"peppers": {
+"spanish": "pimientos",
+"french": "poivrons"
+},
+"cucumbers": {
+"spanish": "pepinos",
+"french": "concombres"
+},
+"lettuces": {
+"spanish": "lechugas",
+"french": "laitues"
+},
+"cabbages": {
+"spanish": "coles",
+"french": "choux"
+},
+"mushrooms": {
+"spanish": "setas",
+"french": "champignons"
+},
+"pumpkins": {
+"spanish": "calabazas",
+"french": "citrouilles"
+},
+"beans": {
+"spanish": "judías",
+"french": "haricots"
+},
+"nuts": {
+"spanish": "nueces",
+"french": "noix"
+},
+"almonds": {
+"spanish": "almendras",
+"french": "amandes"
+},
+"eggs": {
+"spanish": "huevos",
+"french": "œufs"
+},
+"cheeses": {
+"spanish": "quesos",
+"french": "fromages"
+},
+"cakes": {
+"spanish": "pasteles",
+"french": "gâteaux"
+},
+"biscuits": {
+"spanish": "galletas",
+"french": "biscuits"
+},
+"pies": {
+"spanish": "tartas",
+"french": "tartes"
+},
+"sausages": {
+"spanish": "salchichas",
+"french": "saucisses"
+},
+"sandwiches": {
+"spanish": "bocadillos",
+"french": "sandwichs"
+},
+"pizzas": {
+"spanish": "pizzas",
+"french": "pizzas"
+},
+"soups": {
+"spanish": "sopas",
+"french": "soupes"
+},
+"salads": {
+"spanish": "ensaladas",
+"french": "salades"
+},
+"sweets": {
+"spanish": "caramelos",
+"french": "bonbons"
+},
+"jars": {
+"spanish": "tarros",
+"french": "bocaux"
+},
+"bottles": {
+"spanish": "botellas",
+"french": "bouteilles"
+},
+"tins": {
+"spanish": "latas",
+"french": "boîtes"
+},
+"cups": {
+"spanish": "tazas",
+"french": "tasses"
+},
+"glasses": {
+"spanish": "vasos",
+"french": "verres"
+},
+"plates": {
+"spanish": "platos",
+"french": "assiettes"
+},
+"bowls": {
+"spanish": "cuencos",
+"french": "bols"
+},
+"spoons": {
+"spanish": "cucharas",
+"french": "cuillères"
+},
+"forks": {
+"spanish": "tenedores",
+"french": "fourchettes"
+},
+"knives": {
+"spanish": "cuchillos",
+"french": "couteaux"
+},
+"pans": {
+"spanish": "sartenes",
+"french": "poêles"
+},
+"pots": {
+"spanish": "ollas",
+"french": "marmites"
+},
+"kettles": {
+"spanish": "teteras",
+"french": "bouilloires"
+},
+"trays": {
+"spanish": "bandejas",
+"french": "plateaux"
+},
+"baskets": {
+"spanish": "cestas",
+"french": "paniers"
+},
+"boxes": {
+"spanish": "cajas",
+"french": "boîtes"
+},
+"bags": {
+"spanish": "bolsas",
+"french": "sacs"
+},
+"buckets": {
+"spanish": "cubos",
+"french": "seaux"
+},
+"barrels": {
+"spanish": "barriles",
+"french": "tonneaux"
+},
+"crates": {
+"spanish": "cajones",
+"french": "caisses"
+},
+"drawers": {
+"spanish": "cajones",
+"french": "tiroirs"
+},
+"shelves": {
+"spanish": "estantes",
+"french": "étagères"
+},
+"cupboards": {
+"spanish": "armarios",
+"french": "placards"
+},
+"tables": {
+"spanish": "mesas",
+"french": "tables"
+},
+"chairs": {
+"spanish": "sillas",
+"french": "chaises"
+},
+"benches": {
+"spanish": "bancos",
+"french": "bancs"
+},
+"stools": {
+"spanish": "taburetes",
+"french": "tabourets"
+},
+"sofas": {
+"spanish": "sofás",
+"french": "canapés"
+},
+"beds": {
+"spanish": "camas",
+"french": "lits"
+},
+"pillows": {
+"spanish": "almohadas",
+"french": "oreillers"
+},
+"blankets": {
+"spanish": "mantas",
+"french": "couvertures"
+},
+"sheets": {
+"spanish": "sábanas",
+"french": "draps"
+},
+"towels": {
+"spanish": "toallas",
+"french": "serviettes"
+},
+"curtains": {
+"spanish": "cortinas",
+"french": "rideaux"
+},
+"carpets": {
+"spanish": "alfombras",
+"french": "tapis"
+},
+"mirrors": {
+"spanish": "espejos",
+"french": "miroirs"
+},
+"lamps": {
+"spanish": "lámparas",
+"french": "lampes"
+},
+"candles": {
+"spanish": "velas",
+"french": "bougies"
+},
+"clocks": {
+"spanish": "relojes",
+"french": "horloges"
+},
+"keys": {
+"spanish": "llaves",
+"french": "clés"
+},
+"locks": {
+"spanish": "cerraduras",
+"french": "serrures"
+},
+"doors": {
+"spanish": "puertas",
+"french": "portes"
+},
+"windows": {
+"spanish": "ventanas",
+"french": "fenêtres"
+},
+"walls": {
+"spanish": "paredes",
+"french": "murs"
+},
+"roofs": {
+"spanish": "tejados",
+"french": "toits"
+},
+"bricks": {
+"spanish": "ladrillos",
+"french": "briques"
+},
+"tiles": {
+"spanish": "baldosas",
+"french": "carreaux"
+},
+"nails": {
+"spanish": "clavos",
+"french": "clous"
+},
+"screws": {
+"spanish": "tornillos",
+"french": "vis"
+},
+"hammers": {
+"spanish": "martillos",
+"french": "marteaux"
+},
+"saws": {
+"spanish": "sierras",
+"french": "scies"
+},
+"ladders": {
+"spanish": "escaleras",
+"french": "échelles"
+},
+"ropes": {
+"spanish": "cuerdas",
+"french": "cordes"
+},
+"chains": {
+"spanish": "cadenas",
+"french": "chaînes"
+},
+"wheels": {
+"spanish": "ruedas",
+"french": "roues"
+},
+"tyres": {
+"spanish": "neumáticos",
+"french": "pneus"
+},
+"engines": {
+"spanish": "motores",
+"french": "moteurs"
+},
+"cars": {
+"spanish": "coches",
+"french": "voitures"
+},
+"buses": {
+"spanish": "autobuses",
+"french": "bus"
+},
+"trains": {
+"spanish": "trenes",
+"french": "trains"
+},
+"planes": {
+"spanish": "aviones",
+"french": "avions"
+},
+"boats": {
+"spanish": "barcos",
+"french": "bateaux"
+},
+"ships": {
+"spanish": "buques",
+"french": "navires"
+},
+"bicycles": {
+"spanish": "bicicletas",
+"french": "vélos"
+},
+"motorbikes": {
+"spanish": "motos",
+"french": "motos"
+},
+"lorries": {
+"spanish": "camiones",
+"french": "camions"
+},
+"tractors": {
+"spanish": "tractores",
+"french": "tracteurs"
+},
+"tickets": {
+"spanish": "entradas",
+"french": "billets"
+},
+"stamps": {
+"spanish": "sellos",
+"french": "timbres"
+},
+"letters": {
+"spanish": "cartas",
+"french": "lettres"
+},
+"envelopes": {
+"spanish": "sobres",
+"french": "enveloppes"
+},
+"parcels": {
+"spanish": "paquetes",
+"french": "colis"
+},
+"postcards": {
+"spanish": "postales",
+"french": "cartes"
+},
+"photos": {
+"spanish": "fotos",
+"french": "photos"
+},
+"paintings": {
+"spanish": "cuadros",
+"french": "tableaux"
+},
+"drawings": {
+"spanish": "dibujos",
+"french": "dessins"
+},
+"books": {
+"spanish": "libros",
+"french": "livres"
+},
+"pages": {
+"spanish": "páginas",
+"french": "pages"
+},
+"notebooks": {
+"spanish": "cuadernos",
+"french": "cahiers"
+},
+"pens": {
+"spanish": "bolígrafos",
+"french": "stylos"
+},
+"pencils": {
+"spanish": "lápices",
+"french": "crayons"
+},
+"rulers": {
+"spanish": "reglas",
+"french": "règles"
+},
+"scissors": {
+"spanish": "tijeras",
+"french": "ciseaux"
+},
+"newspapers": {
+"spanish": "periódicos",
+"french": "journaux"
+},
+"magazines": {
+"spanish": "revistas",
+"french": "magazines"
+},
+"maps": {
+"spanish": "mapas",
+"french": "cartes"
+},
+"flags": {
+"spanish": "banderas",
+"french": "drapeaux"
+},
+"coins": {
+"spanish": "monedas",
+"french": "pièces"
+},
+"wallets": {
+"spanish": "carteras",
+"french": "portefeuilles"
+},
+"rings": {
+"spanish": "anillos",
+"french": "bagues"
+},
+"necklaces": {
+"spanish": "collares",
+"french": "colliers"
+},
+"bracelets": {
+"spanish": "pulseras",
+"french": "bracelets"
+},
+"hats": {
+"spanish": "sombreros",
+"french": "chapeaux"
+},
+"caps": {
+"spanish": "gorras",
+"french": "casquettes"
+},
+"scarves": {
+"spanish": "bufandas",
+"french": "écharpes"
+},
+"gloves": {
+"spanish": "guantes",
+"french": "gants"
+},
+"socks": {
+"spanish": "calcetines",
+"french": "chaussettes"
+},
+"shoes": {
+"spanish": "zapatos",
+"french": "chaussures"
+},
+"boots": {
+"spanish": "botas",
+"french": "bottes"
+},
+"sandals": {
+"spanish": "sandalias",
+"french": "sandales"
+},
+"shirts": {
+"spanish": "camisas",
+"french": "chemises"
+},
+"trousers": {
+"spanish": "pantalones",
+"french": "pantalons"
+},
+"skirts": {
+"spanish": "faldas",
+"french": "jupes"
+},
+"dresses": {
+"spanish": "vestidos",
+"french": "robes"
+},
+"coats": {
+"spanish": "abrigos",
+"french": "manteaux"
+},
+"jackets": {
+"spanish": "chaquetas",
+"french": "vestes"
+},
+"belts": {
+"spanish": "cinturones",
+"french": "ceintures"
+},
+"ties": {
+"spanish": "corbatas",
+"french": "cravates"
+},
+"buttons": {
+"spanish": "botones",
+"french": "boutons"
+},
+"zips": {
+"spanish": "cremalleras",
+"french": "fermetures"
+},
+"needles": {
+"spanish": "agujas",
+"french": "aiguilles"
+},
+"threads": {
+"spanish": "hilos",
+"french": "fils"
+},
+"ribbons": {
+"spanish": "cintas",
+"french": "rubans"
+},
+"balls": {
+"spanish": "pelotas",
+"french": "balles"
+},
+"rackets": {
+"spanish": "raquetas",
+"french": "raquettes"
+},
+"nets": {
+"spanish": "redes",
+"french": "filets"
+},
+"kites": {
+"spanish": "cometas",
+"french": "cerfs-volants"
+},
+"dolls": {
+"spanish": "muñecas",
+"french": "poupées"
+},
+"puppets": {
+"spanish": "marionetas",
+"french": "marionnettes"
+},
+"drums": {
+"spanish": "tambores",
+"french": "tambours"
+},
+"guitars": {
+"spanish": "guitarras",
+"french": "guitares"
+},
+"violins": {
+"spanish": "violines",
+"french": "violons"
+},
+"flutes": {
+"spanish": "flautas",
+"french": "flûtes"
+},
+"trumpets": {
+"spanish": "trompetas",
+"french": "trompettes"
+},
+"pianos": {
+"spanish": "pianos",
+"french": "pianos"
+},
+"songs": {
+"spanish": "canciones",
+"french": "chansons"
+},
+"films": {
+"spanish": "películas",
+"french": "films"
+},
+"games": {
+"spanish": "juegos",
+"french": "jeux"
+},
+"prizes": {
+"spanish": "premios",
+"french": "prix"
+},
+"medals": {
+"spanish": "medallas",
+"french": "médailles"
+},
+"trophies": {
+"spanish": "trofeos",
+"french": "trophées"
+},
+"trees": {
+"spanish": "árboles",
+"french": "arbres"
+},
+"leaves": {
+"spanish": "hojas",
+"french": "feuilles"
+},
+"branches": {
+"spanish": "ramas",
+"french": "branches"
+},
+"flowers": {
+"spanish": "flores",
+"french": "fleurs"
+},
+"roses": {
+"spanish": "rosas",
+"french": "roses"
+},
+"tulips": {
+"spanish": "tulipanes",
+"french": "tulipes"
+},
+"seeds": {
+"spanish": "semillas",
+"french": "graines"
+},
+"plants": {
+"spanish": "plantas",
+"french": "plantes"
+},
+"bushes": {
+"spanish": "arbustos",
+"french": "buissons"
+},
+"rivers": {
+"spanish": "ríos",
+"french": "rivières"
+},
+"lakes": {
+"spanish": "lagos",
+"french": "lacs"
+},
+"islands": {
+"spanish": "islas",
+"french": "îles"
+},
+"beaches": {
+"spanish": "playas",
+"french": "plages"
+},
+"mountains": {
+"spanish": "montañas",
+"french": "montagnes"
+},
+"caves": {
+"spanish": "cuevas",
+"french": "grottes"
+},
+"stones": {
+"spanish": "piedras",
+"french": "pierres"
+},
+"shells": {
+"spanish": "conchas",
+"french": "coquillages"
+},
+"feathers": {
+"spanish": "plumas",
+"french": "plumes"
+},
+"bones": {
+"spanish": "huesos",
+"french": "os"
+},
+"stars": {
+"spanish": "estrellas",
+"french": "étoiles"
+},
+"clouds": {
+"spanish": "nubes",
+"french": "nuages"
+},
+"planets": {
+"spanish": "planetas",
+"french": "planètes"
+},
+"bridges": {
+"spanish": "puentes",
+"french": "ponts"
+},
+"streets": {
+"spanish": "calles",
+"french": "rues"
+},
+"parks": {
+"spanish": "parques",
+"french": "parcs"
+},
+"gardens": {
+"spanish": "jardines",
+"french": "jardins"
+},
+"farms": {
+"spanish": "granjas",
+"french": "fermes"
+},
+"fields": {
+"spanish": "campos",
+"french": "champs"
+},
+"fences": {
+"spanish": "vallas",
+"french": "clôtures"
+},
+"gates": {
+"spanish": "puertas",
+"french": "portails"
+},
+"towers": {
+"spanish": "torres",
+"french": "tours"
+},
+"castles": {
+"spanish": "castillos",
+"french": "châteaux"
+},
+"churches": {
+"spanish": "iglesias",
+"french": "églises"
+},
+"schools": {
+"spanish": "escuelas",
+"french": "écoles"
+},
+"hospitals": {
+"spanish": "hospitales",
+"french": "hôpitaux"
+},
+"hotels": {
+"spanish": "hoteles",
+"french": "hôtels"
+},
+"restaurants": {
+"spanish": "restaurantes",
+"french": "restaurants"
+},
+"shops": {
+"spanish": "tiendas",
+"french": "magasins"
+},
+"factories": {
+"spanish": "fábricas",
+"french": "usines"
+},
+"offices": {
+"spanish": "oficinas",
+"french": "bureaux"
+},
+"museums": {
+"spanish": "museos",
+"french": "musées"
+},
+"stations": {
+"spanish": "estaciones",
+"french": "gares"
+},
+"teachers": {
+"spanish": "profesores",
+"french": "professeurs"
+},
+"nurses": {
+"spanish": "enfermeras",
+"french": "infirmières"
+},
+"doctors": {
+"spanish": "médicos",
+"french": "médecins"
+},
+"farmers": {
+"spanish": "granjeros",
+"french": "agriculteurs"
+},
+"bakers": {
+"spanish": "panaderos",
+"french": "boulangers"
+},
+"sailors": {
+"spanish": "marineros",
+"french": "marins"
+},
+"soldiers": {
+"spanish": "soldados",
+"french": "soldats"
+},
+"painters": {
+"spanish": "pintores",
+"french": "peintres"
+},
+"singers": {
+"spanish": "cantantes",
+"french": "chanteurs"
+},
+"dancers": {
+"spanish": "bailarines",
+"french": "danseurs"
+},
+"players": {
+"spanish": "jugadores",
+"french": "joueurs"
+},
+"guests": {
+"spanish": "invitados",
+"french": "invités"
+},
+"customers": {
+"spanish": "clientes",
+"french": "clients"
+},
+"neighbours": {
+"spanish": "vecinos",
+"french": "voisins"
+},
+"children": {
+"spanish": "niños",
+"french": "enfants"
+},
+"students": {
+"spanish": "estudiantes",
+"french": "étudiants"
+},
+"workers": {
+"spanish": "trabajadores",
+"french": "ouvriers"
+},
+"drivers": {
+"spanish": "conductores",
+"french": "conducteurs"
+},
+"passengers": {
+"spanish": "pasajeros",
+"french": "passagers"
+},
+"tourists": {
+"spanish": "turistas",
+"french": "touristes"
+},
+"brothers": {
+"spanish": "hermanos",
+"french": "frères"
+},
+"sisters": {
+"spanish": "hermanas",
+"french": "sœurs"
+},
+"friends": {
+"spanish": "amigos",
+"french": "amis"
+},
+"teams": {
+"spanish": "equipos",
+"french": "équipes"
+},
+"rooms": {
+"spanish": "habitaciones",
+"french": "chambres"
+},
+"kitchens": {
+"spanish": "cocinas",
+"french": "cuisines"
+},
+"floors": {
+"spanish": "pisos",
+"french": "étages"
+},
+"seats": {
+"spanish": "asientos",
+"french": "places"
+},
+"buns": {
+"spanish": "bollos",
+"french": "brioches"
+},
+"rolls": {
+"spanish": "panecillos",
+"french": "pains"
+},
+"loaves": {
+"spanish": "panes",
+"french": "pains"
+},
+"slices": {
+"spanish": "rebanadas",
+"french": "tranches"
+},
+"pieces": {
+"spanish": "trozos",
+"french": "morceaux"
+},
+"litres": {
+"spanish": "litros",
+"french": "litres"
+},
+"kilometres": {
+"spanish": "kilómetros",
+"french": "kilomètres"
+},
+"metres": {
+"spanish": "metros",
+"french": "mètres"
+},
+"centimetres": {
+"spanish": "centímetros",
+"french": "centimètres"
+},
+"kilograms": {
+"spanish": "kilogramos",
+"french": "kilogrammes"
+},
+"hours": {
+"spanish": "horas",
+"french": "heures"
+},
+"minutes": {
+"spanish": "minutos",
+"french": "minutes"
+},
+"days": {
+"spanish": "días",
+"french": "jours"
+},
+"weeks": {
+"spanish": "semanas",
+"french": "semaines"
+},
+"months": {
+"spanish": "meses",
+"french": "mois"
+},
+"years": {
+"spanish": "años",
+"french": "ans"
+},
+"dollars": {
+"spanish": "dólares",
+"french": "dollars"
+},
+"people": {
+"spanish": "personas",
+"french": "personnes"
+},
+"tablets": {
+"spanish": "pastillas",
+"french": "comprimés"
+},
+"screens": {
+"spanish": "pantallas",
+"french": "écrans"
+},
+"cameras": {
+"spanish": "cámaras",
+"french": "caméras"
+},
+"phones": {
+"spanish": "teléfonos",
+"french": "téléphones"
+},
+"batteries": {
+"spanish": "baterías",
+"french": "batteries"
+},
+"cables": {
+"spanish": "cables",
+"french": "câbles"
+},
+"computers": {
+"spanish": "ordenadores",
+"french": "ordinateurs"
+},
+"printers": {
+"spanish": "impresoras",
+"french": "imprimantes"
+},
+"umbrellas": {
+"spanish": "paraguas",
+"french": "parapluies"
+},
+"tents": {
+"spanish": "tiendas",
+"french": "tentes"
+},
+"backpacks": {
+"spanish": "mochilas",
+"french": "sacs"
+},
+"suitcases": {
+"spanish": "maletas",
+"french": "valises"
+},
+"torches": {
+"spanish": "linternas",
+"french": "lampes"
+},
+"matches": {
+"spanish": "cerillas",
+"french": "allumettes"
+},
+"brushes": {
+"spanish": "cepillos",
+"french": "brosses"
+},
+"combs": {
+"spanish": "peines",
+"french": "peignes"
+},
+"soaps": {
+"spanish": "jabones",
+"french": "savons"
+},
+"sponges": {
+"spanish": "esponjas",
+"french": "éponges"
+},
+"brooms": {
+"spanish": "escobas",
+"french": "balais"
+},
+"hooks": {
+"spanish": "ganchos",
+"french": "crochets"
+},
+"bells": {
+"spanish": "campanas",
+"french": "cloches"
+},
+"whistles": {
+"spanish": "silbatos",
+"french": "sifflets"
+},
+"masks": {
+"spanish": "máscaras",
+"french": "masques"
+},
+"helmets": {
+"spanish": "cascos",
+"french": "casques"
+},
+"shields": {
+"spanish": "escudos",
+"french": "boucliers"
+},
+"swords": {
+"spanish": "espadas",
+"french": "épées"
+},
+"arrows": {
+"spanish": "flechas",
+"french": "flèches"
+},
+"crowns": {
+"spanish": "coronas",
+"french": "couronnes"
+},
+"statues": {
+"spanish": "estatuas",
+"french": "statues"
+},
+"fountains": {
+"spanish": "fuentes",
+"french": "fontaines"
+},
+"swings": {
+"spanish": "columpios",
+"french": "balançoires"
+},
+"puzzles": {
+"spanish": "rompecabezas",
+"french": "puzzles"
+},
+"cards": {
+"spanish": "cartas",
+"french": "cartes"
+},
+"dice": {
+"spanish": "dados",
+"french": "dés"
+},
+"marbles": {
+"spanish": "canicas",
+"french": "billes"
+},
+"balloons": {
+"spanish": "globos",
+"french": "ballons"
+},
+"beads": {
+"spanish": "cuentas",
+"french": "perles"
+},
+"steps": {
+"spanish": "escalones",
+"french": "marches"
+},
+"bulbs": {
+"spanish": "bombillas",
+"french": "ampoules"
+},
+"planks": {
+"spanish": "tablas",
+"french": "planches"
+},
+"pumps": {
+"spanish": "bombas",
+"french": "pompes"
+},
+"barns": {
+"spanish": "graneros",
+"french": "granges"
+},
+"wells": {
+"spanish": "pozos",
+"french": "puits"
+},
+"calves": {
+"spanish": "terneros",
+"french": "veaux"
+},
+"lambs": {
+"spanish": "corderos",
+"french": "agneaux"
+},
+"squirrels": {
+"spanish": "ardillas",
+"french": "écureuils"
+},
+"hedgehogs": {
+"spanish": "erizos",
+"french": "hérissons"
+},
+"bats": {
+"spanish": "murciélagos",
+"french": "chauves-souris"
+},
+"plums": {
+"spanish": "ciruelas",
+"french": "prunes"
+},
+"apricots": {
+"spanish": "albaricoques",
+"french": "abricots"
+},
+"raspberries": {
+"spanish": "frambuesas",
+"french": "framboises"
+},
+"walnuts": {
+"spanish": "nueces",
+"french": "noix"
+},
+"water": {
+"spanish": "agua",
+"french": "eau"
+},
+"heat": {
+"spanish": "calor",
+"french": "chaleur"
+},
+"temperature": {
+"spanish": "temperatura",
+"french": "température"
+},
+"surface": {
+"spanish": "superficie",
+"french": "surface"
+},
+"air": {
+"spanish": "aire",
+"french": "air"
+},
+"light": {
+"spanish": "luz",
+"french": "lumière"
+},
+"energy": {
+"spanish": "energía",
+"french": "énergie"
+},
+"food": {
+"spanish": "comida",
+"french": "nourriture"
+},
+"paper": {
+"spanish": "papel",
+"french": "papier"
+},
+"wood": {
+"spanish": "madera",
+"french": "bois"
+},
+"metal": {
+"spanish": "metal",
+"french": "métal"
+},
+"plastic": {
+"spanish": "plástico",
+"french": "plastique"
+},
+"salt": {
+"spanish": "sal",
+"french": "sel"
+},
+"sugar": {
+"spanish": "azúcar",
+"french": "sucre"
+},
+"butter": {
+"spanish": "mantequilla",
+"french": "beurre"
+},
+"milk": {
+"spanish": "leche",
+"french": "lait"
+},
+"bread": {
+"spanish": "pan",
+"french": "pain"
+},
+"flour": {
+"spanish": "harina",
+"french": "farine"
+},
+"oil": {
+"spanish": "aceite",
+"french": "huile"
+},
+"vinegar": {
+"spanish": "vinagre",
+"french": "vinaigre"
+},
+"garlic": {
+"spanish": "ajo",
+"french": "ail"
+},
+"pepper": {
+"spanish": "pimienta",
+"french": "poivre"
+},
+"sauce": {
+"spanish": "salsa",
+"french": "sauce"
+},
+"dough": {
+"spanish": "masa",
+"french": "pâte"
+},
+"oven": {
+"spanish": "horno",
+"french": "four"
+},
+"knife": {
+"spanish": "cuchillo",
+"french": "couteau"
+},
+"brush": {
+"spanish": "cepillo",
+"french": "brosse"
+},
+"towel": {
+"spanish": "toalla",
+"french": "serviette"
+},
+"soap": {
+"spanish": "jabón",
+"french": "savon"
+},
+"cloth": {
+"spanish": "paño",
+"french": "chiffon"
+},
+"fabric": {
+"spanish": "tela",
+"french": "tissu"
+},
+"dust": {
+"spanish": "polvo",
+"french": "poussière"
+},
+"sand": {
+"spanish": "arena",
+"french": "sable"
+},
+"snow": {
+"spanish": "nieve",
+"french": "neige"
+},
+"ice": {
+"spanish": "hielo",
+"french": "glace"
+},
+"rain": {
+"spanish": "lluvia",
+"french": "pluie"
+},
+"wind": {
+"spanish": "viento",
+"french": "vent"
+},
+"weather": {
+"spanish": "tiempo",
+"french": "météo"
+},
+"sun": {
+"spanish": "sol",
+"french": "soleil"
+},
+"earth": {
+"spanish": "tierra",
+"french": "terre"
+},
+"sky": {
+"spanish": "cielo",
+"french": "ciel"
+},
+"sea": {
+"spanish": "mar",
+"french": "mer"
+},
+"ocean": {
+"spanish": "océano",
+"french": "océan"
+},
+"river": {
+"spanish": "río",
+"french": "rivière"
+},
+"garden": {
+"spanish": "jardín",
+"french": "jardin"
+},
+"soil": {
+"spanish": "tierra",
+"french": "terre"
+},
+"seed": {
+"spanish": "semilla",
+"french": "graine"
+},
+"plant": {
+"spanish": "planta",
+"french": "plante"
+},
+"tree": {
+"spanish": "árbol",
+"french": "arbre"
+},
+"root": {
+"spanish": "raíz",
+"french": "racine"
+},
+"animal": {
+"spanish": "animal",
+"french": "animal"
+},
+"animals": {
+"spanish": "animales",
+"french": "animaux"
+},
+"birds": {
+"spanish": "pájaros",
+"french": "oiseaux"
+},
+"fish": {
+"spanish": "peces",
+"french": "poissons"
+},
+"skin": {
+"spanish": "piel",
+"french": "peau"
+},
+"hair": {
+"spanish": "pelo",
+"french": "cheveux"
+},
+"blood": {
+"spanish": "sangre",
+"french": "sang"
+},
+"heart": {
+"spanish": "corazón",
+"french": "cœur"
+},
+"bone": {
+"spanish": "hueso",
+"french": "os"
+},
+"muscle": {
+"spanish": "músculo",
+"french": "muscle"
+},
+"hand": {
+"spanish": "mano",
+"french": "main"
+},
+"hands": {
+"spanish": "manos",
+"french": "mains"
+},
+"foot": {
+"spanish": "pie",
+"french": "pied"
+},
+"feet": {
+"spanish": "pies",
+"french": "pieds"
+},
+"eyes": {
+"spanish": "ojos",
+"french": "yeux"
+},
+"ears": {
+"spanish": "oídos",
+"french": "oreilles"
+},
+"body": {
+"spanish": "cuerpo",
+"french": "corps"
+},
+"health": {
+"spanish": "salud",
+"french": "santé"
+},
+"sleep": {
+"spanish": "sueño",
+"french": "sommeil"
+},
+"music": {
+"spanish": "música",
+"french": "musique"
+},
+"sound": {
+"spanish": "sonido",
+"french": "son"
+},
+"word": {
+"spanish": "palabra",
+"french": "mot"
+},
+"words": {
+"spanish": "palabras",
+"french": "mots"
+},
+"story": {
+"spanish": "historia",
+"french": "histoire"
+},
+"book": {
+"spanish": "libro",
+"french": "livre"
+},
+"school": {
+"spanish": "escuela",
+"french": "école"
+},
+"money": {
+"spanish": "dinero",
+"french": "argent"
+},
+"price": {
+"spanish": "precio",
+"french": "prix"
+},
+"work": {
+"spanish": "trabajo",
+"french": "travail"
+},
+"time": {
+"spanish": "tiempo",
+"french": "temps"
+},
+"day": {
+"spanish": "día",
+"french": "jour"
+},
+"night": {
+"spanish": "noche",
+"french": "nuit"
+},
+"morning": {
+"spanish": "mañana",
+"french": "matin"
+},
+"week": {
+"spanish": "semana",
+"french": "semaine"
+},
+"year": {
+"spanish": "año",
+"french": "an"
+},
+"road": {
+"spanish": "carretera",
+"french": "route"
+},
+"bridge": {
+"spanish": "puente",
+"french": "pont"
+},
+"wheel": {
+"spanish": "rueda",
+"french": "roue"
+},
+"engine": {
+"spanish": "motor",
+"french": "moteur"
+},
+"speed": {
+"spanish": "velocidad",
+"french": "vitesse"
+},
+"weight": {
+"spanish": "peso",
+"french": "poids"
+},
+"size": {
+"spanish": "tamaño",
+"french": "taille"
+},
+"length": {
+"spanish": "longitud",
+"french": "longueur"
+},
+"shape": {
+"spanish": "forma",
+"french": "forme"
+},
+"color": {
+"spanish": "color",
+"french": "couleur"
+},
+"colors": {
+"spanish": "colores",
+"french": "couleurs"
+},
+"hole": {
+"spanish": "agujero",
+"french": "trou"
+},
+"glue": {
+"spanish": "pegamento",
+"french": "colle"
+},
+"tool": {
+"spanish": "herramienta",
+"french": "outil"
+},
+"tools": {
+"spanish": "herramientas",
+"french": "outils"
+},
+"machine": {
+"spanish": "máquina",
+"french": "machine"
+},
+"screen": {
+"spanish": "pantalla",
+"french": "écran"
+},
+"computer": {
+"spanish": "ordenador",
+"french": "ordinateur"
+},
+"signal": {
+"spanish": "señal",
+"french": "signal"
+},
+"friend": {
+"spanish": "amigo",
+"french": "ami"
+},
+"family": {
+"spanish": "familia",
+"french": "famille"
+},
+"house": {
+"spanish": "casa",
+"french": "maison"
+},
+"kitchen": {
+"spanish": "cocina",
+"french": "cuisine"
+},
+"door": {
+"spanish": "puerta",
+"french": "porte"
+},
+"window": {
+"spanish": "ventana",
+"french": "fenêtre"
+},
+"wall": {
+"spanish": "pared",
+"french": "mur"
+},
+"bed": {
+"spanish": "cama",
+"french": "lit"
+}
+}

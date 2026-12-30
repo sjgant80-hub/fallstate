@@ -1,0 +1,2930 @@
+{
+"test": [
+"What is a moat?",
+"How does a thermos keep tea hot?",
+"Why do puddles vanish?",
+"How does a vaccine work?",
+"How do I calm a barking dog?",
+"How does a zip work?",
+"How do I pitch a hammock?",
+"How does a submarine sink?",
+"How do I make a daisy chain?",
+"Why do bats hang upside down?",
+"How do I pour a level concrete step?",
+"How do I dry fresh herbs?",
+"What is a trellis?",
+"How does a camera focus?",
+"How do I clean suede boots?",
+"Why do mirrors steam up?",
+"Why do knees click?",
+"What is a lighthouse for?",
+"How do I clear a blocked sink?",
+"What is a rudder?",
+"How do I stack logs?",
+"How do I choose a pillow?",
+"Why does milk go sour?",
+"What is a quilt?",
+"What is a thimble?",
+"How do I clean a birdbath?",
+"What is a cuckoo clock?",
+"How do I store winter coats?",
+"What is a cloister?",
+"Why do snails leave trails?",
+"Why do stars twinkle?",
+"Why do pipes bang?",
+"What is a wheelbarrow?",
+"What is a watershed?",
+"What is a canopy?",
+"How do I paint a fence?",
+"Why do cactuses have spines?",
+"Why do fingers wrinkle in the bath?",
+"How do I crack a coconut?",
+"Why do dogs pant?",
+"Why do tyres have tread?",
+"Why do carpets give shocks?",
+"How do I plan a picnic?",
+"What is a lantern?",
+"How do I seal an envelope without glue?",
+"Why do birds sing at dawn?",
+"How do I remove candle wax from a table?",
+"How do I store onions?",
+"Why do clocks tick?",
+"What is a tambourine?",
+"What is a lagoon?",
+"How do I sharpen a chisel?",
+"What is a scaffold?",
+"How does a toaster pop?",
+"What is a chisel?",
+"How do I fold a paper boat?",
+"How does a tent peg hold?",
+"What is a gargoyle?",
+"How does a stapler work?",
+"What is an anvil?",
+"What is a metronome?",
+"How do I make a paper lantern?",
+"How do I sweeten rhubarb?",
+"What is a turnstile?",
+"What is marzipan?",
+"How do I untangle a necklace?",
+"How does a doorbell ring?",
+"How do I shell peas?",
+"Why do we blink?",
+"How does soap clean?",
+"How do I wax a surfboard?",
+"What is a compost heap?",
+"What is a cobbler?",
+"Why do eggs go hard?",
+"How do I clean a cheese grater?",
+"Why do feet smell?",
+"What is a spirit level?",
+"How does a corkscrew work?",
+"What is a weather vane?",
+"How do I roast chestnuts?",
+"Why does paper yellow?",
+"How does a windmill turn?",
+"Why does iron rust?",
+"How does a seed know which way is up?",
+"How does a pulley help?",
+"Why do sunflowers turn?",
+"How does a lift stay up?",
+"How does a sieve work?",
+"How does a whistle make its sound?",
+"How do I pickle beetroot?",
+"How does a kettle know when to stop?",
+"How do I wash a woollen jumper?",
+"How do I line a cake tin?",
+"What is a catapult?",
+"How do I set a mousetrap?",
+"Why do we shiver?",
+"Why do magnets stick?",
+"How do I catch a crab?",
+"What is an abacus?",
+"How do I revive a wilted plant?"
+],
+"test_sums": [
+{
+"q": "A shop has 14 boxes with 6 pens in each box. It sells 7 pens. How many pens are left?",
+"a": 77,
+"kind": "shop"
+},
+{
+"q": "Lucy has 19 coins. Lucy finds 6 more and then gives away 2. How many coins does Lucy have now?",
+"a": 23,
+"kind": "coins"
+},
+{
+"q": "Ana has 24 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+"a": 6,
+"kind": "share"
+},
+{
+"q": "A book has 80 pages. Mei reads 6 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+"a": 68,
+"kind": "pages"
+},
+{
+"q": "There are 19 people on a bus. 6 get off and 11 get on. How many people are on the bus now?",
+"a": 24,
+"kind": "bus"
+},
+{
+"q": "A cup costs 9 dollars and a plate costs 10 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+"a": 29,
+"kind": "price"
+},
+{
+"q": "Dina is painting 22 rooms and needs 7 tins of paint for each. There are already 4 tins in the shed. How many more tins does Dina need?",
+"a": 150,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 5 dollars. Mona buys 3 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 85,
+"kind": "tickets"
+},
+{
+"q": "A shop has 18 boxes with 8 pens in each box. It sells 6 pens. How many pens are left?",
+"a": 138,
+"kind": "shop"
+},
+{
+"q": "Priya has 10 coins. Priya finds 7 more and then gives away 6. How many coins does Priya have now?",
+"a": 11,
+"kind": "coins"
+},
+{
+"q": "Priya has 81 sweets and shares them equally between 9 friends. How many sweets does each friend get?",
+"a": 9,
+"kind": "share"
+},
+{
+"q": "A book has 140 pages. Omar reads 9 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+"a": 124,
+"kind": "pages"
+},
+{
+"q": "There are 15 people on a bus. 7 get off and 11 get on. How many people are on the bus now?",
+"a": 19,
+"kind": "bus"
+},
+{
+"q": "A cup costs 5 dollars and a plate costs 12 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+"a": 29,
+"kind": "price"
+},
+{
+"q": "Pia is painting 17 rooms and needs 4 tins of paint for each. There are already 8 tins in the shed. How many more tins does Pia need?",
+"a": 60,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 4 dollars. Mona buys 3 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 88,
+"kind": "tickets"
+},
+{
+"q": "A shop has 12 boxes with 6 pens in each box. It sells 9 pens. How many pens are left?",
+"a": 63,
+"kind": "shop"
+},
+{
+"q": "Priya has 11 coins. Priya finds 5 more and then gives away 9. How many coins does Priya have now?",
+"a": 7,
+"kind": "coins"
+},
+{
+"q": "Mei has 10 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+"a": 5,
+"kind": "share"
+},
+{
+"q": "A book has 100 pages. Ana reads 12 pages on Monday and 12 pages on Tuesday. How many pages are left?",
+"a": 76,
+"kind": "pages"
+},
+{
+"q": "There are 18 people on a bus. 7 get off and 3 get on. How many people are on the bus now?",
+"a": 14,
+"kind": "bus"
+},
+{
+"q": "A cup costs 6 dollars and a plate costs 10 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+"a": 26,
+"kind": "price"
+},
+{
+"q": "Mona is painting 4 rooms and needs 9 tins of paint for each. There are already 7 tins in the shed. How many more tins does Mona need?",
+"a": 29,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 3 dollars. Dina buys 5 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 85,
+"kind": "tickets"
+},
+{
+"q": "A shop has 12 boxes with 2 pens in each box. It sells 6 pens. How many pens are left?",
+"a": 18,
+"kind": "shop"
+},
+{
+"q": "Priya has 16 coins. Priya finds 4 more and then gives away 9. How many coins does Priya have now?",
+"a": 11,
+"kind": "coins"
+},
+{
+"q": "Tom has 27 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+"a": 9,
+"kind": "share"
+},
+{
+"q": "A book has 170 pages. Omar reads 12 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+"a": 152,
+"kind": "pages"
+},
+{
+"q": "There are 23 people on a bus. 4 get off and 8 get on. How many people are on the bus now?",
+"a": 27,
+"kind": "bus"
+},
+{
+"q": "A cup costs 2 dollars and a plate costs 12 dollars. Lucy buys one cup and two plates. How many dollars does Lucy spend?",
+"a": 26,
+"kind": "price"
+},
+{
+"q": "Pia is painting 22 rooms and needs 7 tins of paint for each. There are already 8 tins in the shed. How many more tins does Pia need?",
+"a": 146,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 4 dollars. Karl buys 2 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 92,
+"kind": "tickets"
+},
+{
+"q": "A shop has 5 boxes with 9 pens in each box. It sells 8 pens. How many pens are left?",
+"a": 37,
+"kind": "shop"
+},
+{
+"q": "Tom has 7 coins. Tom finds 7 more and then gives away 7. How many coins does Tom have now?",
+"a": 7,
+"kind": "coins"
+},
+{
+"q": "Omar has 40 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+"a": 8,
+"kind": "share"
+},
+{
+"q": "A book has 190 pages. Ben reads 9 pages on Monday and 8 pages on Tuesday. How many pages are left?",
+"a": 173,
+"kind": "pages"
+},
+{
+"q": "There are 26 people on a bus. 3 get off and 8 get on. How many people are on the bus now?",
+"a": 31,
+"kind": "bus"
+},
+{
+"q": "A cup costs 2 dollars and a plate costs 2 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+"a": 6,
+"kind": "price"
+},
+{
+"q": "Reza is painting 6 rooms and needs 2 tins of paint for each. There are already 5 tins in the shed. How many more tins does Reza need?",
+"a": 7,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 3 dollars. Karl buys 6 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 82,
+"kind": "tickets"
+},
+{
+"q": "A shop has 13 boxes with 6 pens in each box. It sells 8 pens. How many pens are left?",
+"a": 70,
+"kind": "shop"
+},
+{
+"q": "Ben has 14 coins. Ben finds 5 more and then gives away 12. How many coins does Ben have now?",
+"a": 7,
+"kind": "coins"
+},
+{
+"q": "Jack has 54 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+"a": 18,
+"kind": "share"
+},
+{
+"q": "A book has 130 pages. Jack reads 21 pages on Monday and 9 pages on Tuesday. How many pages are left?",
+"a": 100,
+"kind": "pages"
+},
+{
+"q": "There are 24 people on a bus. 8 get off and 8 get on. How many people are on the bus now?",
+"a": 24,
+"kind": "bus"
+},
+{
+"q": "A cup costs 3 dollars and a plate costs 11 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+"a": 25,
+"kind": "price"
+},
+{
+"q": "Mona is painting 11 rooms and needs 9 tins of paint for each. There are already 2 tins in the shed. How many more tins does Mona need?",
+"a": 97,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 3 dollars. Pia buys 7 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 79,
+"kind": "tickets"
+},
+{
+"q": "A shop has 6 boxes with 9 pens in each box. It sells 5 pens. How many pens are left?",
+"a": 49,
+"kind": "shop"
+},
+{
+"q": "Jack has 5 coins. Jack finds 6 more and then gives away 2. How many coins does Jack have now?",
+"a": 9,
+"kind": "coins"
+},
+{
+"q": "Lucy has 30 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+"a": 6,
+"kind": "share"
+},
+{
+"q": "A book has 50 pages. Tom reads 24 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+"a": 20,
+"kind": "pages"
+},
+{
+"q": "There are 19 people on a bus. 2 get off and 8 get on. How many people are on the bus now?",
+"a": 25,
+"kind": "bus"
+},
+{
+"q": "A cup costs 3 dollars and a plate costs 9 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+"a": 21,
+"kind": "price"
+},
+{
+"q": "Reza is painting 19 rooms and needs 5 tins of paint for each. There are already 8 tins in the shed. How many more tins does Reza need?",
+"a": 87,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 2 dollars. Reza buys 7 tickets and pays with a 100 dollar note. How many dollars does Reza get back?",
+"a": 86,
+"kind": "tickets"
+},
+{
+"q": "A shop has 16 boxes with 3 pens in each box. It sells 4 pens. How many pens are left?",
+"a": 44,
+"kind": "shop"
+},
+{
+"q": "Tom has 15 coins. Tom finds 8 more and then gives away 12. How many coins does Tom have now?",
+"a": 11,
+"kind": "coins"
+},
+{
+"q": "Lucy has 52 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+"a": 13,
+"kind": "share"
+},
+{
+"q": "A book has 190 pages. Ana reads 12 pages on Monday and 3 pages on Tuesday. How many pages are left?",
+"a": 175,
+"kind": "pages"
+},
+{
+"q": "There are 14 people on a bus. 3 get off and 6 get on. How many people are on the bus now?",
+"a": 17,
+"kind": "bus"
+},
+{
+"q": "A cup costs 8 dollars and a plate costs 6 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+"a": 20,
+"kind": "price"
+},
+{
+"q": "Dina is painting 21 rooms and needs 8 tins of paint for each. There are already 2 tins in the shed. How many more tins does Dina need?",
+"a": 166,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 7 dollars. Karl buys 6 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 58,
+"kind": "tickets"
+},
+{
+"q": "A shop has 18 boxes with 2 pens in each box. It sells 10 pens. How many pens are left?",
+"a": 26,
+"kind": "shop"
+},
+{
+"q": "Omar has 5 coins. Omar finds 9 more and then gives away 4. How many coins does Omar have now?",
+"a": 10,
+"kind": "coins"
+},
+{
+"q": "Omar has 36 sweets and shares them equally between 3 friends. How many sweets does each friend get?",
+"a": 12,
+"kind": "share"
+},
+{
+"q": "A book has 90 pages. Lucy reads 18 pages on Monday and 12 pages on Tuesday. How many pages are left?",
+"a": 60,
+"kind": "pages"
+},
+{
+"q": "There are 23 people on a bus. 4 get off and 4 get on. How many people are on the bus now?",
+"a": 23,
+"kind": "bus"
+},
+{
+"q": "A cup costs 9 dollars and a plate costs 3 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+"a": 15,
+"kind": "price"
+},
+{
+"q": "Karl is painting 22 rooms and needs 7 tins of paint for each. There are already 2 tins in the shed. How many more tins does Karl need?",
+"a": 152,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 7 dollars. Dina buys 3 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 79,
+"kind": "tickets"
+},
+{
+"q": "A shop has 7 boxes with 6 pens in each box. It sells 12 pens. How many pens are left?",
+"a": 30,
+"kind": "shop"
+},
+{
+"q": "Lucy has 15 coins. Lucy finds 4 more and then gives away 8. How many coins does Lucy have now?",
+"a": 11,
+"kind": "coins"
+},
+{
+"q": "Ana has 36 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+"a": 9,
+"kind": "share"
+},
+{
+"q": "A book has 90 pages. Tom reads 12 pages on Monday and 11 pages on Tuesday. How many pages are left?",
+"a": 67,
+"kind": "pages"
+},
+{
+"q": "There are 26 people on a bus. 7 get off and 7 get on. How many people are on the bus now?",
+"a": 26,
+"kind": "bus"
+},
+{
+"q": "A cup costs 9 dollars and a plate costs 9 dollars. Jack buys one cup and two plates. How many dollars does Jack spend?",
+"a": 27,
+"kind": "price"
+},
+{
+"q": "Mona is painting 19 rooms and needs 5 tins of paint for each. There are already 8 tins in the shed. How many more tins does Mona need?",
+"a": 87,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 4 dollars. Mona buys 8 tickets and pays with a 100 dollar note. How many dollars does Mona get back?",
+"a": 68,
+"kind": "tickets"
+},
+{
+"q": "A shop has 11 boxes with 9 pens in each box. It sells 11 pens. How many pens are left?",
+"a": 88,
+"kind": "shop"
+},
+{
+"q": "Tom has 12 coins. Tom finds 7 more and then gives away 8. How many coins does Tom have now?",
+"a": 11,
+"kind": "coins"
+},
+{
+"q": "Omar has 24 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+"a": 4,
+"kind": "share"
+},
+{
+"q": "A book has 50 pages. Lucy reads 27 pages on Monday and 10 pages on Tuesday. How many pages are left?",
+"a": 13,
+"kind": "pages"
+},
+{
+"q": "There are 23 people on a bus. 9 get off and 7 get on. How many people are on the bus now?",
+"a": 21,
+"kind": "bus"
+},
+{
+"q": "A cup costs 2 dollars and a plate costs 9 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+"a": 20,
+"kind": "price"
+},
+{
+"q": "Karl is painting 6 rooms and needs 3 tins of paint for each. There are already 8 tins in the shed. How many more tins does Karl need?",
+"a": 10,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 7 dollars. Reza buys 6 tickets and pays with a 100 dollar note. How many dollars does Reza get back?",
+"a": 58,
+"kind": "tickets"
+},
+{
+"q": "A shop has 6 boxes with 8 pens in each box. It sells 5 pens. How many pens are left?",
+"a": 43,
+"kind": "shop"
+},
+{
+"q": "Priya has 12 coins. Priya finds 8 more and then gives away 7. How many coins does Priya have now?",
+"a": 13,
+"kind": "coins"
+},
+{
+"q": "Priya has 56 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+"a": 7,
+"kind": "share"
+},
+{
+"q": "A book has 120 pages. Ben reads 24 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+"a": 90,
+"kind": "pages"
+},
+{
+"q": "There are 22 people on a bus. 6 get off and 7 get on. How many people are on the bus now?",
+"a": 23,
+"kind": "bus"
+},
+{
+"q": "A cup costs 9 dollars and a plate costs 5 dollars. Lucy buys one cup and two plates. How many dollars does Lucy spend?",
+"a": 19,
+"kind": "price"
+},
+{
+"q": "Dina is painting 9 rooms and needs 6 tins of paint for each. There are already 6 tins in the shed. How many more tins does Dina need?",
+"a": 48,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 6 dollars. Dina buys 9 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 46,
+"kind": "tickets"
+},
+{
+"q": "A shop has 10 boxes with 8 pens in each box. It sells 5 pens. How many pens are left?",
+"a": 75,
+"kind": "shop"
+},
+{
+"q": "Omar has 17 coins. Omar finds 6 more and then gives away 3. How many coins does Omar have now?",
+"a": 20,
+"kind": "coins"
+},
+{
+"q": "Ana has 36 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+"a": 18,
+"kind": "share"
+},
+{
+"q": "A book has 180 pages. Lucy reads 18 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+"a": 155,
+"kind": "pages"
+},
+{
+"q": "There are 28 people on a bus. 2 get off and 8 get on. How many people are on the bus now?",
+"a": 34,
+"kind": "bus"
+},
+{
+"q": "A cup costs 7 dollars and a plate costs 8 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+"a": 23,
+"kind": "price"
+},
+{
+"q": "Reza is painting 5 rooms and needs 6 tins of paint for each. There are already 5 tins in the shed. How many more tins does Reza need?",
+"a": 25,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 6 dollars. Reza buys 5 tickets and pays with a 100 dollar note. How many dollars does Reza get back?",
+"a": 70,
+"kind": "tickets"
+},
+{
+"q": "A shop has 14 boxes with 3 pens in each box. It sells 6 pens. How many pens are left?",
+"a": 36,
+"kind": "shop"
+},
+{
+"q": "Ana has 14 coins. Ana finds 3 more and then gives away 3. How many coins does Ana have now?",
+"a": 14,
+"kind": "coins"
+},
+{
+"q": "Ben has 56 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+"a": 7,
+"kind": "share"
+},
+{
+"q": "A book has 60 pages. Omar reads 18 pages on Monday and 5 pages on Tuesday. How many pages are left?",
+"a": 37,
+"kind": "pages"
+},
+{
+"q": "There are 15 people on a bus. 7 get off and 4 get on. How many people are on the bus now?",
+"a": 12,
+"kind": "bus"
+},
+{
+"q": "A cup costs 8 dollars and a plate costs 8 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+"a": 24,
+"kind": "price"
+},
+{
+"q": "Otis is painting 20 rooms and needs 9 tins of paint for each. There are already 4 tins in the shed. How many more tins does Otis need?",
+"a": 176,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 7 dollars. Otis buys 8 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 44,
+"kind": "tickets"
+},
+{
+"q": "A shop has 4 boxes with 3 pens in each box. It sells 3 pens. How many pens are left?",
+"a": 9,
+"kind": "shop"
+},
+{
+"q": "Jack has 6 coins. Jack finds 2 more and then gives away 6. How many coins does Jack have now?",
+"a": 2,
+"kind": "coins"
+},
+{
+"q": "Jack has 70 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+"a": 10,
+"kind": "share"
+},
+{
+"q": "A book has 100 pages. Priya reads 9 pages on Monday and 3 pages on Tuesday. How many pages are left?",
+"a": 88,
+"kind": "pages"
+},
+{
+"q": "There are 19 people on a bus. 2 get off and 5 get on. How many people are on the bus now?",
+"a": 22,
+"kind": "bus"
+},
+{
+"q": "A cup costs 5 dollars and a plate costs 7 dollars. Ana buys one cup and two plates. How many dollars does Ana spend?",
+"a": 19,
+"kind": "price"
+},
+{
+"q": "Pia is painting 18 rooms and needs 2 tins of paint for each. There are already 5 tins in the shed. How many more tins does Pia need?",
+"a": 31,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 6 dollars. Karl buys 7 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 58,
+"kind": "tickets"
+},
+{
+"q": "A shop has 7 boxes with 4 pens in each box. It sells 6 pens. How many pens are left?",
+"a": 22,
+"kind": "shop"
+},
+{
+"q": "Mei has 12 coins. Mei finds 2 more and then gives away 10. How many coins does Mei have now?",
+"a": 4,
+"kind": "coins"
+},
+{
+"q": "Priya has 48 sweets and shares them equally between 6 friends. How many sweets does each friend get?",
+"a": 8,
+"kind": "share"
+},
+{
+"q": "A book has 60 pages. Priya reads 18 pages on Monday and 12 pages on Tuesday. How many pages are left?",
+"a": 30,
+"kind": "pages"
+},
+{
+"q": "There are 16 people on a bus. 6 get off and 6 get on. How many people are on the bus now?",
+"a": 16,
+"kind": "bus"
+},
+{
+"q": "A cup costs 7 dollars and a plate costs 3 dollars. Lucy buys one cup and two plates. How many dollars does Lucy spend?",
+"a": 13,
+"kind": "price"
+},
+{
+"q": "Reza is painting 15 rooms and needs 5 tins of paint for each. There are already 2 tins in the shed. How many more tins does Reza need?",
+"a": 73,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 8 dollars. Pia buys 6 tickets and pays with a 100 dollar note. How many dollars does Pia get back?",
+"a": 52,
+"kind": "tickets"
+},
+{
+"q": "A shop has 16 boxes with 3 pens in each box. It sells 6 pens. How many pens are left?",
+"a": 42,
+"kind": "shop"
+},
+{
+"q": "Tom has 8 coins. Tom finds 7 more and then gives away 6. How many coins does Tom have now?",
+"a": 9,
+"kind": "coins"
+},
+{
+"q": "Tom has 38 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+"a": 19,
+"kind": "share"
+},
+{
+"q": "A book has 70 pages. Priya reads 12 pages on Monday and 10 pages on Tuesday. How many pages are left?",
+"a": 48,
+"kind": "pages"
+},
+{
+"q": "There are 29 people on a bus. 9 get off and 11 get on. How many people are on the bus now?",
+"a": 31,
+"kind": "bus"
+},
+{
+"q": "A cup costs 7 dollars and a plate costs 8 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+"a": 23,
+"kind": "price"
+},
+{
+"q": "Otis is painting 15 rooms and needs 6 tins of paint for each. There are already 2 tins in the shed. How many more tins does Otis need?",
+"a": 88,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 9 dollars. Dina buys 3 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 73,
+"kind": "tickets"
+},
+{
+"q": "A shop has 9 boxes with 6 pens in each box. It sells 12 pens. How many pens are left?",
+"a": 42,
+"kind": "shop"
+},
+{
+"q": "Ana has 16 coins. Ana finds 5 more and then gives away 10. How many coins does Ana have now?",
+"a": 11,
+"kind": "coins"
+},
+{
+"q": "Priya has 64 sweets and shares them equally between 4 friends. How many sweets does each friend get?",
+"a": 16,
+"kind": "share"
+},
+{
+"q": "A book has 120 pages. Ben reads 6 pages on Monday and 5 pages on Tuesday. How many pages are left?",
+"a": 109,
+"kind": "pages"
+},
+{
+"q": "There are 27 people on a bus. 3 get off and 7 get on. How many people are on the bus now?",
+"a": 31,
+"kind": "bus"
+},
+{
+"q": "A cup costs 5 dollars and a plate costs 12 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+"a": 29,
+"kind": "price"
+},
+{
+"q": "Otis is painting 7 rooms and needs 7 tins of paint for each. There are already 2 tins in the shed. How many more tins does Otis need?",
+"a": 47,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 9 dollars. Dina buys 6 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 46,
+"kind": "tickets"
+},
+{
+"q": "A shop has 8 boxes with 6 pens in each box. It sells 4 pens. How many pens are left?",
+"a": 44,
+"kind": "shop"
+},
+{
+"q": "Priya has 12 coins. Priya finds 8 more and then gives away 8. How many coins does Priya have now?",
+"a": 12,
+"kind": "coins"
+},
+{
+"q": "Ana has 56 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+"a": 7,
+"kind": "share"
+},
+{
+"q": "A book has 50 pages. Lucy reads 27 pages on Monday and 2 pages on Tuesday. How many pages are left?",
+"a": 21,
+"kind": "pages"
+},
+{
+"q": "There are 27 people on a bus. 8 get off and 8 get on. How many people are on the bus now?",
+"a": 27,
+"kind": "bus"
+},
+{
+"q": "A cup costs 3 dollars and a plate costs 3 dollars. Ben buys one cup and two plates. How many dollars does Ben spend?",
+"a": 9,
+"kind": "price"
+},
+{
+"q": "Otis is painting 20 rooms and needs 9 tins of paint for each. There are already 9 tins in the shed. How many more tins does Otis need?",
+"a": 171,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 5 dollars. Otis buys 2 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 90,
+"kind": "tickets"
+},
+{
+"q": "A shop has 14 boxes with 2 pens in each box. It sells 5 pens. How many pens are left?",
+"a": 23,
+"kind": "shop"
+},
+{
+"q": "Mei has 7 coins. Mei finds 6 more and then gives away 7. How many coins does Mei have now?",
+"a": 6,
+"kind": "coins"
+},
+{
+"q": "Tom has 112 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+"a": 16,
+"kind": "share"
+},
+{
+"q": "A book has 70 pages. Lucy reads 27 pages on Monday and 4 pages on Tuesday. How many pages are left?",
+"a": 39,
+"kind": "pages"
+},
+{
+"q": "There are 25 people on a bus. 8 get off and 8 get on. How many people are on the bus now?",
+"a": 25,
+"kind": "bus"
+},
+{
+"q": "A cup costs 8 dollars and a plate costs 9 dollars. Priya buys one cup and two plates. How many dollars does Priya spend?",
+"a": 26,
+"kind": "price"
+},
+{
+"q": "Mona is painting 23 rooms and needs 4 tins of paint for each. There are already 2 tins in the shed. How many more tins does Mona need?",
+"a": 90,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 4 dollars. Reza buys 6 tickets and pays with a 100 dollar note. How many dollars does Reza get back?",
+"a": 76,
+"kind": "tickets"
+},
+{
+"q": "A shop has 5 boxes with 9 pens in each box. It sells 7 pens. How many pens are left?",
+"a": 38,
+"kind": "shop"
+},
+{
+"q": "Ben has 10 coins. Ben finds 7 more and then gives away 3. How many coins does Ben have now?",
+"a": 14,
+"kind": "coins"
+},
+{
+"q": "Ana has 45 sweets and shares them equally between 5 friends. How many sweets does each friend get?",
+"a": 9,
+"kind": "share"
+},
+{
+"q": "A book has 100 pages. Ana reads 21 pages on Monday and 12 pages on Tuesday. How many pages are left?",
+"a": 67,
+"kind": "pages"
+},
+{
+"q": "There are 14 people on a bus. 2 get off and 3 get on. How many people are on the bus now?",
+"a": 15,
+"kind": "bus"
+},
+{
+"q": "A cup costs 2 dollars and a plate costs 4 dollars. Tom buys one cup and two plates. How many dollars does Tom spend?",
+"a": 10,
+"kind": "price"
+},
+{
+"q": "Otis is painting 14 rooms and needs 9 tins of paint for each. There are already 6 tins in the shed. How many more tins does Otis need?",
+"a": 120,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 2 dollars. Dina buys 2 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 96,
+"kind": "tickets"
+},
+{
+"q": "A shop has 11 boxes with 6 pens in each box. It sells 7 pens. How many pens are left?",
+"a": 59,
+"kind": "shop"
+},
+{
+"q": "Tom has 13 coins. Tom finds 3 more and then gives away 4. How many coins does Tom have now?",
+"a": 12,
+"kind": "coins"
+},
+{
+"q": "Ben has 144 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+"a": 18,
+"kind": "share"
+},
+{
+"q": "A book has 140 pages. Priya reads 12 pages on Monday and 5 pages on Tuesday. How many pages are left?",
+"a": 123,
+"kind": "pages"
+},
+{
+"q": "There are 24 people on a bus. 9 get off and 2 get on. How many people are on the bus now?",
+"a": 17,
+"kind": "bus"
+},
+{
+"q": "A cup costs 2 dollars and a plate costs 9 dollars. Lucy buys one cup and two plates. How many dollars does Lucy spend?",
+"a": 20,
+"kind": "price"
+},
+{
+"q": "Otis is painting 24 rooms and needs 9 tins of paint for each. There are already 2 tins in the shed. How many more tins does Otis need?",
+"a": 214,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 6 dollars. Karl buys 4 tickets and pays with a 100 dollar note. How many dollars does Karl get back?",
+"a": 76,
+"kind": "tickets"
+},
+{
+"q": "A shop has 6 boxes with 4 pens in each box. It sells 11 pens. How many pens are left?",
+"a": 13,
+"kind": "shop"
+},
+{
+"q": "Lucy has 5 coins. Lucy finds 5 more and then gives away 5. How many coins does Lucy have now?",
+"a": 5,
+"kind": "coins"
+},
+{
+"q": "Jack has 56 sweets and shares them equally between 8 friends. How many sweets does each friend get?",
+"a": 7,
+"kind": "share"
+},
+{
+"q": "A book has 40 pages. Tom reads 18 pages on Monday and 7 pages on Tuesday. How many pages are left?",
+"a": 15,
+"kind": "pages"
+},
+{
+"q": "There are 25 people on a bus. 3 get off and 4 get on. How many people are on the bus now?",
+"a": 26,
+"kind": "bus"
+},
+{
+"q": "A cup costs 9 dollars and a plate costs 7 dollars. Mei buys one cup and two plates. How many dollars does Mei spend?",
+"a": 23,
+"kind": "price"
+},
+{
+"q": "Karl is painting 21 rooms and needs 6 tins of paint for each. There are already 2 tins in the shed. How many more tins does Karl need?",
+"a": 124,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 2 dollars. Otis buys 2 tickets and pays with a 100 dollar note. How many dollars does Otis get back?",
+"a": 96,
+"kind": "tickets"
+},
+{
+"q": "A shop has 14 boxes with 9 pens in each box. It sells 8 pens. How many pens are left?",
+"a": 118,
+"kind": "shop"
+},
+{
+"q": "Lucy has 17 coins. Lucy finds 9 more and then gives away 2. How many coins does Lucy have now?",
+"a": 24,
+"kind": "coins"
+},
+{
+"q": "Omar has 91 sweets and shares them equally between 7 friends. How many sweets does each friend get?",
+"a": 13,
+"kind": "share"
+},
+{
+"q": "A book has 190 pages. Ben reads 12 pages on Monday and 12 pages on Tuesday. How many pages are left?",
+"a": 166,
+"kind": "pages"
+},
+{
+"q": "There are 19 people on a bus. 6 get off and 10 get on. How many people are on the bus now?",
+"a": 23,
+"kind": "bus"
+},
+{
+"q": "A cup costs 9 dollars and a plate costs 6 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+"a": 21,
+"kind": "price"
+},
+{
+"q": "Karl is painting 15 rooms and needs 8 tins of paint for each. There are already 8 tins in the shed. How many more tins does Karl need?",
+"a": 112,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 2 dollars. Dina buys 6 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 88,
+"kind": "tickets"
+},
+{
+"q": "A shop has 4 boxes with 8 pens in each box. It sells 12 pens. How many pens are left?",
+"a": 20,
+"kind": "shop"
+},
+{
+"q": "Priya has 13 coins. Priya finds 9 more and then gives away 11. How many coins does Priya have now?",
+"a": 11,
+"kind": "coins"
+},
+{
+"q": "Jack has 20 sweets and shares them equally between 2 friends. How many sweets does each friend get?",
+"a": 10,
+"kind": "share"
+},
+{
+"q": "A book has 140 pages. Mei reads 18 pages on Monday and 6 pages on Tuesday. How many pages are left?",
+"a": 116,
+"kind": "pages"
+},
+{
+"q": "There are 28 people on a bus. 7 get off and 9 get on. How many people are on the bus now?",
+"a": 30,
+"kind": "bus"
+},
+{
+"q": "A cup costs 2 dollars and a plate costs 9 dollars. Omar buys one cup and two plates. How many dollars does Omar spend?",
+"a": 20,
+"kind": "price"
+},
+{
+"q": "Reza is painting 5 rooms and needs 7 tins of paint for each. There are already 4 tins in the shed. How many more tins does Reza need?",
+"a": 31,
+"kind": "paint"
+},
+{
+"q": "A ticket costs 3 dollars. Dina buys 7 tickets and pays with a 100 dollar note. How many dollars does Dina get back?",
+"a": 79,
+"kind": "tickets"
+},
+{
+"q": "A market stall opens with 19 dolls. 9 are sold before lunch. How many dolls are not sold?",
+"a": 10,
+"kind": "unsold",
+"x": "dolls"
+},
+{
+"q": "A market stall opens with 28 tents. 4 are sold before lunch. How many tents are not sold?",
+"a": 24,
+"kind": "unsold",
+"x": "tents"
+},
+{
+"q": "A market stall opens with 32 ducks. 9 are sold before lunch. How many ducks are not sold?",
+"a": 23,
+"kind": "unsold",
+"x": "ducks"
+},
+{
+"q": "A market stall opens with 30 lakes. 8 are sold before lunch. How many lakes are not sold?",
+"a": 22,
+"kind": "unsold",
+"x": "lakes"
+},
+{
+"q": "A market stall opens with 13 trophies. 2 are sold before lunch. How many trophies are not sold?",
+"a": 11,
+"kind": "unsold",
+"x": "trophies"
+},
+{
+"q": "A market stall opens with 27 hedgehogs. 9 are sold before lunch. How many hedgehogs are not sold?",
+"a": 18,
+"kind": "unsold",
+"x": "hedgehogs"
+},
+{
+"q": "A market stall opens with 25 mirrors. 3 are sold before lunch. How many mirrors are not sold?",
+"a": 22,
+"kind": "unsold",
+"x": "mirrors"
+},
+{
+"q": "A market stall opens with 27 squirrels. 3 are sold before lunch. How many squirrels are not sold?",
+"a": 24,
+"kind": "unsold",
+"x": "squirrels"
+},
+{
+"q": "A market stall opens with 25 bulbs. 8 are sold before lunch. How many bulbs are not sold?",
+"a": 17,
+"kind": "unsold",
+"x": "bulbs"
+},
+{
+"q": "A market stall opens with 11 bridges. 3 are sold before lunch. How many bridges are not sold?",
+"a": 8,
+"kind": "unsold",
+"x": "bridges"
+},
+{
+"q": "A market stall opens with 24 skirts. 5 are sold before lunch. How many skirts are not sold?",
+"a": 19,
+"kind": "unsold",
+"x": "skirts"
+},
+{
+"q": "A market stall opens with 19 belts. 2 are sold before lunch. How many belts are not sold?",
+"a": 17,
+"kind": "unsold",
+"x": "belts"
+},
+{
+"q": "A market stall opens with 13 tulips. 5 are sold before lunch. How many tulips are not sold?",
+"a": 8,
+"kind": "unsold",
+"x": "tulips"
+},
+{
+"q": "A market stall opens with 18 towers. 2 are sold before lunch. How many towers are not sold?",
+"a": 16,
+"kind": "unsold",
+"x": "towers"
+},
+{
+"q": "A market stall opens with 22 shelves. 8 are sold before lunch. How many shelves are not sold?",
+"a": 14,
+"kind": "unsold",
+"x": "shelves"
+},
+{
+"q": "A market stall opens with 23 islands. 5 are sold before lunch. How many islands are not sold?",
+"a": 18,
+"kind": "unsold",
+"x": "islands"
+},
+{
+"q": "A market stall opens with 32 wheels. 8 are sold before lunch. How many wheels are not sold?",
+"a": 24,
+"kind": "unsold",
+"x": "wheels"
+},
+{
+"q": "A market stall opens with 18 feathers. 8 are sold before lunch. How many feathers are not sold?",
+"a": 10,
+"kind": "unsold",
+"x": "feathers"
+},
+{
+"q": "A market stall opens with 14 owls. 8 are sold before lunch. How many owls are not sold?",
+"a": 6,
+"kind": "unsold",
+"x": "owls"
+},
+{
+"q": "A market stall opens with 32 suitcases. 9 are sold before lunch. How many suitcases are not sold?",
+"a": 23,
+"kind": "unsold",
+"x": "suitcases"
+},
+{
+"q": "A market stall opens with 17 pillows. 3 are sold before lunch. How many pillows are not sold?",
+"a": 14,
+"kind": "unsold",
+"x": "pillows"
+},
+{
+"q": "A market stall opens with 16 drawers. 9 are sold before lunch. How many drawers are not sold?",
+"a": 7,
+"kind": "unsold",
+"x": "drawers"
+},
+{
+"q": "A market stall opens with 24 combs. 7 are sold before lunch. How many combs are not sold?",
+"a": 17,
+"kind": "unsold",
+"x": "combs"
+},
+{
+"q": "A market stall opens with 23 calves. 5 are sold before lunch. How many calves are not sold?",
+"a": 18,
+"kind": "unsold",
+"x": "calves"
+},
+{
+"q": "A market stall opens with 23 churches. 8 are sold before lunch. How many churches are not sold?",
+"a": 15,
+"kind": "unsold",
+"x": "churches"
+},
+{
+"q": "A store room holds 22 crowns. A gift adds 6 and a loan takes 2 away. How many crowns does the store room hold now?",
+"a": 26,
+"kind": "store",
+"x": "crowns"
+},
+{
+"q": "A store room holds 25 lorries. A gift adds 4 and a loan takes 8 away. How many lorries does the store room hold now?",
+"a": 21,
+"kind": "store",
+"x": "lorries"
+},
+{
+"q": "A store room holds 20 tyres. A gift adds 9 and a loan takes 6 away. How many tyres does the store room hold now?",
+"a": 23,
+"kind": "store",
+"x": "tyres"
+},
+{
+"q": "A store room holds 32 arrows. A gift adds 3 and a loan takes 9 away. How many arrows does the store room hold now?",
+"a": 26,
+"kind": "store",
+"x": "arrows"
+},
+{
+"q": "A store room holds 15 brooms. A gift adds 7 and a loan takes 2 away. How many brooms does the store room hold now?",
+"a": 20,
+"kind": "store",
+"x": "brooms"
+},
+{
+"q": "A store room holds 13 buttons. A gift adds 3 and a loan takes 8 away. How many buttons does the store room hold now?",
+"a": 8,
+"kind": "store",
+"x": "buttons"
+},
+{
+"q": "A store room holds 24 boots. A gift adds 2 and a loan takes 4 away. How many boots does the store room hold now?",
+"a": 22,
+"kind": "store",
+"x": "boots"
+},
+{
+"q": "A store room holds 17 curtains. A gift adds 2 and a loan takes 3 away. How many curtains does the store room hold now?",
+"a": 16,
+"kind": "store",
+"x": "curtains"
+},
+{
+"q": "A store room holds 32 nails. A gift adds 4 and a loan takes 8 away. How many nails does the store room hold now?",
+"a": 28,
+"kind": "store",
+"x": "nails"
+},
+{
+"q": "A store room holds 14 flags. A gift adds 5 and a loan takes 3 away. How many flags does the store room hold now?",
+"a": 16,
+"kind": "store",
+"x": "flags"
+},
+{
+"q": "A store room holds 15 gloves. A gift adds 3 and a loan takes 2 away. How many gloves does the store room hold now?",
+"a": 16,
+"kind": "store",
+"x": "gloves"
+},
+{
+"q": "A store room holds 7 kettles. A gift adds 7 and a loan takes 2 away. How many kettles does the store room hold now?",
+"a": 12,
+"kind": "store",
+"x": "kettles"
+},
+{
+"q": "A store room holds 22 apricots. A gift adds 4 and a loan takes 8 away. How many apricots does the store room hold now?",
+"a": 18,
+"kind": "store",
+"x": "apricots"
+},
+{
+"q": "A store room holds 28 caves. A gift adds 5 and a loan takes 6 away. How many caves does the store room hold now?",
+"a": 27,
+"kind": "store",
+"x": "caves"
+},
+{
+"q": "A store room holds 10 umbrellas. A gift adds 7 and a loan takes 3 away. How many umbrellas does the store room hold now?",
+"a": 14,
+"kind": "store",
+"x": "umbrellas"
+},
+{
+"q": "A store room holds 13 notebooks. A gift adds 2 and a loan takes 6 away. How many notebooks does the store room hold now?",
+"a": 9,
+"kind": "store",
+"x": "notebooks"
+},
+{
+"q": "A store room holds 24 peaches. A gift adds 9 and a loan takes 5 away. How many peaches does the store room hold now?",
+"a": 28,
+"kind": "store",
+"x": "peaches"
+},
+{
+"q": "A store room holds 20 swans. A gift adds 2 and a loan takes 4 away. How many swans does the store room hold now?",
+"a": 18,
+"kind": "store",
+"x": "swans"
+},
+{
+"q": "A store room holds 22 turtles. A gift adds 7 and a loan takes 4 away. How many turtles does the store room hold now?",
+"a": 25,
+"kind": "store",
+"x": "turtles"
+},
+{
+"q": "A store room holds 16 buns. A gift adds 9 and a loan takes 6 away. How many buns does the store room hold now?",
+"a": 19,
+"kind": "store",
+"x": "buns"
+},
+{
+"q": "A store room holds 10 drums. A gift adds 9 and a loan takes 2 away. How many drums does the store room hold now?",
+"a": 17,
+"kind": "store",
+"x": "drums"
+},
+{
+"q": "A store room holds 18 lemons. A gift adds 3 and a loan takes 5 away. How many lemons does the store room hold now?",
+"a": 16,
+"kind": "store",
+"x": "lemons"
+},
+{
+"q": "A store room holds 15 medals. A gift adds 8 and a loan takes 8 away. How many medals does the store room hold now?",
+"a": 15,
+"kind": "store",
+"x": "medals"
+},
+{
+"q": "A store room holds 16 nurses. A gift adds 9 and a loan takes 2 away. How many nurses does the store room hold now?",
+"a": 23,
+"kind": "store",
+"x": "nurses"
+},
+{
+"q": "A store room holds 30 helmets. A gift adds 7 and a loan takes 8 away. How many helmets does the store room hold now?",
+"a": 29,
+"kind": "store",
+"x": "helmets"
+},
+{
+"q": "A van makes 8 trips and carries 4 bells on each trip. How many bells does the van carry?",
+"a": 32,
+"kind": "loads",
+"x": "bells"
+},
+{
+"q": "A van makes 5 trips and carries 9 soldiers on each trip. How many soldiers does the van carry?",
+"a": 45,
+"kind": "loads",
+"x": "soldiers"
+},
+{
+"q": "A van makes 13 trips and carries 6 songs on each trip. How many songs does the van carry?",
+"a": 78,
+"kind": "loads",
+"x": "songs"
+},
+{
+"q": "A van makes 19 trips and carries 7 statues on each trip. How many statues does the van carry?",
+"a": 133,
+"kind": "loads",
+"x": "statues"
+},
+{
+"q": "A van makes 16 trips and carries 6 rackets on each trip. How many rackets does the van carry?",
+"a": 96,
+"kind": "loads",
+"x": "rackets"
+},
+{
+"q": "A van makes 18 trips and carries 2 mushrooms on each trip. How many mushrooms does the van carry?",
+"a": 36,
+"kind": "loads",
+"x": "mushrooms"
+},
+{
+"q": "A van makes 17 trips and carries 7 stools on each trip. How many stools does the van carry?",
+"a": 119,
+"kind": "loads",
+"x": "stools"
+},
+{
+"q": "A van makes 12 trips and carries 9 trousers on each trip. How many trousers does the van carry?",
+"a": 108,
+"kind": "loads",
+"x": "trousers"
+},
+{
+"q": "A van makes 12 trips and carries 4 necklaces on each trip. How many necklaces does the van carry?",
+"a": 48,
+"kind": "loads",
+"x": "necklaces"
+},
+{
+"q": "A van makes 22 trips and carries 3 parcels on each trip. How many parcels does the van carry?",
+"a": 66,
+"kind": "loads",
+"x": "parcels"
+},
+{
+"q": "A van makes 10 trips and carries 8 sausages on each trip. How many sausages does the van carry?",
+"a": 80,
+"kind": "loads",
+"x": "sausages"
+},
+{
+"q": "A van makes 23 trips and carries 3 buckets on each trip. How many buckets does the van carry?",
+"a": 69,
+"kind": "loads",
+"x": "buckets"
+},
+{
+"q": "A van makes 13 trips and carries 3 pumpkins on each trip. How many pumpkins does the van carry?",
+"a": 39,
+"kind": "loads",
+"x": "pumpkins"
+},
+{
+"q": "A van makes 17 trips and carries 6 envelopes on each trip. How many envelopes does the van carry?",
+"a": 102,
+"kind": "loads",
+"x": "envelopes"
+},
+{
+"q": "A van makes 17 trips and carries 2 belts on each trip. How many belts does the van carry?",
+"a": 34,
+"kind": "loads",
+"x": "belts"
+},
+{
+"q": "A van makes 12 trips and carries 5 swans on each trip. How many swans does the van carry?",
+"a": 60,
+"kind": "loads",
+"x": "swans"
+},
+{
+"q": "A van makes 18 trips and carries 8 drawers on each trip. How many drawers does the van carry?",
+"a": 144,
+"kind": "loads",
+"x": "drawers"
+},
+{
+"q": "A van makes 15 trips and carries 5 apricots on each trip. How many apricots does the van carry?",
+"a": 75,
+"kind": "loads",
+"x": "apricots"
+},
+{
+"q": "A van makes 10 trips and carries 4 ducks on each trip. How many ducks does the van carry?",
+"a": 40,
+"kind": "loads",
+"x": "ducks"
+},
+{
+"q": "A van makes 9 trips and carries 4 flags on each trip. How many flags does the van carry?",
+"a": 36,
+"kind": "loads",
+"x": "flags"
+},
+{
+"q": "A van makes 13 trips and carries 5 buns on each trip. How many buns does the van carry?",
+"a": 65,
+"kind": "loads",
+"x": "buns"
+},
+{
+"q": "A van makes 8 trips and carries 4 tyres on each trip. How many tyres does the van carry?",
+"a": 32,
+"kind": "loads",
+"x": "tyres"
+},
+{
+"q": "A van makes 16 trips and carries 2 tulips on each trip. How many tulips does the van carry?",
+"a": 32,
+"kind": "loads",
+"x": "tulips"
+},
+{
+"q": "A van makes 6 trips and carries 3 brooms on each trip. How many brooms does the van carry?",
+"a": 18,
+"kind": "loads",
+"x": "brooms"
+},
+{
+"q": "A van makes 8 trips and carries 5 notebooks on each trip. How many notebooks does the van carry?",
+"a": 40,
+"kind": "loads",
+"x": "notebooks"
+},
+{
+"q": "Nell finds 19 arrows. Reza finds 8 more than Nell. How many arrows does Reza find?",
+"a": 27,
+"kind": "finds",
+"x": "arrows"
+},
+{
+"q": "Ivan finds 22 mirrors. Reza finds 9 more than Ivan. How many mirrors does Reza find?",
+"a": 31,
+"kind": "finds",
+"x": "mirrors"
+},
+{
+"q": "Jack finds 5 gloves. Reza finds 9 more than Jack. How many gloves does Reza find?",
+"a": 14,
+"kind": "finds",
+"x": "gloves"
+},
+{
+"q": "Jack finds 21 umbrellas. Priya finds 7 more than Jack. How many umbrellas does Priya find?",
+"a": 28,
+"kind": "finds",
+"x": "umbrellas"
+},
+{
+"q": "Dina finds 13 soldiers. Rosa finds 4 more than Dina. How many soldiers does Rosa find?",
+"a": 17,
+"kind": "finds",
+"x": "soldiers"
+},
+{
+"q": "Omar finds 16 dolls. Priya finds 6 more than Omar. How many dolls does Priya find?",
+"a": 22,
+"kind": "finds",
+"x": "dolls"
+},
+{
+"q": "Tom finds 13 shelves. Rosa finds 7 more than Tom. How many shelves does Rosa find?",
+"a": 20,
+"kind": "finds",
+"x": "shelves"
+},
+{
+"q": "Dina finds 10 peaches. Theo finds 8 more than Dina. How many peaches does Theo find?",
+"a": 18,
+"kind": "finds",
+"x": "peaches"
+},
+{
+"q": "Theo finds 7 crowns. Tom finds 4 more than Theo. How many crowns does Tom find?",
+"a": 11,
+"kind": "finds",
+"x": "crowns"
+},
+{
+"q": "Tom finds 21 trophies. Karl finds 3 more than Tom. How many trophies does Karl find?",
+"a": 24,
+"kind": "finds",
+"x": "trophies"
+},
+{
+"q": "Reza finds 19 nails. Theo finds 8 more than Reza. How many nails does Theo find?",
+"a": 27,
+"kind": "finds",
+"x": "nails"
+},
+{
+"q": "Nell finds 6 rackets. Mei finds 9 more than Nell. How many rackets does Mei find?",
+"a": 15,
+"kind": "finds",
+"x": "rackets"
+},
+{
+"q": "Reza finds 24 towers. Ivan finds 4 more than Reza. How many towers does Ivan find?",
+"a": 28,
+"kind": "finds",
+"x": "towers"
+},
+{
+"q": "Reza finds 10 trousers. Priya finds 6 more than Reza. How many trousers does Priya find?",
+"a": 16,
+"kind": "finds",
+"x": "trousers"
+},
+{
+"q": "Dina finds 7 churches. Lucy finds 5 more than Dina. How many churches does Lucy find?",
+"a": 12,
+"kind": "finds",
+"x": "churches"
+},
+{
+"q": "Otis finds 23 boots. Karl finds 9 more than Otis. How many boots does Karl find?",
+"a": 32,
+"kind": "finds",
+"x": "boots"
+},
+{
+"q": "Sam finds 18 nurses. Pia finds 2 more than Sam. How many nurses does Pia find?",
+"a": 20,
+"kind": "finds",
+"x": "nurses"
+},
+{
+"q": "Priya finds 18 sausages. Dina finds 6 more than Priya. How many sausages does Dina find?",
+"a": 24,
+"kind": "finds",
+"x": "sausages"
+},
+{
+"q": "Ana finds 7 mushrooms. Mei finds 8 more than Ana. How many mushrooms does Mei find?",
+"a": 15,
+"kind": "finds",
+"x": "mushrooms"
+},
+{
+"q": "Omar finds 8 envelopes. Otis finds 7 more than Omar. How many envelopes does Otis find?",
+"a": 15,
+"kind": "finds",
+"x": "envelopes"
+},
+{
+"q": "Karl finds 17 pillows. Pia finds 8 more than Karl. How many pillows does Pia find?",
+"a": 25,
+"kind": "finds",
+"x": "pillows"
+},
+{
+"q": "Reza finds 24 songs. Priya finds 3 more than Reza. How many songs does Priya find?",
+"a": 27,
+"kind": "finds",
+"x": "songs"
+},
+{
+"q": "Theo finds 9 stools. Sam finds 9 more than Theo. How many stools does Sam find?",
+"a": 18,
+"kind": "finds",
+"x": "stools"
+},
+{
+"q": "Pia finds 16 buttons. Nell finds 6 more than Pia. How many buttons does Nell find?",
+"a": 22,
+"kind": "finds",
+"x": "buttons"
+},
+{
+"q": "Sam finds 9 medals. Theo finds 2 more than Sam. How many medals does Theo find?",
+"a": 11,
+"kind": "finds",
+"x": "medals"
+},
+{
+"q": "A workshop makes 3 hedgehogs every hour. How many hedgehogs does it make in 22 hours?",
+"a": 66,
+"kind": "makes",
+"x": "hedgehogs"
+},
+{
+"q": "A workshop makes 8 wheels every hour. How many wheels does it make in 11 hours?",
+"a": 88,
+"kind": "makes",
+"x": "wheels"
+},
+{
+"q": "A workshop makes 7 calves every hour. How many calves does it make in 9 hours?",
+"a": 63,
+"kind": "makes",
+"x": "calves"
+},
+{
+"q": "A workshop makes 5 buckets every hour. How many buckets does it make in 22 hours?",
+"a": 110,
+"kind": "makes",
+"x": "buckets"
+},
+{
+"q": "A workshop makes 7 lakes every hour. How many lakes does it make in 10 hours?",
+"a": 70,
+"kind": "makes",
+"x": "lakes"
+},
+{
+"q": "A workshop makes 4 tents every hour. How many tents does it make in 7 hours?",
+"a": 28,
+"kind": "makes",
+"x": "tents"
+},
+{
+"q": "A workshop makes 4 curtains every hour. How many curtains does it make in 5 hours?",
+"a": 20,
+"kind": "makes",
+"x": "curtains"
+},
+{
+"q": "A workshop makes 9 feathers every hour. How many feathers does it make in 14 hours?",
+"a": 126,
+"kind": "makes",
+"x": "feathers"
+},
+{
+"q": "A workshop makes 5 turtles every hour. How many turtles does it make in 22 hours?",
+"a": 110,
+"kind": "makes",
+"x": "turtles"
+},
+{
+"q": "A workshop makes 2 lorries every hour. How many lorries does it make in 6 hours?",
+"a": 12,
+"kind": "makes",
+"x": "lorries"
+},
+{
+"q": "A workshop makes 3 necklaces every hour. How many necklaces does it make in 21 hours?",
+"a": 63,
+"kind": "makes",
+"x": "necklaces"
+},
+{
+"q": "A workshop makes 4 drums every hour. How many drums does it make in 11 hours?",
+"a": 44,
+"kind": "makes",
+"x": "drums"
+},
+{
+"q": "A workshop makes 4 statues every hour. How many statues does it make in 7 hours?",
+"a": 28,
+"kind": "makes",
+"x": "statues"
+},
+{
+"q": "A workshop makes 3 owls every hour. How many owls does it make in 5 hours?",
+"a": 15,
+"kind": "makes",
+"x": "owls"
+},
+{
+"q": "A workshop makes 3 bridges every hour. How many bridges does it make in 9 hours?",
+"a": 27,
+"kind": "makes",
+"x": "bridges"
+},
+{
+"q": "A workshop makes 6 islands every hour. How many islands does it make in 19 hours?",
+"a": 114,
+"kind": "makes",
+"x": "islands"
+},
+{
+"q": "A workshop makes 3 squirrels every hour. How many squirrels does it make in 11 hours?",
+"a": 33,
+"kind": "makes",
+"x": "squirrels"
+},
+{
+"q": "A workshop makes 6 suitcases every hour. How many suitcases does it make in 15 hours?",
+"a": 90,
+"kind": "makes",
+"x": "suitcases"
+},
+{
+"q": "A workshop makes 2 bells every hour. How many bells does it make in 16 hours?",
+"a": 32,
+"kind": "makes",
+"x": "bells"
+},
+{
+"q": "A workshop makes 9 lemons every hour. How many lemons does it make in 14 hours?",
+"a": 126,
+"kind": "makes",
+"x": "lemons"
+},
+{
+"q": "A workshop makes 3 helmets every hour. How many helmets does it make in 20 hours?",
+"a": 60,
+"kind": "makes",
+"x": "helmets"
+},
+{
+"q": "A workshop makes 3 parcels every hour. How many parcels does it make in 21 hours?",
+"a": 63,
+"kind": "makes",
+"x": "parcels"
+},
+{
+"q": "A workshop makes 2 pumpkins every hour. How many pumpkins does it make in 19 hours?",
+"a": 38,
+"kind": "makes",
+"x": "pumpkins"
+},
+{
+"q": "A workshop makes 2 kettles every hour. How many kettles does it make in 15 hours?",
+"a": 30,
+"kind": "makes",
+"x": "kettles"
+},
+{
+"q": "A workshop makes 4 skirts every hour. How many skirts does it make in 16 hours?",
+"a": 64,
+"kind": "makes",
+"x": "skirts"
+},
+{
+"q": "Tom sends 29 bulbs by post. 2 get lost and 7 are sent back. How many bulbs arrive?",
+"a": 20,
+"kind": "arrive",
+"x": "bulbs"
+},
+{
+"q": "Mei sends 32 combs by post. 9 get lost and 8 are sent back. How many combs arrive?",
+"a": 15,
+"kind": "arrive",
+"x": "combs"
+},
+{
+"q": "Ivan sends 26 caves by post. 7 get lost and 4 are sent back. How many caves arrive?",
+"a": 15,
+"kind": "arrive",
+"x": "caves"
+},
+{
+"q": "Ana sends 34 tulips by post. 2 get lost and 9 are sent back. How many tulips arrive?",
+"a": 23,
+"kind": "arrive",
+"x": "tulips"
+},
+{
+"q": "Ivan sends 21 suitcases by post. 3 get lost and 2 are sent back. How many suitcases arrive?",
+"a": 16,
+"kind": "arrive",
+"x": "suitcases"
+},
+{
+"q": "Priya sends 35 bridges by post. 7 get lost and 6 are sent back. How many bridges arrive?",
+"a": 22,
+"kind": "arrive",
+"x": "bridges"
+},
+{
+"q": "Mona sends 20 buttons by post. 3 get lost and 2 are sent back. How many buttons arrive?",
+"a": 15,
+"kind": "arrive",
+"x": "buttons"
+},
+{
+"q": "Lucy sends 25 dolls by post. 4 get lost and 4 are sent back. How many dolls arrive?",
+"a": 17,
+"kind": "arrive",
+"x": "dolls"
+},
+{
+"q": "Sam sends 16 brooms by post. 6 get lost and 4 are sent back. How many brooms arrive?",
+"a": 6,
+"kind": "arrive",
+"x": "brooms"
+},
+{
+"q": "Dina sends 23 sausages by post. 8 get lost and 3 are sent back. How many sausages arrive?",
+"a": 12,
+"kind": "arrive",
+"x": "sausages"
+},
+{
+"q": "Ana sends 34 drums by post. 9 get lost and 6 are sent back. How many drums arrive?",
+"a": 19,
+"kind": "arrive",
+"x": "drums"
+},
+{
+"q": "Ivan sends 26 necklaces by post. 3 get lost and 3 are sent back. How many necklaces arrive?",
+"a": 20,
+"kind": "arrive",
+"x": "necklaces"
+},
+{
+"q": "Rosa sends 28 crowns by post. 2 get lost and 2 are sent back. How many crowns arrive?",
+"a": 24,
+"kind": "arrive",
+"x": "crowns"
+},
+{
+"q": "Rosa sends 18 soldiers by post. 7 get lost and 4 are sent back. How many soldiers arrive?",
+"a": 7,
+"kind": "arrive",
+"x": "soldiers"
+},
+{
+"q": "Pia sends 27 bulbs by post. 2 get lost and 3 are sent back. How many bulbs arrive?",
+"a": 22,
+"kind": "arrive",
+"x": "bulbs"
+},
+{
+"q": "Dina sends 24 lemons by post. 6 get lost and 6 are sent back. How many lemons arrive?",
+"a": 12,
+"kind": "arrive",
+"x": "lemons"
+},
+{
+"q": "Tom sends 23 mirrors by post. 3 get lost and 4 are sent back. How many mirrors arrive?",
+"a": 16,
+"kind": "arrive",
+"x": "mirrors"
+},
+{
+"q": "Omar sends 25 kettles by post. 9 get lost and 7 are sent back. How many kettles arrive?",
+"a": 9,
+"kind": "arrive",
+"x": "kettles"
+},
+{
+"q": "Jack sends 27 islands by post. 3 get lost and 2 are sent back. How many islands arrive?",
+"a": 22,
+"kind": "arrive",
+"x": "islands"
+},
+{
+"q": "Tom sends 28 rackets by post. 7 get lost and 7 are sent back. How many rackets arrive?",
+"a": 14,
+"kind": "arrive",
+"x": "rackets"
+},
+{
+"q": "Jack sends 23 turtles by post. 7 get lost and 2 are sent back. How many turtles arrive?",
+"a": 14,
+"kind": "arrive",
+"x": "turtles"
+},
+{
+"q": "Tom sends 35 nurses by post. 9 get lost and 5 are sent back. How many nurses arrive?",
+"a": 21,
+"kind": "arrive",
+"x": "nurses"
+},
+{
+"q": "Reza sends 23 flags by post. 3 get lost and 8 are sent back. How many flags arrive?",
+"a": 12,
+"kind": "arrive",
+"x": "flags"
+},
+{
+"q": "Dina sends 38 lorries by post. 6 get lost and 9 are sent back. How many lorries arrive?",
+"a": 23,
+"kind": "arrive",
+"x": "lorries"
+},
+{
+"q": "Lucy sends 31 tyres by post. 6 get lost and 2 are sent back. How many tyres arrive?",
+"a": 23,
+"kind": "arrive",
+"x": "tyres"
+},
+{
+"q": "There are 14 blue arrows and 5 green arrows in a yard. How many arrows are in the yard?",
+"a": 19,
+"kind": "colours",
+"x": "arrows"
+},
+{
+"q": "There are 6 blue shelves and 5 green shelves in a yard. How many shelves are in the yard?",
+"a": 11,
+"kind": "colours",
+"x": "shelves"
+},
+{
+"q": "There are 7 blue drawers and 3 green drawers in a yard. How many drawers are in the yard?",
+"a": 10,
+"kind": "colours",
+"x": "drawers"
+},
+{
+"q": "There are 6 blue peaches and 9 green peaches in a yard. How many peaches are in the yard?",
+"a": 15,
+"kind": "colours",
+"x": "peaches"
+},
+{
+"q": "There are 24 blue churches and 7 green churches in a yard. How many churches are in the yard?",
+"a": 31,
+"kind": "colours",
+"x": "churches"
+},
+{
+"q": "There are 14 blue nails and 3 green nails in a yard. How many nails are in the yard?",
+"a": 17,
+"kind": "colours",
+"x": "nails"
+},
+{
+"q": "There are 9 blue buns and 2 green buns in a yard. How many buns are in the yard?",
+"a": 11,
+"kind": "colours",
+"x": "buns"
+},
+{
+"q": "There are 5 blue caves and 2 green caves in a yard. How many caves are in the yard?",
+"a": 7,
+"kind": "colours",
+"x": "caves"
+},
+{
+"q": "There are 21 blue pumpkins and 5 green pumpkins in a yard. How many pumpkins are in the yard?",
+"a": 26,
+"kind": "colours",
+"x": "pumpkins"
+},
+{
+"q": "There are 9 blue bells and 7 green bells in a yard. How many bells are in the yard?",
+"a": 16,
+"kind": "colours",
+"x": "bells"
+},
+{
+"q": "There are 6 blue squirrels and 2 green squirrels in a yard. How many squirrels are in the yard?",
+"a": 8,
+"kind": "colours",
+"x": "squirrels"
+},
+{
+"q": "There are 13 blue lakes and 4 green lakes in a yard. How many lakes are in the yard?",
+"a": 17,
+"kind": "colours",
+"x": "lakes"
+},
+{
+"q": "There are 20 blue medals and 5 green medals in a yard. How many medals are in the yard?",
+"a": 25,
+"kind": "colours",
+"x": "medals"
+},
+{
+"q": "There are 5 blue tents and 8 green tents in a yard. How many tents are in the yard?",
+"a": 13,
+"kind": "colours",
+"x": "tents"
+},
+{
+"q": "There are 9 blue helmets and 8 green helmets in a yard. How many helmets are in the yard?",
+"a": 17,
+"kind": "colours",
+"x": "helmets"
+},
+{
+"q": "There are 5 blue apricots and 3 green apricots in a yard. How many apricots are in the yard?",
+"a": 8,
+"kind": "colours",
+"x": "apricots"
+},
+{
+"q": "There are 8 blue curtains and 7 green curtains in a yard. How many curtains are in the yard?",
+"a": 15,
+"kind": "colours",
+"x": "curtains"
+},
+{
+"q": "There are 16 blue envelopes and 4 green envelopes in a yard. How many envelopes are in the yard?",
+"a": 20,
+"kind": "colours",
+"x": "envelopes"
+},
+{
+"q": "There are 9 blue swans and 8 green swans in a yard. How many swans are in the yard?",
+"a": 17,
+"kind": "colours",
+"x": "swans"
+},
+{
+"q": "There are 6 blue owls and 6 green owls in a yard. How many owls are in the yard?",
+"a": 12,
+"kind": "colours",
+"x": "owls"
+},
+{
+"q": "There are 11 blue umbrellas and 3 green umbrellas in a yard. How many umbrellas are in the yard?",
+"a": 14,
+"kind": "colours",
+"x": "umbrellas"
+},
+{
+"q": "There are 11 blue mushrooms and 9 green mushrooms in a yard. How many mushrooms are in the yard?",
+"a": 20,
+"kind": "colours",
+"x": "mushrooms"
+},
+{
+"q": "There are 23 blue towers and 4 green towers in a yard. How many towers are in the yard?",
+"a": 27,
+"kind": "colours",
+"x": "towers"
+},
+{
+"q": "There are 8 blue belts and 3 green belts in a yard. How many belts are in the yard?",
+"a": 11,
+"kind": "colours",
+"x": "belts"
+},
+{
+"q": "There are 13 blue combs and 3 green combs in a yard. How many combs are in the yard?",
+"a": 16,
+"kind": "colours",
+"x": "combs"
+},
+{
+"q": "Ivan promised 14 notebooks for a fair and has 8 ready. How many notebooks are still needed?",
+"a": 6,
+"kind": "fair",
+"x": "notebooks"
+},
+{
+"q": "Sam promised 12 ducks for a fair and has 4 ready. How many ducks are still needed?",
+"a": 8,
+"kind": "fair",
+"x": "ducks"
+},
+{
+"q": "Ivan promised 26 buckets for a fair and has 4 ready. How many buckets are still needed?",
+"a": 22,
+"kind": "fair",
+"x": "buckets"
+},
+{
+"q": "Ivan promised 15 gloves for a fair and has 8 ready. How many gloves are still needed?",
+"a": 7,
+"kind": "fair",
+"x": "gloves"
+},
+{
+"q": "Theo promised 18 trophies for a fair and has 5 ready. How many trophies are still needed?",
+"a": 13,
+"kind": "fair",
+"x": "trophies"
+},
+{
+"q": "Ana promised 23 songs for a fair and has 4 ready. How many songs are still needed?",
+"a": 19,
+"kind": "fair",
+"x": "songs"
+},
+{
+"q": "Rosa promised 24 wheels for a fair and has 5 ready. How many wheels are still needed?",
+"a": 19,
+"kind": "fair",
+"x": "wheels"
+},
+{
+"q": "Theo promised 23 pillows for a fair and has 4 ready. How many pillows are still needed?",
+"a": 19,
+"kind": "fair",
+"x": "pillows"
+},
+{
+"q": "Karl promised 28 stools for a fair and has 4 ready. How many stools are still needed?",
+"a": 24,
+"kind": "fair",
+"x": "stools"
+},
+{
+"q": "Nell promised 23 boots for a fair and has 8 ready. How many boots are still needed?",
+"a": 15,
+"kind": "fair",
+"x": "boots"
+},
+{
+"q": "Sam promised 11 parcels for a fair and has 4 ready. How many parcels are still needed?",
+"a": 7,
+"kind": "fair",
+"x": "parcels"
+},
+{
+"q": "Tom promised 20 hedgehogs for a fair and has 4 ready. How many hedgehogs are still needed?",
+"a": 16,
+"kind": "fair",
+"x": "hedgehogs"
+},
+{
+"q": "Ana promised 15 skirts for a fair and has 2 ready. How many skirts are still needed?",
+"a": 13,
+"kind": "fair",
+"x": "skirts"
+},
+{
+"q": "Mei promised 16 statues for a fair and has 8 ready. How many statues are still needed?",
+"a": 8,
+"kind": "fair",
+"x": "statues"
+},
+{
+"q": "Sam promised 23 trousers for a fair and has 4 ready. How many trousers are still needed?",
+"a": 19,
+"kind": "fair",
+"x": "trousers"
+},
+{
+"q": "Jack promised 11 calves for a fair and has 3 ready. How many calves are still needed?",
+"a": 8,
+"kind": "fair",
+"x": "calves"
+},
+{
+"q": "Mei promised 32 feathers for a fair and has 9 ready. How many feathers are still needed?",
+"a": 23,
+"kind": "fair",
+"x": "feathers"
+},
+{
+"q": "Pia promised 24 trousers for a fair and has 3 ready. How many trousers are still needed?",
+"a": 21,
+"kind": "fair",
+"x": "trousers"
+},
+{
+"q": "Pia promised 21 mushrooms for a fair and has 8 ready. How many mushrooms are still needed?",
+"a": 13,
+"kind": "fair",
+"x": "mushrooms"
+},
+{
+"q": "Nell promised 20 helmets for a fair and has 9 ready. How many helmets are still needed?",
+"a": 11,
+"kind": "fair",
+"x": "helmets"
+},
+{
+"q": "Tom promised 16 bridges for a fair and has 6 ready. How many bridges are still needed?",
+"a": 10,
+"kind": "fair",
+"x": "bridges"
+},
+{
+"q": "Ivan promised 20 crowns for a fair and has 2 ready. How many crowns are still needed?",
+"a": 18,
+"kind": "fair",
+"x": "crowns"
+},
+{
+"q": "Jack promised 20 kettles for a fair and has 2 ready. How many kettles are still needed?",
+"a": 18,
+"kind": "fair",
+"x": "kettles"
+},
+{
+"q": "Mei promised 18 dolls for a fair and has 5 ready. How many dolls are still needed?",
+"a": 13,
+"kind": "fair",
+"x": "dolls"
+},
+{
+"q": "Otis promised 28 drawers for a fair and has 5 ready. How many drawers are still needed?",
+"a": 23,
+"kind": "fair",
+"x": "drawers"
+}
+],
+"own": [
+{
+"i": 200,
+"spanish": "cinturones",
+"french": "ceintures",
+"english": "belts"
+},
+{
+"i": 202,
+"spanish": "cortinas",
+"french": "rideaux",
+"english": "curtains"
+},
+{
+"i": 204,
+"spanish": "albaricoques",
+"french": "abricots",
+"english": "apricots"
+},
+{
+"i": 206,
+"spanish": "zentos",
+"french": "zentos",
+"english": "zentos"
+},
+{
+"i": 208,
+"spanish": "búhos",
+"french": "hiboux",
+"english": "owls"
+},
+{
+"i": 210,
+"spanish": "banderas",
+"french": "drapeaux",
+"english": "flags"
+},
+{
+"i": 212,
+"spanish": "muñecas",
+"french": "poupées",
+"english": "dolls"
+},
+{
+"i": 214,
+"spanish": "brillas",
+"french": "brillas",
+"english": "brillas"
+},
+{
+"i": 216,
+"spanish": "cortinas",
+"french": "rideaux",
+"english": "curtains"
+},
+{
+"i": 218,
+"spanish": "setas",
+"french": "champignons",
+"english": "mushrooms"
+},
+{
+"i": 220,
+"spanish": "cubos",
+"french": "seaux",
+"english": "buckets"
+},
+{
+"i": 222,
+"spanish": "morvels",
+"french": "morvels",
+"english": "morvels"
+},
+{
+"i": 224,
+"spanish": "plumas",
+"french": "plumes",
+"english": "feathers"
+},
+{
+"i": 226,
+"spanish": "tulipanes",
+"french": "tulipes",
+"english": "tulips"
+},
+{
+"i": 228,
+"spanish": "paraguas",
+"french": "parapluies",
+"english": "umbrellas"
+},
+{
+"i": 230,
+"spanish": "tandrins",
+"french": "tandrins",
+"english": "tandrins"
+},
+{
+"i": 232,
+"spanish": "espejos",
+"french": "miroirs",
+"english": "mirrors"
+},
+{
+"i": 234,
+"spanish": "islas",
+"french": "îles",
+"english": "islands"
+},
+{
+"i": 236,
+"spanish": "muñecas",
+"french": "poupées",
+"english": "dolls"
+},
+{
+"i": 238,
+"spanish": "quilpes",
+"french": "quilpes",
+"english": "quilpes"
+},
+{
+"i": 240,
+"spanish": "paquetes",
+"french": "colis",
+"english": "parcels"
+},
+{
+"i": 242,
+"spanish": "paquetes",
+"french": "colis",
+"english": "parcels"
+},
+{
+"i": 244,
+"spanish": "pantalones",
+"french": "pantalons",
+"english": "trousers"
+},
+{
+"i": 246,
+"spanish": "solvanes",
+"french": "solvanes",
+"english": "solvanes"
+},
+{
+"i": 248,
+"spanish": "estantes",
+"french": "étagères",
+"english": "shelves"
+},
+{
+"i": 250,
+"spanish": "guantes",
+"french": "gants",
+"english": "gloves"
+},
+{
+"i": 252,
+"spanish": "teteras",
+"french": "bouilloires",
+"english": "kettles"
+},
+{
+"i": 254,
+"spanish": "fennix",
+"french": "fennix",
+"english": "fennix"
+},
+{
+"i": 256,
+"spanish": "tulipanes",
+"french": "tulipes",
+"english": "tulips"
+},
+{
+"i": 258,
+"spanish": "cubos",
+"french": "seaux",
+"english": "buckets"
+},
+{
+"i": 260,
+"spanish": "patos",
+"french": "canards",
+"english": "ducks"
+},
+{
+"i": 262,
+"spanish": "trobels",
+"french": "trobels",
+"english": "trobels"
+},
+{
+"i": 264,
+"spanish": "plumas",
+"french": "plumes",
+"english": "feathers"
+},
+{
+"i": 266,
+"spanish": "flechas",
+"french": "flèches",
+"english": "arrows"
+},
+{
+"i": 268,
+"spanish": "setas",
+"french": "champignons",
+"english": "mushrooms"
+},
+{
+"i": 270,
+"spanish": "lumeros",
+"french": "lumeros",
+"english": "lumeros"
+},
+{
+"i": 272,
+"spanish": "ruedas",
+"french": "roues",
+"english": "wheels"
+},
+{
+"i": 274,
+"spanish": "estantes",
+"french": "étagères",
+"english": "shelves"
+},
+{
+"i": 276,
+"spanish": "neumáticos",
+"french": "pneus",
+"english": "tyres"
+},
+{
+"i": 278,
+"spanish": "vestrals",
+"french": "vestrals",
+"english": "vestrals"
+},
+{
+"i": 280,
+"spanish": "ardillas",
+"french": "écureuils",
+"english": "squirrels"
+},
+{
+"i": 282,
+"spanish": "limones",
+"french": "citrons",
+"english": "lemons"
+},
+{
+"i": 284,
+"spanish": "lagos",
+"french": "lacs",
+"english": "lakes"
+},
+{
+"i": 286,
+"spanish": "kandos",
+"french": "kandos",
+"english": "kandos"
+},
+{
+"i": 288,
+"spanish": "almohadas",
+"french": "oreillers",
+"english": "pillows"
+},
+{
+"i": 290,
+"spanish": "pantalones",
+"french": "pantalons",
+"english": "trousers"
+},
+{
+"i": 292,
+"spanish": "iglesias",
+"french": "églises",
+"english": "churches"
+},
+{
+"i": 294,
+"spanish": "parvens",
+"french": "parvens",
+"english": "parvens"
+},
+{
+"i": 296,
+"spanish": "búhos",
+"french": "hiboux",
+"english": "owls"
+},
+{
+"i": 298,
+"spanish": "bombillas",
+"french": "ampoules",
+"english": "bulbs"
+},
+{
+"i": 300,
+"spanish": "cubos",
+"french": "seaux",
+"english": "buckets"
+},
+{
+"i": 302,
+"spanish": "zentos",
+"french": "zentos",
+"english": "zentos"
+},
+{
+"i": 304,
+"spanish": "patos",
+"french": "canards",
+"english": "ducks"
+},
+{
+"i": 306,
+"spanish": "cuevas",
+"french": "grottes",
+"english": "caves"
+},
+{
+"i": 308,
+"spanish": "muñecas",
+"french": "poupées",
+"english": "dolls"
+},
+{
+"i": 310,
+"spanish": "brillas",
+"french": "brillas",
+"english": "brillas"
+},
+{
+"i": 312,
+"spanish": "limones",
+"french": "citrons",
+"english": "lemons"
+},
+{
+"i": 314,
+"spanish": "torres",
+"french": "tours",
+"english": "towers"
+},
+{
+"i": 316,
+"spanish": "espejos",
+"french": "miroirs",
+"english": "mirrors"
+},
+{
+"i": 318,
+"spanish": "morvels",
+"french": "morvels",
+"english": "morvels"
+},
+{
+"i": 320,
+"spanish": "enfermeras",
+"french": "infirmières",
+"english": "nurses"
+},
+{
+"i": 322,
+"spanish": "almohadas",
+"french": "oreillers",
+"english": "pillows"
+},
+{
+"i": 324,
+"spanish": "collares",
+"french": "colliers",
+"english": "necklaces"
+},
+{
+"i": 326,
+"spanish": "tandrins",
+"french": "tandrins",
+"english": "tandrins"
+},
+{
+"i": 328,
+"spanish": "estantes",
+"french": "étagères",
+"english": "shelves"
+},
+{
+"i": 330,
+"spanish": "banderas",
+"french": "drapeaux",
+"english": "flags"
+},
+{
+"i": 332,
+"spanish": "faldas",
+"french": "jupes",
+"english": "skirts"
+},
+{
+"i": 334,
+"spanish": "quilpes",
+"french": "quilpes",
+"english": "quilpes"
+},
+{
+"i": 336,
+"spanish": "cuadernos",
+"french": "cahiers",
+"english": "notebooks"
+},
+{
+"i": 338,
+"spanish": "peines",
+"french": "peignes",
+"english": "combs"
+},
+{
+"i": 340,
+"spanish": "torres",
+"french": "tours",
+"english": "towers"
+},
+{
+"i": 342,
+"spanish": "solvanes",
+"french": "solvanes",
+"english": "solvanes"
+},
+{
+"i": 344,
+"spanish": "melocotones",
+"french": "pêches",
+"english": "peaches"
+},
+{
+"i": 346,
+"spanish": "melocotones",
+"french": "pêches",
+"english": "peaches"
+},
+{
+"i": 348,
+"spanish": "puentes",
+"french": "ponts",
+"english": "bridges"
+},
+{
+"i": 350,
+"spanish": "fennix",
+"french": "fennix",
+"english": "fennix"
+},
+{
+"i": 352,
+"spanish": "trofeos",
+"french": "trophées",
+"english": "trophies"
+},
+{
+"i": 354,
+"spanish": "medallas",
+"french": "médailles",
+"english": "medals"
+},
+{
+"i": 356,
+"spanish": "patos",
+"french": "canards",
+"english": "ducks"
+},
+{
+"i": 358,
+"spanish": "trobels",
+"french": "trobels",
+"english": "trobels"
+},
+{
+"i": 360,
+"spanish": "sobres",
+"french": "enveloppes",
+"english": "envelopes"
+},
+{
+"i": 362,
+"spanish": "lagos",
+"french": "lacs",
+"english": "lakes"
+},
+{
+"i": 364,
+"spanish": "teteras",
+"french": "bouilloires",
+"english": "kettles"
+},
+{
+"i": 366,
+"spanish": "lumeros",
+"french": "lumeros",
+"english": "lumeros"
+},
+{
+"i": 368,
+"spanish": "collares",
+"french": "colliers",
+"english": "necklaces"
+},
+{
+"i": 370,
+"spanish": "melocotones",
+"french": "pêches",
+"english": "peaches"
+},
+{
+"i": 372,
+"spanish": "coronas",
+"french": "couronnes",
+"english": "crowns"
+},
+{
+"i": 374,
+"spanish": "vestrals",
+"french": "vestrals",
+"english": "vestrals"
+},
+{
+"i": 376,
+"spanish": "enfermeras",
+"french": "infirmières",
+"english": "nurses"
+},
+{
+"i": 378,
+"spanish": "limones",
+"french": "citrons",
+"english": "lemons"
+},
+{
+"i": 380,
+"spanish": "tambores",
+"french": "tambours",
+"english": "drums"
+},
+{
+"i": 382,
+"spanish": "kandos",
+"french": "kandos",
+"english": "kandos"
+},
+{
+"i": 384,
+"spanish": "ruedas",
+"french": "roues",
+"english": "wheels"
+},
+{
+"i": 386,
+"spanish": "salchichas",
+"french": "saucisses",
+"english": "sausages"
+},
+{
+"i": 388,
+"spanish": "coronas",
+"french": "couronnes",
+"english": "crowns"
+},
+{
+"i": 390,
+"spanish": "parvens",
+"french": "parvens",
+"english": "parvens"
+},
+{
+"i": 392,
+"spanish": "plumas",
+"french": "plumes",
+"english": "feathers"
+},
+{
+"i": 394,
+"spanish": "botas",
+"french": "bottes",
+"english": "boots"
+},
+{
+"i": 396,
+"spanish": "paraguas",
+"french": "parapluies",
+"english": "umbrellas"
+},
+{
+"i": 398,
+"spanish": "zentos",
+"french": "zentos",
+"english": "zentos"
+}
+],
+"kinds": {
+"practised": [
+"shop",
+"coins",
+"share",
+"pages",
+"bus",
+"price",
+"paint",
+"tickets"
+],
+"new": [
+"unsold",
+"store",
+"loads",
+"finds",
+"makes",
+"arrive",
+"colours",
+"fair"
+]
+}
+}

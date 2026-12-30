@@ -1,16 +1,18 @@
 // skill.mjs: a skill as a file. One vector, the layer it goes in at, the model it was made from, and a checksum, in
 // a few kilobytes of JSON. A file that does not check out is refused with the reason, never half loaded.
-//   pack({ name, model, layer, vector, rule, thinks })  → { ok, file } | { ok: false, why }      numbers kept to 16 bits
-//   unpack(file)                          → { ok, name, model, layer, rule, vector } | { ok: false, why }
+//   pack({ name, model, layer, vector, rule, thinks, words })  → { ok, file } | { ok: false, why }      numbers kept to 16 bits
+//   unpack(file)                          → { ok, name, model, layer, rule, thinks, words, vector } | { ok: false, why }
 //       rule 'push'   the vector is added at every word the model writes
 //       rule 'hold'   the vector is a balance point: its direction, and how far along it to be. Only what is missing is added
 //       thinks        true when the file practised speaking from a finished thought (src/think.mjs), false when it speaks at once
-//       files from versions 1 and 2 still open: they all speak at once, and those from version 1 are all pushes
+//       words         the list the skill brings, { ducks: 'patos' } (src/words.mjs), empty when it brings none
+//       files from versions 1 to 3 still open: they bring no words, 1 and 2 speak at once, and those from version 1 are all pushes
 //   stack(skills, d, layers)              → { ok, slots, steer, level, hold } what the model is given, one slot for each skill:
 //       steer [layers × slots × d] the direction, level [layers × slots] how far, hold [layers × slots] 1 for a balance point
 //   half(x) / whole(h)                    a number to 16 bits and back (IEEE 754 half precision)
 // Pure and total: garbage in gives { ok: false, why }, never a throw.
-export const VERSION = 'fallstate-skill/3', SECOND = 'fallstate-skill/2', FIRST = 'fallstate-skill/1';
+import { read, write } from './words.mjs';
+export const VERSION = 'fallstate-skill/4', THIRD = 'fallstate-skill/3', SECOND = 'fallstate-skill/2', FIRST = 'fallstate-skill/1';
 const RULES = ['push', 'hold'];
 const MAX_D = 8192, MAX_LAYER = 512;
 const no = (why) => ({ ok: false, why });
@@ -50,7 +52,8 @@ export function check(file) {
   let h = 0x811c9dc5;
   const parts = [file.v, file.name, file.model, file.layer, file.d, file.data];
   if (file.v !== FIRST) parts.push(file.rule);
-  if (file.v === VERSION) parts.push(file.thinks);
+  if (file.v === VERSION || file.v === THIRD) parts.push(file.thinks);
+  if (file.v === VERSION) parts.push(file.words);
   for (const c of parts.join('\n')) h = Math.imul(h ^ c.charCodeAt(0), 0x01000193) >>> 0;
   return h.toString(16).padStart(8, '0');
 }
@@ -68,17 +71,23 @@ export function pack(skill) {
   if (v.every((x) => half(x) << 17 === 0)) return no('the vector is all zeros: it would do nothing');
   const bytes = new Uint8Array(v.length * 2);
   v.forEach((x, i) => { const h = half(x); bytes[2 * i] = h & 255; bytes[2 * i + 1] = h >> 8; });
-  const file = { v: VERSION, name: skill.name, model: skill.model, layer: skill.layer, rule: skill.rule, thinks: skill.thinks === true, d: v.length, data: b64(bytes) };
+  const words = write(skill.words), bring = read(words);
+  if (!bring.ok) return no(bring.why);
+  const file = { v: VERSION, name: skill.name, model: skill.model, layer: skill.layer, rule: skill.rule, thinks: skill.thinks === true, words, d: v.length, data: b64(bytes) };
   return { ok: true, file: { ...file, check: check(file) } };
 }
 
 export function unpack(input) {
   let f = input;
   if (typeof f === 'string') { try { f = JSON.parse(f); } catch { return no('this is not a skill file'); } }
-  if (!obj(f) || ![VERSION, SECOND, FIRST].includes(f.v)) return no('this is not a skill file');
+  if (!obj(f) || ![VERSION, THIRD, SECOND, FIRST].includes(f.v)) return no('this is not a skill file');
   const rule = f.v === FIRST ? 'push' : f.rule;
   if (!RULES.includes(rule)) return no('the skill file does not say how it works');
-  if (f.v === VERSION && typeof f.thinks !== 'boolean') return no('the skill file does not say when it speaks');
+  const latest = f.v === VERSION, late = latest || f.v === THIRD;
+  if (late && typeof f.thinks !== 'boolean') return no('the skill file does not say when it speaks');
+  const words = read(latest ? f.words : '');
+  if (latest && typeof f.words !== 'string') return no('the skill file does not say which words it brings');
+  if (!words.ok) return no(`the skill file's word list does not read: ${words.why}`);
   if (!name(f.name) || !name(f.model) || !layerOk(f.layer)) return no('the skill file has no name, model or layer');
   if (!Number.isInteger(f.d) || f.d < 1 || f.d > MAX_D || typeof f.data !== 'string' || !/^[A-Za-z0-9+/]*={0,2}$/.test(f.data)) return no('the skill file has no vector in it');
   if (f.check !== check(f)) return no('the skill file is damaged: its checksum does not match');
@@ -86,7 +95,7 @@ export function unpack(input) {
   if (bytes.length !== f.d * 2) return no('the skill file is damaged: its vector is the wrong length');
   const vector = Float32Array.from({ length: f.d }, (_, i) => whole(bytes[2 * i] | (bytes[2 * i + 1] << 8)));
   if (!vector.every((x) => Math.abs(x) < 65536)) return no('the skill file holds a number a skill cannot carry');
-  return { ok: true, name: f.name, model: f.model, layer: f.layer, rule, thinks: f.v === VERSION && f.thinks, vector };
+  return { ok: true, name: f.name, model: f.model, layer: f.layer, rule, thinks: late && f.thinks, words: words.book, vector };
 }
 
 export function stack(skills, d, layers) {
@@ -104,4 +113,4 @@ export function stack(skills, d, layers) {
   return { ok: true, slots, steer, level, hold };
 }
 
-export default { VERSION, SECOND, FIRST, half, whole, check, pack, unpack, stack };
+export default { VERSION, THIRD, SECOND, FIRST, half, whole, check, pack, unpack, stack };

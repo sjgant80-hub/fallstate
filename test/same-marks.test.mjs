@@ -25,3 +25,8 @@ test('round 4 is marked on the exam machine by the very same lines', () => {
   const third = read('tools/exam3.py'), fourth = read('tools/exam4.py');
   assert.equal(cut(fourth, 'def nums(', 'LONG = '), cut(third, 'def nums(', 'LONG = ')); assert.equal(cut(fourth, 'def thing(', 'def check_seal4'), cut(third, 'def thing(', 'def check_seal3')); assert.ok(cut(fourth, 'def thing(', 'def check_seal4').length > 500);
 });
+test('round 5 is marked on the exam machine by the very same lines, and given its words by the ones it practised on', () => {
+  const fourth = read('tools/exam4.py'), fifth = read('tools/exam5.py');
+  assert.equal(cut(fifth, 'def nums(', 'LONG = '), cut(fourth, 'def nums(', 'LONG = ')); assert.equal(cut(fifth, 'def thing(', 'def check_seal5'), cut(fourth, 'def thing(', 'def check_seal4'));
+  assert.match(fifth, /L5\[L5\.index\('def need\('\)/); assert.ok(cut(read('tools/learn5.py'), 'def need(', "if __name__ == '__main__':").includes('Words to use: '));
+});

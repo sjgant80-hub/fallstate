@@ -65,8 +65,8 @@ export async function openBrain({ say = () => {}, bpe }) {
   const given = (s) => ({ steer: real(s.steer, [L, s.slots, BRAIN.d]), level: real(s.level, [L, s.slots]), hold: real(s.hold, [L, s.slots]) });
   const still = () => given({ slots: 1, steer: new Float32Array(L * BRAIN.d), level: new Float32Array(L), hold: new Float32Array(L) });
 
-  async function answer(question, steer, { onText = () => {}, limit = 160, stop = () => false } = {}) {
-    const asked = words.encode(bpe.chat('You are a helpful assistant.', question)), made = [], t0 = performance.now(), skill = steer ? given(steer) : still();
+  async function answer(question, steer, { onText = () => {}, limit = 160, stop = () => false, use = [], lean = null } = {}) {
+    const asked = words.encode(bpe.chat('You are a helpful assistant.', question)), made = [], spelt = use.map((w) => words.encode(` ${w}`)), t0 = performance.now(), skill = steer ? given(steer) : still();
     let ids = asked.slice(-1), past = none(), seen = 0;
     try {
       // it reads the question as it always would; the skills join in at the last place, where its first word comes from
@@ -74,6 +74,7 @@ export async function openBrain({ say = () => {}, bpe }) {
       while (made.length < limit && !stop()) {
         const out = await session.run(feed(ids, seen, past, skill), wrote), row = out.logits.dims[2], all = out.logits.data, at = all.length - row;
         drop(past); past = next(out); seen += ids.length;
+        if (lean) for (const [i, more] of lean(made, spelt)) all[at + i] += more;   // the listed words, begun or still to be said
         let best = 0;
         for (let i = 1; i < row; i++) if (all[at + i] > all[at + best]) best = i;
         if (ends.has(best)) break;

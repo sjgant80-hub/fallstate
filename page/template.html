@@ -28,7 +28,7 @@
 </head>
 <body>
 <header class="hero" id="top">
-  <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. Each lit face is one of this build's claims: cyan when it passed, red when it failed."></canvas>
+  <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. Each lit face is a claim from rounds 2 to 5: cyan when it passed, red when it failed."></canvas>
   <div class="hero-shade"></div>
   <div class="wrap">
     <p class="eyebrow">AI Native Solutions · FallState</p>
@@ -48,6 +48,7 @@
       <div class="shelf" id="shelf" role="group" aria-label="Skills">Loading the shelf.</div>
       <div class="row"><label for="loud">How strong</label><input type="range" id="loud" min="0" max="150" value="100" step="5"><span class="mono" id="loudOut">100%</span>
         <button class="btn ghost" type="button" id="openFile">Open a skill file</button><input type="file" id="file" accept=".json,.skill" hidden></div>
+      <details class="own"><summary>Your words</summary><div class="in"><p class="hint">What your business calls things, one pair to a line. They go beside any question that needs them, and are saved in the skill file.</p><textarea id="words" rows="3" maxlength="60000" aria-label="Your words, one pair to a line" placeholder="customers = guests"></textarea></div></details>
       <h3>2. Ask</h3>
       <div class="row"><input type="text" id="ask" value="Why is the sky blue?" maxlength="400" aria-label="Your question"><button class="btn primary" type="button" id="go">Ask both</button><button class="btn ghost" type="button" id="halt" disabled>Stop</button></div>
       <p class="hint" id="state" aria-live="polite">The first question brings the AI to this machine: 483 MB, once. Nothing you type leaves it.</p>
@@ -83,9 +84,9 @@
       <p>Each number is answers out of 100. An answer counts when it shows the skill, does not repeat itself, is about the question that was asked, and is not a refusal.</p>
       <p>"Asked outright" is the same AI told to do it in plain words, with no file. "Trained the same way on plain answers" went through the same practice with nothing special to learn. "Stays with its first thought" is ruled by a bigger open AI that reads the thought and the reply.</p></div></details>
     <details class="reveal"><summary>Can it still do its sums?</summary><div class="in"><div class="scroll"><table class="marks" id="sumMarks"></table></div>
-      <p>400 fresh word problems. 200 of them are of eight kinds written for this exam alone, so they cannot have been learned by heart.</p>
+      <p>400 fresh word problems. 200 of them are of eight kinds written for this exam alone, about 64 things no practice held, so they cannot have been learned by heart.</p>
       <p>"Said properly" means in the skill's manner, or its language, all the way through, and about the thing the question counts.</p></div></details>
-    <details class="reveal"><summary>Four rounds, side by side</summary><div class="in"><div class="scroll"><table class="marks" id="firstMarks"></table></div>
+    <details class="reveal"><summary>Five rounds, side by side</summary><div class="in"><div class="scroll"><table class="marks" id="firstMarks"></table></div>
       <p>Each round sat its own fresh exam. Round 2's sums are shown both ways: by its sealed rule, which read the last number in an answer, and by the fairer rule used ever since.</p></div></details>
   </div>
 </section>
@@ -117,8 +118,8 @@
     </svg>
     <div class="acts reveal">
       <div class="act"><div class="num">1</div><h3>Think, file out</h3><p>The AI answers your question its own way first. Nothing is loaded, so nothing gets in the way of the thinking.</p></div>
-      <div class="act"><div class="num">2</div><h3>Speak, file in</h3><p>That thought goes beside your question. The skill joins at one layer and the reply comes out in its voice.</p></div>
-      <div class="act"><div class="num">3</div><h3>Nothing altered</h3><p>A skill is one list of 896 numbers. The AI's own weights stay locked, and its fingerprint proves it.</p></div>
+      <div class="act"><div class="num">2</div><h3>Speak, file in</h3><p>That thought goes beside your question, with the few words it needs from the skill's list. The reply comes out in its voice.</p></div>
+      <div class="act"><div class="num">3</div><h3>Nothing altered</h3><p>A skill is 896 numbers and a word list. The AI's own weights stay locked, and its fingerprint proves it.</p></div>
     </div>
     <details class="reveal"><summary>The white paper: method, controls, and what we threw away</summary><div class="in">
       <p><b>What went wrong before.</b> Round 1's files were pushed in at every word, even while the AI was reading, and most of its sums went. Round 2's files waited for it to write. All five held, but four still cost it sums.</p>
@@ -127,12 +128,15 @@
       <p><b>Clean practice.</b> Round 3's Spanish said "14 jours" because its teacher did. Round 4 has a bigger teacher, 40 kinds of sum, and one rule: an English word throws a Spanish or French answer out. Where the teacher kept missing the Spanish for pens, we wrote those by hand.</p>
       <p><b>Staying with the thought.</b> For open questions the teacher is now shown the AI's own first thought and asked to say that, in the manner, and no more. A judge then reads thought and reply side by side.</p>
       <p><b>A right number on the wrong thing.</b> "Lucy has 11 toys" is no answer to how many coins. We threw such answers out of the practice for the skills that answer in English, gave paint a picture three times the practice, and made it a claim of its own.</p>
+      <p><b>Your words.</b> This small AI does not know the Spanish for many things: asked for ducks, round 4 said cats. So a skill file now carries a list, <span class="mono">ducks = patos</span>, and the page puts the few words a question needs beside the thought.</p>
+      <p><b>Learning to read the list.</b> In a third of round 5's new practice sums the list was wrong on purpose. The only way to be right was to read it. That is also why a list of your own works, with words the AI has never seen.</p>
+      <p><b>Finishing the word.</b> The AI would start the right word and slip: "navres" for "navires". Once it has begun a listed word, the page now leans on the next letters until that word is finished.</p>
       <p><b>Two ways to act.</b> A push adds the same amount at every word. A balance point adds only what is missing: nothing, once the AI is already there. It is the damping idea from Gary W. Floyd's Guided Entropy Principle. Both were tried for every skill, at two layers.</p>
-      <p><b>The settings.</b> Layer, strength and way were chosen on 30 questions and 192 sums kept apart from the exam. Then everything was sealed, and the exam script refuses to open the questions if one sealed byte has changed.</p>
+      <p><b>The settings.</b> Layer, strength and way were chosen on 30 questions and 288 sums kept apart from the exam. Then everything was sealed, and the exam script refuses to open the questions if one sealed byte has changed.</p>
       <p><b>The exam.</b> 100 fresh questions and 400 fresh sums, asked once, of the exact copy this page runs. The AI is never told about the skill. An answer is on topic when the untouched AI finds it likelier after its own question than after four others.</p>
-      <p><b>The controls.</b> For each skill: ten random files, each just as loud and given the same thought, and one file trained the same way on plain answers. Round 3's own files sat the same exam beside the new ones.</p>
+      <p><b>The controls.</b> For each skill: ten random files, each just as loud and given the same thought and words, and one file trained the same way on plain answers. Round 4's own files sat the same exam beside the new ones.</p>
       <div id="dissolved"></div>
-      <p><b>What that taught us.</b> A skill file carries a manner, not an order of steps. And it brings out what an AI already has in it. It does not add what is not there.</p></div></details>
+      <p><b>What that taught us.</b> A skill file carries a manner, not an order of steps. And the numbers bring out what an AI already has in it. What it does not have, the word list hands it.</p></div></details>
   </div>
 </section>
 
@@ -143,7 +147,7 @@
     <div class="stack reveal">
       <div class="srow"><div class="d">01</div><div class="nm"><b>The AI</b><span>Qwen2.5-0.5B, open weights, read straight from the published file. Your browser checks its fingerprint before it runs.</span></div></div>
       <div class="srow"><div class="d">02</div><div class="nm"><b>The graph</b><span>A small file of ours that gives the AI one extra input: the skills, each in its own slot. With nothing loaded, every score it gives matches the published AI's exactly.</span></div></div>
-      <div class="srow"><div class="d">03</div><div class="nm"><b>The skill file</b><span>The numbers, the layer, how it acts, the AI it was made for, and a checksum. A damaged file is refused.</span></div></div>
+      <div class="srow"><div class="d">03</div><div class="nm"><b>The skill file</b><span>The numbers, the word list, the layer, how it acts, the AI it was made for, and a checksum. A damaged file is refused.</span></div></div>
       <div class="srow"><div class="d">04</div><div class="nm"><b>The address</b><span>Each skill folds to 12 bytes, one whole number. Asked in plain words, those 12 bytes found the right skill 16 times in 20.</span></div></div>
       <div class="srow"><div class="d">05</div><div class="nm"><b>The judge</b><span>The rules that marked the exam, running here too. <!--G--> faults were planted in the code, one at a time, and the tests caught every one.</span></div></div>
     </div>
@@ -158,8 +162,8 @@
         <tr><td>Our exam, in 100: <span id="rowNames">sealing now</span></td><td id="askedRow">sealing now</td><td>not run</td><td class="on" id="fileRow">sealing now</td></tr></table></div>
       <p><b>Chief executive.</b> Your house voice becomes a file you own. It moves with you, and no supplier can retire it.</p>
       <p><b>Finance.</b> A new manner takes minutes on a laptop from eight answers, or a short practice run on one graphics card. There is no second copy of the AI to host.</p>
-      <p><b>Operations.</b> One AI, many desks. Support, legal and sales each load their own file, and switch in an instant.</p>
-      <p><b>Technology and security.</b> The approved AI stays the approved AI: its fingerprint never changes. A skill file is numbers, never code, and can be read, signed and logged. A damaged one is refused.</p>
+      <p><b>Operations.</b> One AI, many desks. Support, legal and sales each load their own file, with their own names for things, and switch in an instant.</p>
+      <p><b>Technology and security.</b> The approved AI stays the approved AI: its fingerprint never changes. A skill file is numbers and a word list, never code, and can be read, signed and logged. A damaged one is refused.</p>
       <p><b>The teams.</b> The person who knows how it should sound writes the examples. No engineer in the middle.</p>
       <p><b>Data protection.</b> On this page the questions, the answers and the examples stay on the machine.</p>
       <p><b>Rolling it out.</b> Pick one desk and one voice. Write eight answers. Make the file, run it beside the old way for a week, keep what wins.</p>

@@ -1,7 +1,7 @@
 // skill.test.mjs: a skill survives the trip into a file and back, and a bad file is refused with its reason.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { VERSION, SECOND, FIRST, half, whole, check, pack, unpack, stack } from '../src/skill.mjs';
+import { VERSION, THIRD, SECOND, FIRST, half, whole, check, pack, unpack, stack } from '../src/skill.mjs';
 
 const skill = (over = {}) => ({ name: 'Spanish', model: 'tiny', layer: 3, rule: 'hold', vector: [0.5, -1.25, 0, 2], ...over });
 const file = (over = {}) => pack(skill(over)).file;
@@ -88,5 +88,17 @@ test('a file says whether it speaks from a thought, and an old one speaks at onc
   assert.match(why(unpack({ ...file({ thinks: true }), thinks: false })), /checksum/); for (const thinks of [undefined, 'yes', 1]) assert.match(why(unpack(signed({ ...file(), thinks }))), /when it speaks/);
   const { thinks, ...rest } = file({ thinks: true }); assert.equal(thinks, true);
   const two = signed({ ...rest, v: SECOND }); assert.deepEqual([unpack(two).ok, unpack(two).rule, unpack(two).thinks], [true, 'hold', false]); assert.equal(unpack({ ...two, thinks: true }).thinks, false);
-  assert.deepEqual([SECOND, VERSION], ['fallstate-skill/2', 'fallstate-skill/3']);
+  assert.deepEqual([SECOND, THIRD, VERSION], ['fallstate-skill/2', 'fallstate-skill/3', 'fallstate-skill/4']);
+});
+test('a skill brings its words, in the same file', () => {
+  const f = file({ words: { ducks: 'patos', buns: 'bollos' } }), u = unpack(f);
+  assert.equal(f.words, 'ducks=patos\nbuns=bollos'); assert.deepEqual({ ...u.words }, { ducks: 'patos', buns: 'bollos' }); assert.equal(file().words, ''); assert.deepEqual({ ...unpack(file()).words }, {});
+  assert.match(why(unpack({ ...f, words: 'ducks=gatos' })), /checksum/); for (const words of [undefined, 7, null]) assert.match(why(unpack(signed({ ...f, words }))), /which words it brings/);
+  assert.match(why(unpack(signed({ ...f, words: 'ducks' }))), /^the skill file's word list does not read: "ducks" is not a pair/);
+  assert.match(why(pack(skill({ words: { 'hot dogs': 'x' } }))), /one plain English word/);
+});
+test('a file from version 3 still opens: it knows when it speaks and brings no words', () => {
+  const { words, ...rest } = file({ thinks: true, words: { ducks: 'patos' } }); assert.equal(words, 'ducks=patos');
+  const three = signed({ ...rest, v: THIRD }), u = unpack(three); assert.deepEqual([u.ok, u.thinks, { ...u.words }], [true, true, {}]); assert.match(why(unpack({ ...three, thinks: false })), /checksum/); assert.match(why(unpack(signed({ ...three, thinks: 1 }))), /when it speaks/);
+  assert.deepEqual({ ...unpack({ ...three, words: 'a=b' }).words }, {}); assert.equal(unpack({ ...three, words: 'junk' }).ok, true);
 });
