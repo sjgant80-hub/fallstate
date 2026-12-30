@@ -1,0 +1,18 @@
+{
+ "v": "fallstate-seal/1",
+ "note": "every file that can change a result, frozen before the sealed run",
+ "files": {
+  "src/facts.mjs": "3060be78c2ff5da3f5465799aceff5f5a44da80856f1ef66aacc32a261b85df8",
+  "src/truth.mjs": "16c253ae781f018420c702b39d9f6f2b4c7d0fb57c4759ee581a384534dc3909",
+  "src/jobs.mjs": "11d13f2830c1ae2d0c33151838118af8918ce6d45e546563dbad3ad1ce265dd6",
+  "src/round7.mjs": "860ad7796097933e11e7dcb65015a3c101115799ddbf0f3f6134972c9db2810b",
+  "CLAIMS-8.md": "7753a1db36aa09015117940ab75aef819e088526039da65bb2342574ff1a3f36",
+  "tools/jobs7.py": "4667214dec1ef06cbacbce66bb6423fa7143aab51f53d74411ddc0c7e3540683",
+  "tools/judge7.mjs": "f16e3d611fa1be209400ad99f50e4c144de0291d4410832a6000a2cfec063eb7",
+  "tools/steer4.py": "532ec1c1cea1e3366f429a95b8228f4251235ab279d468947d5da95290a968c8",
+  "data/words-7.json": "6c959641c08f5b744efdfda4d57c8ba6c7c52e2b910171080e58046417f00aa9",
+  "data/choice-7.json": "c963677598aa6faf49f2b9b8d896b8112d7e6bfcda74fd17f300c8ed1c00fb3a",
+  "data/files-7.json": "69fb6e7d193a13d087d596b70567d56251f937ed0d412b925df03c7eefdfa85d",
+  "data/questions-7.json": "5e93d32ba81b5335802085cd1085d8774d3a9a2224ef96b0dad1ef2cb74d6b45"
+ }
+}

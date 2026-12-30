@@ -19,20 +19,22 @@ export const sealed5 = () => ['src/round4.mjs', 'src/tongue.mjs', 'src/round3.mj
 export const sealed6 = () => ['src/round5.mjs', 'src/words.mjs', 'src/tongue.mjs', 'src/round3.mjs', 'src/score3.mjs', 'src/score2.mjs', 'src/score.mjs', 'src/think.mjs', 'CLAIMS-6.md', 'tools/exam5.py', 'tools/learn5.py', 'tools/choose5.py', 'tools/list5.py', 'tools/stay.py', 'tools/pure.py', 'tools/speak.py', 'tools/practice.py', 'tools/steer.py', 'tools/steer4.py', 'data/questions-5.json', 'data/practice-5.json', 'data/words-5.json', 'data/practice-4.json', 'data/questions-2.json', 'data/skills.json', 'data/choice-4.json', 'data/choice-5.json'];
 // the seventh seal: round 6, one checked clause in three voices, with a checker, a second reading and six kernels the page runs too
 export const sealed7 = () => ['src/facts.mjs', 'src/modes.mjs', 'src/redline.mjs', 'src/release.mjs', 'src/reader.mjs', 'src/round6.mjs', 'CLAIMS-7.md', 'tools/law6.py', 'tools/judge6.mjs', 'tools/read6.py', 'tools/steer4.py', 'data/questions-6.json', 'data/broken-6.json', 'data/choice-6.json', 'data/files-6.json'];
+// the eighth seal: round 7, one set of notes and five jobs, a checker turned over, and an examiner that never saw its rules
+export const sealed8 = () => ['src/facts.mjs', 'src/truth.mjs', 'src/jobs.mjs', 'src/round7.mjs', 'CLAIMS-8.md', 'tools/jobs7.py', 'tools/judge7.mjs', 'tools/steer4.py', 'data/words-7.json', 'data/choice-7.json', 'data/files-7.json', 'data/questions-7.json'];
 if (process.argv[1] && process.argv[1].endsWith('seal.mjs')) {
-  const two = process.argv.includes('--two'), three = process.argv.includes('--three'), four = process.argv.includes('--four'), five = process.argv.includes('--five'), six = process.argv.includes('--six'), seven = process.argv.includes('--seven');
+  const two = process.argv.includes('--two'), three = process.argv.includes('--three'), four = process.argv.includes('--four'), five = process.argv.includes('--five'), six = process.argv.includes('--six'), seven = process.argv.includes('--seven'), eight = process.argv.includes('--eight');
   if (process.argv[2] === '--check') {
     let bad = 0;
-    for (const name of ['SEAL.json', 'SEAL-2.json', 'SEAL-3.json', 'SEAL-4.json', 'SEAL-5.json', 'SEAL-6.json', 'SEAL-7.json']) {
+    for (const name of ['SEAL.json', 'SEAL-2.json', 'SEAL-3.json', 'SEAL-4.json', 'SEAL-5.json', 'SEAL-6.json', 'SEAL-7.json', 'SEAL-8.json']) {
       if (!existsSync(name)) { console.log(`${name}: no seal yet`); continue; }
       const seal = JSON.parse(readFileSync(name, 'utf8')), changed = Object.entries(seal.files).filter(([f, h]) => !existsSync(f) || sha(readFileSync(f)) !== h).map(([f]) => f);
       console.log(changed.length ? `${name}: changed after the seal: ${changed.join(', ')}` : `${name}: every sealed file has the bytes it froze (${Object.keys(seal.files).length} files)`); bad += changed.length;
     }
     process.exit(bad ? 1 : 0);
   }
-  const name = seven ? 'SEAL-7.json' : six ? 'SEAL-6.json' : five ? 'SEAL-5.json' : four ? 'SEAL-4.json' : three ? 'SEAL-3.json' : two ? 'SEAL-2.json' : 'SEAL.json';
+  const name = eight ? 'SEAL-8.json' : seven ? 'SEAL-7.json' : six ? 'SEAL-6.json' : five ? 'SEAL-5.json' : four ? 'SEAL-4.json' : three ? 'SEAL-3.json' : two ? 'SEAL-2.json' : 'SEAL.json';
   if (existsSync(name)) { console.error(`${name} is already made: a seal is made once`); process.exit(1); }
-  const files = Object.fromEntries((seven ? sealed7() : six ? sealed6() : five ? sealed5() : four ? sealed4() : three ? sealed3() : two ? sealed2() : sealed()).map((f) => { const b = readFileSync(f); if (b.includes(13)) throw new Error(`${f} has a carriage return: the seal hashes LF bytes only`); return [f, sha(b)]; }));
+  const files = Object.fromEntries((eight ? sealed8() : seven ? sealed7() : six ? sealed6() : five ? sealed5() : four ? sealed4() : three ? sealed3() : two ? sealed2() : sealed()).map((f) => { const b = readFileSync(f); if (b.includes(13)) throw new Error(`${f} has a carriage return: the seal hashes LF bytes only`); return [f, sha(b)]; }));
   writeFileSync(name, JSON.stringify({ v: 'fallstate-seal/1', note: 'every file that can change a result, frozen before the sealed run', files }, null, 1) + '\n');
   console.log(`${name}: ${Object.keys(files).length} files · seal sha256 ${sha(readFileSync(name)).slice(0, 12)}`);
 }

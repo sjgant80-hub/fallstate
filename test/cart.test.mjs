@@ -1,0 +1,21 @@
+// cart.test.mjs: a job as a file, a reason in plain words, and a record that can be checked again.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { VERSION, RECORD, check, pack, open, plainly, record, recheck } from '../src/cart.mjs';
+import { pack as skill } from '../src/skill.mjs';
+const S = skill({ name: 'Board summary', model: 'm', layer: 3, rule: 'hold', thinks: false, vector: [0.5, -1, 2], words: {} }).file, made = pack({ job: 'board', words: ['refund', "can't"], skill: S });
+test('a cartridge packs, opens again, and is refused when one thing in it changes', () => {
+  assert.equal(made.ok, true); assert.equal(made.file.v, VERSION); const o = open(JSON.stringify(made.file)); assert.deepEqual([o.ok, o.job, o.title, o.words, o.skill.layer, [...o.skill.vector]], [true, 'board', 'Board summary', ['refund', "can't"], 3, [0.5, -1, 2]]);
+  assert.match(open({ ...made.file, words: ['cheque'] }).why, /damaged/); assert.match(open({ ...made.file, job: 'todo' }).why, /damaged/); assert.match(open({ ...made.file, check: '00000000' }).why, /damaged/); assert.match(open({ ...made.file, skill: { ...S, layer: 4 } }).why, /damaged/); assert.equal(check(made.file), made.file.check); assert.match(check(made.file), /^[0-9a-f]{8}$/); assert.equal(check({ v: 'a', job: 'b', words: ['c'], skill: { check: 'd' } }), '474d5519');
+  for (const x of ['hello', '[]', null, 7, [], { v: 'other' }]) assert.equal(open(x).why, 'this is not a job cartridge');
+  assert.match(pack({ job: 'toString', words: [], skill: S }).why, /which job/); assert.match(pack({ job: 'board', words: ['two words'], skill: S }).why, /word list/); assert.match(pack({ job: 'board', words: 'x', skill: S }).why, /word list/); assert.match(pack({ job: 'board', words: [7], skill: S }).why, /word list/); assert.equal(pack({ job: 'board', words: Array(400).fill('a'), skill: S }).ok, true); assert.match(pack({ job: 'board', words: Array(401).fill('a'), skill: S }).why, /word list/); assert.equal(pack({ job: 'board', words: [], skill: {} }).ok, false); assert.equal(pack().ok, false); assert.match(open({ ...made.file, job: 'x' }).why, /which job/);
+});
+test('a reason is said the way a person says it', () => {
+  for (const [w, t] of [['who: refund', 'the wrong person does it: “refund”'], ['when: refunded', 'it mixes up done and still to do: “refunded”'], ['sure: take', 'your notes only say it may happen: “take”'], ['maybe: call', 'your notes say it for certain: “call”'], ['added money GBP 40', 'your notes do not say £40'], ['lost number 19', 'it leaves out 19'], ['lost “if”', 'it leaves out “if”'], ['moved number 19', 'it ties 19 to something else'], ['on, not by: number 19', 'it says “on” 19, and your notes say “by”'], ['a reply opens with thanks', 'a reply opens with thanks'], [null, '']]) assert.equal(plainly(w), t);
+});
+const n = { them: 'Mrs Patel', us: 'Harbour Home', facts: 'We will refund £38 by 19 March.', inside: 'Sam will call.' }, answers = [{ job: 'text', text: 'We will refund you £38 by 19 March.', ok: true, by: 'live' }, { job: 'text', text: 'We will refund you £40 by 19 March.', ok: false, by: 'you' }], doc = record({ notes: n, answers, brain: 'b', at: '2026-12-30' });
+test('a record is checked again from what is in it', () => {
+  assert.deepEqual(doc, { v: RECORD, at: '2026-12-30', brain: 'b', notes: n, answers }); assert.deepEqual(recheck(doc, {}), { ok: true, why: '', n: 2, marked: 1 }); assert.match(recheck({ ...doc, answers: [{ ...answers[1], ok: true }] }, {}).why, /text message does not hold/); assert.match(recheck({ ...doc, notes: { ...n, facts: 'x' } }, null).why, /does not hold/);
+  assert.match(recheck({ ...doc, answers: [{ job: 'x' }] }, {}).why, /the answer does not hold/); assert.match(recheck({ ...doc, answers: [null] }, {}).why, /does not hold/); for (const x of [null, 7, {}, { v: RECORD }, { v: RECORD, answers: [] }, { v: 'x', answers }]) assert.match(recheck(x, {}).why, /not a record/);
+  assert.deepEqual(record(), { v: RECORD, at: '', brain: '', notes: { them: '', us: '', facts: '', inside: '' }, answers: [] }); assert.deepEqual(record({ answers: [null] }).answers, [{ job: '', text: '', ok: false, by: '' }]); assert.equal(recheck(record({ notes: n, answers: [{ job: 'text', text: 'Thank you. We will refund £38 by 19 March.', ok: true }] }), { text: ['thank'] }).ok, true);
+});
