@@ -2,7 +2,7 @@
 // the reference library on 270 texts by out/bpe-check.mjs, which needs the model's own 7 MB file.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { open, chat } from '../src/bpe.mjs';
+import { open, chat, talk } from '../src/bpe.mjs';
 
 // ids 0..255 are the single bytes, in byte order, under their printable stand-ins
 const stand = (() => { let extra = 0; return Array.from({ length: 256 }, (_, b) => ((b >= 33 && b <= 126) || (b >= 161 && b <= 172) || b >= 174 ? String.fromCharCode(b) : String.fromCharCode(256 + extra++))); })();
@@ -55,4 +55,16 @@ test('what is not a tokenizer is refused', () => {
 });
 test('chat is the shape the model was trained on', () => {
   assert.equal(chat('Be kind.', 'Hi?'), '<|im_start|>system\nBe kind.<|im_end|>\n<|im_start|>user\nHi?<|im_end|>\n<|im_start|>assistant\n');
+});
+
+test('a file that joins digits, keeps letters as they came or knows whole words is read its own way', () => {
+  const pre = { type: 'Split', pattern: { Regex: 'x|\\p{N}{1,3}|y' } }, M = [...MERGES, '3 4'], V = { ...vocab, 34: 700, 123: 701 };
+  assert.deepEqual(open(file({ top: { pre_tokenizer: pre } })).encode('1234'), [...ids('12'), 51, 52]); assert.deepEqual(open(file({ top: { pre_tokenizer: { Regex: '\\p{N}' } } })).encode('12'), ids('1', '2'));
+  const w = open(file({ model: { merges: M, vocab: V, ignore_merges: true }, top: { pre_tokenizer: pre } })); assert.deepEqual(w.encode('123'), [701]); assert.deepEqual(w.encode('124'), [...ids('12'), 52]);
+  assert.deepEqual(open(file({ model: { merges: M, vocab: V }, top: { pre_tokenizer: pre } })).encode('123'), [...ids('12'), 51], 'without the mark, merges decide');
+  assert.deepEqual(T.encode('e\u0301'), [0xc3, 0xa9]); assert.deepEqual(open(file({ top: { normalizer: null } })).encode('e\u0301'), [101, 0xcc, 0x81]);
+});
+test('a conversation is written the way each maker writes one', () => {
+  assert.equal(talk([['system', 's'], ['user', 'u']]), chat('s', 'u')); assert.equal(talk([['user', 'q'], ['assistant', 'a'], ['user', undefined]]), '<|im_start|>user\nq<|im_end|>\n<|im_start|>assistant\na<|im_end|>\n<|im_start|>user\n<|im_end|>\n<|im_start|>assistant\n');
+  assert.equal(talk([['system', 's'], ['user', 'u']], 'llama'), '<|begin_of_text|><|start_header_id|>system<|end_header_id|>\n\ns<|eot_id|><|start_header_id|>user<|end_header_id|>\n\nu<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n'); assert.equal(talk(null, 'llama'), '<|begin_of_text|><|start_header_id|>assistant<|end_header_id|>\n\n');
 });

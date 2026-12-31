@@ -1,4 +1,4 @@
-// make-page.mjs — build the three pages, index.html (the console), jobs.html (the shelf of jobs) and desk.html (the law desk and the studio), each in two steps.
+// make-page.mjs — build the four pages, index.html (the console), jobs.html (the shelf of jobs), anyai.html (one file, three AIs) and desk.html (the law desk and the studio), each in two steps.
 //   1 build()   the page's own template with every kernel it uses inlined byte for byte in its own scope (its import lines rewritten
 //               to read the scopes before it, its "export " keywords and default-export line dropped), then the page script
 //   2 bake()    run that same page script here, over a stand-in for the page, and write what it renders (every number,
@@ -16,14 +16,17 @@ export const KERNELS = [
   ['WORDS', 'src/words.mjs'], ['SKILL', 'src/skill.mjs'], ['LEARN', 'src/learn.mjs'], ['BPE', 'src/bpe.mjs'], ['MODEL', 'page/brain.js'], ['FACTS', 'src/facts.mjs'], ['VOICES', 'src/modes.mjs'], ['REDLINE', 'src/redline.mjs'], ['RELEASE', 'src/release.mjs'], ['SIGNED', 'src/signed.mjs'], ['READER', 'src/reader.mjs'], ['ROUND6', 'src/round6.mjs'], ['LANES', 'src/lanes.mjs'], ['LAWDESK', 'page/law.js'],
   ['TRUTH', 'src/truth.mjs'], ['WORK', 'src/jobs.mjs'], ['CART', 'src/cart.mjs'], ['ROUND7', 'src/round7.mjs'],
   ['SPEECH', 'src/habits.mjs'], ['PULSE', 'src/pulse.mjs'], ['CD', 'vendor/fifth-number/cd.mjs'], ['CLASH', 'src/clash.mjs'], ['WALL', 'src/wall.mjs'], ['RACK', 'src/rack.mjs'], ['LOOPS', 'src/loops.mjs'], ['ROUND8', 'src/round8.mjs'], ['ROUND9', 'src/round9.mjs'],
+  ['DOCK', 'src/dock.mjs'], ['OPENS', 'src/opens.mjs'], ['WATCHER', 'src/watcher.mjs'], ['ROUND10', 'src/round10.mjs'],
 ];
-const SHELF = 'CRYSTAL HOUSE WORTH WORDS SKILL BPE MODEL FACTS VOICES REDLINE RELEASE SIGNED READER LAWDESK TRUTH WORK CART ROUND7 LANES ROUND9'.split(' '), NEW = 'TRUTH WORK CART ROUND7 SPEECH PULSE CD CLASH WALL RACK LOOPS ROUND8 ROUND9'.split(' ');
+const SHELF = 'CRYSTAL HOUSE WORTH WORDS SKILL BPE MODEL FACTS VOICES REDLINE RELEASE SIGNED READER LAWDESK TRUTH WORK CART ROUND7 LANES ROUND9'.split(' '), NEW = 'TRUTH WORK CART ROUND7 SPEECH PULSE CD CLASH WALL RACK LOOPS ROUND8 ROUND9 DOCK WATCHER ROUND10'.split(' ');
+const ANY = 'CRYSTAL HOUSE WORTH WORDS SKILL BPE MODEL FACTS VOICES REDLINE RELEASE SIGNED TRUTH WORK CART DOCK OPENS WATCHER ROUND10'.split(' ');
 const CONSOLE = 'CRYSTAL HOUSE SCORE3 WORTH WORDS SKILL BPE MODEL FACTS VOICES REDLINE RELEASE TRUTH WORK CART SPEECH PULSE CD CLASH WALL RACK LOOPS ROUND8'.split(' ');
 // what bake() writes into each page: these ids, and every data-bind
 const DESK = ['lawMarks', 'checkerNow', 'toldRow', 'filesRow', 'readerNow', 'readerMade', 'timeOut', 'lawOut', 'facet', 'receipts', 'claimStack', 'firstStack', 'shelf', 'marks', 'sumMarks', 'firstMarks', 'rowNames', 'dissolved', 'sums', 'twiceSums', 'backwards', 'strict', 'properNow', 'staysNow', 'ownNow', 'wordsNow', 'wordsWas', 'wordsEarly', 'wordsAsked', 'fairNow', 'askedRow', 'fileRow', 'worthOut', 'outA', 'outB', 'whoB'];
 export const PAGES = {
   'index.html': { template: 'page/console.html', app: 'page/console.js', kernels: KERNELS.filter(([ns]) => CONSOLE.includes(ns)), baked: ['shelf', 'slots', 'task', 'dials', 'wall', 'ours', 'bare', 'oursTag', 'bareTag', 'from', 'facet', 'receipts', 'claimStack', 'cartMarks', 'habitMarks', 'rules', 'timeOut', 'guardSize', 'winJobs', 'winBig', 'pLanes', 'pLanesSay', 'pCalls', 'pWall', 'pPairs', 'mName', 'mSize', 'mBefore', 'mAfter', 'mScore'] },
   'jobs.html': { template: 'page/shelf.html', app: 'page/shelf.js', kernels: KERNELS.filter(([ns]) => SHELF.includes(ns)), baked: ['shelf', 'laneReceipts', 'laneStack', 'winFast', 'slotIn', 'paper', 'stamp', 'facet', 'receipts', 'jobMarks', 'claimStack', 'timeOut', 'cartSize', 'bigCell', 'askedCell', 'fileCell', 'nPractice'] },
+  'anyai.html': { template: 'page/anyai.html', app: 'page/anyai.js', kernels: KERNELS.filter(([ns]) => ANY.includes(ns)), baked: ['shelf', 'bays', 'fileName', 'fileSay', 'facet', 'receipts', 'claimStack', 'aiMarks', 'jobMarks', 'winSize', 'winKept', 'winCaught', 'timeOut'] },
   'desk.html': { template: 'page/template.html', app: 'page/app.js', kernels: KERNELS.filter(([ns]) => !NEW.includes(ns)), baked: DESK },
 };
 const LF = (s) => s.split('\r\n').join('\n');

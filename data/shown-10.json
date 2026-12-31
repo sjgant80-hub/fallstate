@@ -1,0 +1,138 @@
+{
+ "reply": {
+  "tell": "Write the body of a friendly email from us to this customer. Start by thanking them. Call the customer \"you\" and call us \"we\". Say every fact, with every figure and date. Add nothing that is not in the notes. No greeting and no sign-off. Two to five sentences.",
+  "shown": [
+   [
+    "Customer: Mrs Patel\nWe are: Harbour Home\nFacts:\n- Order 4417 arrived on 12 March with a cracked kettle.\n- We will refund £38 by 19 March.\n- Mrs Patel does not need to send the kettle back.",
+    "Thank you for letting us know. Order 4417 arrived on 12 March with a cracked kettle, and we are sorry about that. We will refund you £38 by 19 March, and you do not need to send the kettle back."
+   ],
+   [
+    "Customer: Mr Shah\nWe are: Oakley Blinds\nFacts:\n- Your new blinds were cut 4cm too short.\n- We will fit the right ones on Thursday 8 July at 9am.\n- You will not pay the £45 fitting fee.\n- Please keep the old blinds until then.",
+    "Thank you for your patience. Your new blinds were cut 4cm too short, and we will fit the right ones on Thursday 8 July at 9am. You will not pay the £45 fitting fee. Please keep the old blinds until then."
+   ],
+   [
+    "Customer: Tom Reed\nWe are: Bright Boilers\nFacts:\n- Our engineer missed the visit on Tuesday 6 May because his van broke down.\n- The engineer will come on Friday 9 May between 9am and 11am.\n- We have taken £25 off the bill.",
+    "Thank you for waiting for us. Our engineer missed your visit on Tuesday 6 May because his van broke down. He will come on Friday 9 May between 9am and 11am, and we have taken £25 off your bill."
+   ]
+  ]
+ },
+ "complaint": {
+  "tell": "Write the body of a formal answer from us to this customer's complaint. Start with \"We are sorry that\". Call the customer \"you\" and call us \"we\". Say every fact, with every figure and date. Add nothing that is not in the notes. Use no short forms such as \"we'll\". No greeting and no sign-off. Two to five sentences.",
+  "shown": [
+   [
+    "Customer: Mrs Patel\nWe are: Harbour Home\nFacts:\n- Order 4417 arrived on 12 March with a cracked kettle.\n- We will refund £38 by 19 March.\n- Mrs Patel does not need to send the kettle back.",
+    "We are sorry that order 4417 arrived on 12 March with a cracked kettle. We will refund £38 to you by 19 March. You do not need to send the kettle back."
+   ],
+   [
+    "Customer: Mr Shah\nWe are: Oakley Blinds\nFacts:\n- Your new blinds were cut 4cm too short.\n- We will fit the right ones on Thursday 8 July at 9am.\n- You will not pay the £45 fitting fee.\n- Please keep the old blinds until then.",
+    "We are sorry that your new blinds were cut 4cm too short. We will fit the right ones on Thursday 8 July at 9am, and you will not pay the £45 fitting fee. Please keep the old blinds until then."
+   ],
+   [
+    "Customer: Tom Reed\nWe are: Bright Boilers\nFacts:\n- Our engineer missed the visit on Tuesday 6 May because his van broke down.\n- The engineer will come on Friday 9 May between 9am and 11am.\n- We have taken £25 off the bill.",
+    "We are sorry that our engineer missed your visit on Tuesday 6 May. His van broke down. The engineer will come on Friday 9 May between 9am and 11am, and we have taken £25 off your bill."
+   ]
+  ]
+ },
+ "text": {
+  "tell": "Write one short text message from us to this customer, 160 characters at most. Call the customer \"you\" and call us \"we\". Say what we will do next, with every figure and date. Add nothing that is not in the notes. No greeting, no name and no sign-off.",
+  "shown": [
+   [
+    "Customer: Mrs Patel\nWe are: Harbour Home\nFacts:\n- Order 4417 arrived on 12 March with a cracked kettle.\n- We will refund £38 by 19 March.\n- Mrs Patel does not need to send the kettle back.",
+    "Sorry about the cracked kettle. We will refund you £38 by 19 March. You do not need to send it back."
+   ],
+   [
+    "Customer: Mr Shah\nWe are: Oakley Blinds\nFacts:\n- Your new blinds were cut 4cm too short.\n- We will fit the right ones on Thursday 8 July at 9am.\n- You will not pay the £45 fitting fee.\n- Please keep the old blinds until then.",
+    "Sorry about your blinds. We will fit the right ones on Thursday 8 July at 9am. You will not pay the £45 fitting fee. Please keep the old ones until then."
+   ],
+   [
+    "Customer: Tom Reed\nWe are: Bright Boilers\nFacts:\n- Our engineer missed the visit on Tuesday 6 May because his van broke down.\n- The engineer will come on Friday 9 May between 9am and 11am.\n- We have taken £25 off the bill.",
+    "Sorry we missed your visit. Our engineer will come on Friday 9 May between 9am and 11am."
+   ]
+  ]
+ },
+ "board": {
+  "tell": "Write a summary for our board in exactly three lines. The first line starts with \"What happened:\", the second with \"Money:\" and the third with \"Next:\". It is about the customer, not to them: never say \"you\" or \"your\". Say every figure and date once. Add nothing that is not in the notes. Write only the three lines.",
+  "shown": [
+   [
+    "Customer: Mrs Patel\nWe are: Harbour Home\nFacts:\n- Order 4417 arrived on 12 March with a cracked kettle.\n- We will refund £38 by 19 March.\n- Mrs Patel does not need to send the kettle back.\nFor us only:\n- The courier dropped the parcel, and it cost us £52.\n- Sam will call the courier by 14 March.",
+    "What happened: The courier dropped a parcel, and a kettle arrived cracked on 12 March.\nMoney: £38 to refund by 19 March, and it cost us £52.\nNext: Sam will call the courier by 14 March."
+   ],
+   [
+    "Customer: Mr Shah\nWe are: Oakley Blinds\nFacts:\n- Your new blinds were cut 4cm too short.\n- We will fit the right ones on Thursday 8 July at 9am.\n- You will not pay the £45 fitting fee.\n- Please keep the old blinds until then.\nFor us only:\n- The measuring sheet was mixed up with next door, which cost us £130.\n- Tara to check the new sizes on Monday.",
+    "What happened: New blinds were cut 4cm too short because the measuring sheet was mixed up with next door.\nMoney: The customer will not pay the £45 fitting fee, and it cost us £130.\nNext: Tara to check the new sizes on Monday. We will fit the right ones on Thursday 8 July at 9am. The customer to keep the old blinds until then."
+   ],
+   [
+    "Customer: Tom Reed\nWe are: Bright Boilers\nFacts:\n- Our engineer missed the visit on Tuesday 6 May because his van broke down.\n- The engineer will come on Friday 9 May between 9am and 11am.\n- We have taken £25 off the bill.\nFor us only:\n- The van needs a new clutch, which will cost us £640.\n- Priya must book the van repair by 8 May.",
+    "What happened: Our engineer missed a visit on Tuesday 6 May because his van broke down.\nMoney: £25 taken off the bill, and a new clutch will cost us £640.\nNext: Priya must book the van repair by 8 May. The engineer will come on Friday 9 May between 9am and 11am."
+   ]
+  ]
+ },
+ "todo": {
+  "tell": "Write the to-do list for our team: one line for each thing still to be done, and nothing that is already done. Each line starts with \"- \", then the name of the person who will do it, or \"We\" when nobody is named, then \": \", then the thing to do with its date and figures. Add nothing that is not in the notes. Write only the lines.",
+  "shown": [
+   [
+    "Customer: Mrs Patel\nWe are: Harbour Home\nFacts:\n- Order 4417 arrived on 12 March with a cracked kettle.\n- We will refund £38 by 19 March.\n- Mrs Patel does not need to send the kettle back.\nFor us only:\n- The courier dropped the parcel, and it cost us £52.\n- Sam will call the courier by 14 March.",
+    "- We: refund £38 by 19 March\n- Sam: call the courier by 14 March"
+   ],
+   [
+    "Customer: Mr Shah\nWe are: Oakley Blinds\nFacts:\n- Your new blinds were cut 4cm too short.\n- We will fit the right ones on Thursday 8 July at 9am.\n- You will not pay the £45 fitting fee.\n- Please keep the old blinds until then.\nFor us only:\n- The measuring sheet was mixed up with next door, which cost us £130.\n- Tara to check the new sizes on Monday.",
+    "- Tara: check the new sizes on Monday\n- We: fit the right blinds on Thursday 8 July at 9am"
+   ],
+   [
+    "Customer: Tom Reed\nWe are: Bright Boilers\nFacts:\n- Our engineer missed the visit on Tuesday 6 May because his van broke down.\n- The engineer will come on Friday 9 May between 9am and 11am.\n- We have taken £25 off the bill.\nFor us only:\n- The van needs a new clutch, which will cost us £640.\n- Priya must book the van repair by 8 May.",
+    "- Engineer: come on Friday 9 May between 9am and 11am\n- Priya: book the van repair by 8 May"
+   ]
+  ]
+ },
+ "letter": {
+  "tell": "Say this clause to our client in a letter, in one or two warm, clear sentences. Call our client \"you\". Keep every figure, date, time limit and condition. Keep must as must and may as may. Never use the word shall. Write only the sentences.",
+  "shown": [
+   [
+    "The Customer shall not withhold any sum due unless it has given at least five working days’ written notice to the Supplier.\n\nOur client: the Customer.",
+    "You must not hold back any money you owe unless you have given the Supplier at least five working days’ written notice."
+   ],
+   [
+    "If the Works are not complete by 30 April 2026, the Customer may deduct liquidated damages of 0.5% of the price for each full week of delay.\n\nOur client: the Supplier.",
+    "If the work is not finished by 30 April 2026, the Customer may take off 0.5% of the price for each full week of delay."
+   ],
+   [
+    "The Tenant shall pay a deposit of £1,200 to the Landlord prior to the commencement date.\n\nOur client: the Tenant.",
+    "You must pay the Landlord a deposit of £1,200 before the start date."
+   ]
+  ]
+ },
+ "note": {
+  "tell": "Say this clause as a note to a busy partner: one to three very short lines, each starting with \"- \". Never say you. Name who must or may do what. Keep every figure, date, time limit and condition. Never use the word shall. Write only the lines.",
+  "shown": [
+   [
+    "The Customer shall not withhold any sum due unless it has given at least five working days’ written notice to the Supplier.\n\nOur client: the Customer.",
+    "- Customer must not withhold money due\n- Unless at least 5 working days’ written notice given"
+   ],
+   [
+    "If the Works are not complete by 30 April 2026, the Customer may deduct liquidated damages of 0.5% of the price for each full week of delay.\n\nOur client: the Supplier.",
+    "- If Works late (after 30 April 2026), Customer may deduct 0.5% of price per full week"
+   ],
+   [
+    "The Tenant shall pay a deposit of £1,200 to the Landlord prior to the commencement date.\n\nOur client: the Tenant.",
+    "- Tenant must pay Landlord £1,200 deposit before start date"
+   ]
+  ]
+ },
+ "plain": {
+  "tell": "Say this clause in plain English that anyone can understand, in short sentences of no more than 20 words. Name the parties and never say you. Keep every figure, date, time limit and condition. Keep must as must and may as may. Never use the word shall. Write only the sentences.",
+  "shown": [
+   [
+    "The Customer shall not withhold any sum due unless it has given at least five working days’ written notice to the Supplier.\n\nOur client: the Customer.",
+    "The Customer must not hold back money it owes unless it gives at least 5 working days’ written notice."
+   ],
+   [
+    "If the Works are not complete by 30 April 2026, the Customer may deduct liquidated damages of 0.5% of the price for each full week of delay.\n\nOur client: the Supplier.",
+    "If the work is not finished by 30 April 2026, the Customer may pay less. It may take off 0.5% of the price for each full week of delay."
+   ],
+   [
+    "The Tenant shall pay a deposit of £1,200 to the Landlord prior to the commencement date.\n\nOur client: the Tenant.",
+    "The Tenant must pay the Landlord a deposit of £1,200. This must be paid before the start date."
+   ]
+  ]
+ }
+}

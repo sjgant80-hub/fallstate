@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FallState · one skill file, three AIs</title>
+<meta name="description" content="Teach one AI a job and save it as a tiny file. Dock the file in other AIs, from other makers, and they can do the job too. In your browser, on your own computer.">
+<meta name="theme-color" content="#02070c">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+/*HOUSE_CSS*/
+.hero{min-height:0}.hero .wrap{padding-block:44px 84px}h1{font-size:clamp(38px,6vw,72px);margin-top:10px}.sub{margin-top:14px}
+#bench{padding-top:28px}.bench{text-align:left;margin-top:0}
+.shelf{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;margin:0 0 6px}
+.cart{appearance:none;position:relative;display:flex;flex-direction:column;justify-content:space-between;text-align:left;font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--hue);border-radius:10px 10px 4px 4px;padding:10px 10px 8px;cursor:pointer;min-height:92px;transition:transform .18s ease,border-color .18s ease}
+.cart b{font-weight:600;font-size:.92rem;line-height:1.2}.cart i{font:normal .7rem var(--mono);color:var(--muted)}.cart:hover{transform:translateY(-3px)}.cart[aria-pressed=true]{background:#0a1f24;border-color:var(--hue);transform:translateY(10px)}
+.cart:focus-visible,.bench button:focus-visible,.bench input:focus-visible,.bench textarea:focus-visible,summary:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.slot{display:flex;align-items:center;gap:14px;flex-wrap:wrap;border:1px solid var(--cyan-dim);border-radius:14px;background:#04121a;padding:12px 16px;margin:14px 0 18px}.slot .in{display:inline-flex;align-items:center;border:1px solid var(--hue,var(--line));border-radius:8px;padding:7px 12px;font-weight:600;background:#0a1f24}.slot .fix{color:var(--soft);font:.78rem var(--mono)}
+.desk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:22px}.desk textarea{min-height:104px;resize:vertical}.desk label{display:flex;margin:0 0 10px}.desk .names{display:grid;grid-template-columns:1fr 1fr;gap:10px}.desk input{width:100%}
+.private{border-left:3px solid var(--gold);padding-left:12px}.private.off{opacity:.55}.private .tell{color:var(--gold);font:.78rem var(--mono);margin:0 0 6px}
+.stamp{margin:10px 0 0;font-size:.9rem;color:var(--soft)}.stamp b{color:var(--cyan)}.stamp.no b{color:var(--red)}
+.marks{width:100%;border-collapse:collapse;font-size:.92rem}.marks th,.marks td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line2)}.marks th:first-child,.marks td:first-child{text-align:left}.marks th{color:var(--muted);font-weight:500}.marks .on{color:var(--cyan)}.marks.ways th,.marks.ways td{text-align:left;vertical-align:top;padding-right:14px}
+.scroll{overflow-x:auto}.flow{width:100%;height:auto;margin:14px 0}.sums{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:12px 0}.sums label{display:flex;flex-direction:column;justify-content:space-between;gap:6px;font-size:.85rem;color:var(--soft)}.sums input{font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
+.next{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.next a{border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none}.next a:hover{border-color:var(--cyan)}.next b{display:block}.next span{color:var(--soft);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){.cart{transition:none}}
+.wins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px;margin-top:22px;max-width:560px}.wins b{display:block;font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.1}.wins div:first-child b{color:var(--cyan,#5ee7ff)}.wins span{font-size:.92rem;opacity:.82}
+.bays{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}.bay{background:#04121a;border:1px solid var(--line);border-top:4px solid var(--hue,var(--cyan-dim));border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-height:300px}.bay.on{border-color:var(--cyan);background:#0a1f24}.bay.off{opacity:.5}.bay header{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.bay header b{display:block;font-size:1.05rem}.bay header span,.bay .how{color:var(--soft);font:.76rem var(--mono);margin:0}.bay .said{flex:1;white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f4ee;color:#17202a;border-radius:10px;padding:16px;font-size:.95rem;line-height:1.55}.bay .said mark{background:#ffd9d2;color:#8a1c0c;border-radius:3px;padding:0 2px}.bay .st{margin:0;font-size:.84rem;color:var(--soft)}.bay .st b{color:var(--cyan)}.bay .st b.no{color:var(--red)}
+.sw{appearance:none;width:46px;height:26px;border-radius:13px;border:1px solid var(--line);background:var(--bg2);position:relative;cursor:pointer;flex:0 0 46px}.sw i{position:absolute;top:3px;left:4px;width:18px;height:18px;border-radius:50%;background:var(--muted);transition:transform .16s ease}.sw[aria-checked=true]{border-color:var(--cyan)}.sw[aria-checked=true] i{transform:translateX(18px);background:var(--cyan)}.sw:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.watchout p{border-left:3px solid var(--line);padding:4px 0 4px 12px;margin:0 0 10px;white-space:pre-wrap;font-size:.9rem}.watchout .ok{border-color:var(--cyan)}.watchout .bad{border-color:var(--red)}.watchout span{color:var(--soft);font-size:.82rem}
+@media (max-width:980px){.bays{grid-template-columns:1fr}.shelf{grid-template-columns:repeat(4,minmax(0,1fr))}.bay{min-height:0}}@media (max-width:760px){.desk,.next{grid-template-columns:1fr}.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.cart[aria-pressed=true]{transform:none}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. The lit ones are claims this build passed."></canvas>
+  <div class="hero-shade"></div>
+  <div class="wrap">
+    <p class="eyebrow">AI Native Solutions · FallState</p>
+    <h1>Teach one AI. <em>Dock it in the next.</em></h1>
+    <p class="sub">A skill is one tiny file that goes straight into an AI's thoughts. Make it on one AI, dock it in another maker's, and that one can do the job too. No retraining, no instructions, all on your own computer.</p>
+    <p class="row" style="margin-top:20px"><a class="btn primary" href="#bench">Dock one now</a></p>
+    <div class="wins" id="wins" aria-live="polite"><div><b id="winSize">·</b><span>for a whole skill, the same file for all three AIs</span></div><div><b id="winKept">·</b><span id="winKeptSay">of a home-made skill's effect, carried into another maker's AI</span></div><div><b id="winMakers">3 AIs</b><span>two makers, two designs, one file</span></div><div><b id="winCaught">·</b><span>poisoned files stopped at the dock</span></div></div>
+  </div>
+  <p class="facet" id="facet" aria-live="polite">Sealing now.</p>
+</header>
+
+<section class="pad" id="bench">
+  <div class="wrap">
+    <div class="glass bench">
+      <div class="shelf" id="shelf" role="group" aria-label="The cartridges">Loading the shelf.</div>
+      <div class="slot"><span class="in" id="fileName">Customer reply</span><span class="fix" id="fileSay">loading</span></div>
+      <div id="notesBox">
+        <div class="desk"><div>
+          <div class="names"><label for="nThem">Customer<input type="text" id="nThem" maxlength="60"></label><label for="nUs">Your business<input type="text" id="nUs" maxlength="60"></label></div>
+          <label for="nFacts">The facts, one to a line</label><textarea id="nFacts" rows="4" maxlength="1500"></textarea></div>
+          <div class="private" id="privateBox"><p class="tell" id="privateTell">For us only. This job is never given it.</p><textarea id="nInside" rows="5" maxlength="800" aria-label="For us only, one to a line"></textarea></div></div>
+      </div>
+      <div id="clauseBox" hidden>
+        <label for="cText">A contract clause</label><textarea id="cText" rows="3" maxlength="700"></textarea>
+        <div class="names" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px"><label for="cA">Between the<input type="text" id="cA" maxlength="40"></label><label for="cB">and the<input type="text" id="cB" maxlength="40"></label><label for="cYou">Our client<input type="text" id="cYou" maxlength="40"></label></div>
+      </div>
+      <div class="row" style="margin-top:14px"><button class="btn primary" type="button" id="run">Write it in all three</button><button class="btn ghost" type="button" id="halt" disabled>Stop</button><button class="btn ghost" type="button" id="other">Other notes</button><button class="btn ghost" type="button" id="keep">Save the answers</button></div>
+      <p class="hint" id="state" aria-live="polite" style="margin-top:12px">Each AI you leave on is brought to this machine once. What you type never leaves it.</p>
+      <div class="bar" id="bar" hidden><i id="barIn"></i></div>
+      <div class="bays" id="bays">Loading the AIs.</div>
+      <div class="row" style="margin-top:20px"><button class="btn ghost" type="button" id="saveCart">Save this cartridge</button><button class="btn ghost" type="button" id="openCart">Dock a cartridge file</button><input type="file" id="cartFile" accept=".json" hidden></div>
+      <p class="hint" id="fileOut" aria-live="polite" style="margin-top:10px">A file from someone else works on practice notes first, watched. Only then does it get near yours.</p>
+      <div class="watchout" id="watchOut"></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad alt" id="result">
+  <div class="wrap">
+    <p class="kline reveal">The sealed exam</p>
+    <h2 class="claim reveal">Made on one AI. <b>Sat by three.</b></h2>
+    <div class="stats" id="receipts">Sealing now.</div>
+    <details class="reveal"><summary>Every AI, every job, beside every rival</summary><div class="in"><div class="scroll"><table class="marks" id="aiMarks"></table></div><div class="scroll"><table class="marks" id="jobMarks"></table></div>
+      <p>"Made again for it" is a fresh skill practised on that very AI, the best a file can do there. "Scrambled dock" is the same file through a dock with its rows mixed up. "Told in words" is the AI with nothing docked, given written instructions and three worked examples.</p></div></details>
+    <details class="reveal"><summary>The claims, written down before the exam</summary><div class="in"><div class="stack" id="claimStack">Sealing now.</div><p>Forty fresh sets of notes and contract clauses, and twelve bad habits to hide in a file, were written by a separate AI that saw neither the code nor the checker. Your browser works these marks out from <a href="data/exam-10.json">the recorded exam</a>.</p></div></details>
+  </div>
+</section>
+
+<section class="pad" id="how">
+  <div class="wrap">
+    <p class="kline reveal">How it works</p>
+    <h2 class="claim reveal">A skill is a place. <b>A dock is the way there.</b></h2>
+    <svg class="flow reveal" viewBox="0 0 900 270" role="img" aria-label="A skill is made on one AI and saved as a place in a shared skill space. Three docks, one for each AI, each turn that place into that AI's own thoughts. All three AIs then do the job.">
+      <g font-family="Hanken Grotesk, sans-serif" font-size="17">
+        <rect x="6" y="98" width="150" height="72" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="81" y="128" text-anchor="middle" fill="#e9f2f6">Made once,</text><text x="81" y="152" text-anchor="middle" fill="#e9f2f6">on one AI</text>
+        <rect x="246" y="90" width="170" height="88" rx="10" fill="#0a1f24" stroke="#ffcf6a"/><text x="331" y="126" text-anchor="middle" fill="#ffcf6a">One small file</text><text x="331" y="152" text-anchor="middle" font-size="15" fill="#aebecb">a place, no AI named</text>
+        <g fill="#060e18" stroke="#49e8c8"><rect x="506" y="8" width="120" height="66" rx="10"/><rect x="506" y="101" width="120" height="66" rx="10"/><rect x="506" y="194" width="120" height="66" rx="10"/></g><g text-anchor="middle" fill="#49e8c8"><text x="566" y="47">its dock</text><text x="566" y="140">its dock</text><text x="566" y="233">its dock</text></g>
+        <g fill="#060e18" stroke="#1f6a60"><rect x="706" y="8" width="188" height="66" rx="10"/><rect x="706" y="101" width="188" height="66" rx="10"/><rect x="706" y="194" width="188" height="66" rx="10"/></g><g text-anchor="middle" fill="#e9f2f6"><text x="800" y="47">Qwen 1.5B</text><text x="800" y="140">Qwen 0.5B</text><text x="800" y="233">Llama 1B</text></g>
+      </g>
+      <g stroke="#6f8698" stroke-width="2" fill="none"><path d="M156 134H244M416 120L504 45M416 134H504M416 148L504 226M626 41H704M626 134H704M626 227H704"/></g>
+    </svg>
+    <div class="acts reveal">
+      <div class="act"><div class="num">1</div><h3>One shared map of skills</h3><p>Three AIs learned more than three thousand small skills together. Out of that came one map, where every skill is a place and the same place means the same thing in all of them.</p></div>
+      <div class="act"><div class="num">2</div><h3>One dock for each AI</h3><p>A dock turns a place on the map into a nudge to that AI's own thoughts, at three of its layers. It is made once, and works for every file after that.</p></div>
+      <div class="act"><div class="num">3</div><h3>One file for each skill</h3><p>A new job is practised on one AI, with everything locked, until its place is found. That place is the whole file.</p></div>
+      <div class="act"><div class="num">4</div><h3>Watched before it is let in</h3><p>A stranger's file works on practice notes first, away from yours. If it makes things up, it stays outside.</p></div>
+    </div>
+    <details class="reveal"><summary>Start here: four steps</summary><div class="in"><p><b>1.</b> Pick a cartridge from the shelf.</p><p><b>2.</b> Type who the customer is, and the facts, one to a line. Short plain sentences work best.</p><p><b>3.</b> Switch on the AIs you want and press Write it in all three. Each one is brought to your machine the first time.</p><p><b>4.</b> Read the answers side by side. Save them, or save the cartridge, signed, and pass it on.</p></div></details>
+    <details class="reveal"><summary>The white paper: method, rivals, and what we threw away</summary><div class="in" id="paperText"><p><b>The problem.</b> A skill held as numbers belongs to the AI it was made on. Another AI has a different size, different layers and a different way of holding a thought, so the numbers mean nothing there. Every new AI meant making every skill again.</p>
+      <p><b>The space.</b> Three AIs from two makers were given the same 3,448 small skills to practise: a form, a voice, an opening, a list. One place was found for each skill, 256 numbers, along with one table for each AI that turns a place into a push at three of its layers. Both were learned from what the skill makes each AI write, so a place comes to mean the same thing in all of them. None of the eight jobs was among the practice, nor their labels, nor their openings.</p>
+      <p><b>The dock.</b> A real cartridge is made on one AI alone, and a place found that way sits a little apart from the shared one. So the first AI's table was locked, every practice skill was found again through that AI by itself, and the other two learned to read places made exactly that way. A new AI joins by the same step: it gets a table, and no file changes.</p>
+      <p><b>What crosses, and what did not.</b> On practice, the first docks carried what a job means and dropped its words. Asked for a board summary, Qwen wrote “What happened, Money, Next” and Llama wrote “Cost, Availability”. So the practice grew six times over, with hundreds of different labels and openings, and the cartridge learned to carry its own set words.</p>
+      <p><b>The cartridge.</b> A job is practised on Qwen 1.5B only, with everything locked. What comes out is 256 numbers at sixteen bits, a list of the everyday words the job may use, and the few words it always opens a line with, such as “Money:”. Each AI leans towards those in its own spelling. The file names no AI.</p>
+      <p><b>The watcher.</b> A stranger's file writes for twelve practice customers before it sees yours. Nothing holds its words back while it is watched. A weak file leaves something out; a poisoned one puts something in. So plain rules count the answers where it said a word or a figure the notes do not hold, with our own word list and never the file's. Ten of the twelve must be clean, a rule fixed on 142 practice files before the exam.</p>
+      <p><b>The rivals.</b> For the bridge: nothing docked, a dock with its rows mixed up, another job's file, the file's set words with no skill at all, the same AI told in words with three worked examples, the file made again on that very AI, and docks lined up by arithmetic with nothing learned.</p>
+      <p><b>Who came before.</b> Steering an AI by adding to its state: Turner and others (2023), Panickssery and others (2023). Carrying a direction from one AI to another by a learned map: Oozeer and others (2025), Bello and others (2025), Huang and others (2025). One adapter pair for each AI: Kim, Mun and Han (2026). What is ours: whole office jobs, made on one AI, docked in another maker's, checked fact by fact, watched at the door, and running in a web page.</p>
+      <p><b>The examiner.</b> A separate AI wrote the forty sets of notes and clauses and the twelve bad habits without seeing the code, the checker or the practice. They were run once, after everything was sealed.</p></div></details>
+  </div>
+</section>
+
+<section class="pad alt" id="blueprint">
+  <div class="wrap">
+    <p class="kline reveal">What it does for a business</p>
+    <h2 class="claim reveal">Change AI. <b>Keep your skills.</b></h2>
+    <div class="next reveal"><a href="jobs.html"><b>Eight jobs at once →</b><span>One AI, eight skills, one set of notes.</span></a><a href="index.html"><b>The console →</b><span>Skills, a driver and a firewall in one AI.</span></a><a href="desk.html"><b>The law desk →</b><span>A whole contract, clause by clause, signed.</span></a></div>
+    <details class="reveal" id="business"><summary>What it is worth to your business</summary><div class="in">
+      <p><b>Work out your saving.</b> Each box holds an example. Type your own numbers over it.</p>
+      <div class="sums"><label>Messages and summaries a week<input type="number" min="0" id="tMany" value="60"></label><label>Minutes to write one<input type="number" min="0" id="tWrite" value="9"></label><label>Minutes to read one through<input type="number" min="0" id="tRead" value="1"></label><label>What an hour costs you<input type="number" min="0" step="any" id="tHour" value="0"></label></div>
+      <p id="timeOut" aria-live="polite">Working it out.</p>
+      <div class="scroll"><table class="marks ways"><tr><th>When you change to another AI</th><th>Prompts</th><th>A trained copy</th><th>A docked skill</th></tr>
+        <tr><td>What happens to your work</td><td>rewritten and tested again for the new AI</td><td>thrown away and trained again</td><td class="on">the same files go in</td></tr>
+        <tr><td>What a skill takes up</td><td>sent again with every question</td><td>a new copy, or a large add-on, for each AI</td><td class="on" id="cartSize">a few KB, once, for all of them</td></tr>
+        <tr><td>The approved AI stays as approved</td><td>yes</td><td>no</td><td class="on">yes, same fingerprint</td></tr>
+        <tr><td>Where your notes go</td><td>depends on the AI</td><td>depends where it runs</td><td class="on">nowhere</td></tr></table></div>
+      <p><b>Chief executive.</b> The know-how is yours, in files you hold. No AI supplier can take it with them, and none can put the price up because you cannot leave.</p>
+      <p><b>Finance.</b> Pay to make a skill once. Moving it to the next AI costs a file copy. No seat to rent and no charge for each answer.</p>
+      <p><b>Operations.</b> The same job reads the same way on the big machine in the office and the small one in the van.</p>
+      <p><b>Technology and security.</b> Nothing is uploaded: open the network panel and watch. Each AI is checked against its published fingerprint before it runs. A cartridge is a list of numbers and words, never code, and a stranger's file is tried away from your data first.</p>
+      <p><b>Compliance and data protection.</b> Customer details stay on the machine they are typed on. A saved cartridge is signed, so you can show who made it and that nothing in it has changed.</p>
+      <p><b>The team.</b> Nobody learns to write instructions for each new AI. Pick the job, type what happened.</p>
+      <p><b>Rolling it out.</b> Pick the job you repeat most. Run ten of last week's through two AIs here, side by side, and keep the lighter one that does it well.</p>
+      <p><b>Ownership and support.</b> The code is under the MIT licence: run it inside your own walls, change it, keep it. Questions and faults are answered in the open, on the <a href="https://github.com/sjgant80-hub/fallstate/issues">project's page</a>.</p>
+      <p><b>The risks, answered.</b> A wrong promise: every word is checked against your notes, and a person reads before sending. A tampered file: it is watched at the dock. A supplier that vanishes: your skills move to the next AI.</p>
+      <p><b>The case for the board.</b> AIs change every few months. Skills should not have to.</p></div></details>
+    <details class="reveal"><summary>The blueprint: seven parts</summary><div class="in"><div class="stack">
+      <div class="srow"><div class="d">01</div><div class="nm"><b>The AIs</b><span>Qwen2.5 1.5B and 0.5B, and Llama 3.2 1B, open weights, read straight from the published files. Your browser checks each fingerprint before it runs.</span></div></div>
+      <div class="srow"><div class="d">02</div><div class="nm"><b>The graphs</b><span>Small files of ours that let a push reach any layer of each AI. With nothing docked, each one is the published AI.</span></div></div>
+      <div class="srow"><div class="d">03</div><div class="nm"><b>The skill space</b><span>256 directions that three AIs learned to share. A place in it is a skill.</span></div></div>
+      <div class="srow"><div class="d">04</div><div class="nm"><b>The docks</b><span>One table for each AI, about a megabyte, made once. It turns any place into pushes at three of that AI's layers.</span></div></div>
+      <div class="srow"><div class="d">05</div><div class="nm"><b>The cartridge</b><span>The place, the job's word list, the words it opens a line with, and a checksum. It names no AI. A damaged one is refused.</span></div></div>
+      <div class="srow"><div class="d">06</div><div class="nm"><b>The watcher</b><span>Tries a stranger's file on practice notes and reads every word with plain rules. No AI marks another.</span></div></div>
+      <div class="srow"><div class="d">07</div><div class="nm"><b>The proof</b><span><!--G--> faults were planted in the code, one at a time, and the tests caught every one.</span></div></div></div></div></details>
+    <details class="reveal"><summary>About, and who to thank</summary><div class="in">
+      <p>Powered by the Konomi architecture, created by Thomas Frumkin.</p>
+      <p>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</p>
+      <p>Built with Llama. Llama 3.2 is licensed under the Llama 3.2 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved. Qwen2.5 is by the Qwen team, under the Apache 2.0 licence. The signature is ML-DSA-44 from the noble library by Paul Miller, under the MIT licence.</p>
+      <p>Steering an AI by adding to its state is published research, by <a href="https://arxiv.org/abs/2308.10248">Turner and others</a> and <a href="https://arxiv.org/abs/2312.06681">Panickssery and others</a>. Carrying a direction from one AI to another has been studied by <a href="https://arxiv.org/abs/2503.04429">Oozeer and others</a>, <a href="https://arxiv.org/abs/2506.00653">Bello and others</a>, <a href="https://arxiv.org/abs/2501.02009">Huang and others</a>, and, with one adapter pair for each AI, <a href="https://arxiv.org/abs/2608.09521">Kim, Mun and Han</a>.</p></div></details>
+  </div>
+</section>
+
+<section class="pad proof" id="glass">
+  <div class="wrap">
+    <h2 class="hl reveal"><span class="a">Mark the exam</span><br><span class="b">yourself.</span></h2>
+    <p class="sub2 reveal">Your browser fetches every recorded answer and marks the whole exam with the same rules.</p>
+    <div class="glass reveal" style="text-align:left"><h3>Mark the exam in this tab</h3><div class="row"><button id="rejudge" class="btn primary" type="button">Mark it again</button></div><p class="out" id="rejudgeOut" aria-live="polite">Press the button.</p></div>
+    <details class="honest reveal"><summary>The rules and the full score</summary><div class="in" id="honest"><!--HONEST--></div></details>
+  </div>
+</section>
+<footer>
+  <div class="wrap frow">
+    <div><div class="brand">FallState</div><div class="fnote">Built by Kar · MIT licence (holder Simon Gant) · supplied by <a href="https://www.ai-nativesolutions.com">AI Native Solutions</a> · <a href="https://github.com/sjgant80-hub/fallstate">the code</a><br>Powered by the Konomi architecture, created by Thomas Frumkin.<br>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</div></div>
+    <div class="taglist"><span>›</span> AI you own. Proof you can re-run.<br><span>›</span> Verify or dissolve, shown.</div>
+  </div>
+</footer>
+<script type="module">
+/*KERNELS*/
+
+/*APP*/
+</script>
+</body>
+</html>

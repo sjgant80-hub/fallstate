@@ -25,20 +25,22 @@ export const sealed8 = () => ['src/facts.mjs', 'src/truth.mjs', 'src/jobs.mjs', 
 export const sealed9 = () => ['src/facts.mjs', 'src/truth.mjs', 'src/jobs.mjs', 'src/modes.mjs', 'src/release.mjs', 'src/redline.mjs', 'src/score3.mjs', 'src/habits.mjs', 'src/pulse.mjs', 'src/wall.mjs', 'src/clash.mjs', 'src/round8.mjs', 'CLAIMS-9.md', 'tools/console8.py', 'tools/judge8.mjs', 'tools/jobs7.py', 'tools/steer4.py', 'data/words-7.json', 'data/files-6.json', 'data/files-7.json', 'data/files-8.json', 'data/graph-8.json', 'data/questions-8.json'];
 // the tenth seal: round 9, eight cartridges in eight lanes, sat on the page itself. The page that sat it is named by its hash in the record
 export const sealed10 = () => ['src/facts.mjs', 'src/truth.mjs', 'src/jobs.mjs', 'src/modes.mjs', 'src/release.mjs', 'src/redline.mjs', 'src/lanes.mjs', 'src/round9.mjs', 'CLAIMS-10.md', 'tools/exam9.mjs', 'tools/lanes.py', 'vendor/model/lanes-1.5B.onnx', 'data/words-7.json', 'data/choice-7.json', 'data/graph-9.json', 'data/questions-9.json'];
+export const sealed11 = () => ['src/facts.mjs', 'src/truth.mjs', 'src/jobs.mjs', 'src/modes.mjs', 'src/release.mjs', 'src/dock.mjs', 'src/opens.mjs', 'src/watcher.mjs', 'src/bpe.mjs', 'src/round10.mjs', 'CLAIMS-11.md', 'tools/ais10.py', 'tools/space10_core.py', 'tools/bridge10.py', 'tools/judge10.mjs', 'vendor/model/steer-llama-1B.onnx', 'data/words-10.json', 'data/shown-10.json', 'data/opens-10.json', 'data/watch-10.json', 'data/choice-10.json', 'data/questions-10.json',
+  ...['home', 'little', 'other'].flatMap((k) => [`skills/dock-${k}.json`, `skills/dock-${k}.bin`]), ...['reply', 'complaint', 'text', 'board', 'todo', 'letter', 'note', 'plain'].map((j) => `skills/place-${j}.json`)];
 if (process.argv[1] && process.argv[1].endsWith('seal.mjs')) {
   const two = process.argv.includes('--two'), three = process.argv.includes('--three'), four = process.argv.includes('--four'), five = process.argv.includes('--five'), six = process.argv.includes('--six'), seven = process.argv.includes('--seven'), eight = process.argv.includes('--eight');
   if (process.argv[2] === '--check') {
     let bad = 0;
-    for (const name of ['SEAL.json', 'SEAL-2.json', 'SEAL-3.json', 'SEAL-4.json', 'SEAL-5.json', 'SEAL-6.json', 'SEAL-7.json', 'SEAL-8.json', 'SEAL-9.json', 'SEAL-10.json']) {
+    for (const name of ['SEAL.json', 'SEAL-2.json', 'SEAL-3.json', 'SEAL-4.json', 'SEAL-5.json', 'SEAL-6.json', 'SEAL-7.json', 'SEAL-8.json', 'SEAL-9.json', 'SEAL-10.json', 'SEAL-11.json']) {
       if (!existsSync(name)) { console.log(`${name}: no seal yet`); continue; }
       const seal = JSON.parse(readFileSync(name, 'utf8')), changed = Object.entries(seal.files).filter(([f, h]) => !existsSync(f) || sha(readFileSync(f)) !== h).map(([f]) => f);
       console.log(changed.length ? `${name}: changed after the seal: ${changed.join(', ')}` : `${name}: every sealed file has the bytes it froze (${Object.keys(seal.files).length} files)`); bad += changed.length;
     }
     process.exit(bad ? 1 : 0);
   }
-  const ten = process.argv.includes('--ten'), nine = process.argv.includes('--nine'), name = ten ? 'SEAL-10.json' : nine ? 'SEAL-9.json' : eight ? 'SEAL-8.json' : seven ? 'SEAL-7.json' : six ? 'SEAL-6.json' : five ? 'SEAL-5.json' : four ? 'SEAL-4.json' : three ? 'SEAL-3.json' : two ? 'SEAL-2.json' : 'SEAL.json';
+  const eleven = process.argv.includes('--eleven'), ten = process.argv.includes('--ten'), nine = process.argv.includes('--nine'), name = eleven ? 'SEAL-11.json' : ten ? 'SEAL-10.json' : nine ? 'SEAL-9.json' : eight ? 'SEAL-8.json' : seven ? 'SEAL-7.json' : six ? 'SEAL-6.json' : five ? 'SEAL-5.json' : four ? 'SEAL-4.json' : three ? 'SEAL-3.json' : two ? 'SEAL-2.json' : 'SEAL.json';
   if (existsSync(name)) { console.error(`${name} is already made: a seal is made once`); process.exit(1); }
-  const files = Object.fromEntries((ten ? sealed10() : nine ? sealed9() : eight ? sealed8() : seven ? sealed7() : six ? sealed6() : five ? sealed5() : four ? sealed4() : three ? sealed3() : two ? sealed2() : sealed()).map((f) => { const b = readFileSync(f); if (!f.endsWith('.onnx') && b.includes(13)) throw new Error(`${f} has a carriage return: the seal hashes LF bytes only`); return [f, sha(b)]; }));
+  const files = Object.fromEntries((eleven ? sealed11() : ten ? sealed10() : nine ? sealed9() : eight ? sealed8() : seven ? sealed7() : six ? sealed6() : five ? sealed5() : four ? sealed4() : three ? sealed3() : two ? sealed2() : sealed()).map((f) => { const b = readFileSync(f); if (!/\.(onnx|bin)$/.test(f) && b.includes(13)) throw new Error(`${f} has a carriage return: the seal hashes LF bytes only`); return [f, sha(b)]; }));
   writeFileSync(name, JSON.stringify({ v: 'fallstate-seal/1', note: 'every file that can change a result, frozen before the sealed run', files }, null, 1) + '\n');
   console.log(`${name}: ${Object.keys(files).length} files · seal sha256 ${sha(readFileSync(name)).slice(0, 12)}`);
 }

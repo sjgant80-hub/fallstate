@@ -1,9 +1,11 @@
 // bpe.mjs: text to the model's own tokens and back, from the model's published tokenizer file and nothing else.
 //   open(json)            → { ok, encode(text), decode(ids), id(token) } | { ok: false, why }
 //   chat(system, user)    → the text a Qwen2.5 model expects around a question
+//   talk(turns, style)    → the same for a whole conversation, [[who, what], ...] with the last answer still to come; style 'llama' for a Llama 3.2 model
+// A file that joins up to three digits, keeps letters as they came, or takes a whole word it knows before any merge says so, and is read that way.
 // The merges are applied lowest rank first, as the tokenizer that trained the model does. Total: open refuses a file
 // that is not a tokenizer; encode and decode take anything and never throw.
-const SPLIT = /(?:'[sdmt]|'ll|'ve|'re)|[^\r\n\p{L}\p{N}]?\p{L}+|\p{N}| ?[^\s\p{L}\p{N}]+[\r\n]*|\s*[\r\n]+|\s+(?!\S)|\s+/giu;
+const split = (digits) => new RegExp(`(?:'[sdmt]|'ll|'ve|'re)|[^\\r\\n\\p{L}\\p{N}]?\\p{L}+|${digits}| ?[^\\s\\p{L}\\p{N}]+[\\r\\n]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+`, 'giu'), ONE = split('\\p{N}'), THREE = split('\\p{N}{1,3}');
 
 // every byte has a printable stand-in, so a token is always a readable string
 function stand() {
@@ -25,6 +27,7 @@ export function open(json) {
   const vocab = new Map(Object.entries(m.vocab)), special = new Map(json.added_tokens.map((t) => [t.content, t.id]));
   const rank = new Map(m.merges.map((x, i) => [Array.isArray(x) ? x.join(' ') : x, i]));
   const word = new Map([...vocab].map(([t, i]) => [i, t])), named = new Map([...special].map(([t, i]) => [i, t]));
+  const SPLIT = JSON.stringify(json.pre_tokenizer ?? '').includes('\\p{N}{1,3}') ? THREE : ONE, asIs = json.normalizer === null, whole = m.ignore_merges === true;
   const cut = new RegExp(`(${[...special.keys()].map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`);
 
   function merge(piece) {
@@ -42,9 +45,9 @@ export function open(json) {
     const out = [];
     for (const part of (special.size ? String(text ?? '').split(cut) : [String(text ?? '')])) {
       if (special.has(part)) { out.push(special.get(part)); continue; }
-      for (const piece of part.normalize('NFC').match(SPLIT) || []) {
+      for (const piece of (asIs ? part : part.normalize('NFC')).match(SPLIT) || []) {
         const s = Array.from(new TextEncoder().encode(piece), (b) => BYTES.to[b]).join('');
-        for (const t of merge(s)) { const id = vocab.get(t); if (id !== undefined) out.push(id); }
+        for (const t of whole && vocab.has(s) ? [s] : merge(s)) { const id = vocab.get(t); if (id !== undefined) out.push(id); }
       }
     }
     return out;
@@ -60,4 +63,10 @@ export function open(json) {
 
 export const chat = (system, user) => `<|im_start|>system\n${system}<|im_end|>\n<|im_start|>user\n${user}<|im_end|>\n<|im_start|>assistant\n`;
 
-export default { open, chat };
+export function talk(turns, style) {
+  const said = (Array.isArray(turns) ? turns : []).map(([who, what]) => [who, String(what ?? '')]);
+  if (style === 'llama') return `<|begin_of_text|>${said.map(([who, what]) => `<|start_header_id|>${who}<|end_header_id|>\n\n${what}<|eot_id|>`).join('')}<|start_header_id|>assistant<|end_header_id|>\n\n`;
+  return `${said.map(([who, what]) => `<|im_start|>${who}\n${what}<|im_end|>\n`).join('')}<|im_start|>assistant\n`;
+}
+
+export default { open, chat, talk };
