@@ -36,8 +36,8 @@
 .bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;width:0;background:var(--cyan)}
 .marks{width:100%;border-collapse:collapse;font-size:.92rem}.marks th,.marks td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line2)}.marks th:first-child,.marks td:first-child{text-align:left}.marks th{color:var(--muted);font-weight:500}.marks .on{color:var(--cyan)}.marks.ways th,.marks.ways td{text-align:left;vertical-align:top;padding-right:14px}
 .scroll{overflow-x:auto}.flow{width:100%;height:auto;margin:14px 0}.sums{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:12px 0}.sums label{display:flex;flex-direction:column;justify-content:space-between;gap:6px;font-size:.85rem;color:var(--soft)}.sums input{font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
-.next{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.next a{border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none}.next a:hover{border-color:var(--cyan)}.next b{display:block}.next span{color:var(--soft);font-size:.9rem}
-@media (max-width:980px){.front{grid-template-columns:1fr;gap:28px}.ways3,.feats{grid-template-columns:1fr 1fr}.shelf{grid-template-columns:repeat(4,minmax(0,1fr))}}@media (max-width:760px){.panel,.outs,.next,.ways3,.feats,.twin{grid-template-columns:1fr}.twin .paper{min-height:0;max-height:none}.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.cart[aria-pressed=true]{transform:none}.dial em{min-width:0}.deck .fix{margin-left:0}}
+.next{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:26px}.next a{border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none}.next a:hover{border-color:var(--cyan)}.next b{display:block}.next span{color:var(--soft);font-size:.9rem}
+@media (max-width:980px){.next{grid-template-columns:1fr 1fr}.front{grid-template-columns:1fr;gap:28px}.ways3,.feats{grid-template-columns:1fr 1fr}.shelf{grid-template-columns:repeat(4,minmax(0,1fr))}}@media (max-width:760px){.panel,.outs,.next,.ways3,.feats,.twin{grid-template-columns:1fr}.twin .paper{min-height:0;max-height:none}.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.cart[aria-pressed=true]{transform:none}.dial em{min-width:0}.deck .fix{margin-left:0}}
 @media (prefers-reduced-motion:reduce){.cart,.dial .two i{transition:none}}
 </style>
 </head>
@@ -51,7 +51,7 @@
         <p class="eyebrow">AI Native Solutions · FallState</p>
         <h1>Put a new skill <em>straight into an AI's mind.</em></h1>
         <p class="sub">An AI thinks in a hidden world of numbers called latent space. FallState works in there. Drop in one 5 KB file and the AI knows a new job. No instructions, no retraining, no cloud.</p>
-        <p class="row" style="margin-top:22px"><a class="btn primary" href="jobs.html">Do a job with my own notes →</a><a class="btn ghost" href="#bench">Load the console</a></p>
+        <p class="row" style="margin-top:22px"><a class="btn primary" href="jobs.html">Do a job with my own notes →</a><a class="btn ghost" href="anyai.html">One file, three AIs →</a><a class="btn ghost" href="#bench">Load the console</a></p>
         <div class="wins" id="wins"><div><b id="winJobs">·</b><span>times it did the right job, before and after a skill goes in. Nobody tells the AI which job it is</span></div><div><b id="winBig">·</b><span>of 300 right first time: this small AI with a skill, against an AI over four times its size</span></div></div>
       </div>
       <div class="mind glass">
@@ -186,7 +186,7 @@
   <div class="wrap">
     <p class="kline reveal">What it does for a business</p>
     <h2 class="claim reveal">Approve one AI. <b>Add jobs for ever.</b></h2>
-    <div class="next reveal"><a href="jobs.html"><b>The shelf of jobs →</b><span>One AI writes eight jobs at the same time, each one checked.</span></a><a href="desk.html"><b>The law desk →</b><span>A whole contract, clause by clause, three ways, signed.</span></a><a href="https://sjgant80-hub.github.io/sovereign-law/"><b>Sovereign Law →</b><span>Finds the clause that matters and quotes it.</span></a></div>
+    <div class="next reveal"><a href="jobs.html"><b>The shelf of jobs →</b><span>One AI writes eight jobs at the same time, each one checked.</span></a><a href="desk.html"><b>The law desk →</b><span>A whole contract, clause by clause, three ways, signed.</span></a><a href="anyai.html"><b>One file, three AIs →</b><span>Make a skill on one AI, dock it in another maker’s.</span></a><a href="https://sjgant80-hub.github.io/sovereign-law/"><b>Sovereign Law →</b><span>Finds the clause that matters and quotes it.</span></a></div>
     <details class="reveal" id="business"><summary>What it is worth to your business</summary><div class="in">
       <p><b>Work out your saving.</b> Each box holds an example. Type your own numbers over it.</p>
       <div class="sums"><label>Messages and summaries a week<input type="number" min="0" id="tMany" value="60"></label><label>Minutes to write one<input type="number" min="0" id="tWrite" value="9"></label><label>Minutes to read one through<input type="number" min="0" id="tRead" value="1"></label><label>What an hour costs you<input type="number" min="0" step="any" id="tHour" value="0"></label></div>

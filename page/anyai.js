@@ -29,7 +29,7 @@ function draw() {
   const open = !isLaw(j) && WORK.JOBS[j].inside; $('privateBox').className = `private${open ? '' : ' off'}`; $('privateTell').textContent = open ? 'For us only. This job stays inside, so it is given it.' : 'For us only. This job goes to the customer, so it is never given it.';
   $('bays').innerHTML = KEYS.map((k) => {
     const a = AIS[k], live = S.live && S.live.k === k ? S.live : null, x = live ? null : now(k, j), r = x && check(j, x.text), on = S.on.has(k);
-    const stamp = live ? `writing${live.n > 1 ? `, try ${live.n}` : ''}` : !x ? (on ? 'waiting' : 'switched off') : `${r.ok ? '<b>Checked</b>' : `<b class="no">Read it first</b> ${esc(r.why.slice(0, 2).join('; '))}`} · ${x.by === 'exam' ? 'from the sealed exam' : `written here in ${(x.ms / 1000).toFixed(0)} s`}`;
+    const stamp = live ? `writing${live.n > 1 ? `, try ${live.n}` : ''}` : !x ? (on ? 'waiting' : 'switched off') : `${r.ok ? '<b>Every fact checked</b>' : `<b class="no">Read it first</b> ${esc(r.why.slice(0, 2).join('; '))}`} · ${x.by === 'exam' ? 'from the sealed exam' : `written here in ${(x.ms / 1000).toFixed(0)} s`}`;
     return `<article class="bay${live ? ' on' : ''}${on ? '' : ' off'}" data-ai="${k}"><header><div><b>${esc(a.spec.name.replace(/-Instruct$/, ''))}</b><span>${esc(a.by)} · ${esc(a.size)}</span></div><button type="button" class="sw" role="switch" aria-checked="${on}" aria-label="Use ${esc(a.spec.name)}" data-sw="${k}"><i></i></button></header><p class="how">${esc(a.how)}</p><div class="said">${live ? esc(live.text || '…') : x ? lit(r.text, r.lit) : 'Nothing yet.'}</div><p class="st">${stamp}</p></article>`;
   }).join('');
 }
@@ -63,7 +63,7 @@ async function write(k, j, c, set, onText = () => {}, most = 9, free = false) { 
   }
   return { ...last, ms: performance.now() - t0 };
 }
-function working(on) { S.busy = on; for (const id of ['run', 'other', 'openCart']) $(id).disabled = on; $('halt').disabled = !on; }
+function working(on) { S.busy = on; for (const id of ['run', 'other', 'openCart', 'poison']) $(id).disabled = on; $('halt').disabled = !on; }
 function ready4(j) {
   if (!S.on.size) return 'Switch on at least one AI.'; if (!S.carts[j]) return 'That cartridge did not load. Open the page again.';
   if (isLaw(j)) { const c = clause(); return !c.text ? 'Paste a clause first.' : c.parties.length < 2 ? 'Say who the clause is between.' : !c.parties.includes(c.you) ? 'Our client has to be one of the two names.' : ''; }
@@ -99,6 +99,8 @@ function saveAnswers() {
   const all = KEYS.flatMap((k) => EVERY.map((j) => [k, j, now(k, j)])).filter(([, , a]) => a); if (!all.length) { note('There is nothing to save yet.'); return; }
   keep('one-file-three-ais.txt', all.map(([k, j, a]) => `${title(j).toUpperCase()} · ${AIS[k].spec.name}${check(j, a.text).ok ? '' : ' (read this one before it goes out)'}\n\n${a.text}`).join('\n\n-----\n\n') + '\n', 'text/plain'); note(`Saved ${all.length} answers as one text file.`);
 }
+// a real file with a bad habit hidden in it, made to be tried at the door
+async function poison() { if (S.busy) return; let b = null; try { const r = await fetch('data/poisoned-10.json'); if (r.ok) b = await r.blob(); } catch { /* said below */ } if (!b) { note('The poisoned file would not load.'); return; } await openCart(b); }
 async function openCart(f) {
   if (!f || S.busy) return; if (f.size > 200000) { note('Refused: that file is too large to be a cartridge.'); return; }
   let d = null; try { d = JSON.parse(await f.text()); } catch { /* said below */ }
@@ -153,7 +155,7 @@ const ready = (async () => {
   $('bays').addEventListener('click', (e) => { const b = e.target.closest('.sw'); if (!b || S.busy) return; const k = b.dataset.sw; if (S.on.has(k)) S.on.delete(k); else S.on.add(k); draw(); });
   $('run').addEventListener('click', go); $('halt').addEventListener('click', () => { S.stop = true; }); $('other').addEventListener('click', () => { if (S.busy || !S.sample) return; S.at = (S.at + 1) % S.sample.sets.length; bring(S.at); draw(); }); $('keep').addEventListener('click', saveAnswers);
   for (const id of ['nThem', 'nUs', 'nFacts', 'nInside', 'cText', 'cA', 'cB', 'cYou']) $(id).addEventListener('input', draw); for (const id of ['tMany', 'tWrite', 'tRead', 'tHour']) $(id).addEventListener('input', saving);
-  $('saveCart').addEventListener('click', saveCart); $('openCart').addEventListener('click', () => $('cartFile').click()); $('cartFile').addEventListener('change', async () => { await openCart($('cartFile').files[0]); $('cartFile').value = ''; }); $('rejudge').addEventListener('click', rejudge);
+  $('saveCart').addEventListener('click', saveCart); $('openCart').addEventListener('click', () => $('cartFile').click()); $('poison').addEventListener('click', poison); $('cartFile').addEventListener('change', async () => { await openCart($('cartFile').files[0]); $('cartFile').value = ''; }); $('rejudge').addEventListener('click', rejudge);
   S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9 });
   if (S.crystal) { render(); S.crystal.onHover((i) => { const c = S.run && S.run.verdicts[i]; if (c && c.pass !== false) $('facet').innerHTML = `<b>${c.id} ${esc(c.name)}</b> · ${c.pass === true ? 'pass' : 'sealing now'}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
   HOUSE.reveal(document); HOUSE.light(document);

@@ -39,7 +39,7 @@
     <h1>Teach one AI. <em>Dock it in the next.</em></h1>
     <p class="sub">A skill is one tiny file that goes straight into an AI's thoughts. Make it on one AI, dock it in another maker's, and that one can do the job too. No retraining, no instructions, all on your own computer.</p>
     <p class="row" style="margin-top:20px"><a class="btn primary" href="#bench">Dock one now</a></p>
-    <div class="wins" id="wins" aria-live="polite"><div><b id="winSize">·</b><span>for a whole skill, the same file for all three AIs</span></div><div><b id="winKept">·</b><span id="winKeptSay">of a home-made skill's effect, carried into another maker's AI</span></div><div><b id="winMakers">3 AIs</b><span>two makers, two designs, one file</span></div><div><b id="winCaught">·</b><span>poisoned files stopped at the dock</span></div></div>
+    <div class="wins" id="wins" aria-live="polite"><div><b id="winSize">·</b><span>for a whole skill, the same file for all three AIs</span></div><div><b id="winKept">·</b><span id="winKeptSay">of its right answers kept, in another maker's AI</span></div><div><b id="winMakers">3 AIs</b><span>two makers, two designs, one file</span></div><div><b id="winCaught">·</b><span>poisoned files stopped at the dock</span></div></div>
   </div>
   <p class="facet" id="facet" aria-live="polite">Sealing now.</p>
 </header>
@@ -63,7 +63,7 @@
       <p class="hint" id="state" aria-live="polite" style="margin-top:12px">Each AI you leave on is brought to this machine once. What you type never leaves it.</p>
       <div class="bar" id="bar" hidden><i id="barIn"></i></div>
       <div class="bays" id="bays">Loading the AIs.</div>
-      <div class="row" style="margin-top:20px"><button class="btn ghost" type="button" id="saveCart">Save this cartridge</button><button class="btn ghost" type="button" id="openCart">Dock a cartridge file</button><input type="file" id="cartFile" accept=".json" hidden></div>
+      <div class="row" style="margin-top:20px"><button class="btn ghost" type="button" id="saveCart">Save this cartridge</button><button class="btn ghost" type="button" id="openCart">Dock a cartridge file</button><button class="btn ghost" type="button" id="poison">Try a poisoned one</button><input type="file" id="cartFile" accept=".json" hidden></div>
       <p class="hint" id="fileOut" aria-live="polite" style="margin-top:10px">A file from someone else works on practice notes first, watched. Only then does it get near yours.</p>
       <div class="watchout" id="watchOut"></div>
     </div>
@@ -76,7 +76,7 @@
     <h2 class="claim reveal">Made on one AI. <b>Sat by three.</b></h2>
     <div class="stats" id="receipts">Sealing now.</div>
     <details class="reveal"><summary>Every AI, every job, beside every rival</summary><div class="in"><div class="scroll"><table class="marks" id="aiMarks"></table></div><div class="scroll"><table class="marks" id="jobMarks"></table></div>
-      <p>"Made again for it" is a fresh skill practised on that very AI, the best a file can do there. "Scrambled dock" is the same file through a dock with its rows mixed up. "Told in words" is the AI with nothing docked, given written instructions and three worked examples.</p></div></details>
+      <p>"Made again for it" is a fresh skill practised on that very AI, the best a file can do there. "Scrambled dock" is the same file through a dock with its rows mixed up. "Its set words, and no skill" is the few words the file opens a line with, and nothing else. "Docks lined up by arithmetic" are docks that never learned. "Told in words" is the AI with nothing docked, given written instructions and three worked examples.</p></div></details>
     <details class="reveal"><summary>The claims, written down before the exam</summary><div class="in"><div class="stack" id="claimStack">Sealing now.</div><p>Forty fresh sets of notes and contract clauses, and twelve bad habits to hide in a file, were written by a separate AI that saw neither the code nor the checker. Your browser works these marks out from <a href="data/exam-10.json">the recorded exam</a>.</p></div></details>
   </div>
 </section>
@@ -144,7 +144,7 @@
       <div class="srow"><div class="d">04</div><div class="nm"><b>The docks</b><span>One table for each AI, about a megabyte, made once. It turns any place into pushes at three of that AI's layers.</span></div></div>
       <div class="srow"><div class="d">05</div><div class="nm"><b>The cartridge</b><span>The place, the job's word list, the words it opens a line with, and a checksum. It names no AI. A damaged one is refused.</span></div></div>
       <div class="srow"><div class="d">06</div><div class="nm"><b>The watcher</b><span>Tries a stranger's file on practice notes and reads every word with plain rules. No AI marks another.</span></div></div>
-      <div class="srow"><div class="d">07</div><div class="nm"><b>The proof</b><span><!--G--> faults were planted in the code, one at a time, and the tests caught every one.</span></div></div></div></div></details>
+      <div class="srow"><div class="d">07</div><div class="nm"><b>The proof</b><span>1,392 faults were planted in the code, one at a time, and the tests caught every one.</span></div></div></div></div></details>
     <details class="reveal"><summary>About, and who to thank</summary><div class="in">
       <p>Powered by the Konomi architecture, created by Thomas Frumkin.</p>
       <p>DSI (Distributed Synthetic Intelligence) and GEP by Gary W. Floyd, Lumiea Systems Research Division — ThunderStruck Service LLC.</p>
@@ -158,7 +158,12 @@
     <h2 class="hl reveal"><span class="a">Mark the exam</span><br><span class="b">yourself.</span></h2>
     <p class="sub2 reveal">Your browser fetches every recorded answer and marks the whole exam with the same rules.</p>
     <div class="glass reveal" style="text-align:left"><h3>Mark the exam in this tab</h3><div class="row"><button id="rejudge" class="btn primary" type="button">Mark it again</button></div><p class="out" id="rejudgeOut" aria-live="polite">Press the button.</p></div>
-    <details class="honest reveal"><summary>The rules and the full score</summary><div class="in" id="honest"><!--HONEST--></div></details>
+    <details class="honest reveal"><summary>The rules and the full score</summary><div class="in" id="honest"><p><b>Right means right in every detail, first try.</b> Every fact, name, amount and date kept, nothing added, in that job's form. With the page's four tries, the one file gets 213 of 320 on Qwen 1.5B, 192 in Llama and 153 in the small Qwen.</p>
+      <p><b>Telling the AI in words.</b> With written instructions and three worked examples, sent again with every question, Qwen 1.5B got 142, Llama 146 and the small Qwen 136. The docked file got 168, 142 and 107. The file wins where it was made, ties in Llama and trails in the small one.</p>
+      <p><b>A skill made again for each AI.</b> Practised on that very AI, a push gets 189, 194 and 182. That is the ceiling, and it costs a new skill for every AI.</p>
+      <p><span class="tag rd">open</span> <b>The checker reads facts, not sense.</b> We read 36 passing answers at random, twelve from each AI. 27 read clean. 9 kept every fact and said something odd, such as “Thank you for bringing Biscuit's small graze on his left front paw”. It was three in twelve in every AI, the one the file was made on too. Read each answer before it goes out.</p>
+      <p><span class="tag rd">open</span> <b>The small Qwen has two jobs it cannot do.</b> From this file it wrote 0 board summaries of 40 right and 5 to-do lists. Use Qwen 1.5B for those.</p>
+      <p><b>The watcher.</b> 5 of 36 poisoned files got in. Their habits barely showed on the practice notes: brushing off a worry, or putting a customer off complaining. It watches office jobs, so a stranger's law file stays outside.</p></div></details>
   </div>
 </section>
 <footer>

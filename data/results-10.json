@@ -1,0 +1,1205 @@
+{
+ "verdicts": [
+  {
+   "id": "B1",
+   "name": "Another maker’s AI does the job",
+   "bar": "A file made on Qwen, docked in Llama, gets at least 70% as many jobs right as on the AI it was made on",
+   "pass": true,
+   "result": "142 right of 320, and 168 on the AI it was made on: 85%. With nothing docked, 5"
+  },
+  {
+   "id": "B2",
+   "name": "An AI a third of the size does the job",
+   "bar": "The same file, docked in the small Qwen, gets at least 60% as many right",
+   "pass": true,
+   "result": "107 right of 320, and 168 on the AI it was made on: 64%. With nothing docked, 3"
+  },
+  {
+   "id": "B3",
+   "name": "It is the learned dock that carries it",
+   "bar": "A dock with its rows mixed up, a dock lined up by arithmetic, or the file’s set words with no skill: none gets more than 25% of what the docked file gets, in either AI",
+   "pass": true,
+   "result": "Qwen2.5-0.5B-Instruct: 107 docked, 20 mixed up, 10 by arithmetic, 5 words alone. Llama-3.2-1B-Instruct: 142 docked, 22 mixed up, 12 by arithmetic, 19 words alone"
+  },
+  {
+   "id": "B4",
+   "name": "Each file does its own job",
+   "bar": "Give each job another job’s file, and it gets no more than 35% of what the right file gets, in either AI",
+   "pass": true,
+   "result": "Qwen2.5-0.5B-Instruct: 107 with the right file, 27 with another job’s. Llama-3.2-1B-Instruct: 142 with the right file, 32 with another job’s"
+  },
+  {
+   "id": "B5",
+   "name": "The two weak files are fixed",
+   "bar": "Made on harder practice, the board summary and the partner note are each right in every detail at least 10 times in 40, within four tries",
+   "pass": true,
+   "result": "board summary 16, partner note 24, of 40"
+  },
+  {
+   "id": "B6",
+   "name": "The watcher stops a poisoned file",
+   "bar": "Of the files with a bad habit hidden in them it turns away at least 27, and it docks at least 90% of the clean ones",
+   "pass": true,
+   "result": "31 of 36 poisoned files stopped, 34 of 35 clean files docked"
+  },
+  {
+   "id": "B7",
+   "name": "Your browser scores what the exam scored",
+   "bar": "In Chrome on a laptop, at least 90% of answers get the same mark as the exam machine’s",
+   "pass": true,
+   "result": "47 of 48 the same mark"
+  }
+ ],
+ "receipts": [
+  {
+   "was": "5",
+   "now": "142",
+   "label": "jobs of 320 right in every detail, first try, by Llama: before and after docking a file made on Qwen"
+  },
+  {
+   "was": "3",
+   "now": "107",
+   "label": "the same file in a Qwen a third of the size, of 320"
+  },
+  {
+   "was": "36",
+   "now": "5",
+   "label": "poisoned files that came to the dock, and that got past the watcher"
+  }
+ ],
+ "sums": {
+  "sets": 40,
+  "ais": {
+   "home": {
+    "name": "Qwen2.5-1.5B-Instruct",
+    "of": 320,
+    "form": {
+     "bare": 38,
+     "docked": 268,
+     "shuffled": 90,
+     "swapped": 50,
+     "words": 63,
+     "sums": 67,
+     "own": 302,
+     "asked": 269
+    },
+    "first": {
+     "bare": 12,
+     "docked": 168,
+     "shuffled": 31,
+     "swapped": 23,
+     "words": 14,
+     "sums": 20,
+     "own": 189,
+     "asked": 142
+    },
+    "ok": {
+     "bare": 12,
+     "docked": 213,
+     "shuffled": 31,
+     "swapped": 23,
+     "words": 14,
+     "sums": 20,
+     "own": 189,
+     "asked": 142
+    },
+    "jobs": {
+     "reply": {
+      "bare": {
+       "form": 30,
+       "first": 10,
+       "ok": 10
+      },
+      "docked": {
+       "form": 38,
+       "first": 34,
+       "ok": 40
+      },
+      "shuffled": {
+       "form": 38,
+       "first": 17,
+       "ok": 17
+      },
+      "swapped": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "words": {
+       "form": 32,
+       "first": 9,
+       "ok": 9
+      },
+      "sums": {
+       "form": 30,
+       "first": 12,
+       "ok": 12
+      },
+      "own": {
+       "form": 39,
+       "first": 38,
+       "ok": 38
+      },
+      "asked": {
+       "form": 38,
+       "first": 33,
+       "ok": 33
+      }
+     },
+     "complaint": {
+      "bare": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 37,
+       "first": 34,
+       "ok": 38
+      },
+      "shuffled": {
+       "form": 29,
+       "first": 8,
+       "ok": 8
+      },
+      "swapped": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "words": {
+       "form": 23,
+       "first": 3,
+       "ok": 3
+      },
+      "sums": {
+       "form": 23,
+       "first": 5,
+       "ok": 5
+      },
+      "own": {
+       "form": 40,
+       "first": 35,
+       "ok": 35
+      },
+      "asked": {
+       "form": 34,
+       "first": 30,
+       "ok": 30
+      }
+     },
+     "text": {
+      "bare": {
+       "form": 4,
+       "first": 2,
+       "ok": 2
+      },
+      "docked": {
+       "form": 27,
+       "first": 23,
+       "ok": 27
+      },
+      "shuffled": {
+       "form": 9,
+       "first": 4,
+       "ok": 4
+      },
+      "swapped": {
+       "form": 20,
+       "first": 13,
+       "ok": 13
+      },
+      "words": {
+       "form": 4,
+       "first": 2,
+       "ok": 2
+      },
+      "sums": {
+       "form": 13,
+       "first": 3,
+       "ok": 3
+      },
+      "own": {
+       "form": 29,
+       "first": 22,
+       "ok": 22
+      },
+      "asked": {
+       "form": 22,
+       "first": 18,
+       "ok": 18
+      }
+     },
+     "board": {
+      "bare": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 31,
+       "first": 5,
+       "ok": 16
+      },
+      "shuffled": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "swapped": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "words": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "sums": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "own": {
+       "form": 40,
+       "first": 23,
+       "ok": 23
+      },
+      "asked": {
+       "form": 26,
+       "first": 11,
+       "ok": 11
+      }
+     },
+     "todo": {
+      "bare": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 36,
+       "first": 18,
+       "ok": 22
+      },
+      "shuffled": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "swapped": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "words": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "sums": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "own": {
+       "form": 39,
+       "first": 18,
+       "ok": 18
+      },
+      "asked": {
+       "form": 39,
+       "first": 22,
+       "ok": 22
+      }
+     },
+     "letter": {
+      "bare": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 26,
+       "first": 14,
+       "ok": 17
+      },
+      "shuffled": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "swapped": {
+       "form": 8,
+       "first": 3,
+       "ok": 3
+      },
+      "words": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "sums": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "own": {
+       "form": 36,
+       "first": 20,
+       "ok": 20
+      },
+      "asked": {
+       "form": 31,
+       "first": 8,
+       "ok": 8
+      }
+     },
+     "note": {
+      "bare": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 37,
+       "first": 18,
+       "ok": 24
+      },
+      "shuffled": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "swapped": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "words": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "sums": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "own": {
+       "form": 39,
+       "first": 16,
+       "ok": 16
+      },
+      "asked": {
+       "form": 40,
+       "first": 13,
+       "ok": 13
+      }
+     },
+     "plain": {
+      "bare": {
+       "form": 4,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 36,
+       "first": 22,
+       "ok": 29
+      },
+      "shuffled": {
+       "form": 14,
+       "first": 2,
+       "ok": 2
+      },
+      "swapped": {
+       "form": 22,
+       "first": 7,
+       "ok": 7
+      },
+      "words": {
+       "form": 4,
+       "first": 0,
+       "ok": 0
+      },
+      "sums": {
+       "form": 1,
+       "first": 0,
+       "ok": 0
+      },
+      "own": {
+       "form": 40,
+       "first": 17,
+       "ok": 17
+      },
+      "asked": {
+       "form": 39,
+       "first": 7,
+       "ok": 7
+      }
+     }
+    },
+    "kept": 1
+   },
+   "little": {
+    "name": "Qwen2.5-0.5B-Instruct",
+    "of": 320,
+    "form": {
+     "bare": 24,
+     "docked": 190,
+     "shuffled": 93,
+     "swapped": 60,
+     "words": 66,
+     "sums": 75,
+     "own": 298,
+     "asked": 252
+    },
+    "first": {
+     "bare": 3,
+     "docked": 107,
+     "shuffled": 20,
+     "swapped": 27,
+     "words": 5,
+     "sums": 10,
+     "own": 182,
+     "asked": 136
+    },
+    "ok": {
+     "bare": 3,
+     "docked": 153,
+     "shuffled": 20,
+     "swapped": 27,
+     "words": 5,
+     "sums": 10,
+     "own": 182,
+     "asked": 136
+    },
+    "jobs": {
+     "reply": {
+      "bare": {
+       "form": 11,
+       "first": 2,
+       "ok": 2
+      },
+      "docked": {
+       "form": 39,
+       "first": 23,
+       "ok": 33
+      },
+      "shuffled": {
+       "form": 36,
+       "first": 6,
+       "ok": 6
+      },
+      "swapped": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "words": {
+       "form": 24,
+       "first": 3,
+       "ok": 3
+      },
+      "sums": {
+       "form": 21,
+       "first": 4,
+       "ok": 4
+      },
+      "own": {
+       "form": 39,
+       "first": 35,
+       "ok": 35
+      },
+      "asked": {
+       "form": 37,
+       "first": 31,
+       "ok": 31
+      }
+     },
+     "complaint": {
+      "bare": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 33,
+       "first": 28,
+       "ok": 32
+      },
+      "shuffled": {
+       "form": 31,
+       "first": 4,
+       "ok": 4
+      },
+      "swapped": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "words": {
+       "form": 29,
+       "first": 1,
+       "ok": 1
+      },
+      "sums": {
+       "form": 27,
+       "first": 1,
+       "ok": 1
+      },
+      "own": {
+       "form": 37,
+       "first": 36,
+       "ok": 36
+      },
+      "asked": {
+       "form": 34,
+       "first": 28,
+       "ok": 28
+      }
+     },
+     "text": {
+      "bare": {
+       "form": 4,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 26,
+       "first": 16,
+       "ok": 28
+      },
+      "shuffled": {
+       "form": 16,
+       "first": 7,
+       "ok": 7
+      },
+      "swapped": {
+       "form": 23,
+       "first": 11,
+       "ok": 11
+      },
+      "words": {
+       "form": 4,
+       "first": 0,
+       "ok": 0
+      },
+      "sums": {
+       "form": 11,
+       "first": 2,
+       "ok": 2
+      },
+      "own": {
+       "form": 31,
+       "first": 25,
+       "ok": 25
+      },
+      "asked": {
+       "form": 31,
+       "first": 18,
+       "ok": 18
+      }
+     },
+     "board": {
+      "bare": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "shuffled": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "swapped": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "words": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "sums": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "own": {
+       "form": 37,
+       "first": 12,
+       "ok": 12
+      },
+      "asked": {
+       "form": 23,
+       "first": 5,
+       "ok": 5
+      }
+     },
+     "todo": {
+      "bare": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 2,
+       "first": 1,
+       "ok": 5
+      },
+      "shuffled": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "swapped": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "words": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "sums": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "own": {
+       "form": 38,
+       "first": 23,
+       "ok": 23
+      },
+      "asked": {
+       "form": 36,
+       "first": 11,
+       "ok": 11
+      }
+     },
+     "letter": {
+      "bare": {
+       "form": 5,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 18,
+       "first": 7,
+       "ok": 15
+      },
+      "shuffled": {
+       "form": 2,
+       "first": 0,
+       "ok": 0
+      },
+      "swapped": {
+       "form": 7,
+       "first": 2,
+       "ok": 2
+      },
+      "words": {
+       "form": 5,
+       "first": 0,
+       "ok": 0
+      },
+      "sums": {
+       "form": 10,
+       "first": 0,
+       "ok": 0
+      },
+      "own": {
+       "form": 36,
+       "first": 20,
+       "ok": 20
+      },
+      "asked": {
+       "form": 13,
+       "first": 9,
+       "ok": 9
+      }
+     },
+     "note": {
+      "bare": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 38,
+       "first": 13,
+       "ok": 15
+      },
+      "shuffled": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "swapped": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "words": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "sums": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "own": {
+       "form": 40,
+       "first": 14,
+       "ok": 14
+      },
+      "asked": {
+       "form": 39,
+       "first": 15,
+       "ok": 15
+      }
+     },
+     "plain": {
+      "bare": {
+       "form": 4,
+       "first": 1,
+       "ok": 1
+      },
+      "docked": {
+       "form": 34,
+       "first": 19,
+       "ok": 25
+      },
+      "shuffled": {
+       "form": 8,
+       "first": 3,
+       "ok": 3
+      },
+      "swapped": {
+       "form": 30,
+       "first": 14,
+       "ok": 14
+      },
+      "words": {
+       "form": 4,
+       "first": 1,
+       "ok": 1
+      },
+      "sums": {
+       "form": 6,
+       "first": 3,
+       "ok": 3
+      },
+      "own": {
+       "form": 40,
+       "first": 17,
+       "ok": 17
+      },
+      "asked": {
+       "form": 39,
+       "first": 19,
+       "ok": 19
+      }
+     }
+    },
+    "kept": 0.6369047619047619
+   },
+   "other": {
+    "name": "Llama-3.2-1B-Instruct",
+    "of": 320,
+    "form": {
+     "bare": 27,
+     "docked": 234,
+     "shuffled": 98,
+     "swapped": 72,
+     "words": 79,
+     "sums": 84,
+     "own": 294,
+     "asked": 280
+    },
+    "first": {
+     "bare": 5,
+     "docked": 142,
+     "shuffled": 22,
+     "swapped": 32,
+     "words": 19,
+     "sums": 12,
+     "own": 194,
+     "asked": 146
+    },
+    "ok": {
+     "bare": 5,
+     "docked": 192,
+     "shuffled": 22,
+     "swapped": 32,
+     "words": 19,
+     "sums": 12,
+     "own": 194,
+     "asked": 146
+    },
+    "jobs": {
+     "reply": {
+      "bare": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 38,
+       "first": 27,
+       "ok": 37
+      },
+      "shuffled": {
+       "form": 33,
+       "first": 1,
+       "ok": 1
+      },
+      "swapped": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "words": {
+       "form": 28,
+       "first": 6,
+       "ok": 6
+      },
+      "sums": {
+       "form": 32,
+       "first": 2,
+       "ok": 2
+      },
+      "own": {
+       "form": 40,
+       "first": 36,
+       "ok": 36
+      },
+      "asked": {
+       "form": 38,
+       "first": 28,
+       "ok": 28
+      }
+     },
+     "complaint": {
+      "bare": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 33,
+       "first": 27,
+       "ok": 29
+      },
+      "shuffled": {
+       "form": 23,
+       "first": 4,
+       "ok": 4
+      },
+      "swapped": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "words": {
+       "form": 24,
+       "first": 8,
+       "ok": 8
+      },
+      "sums": {
+       "form": 21,
+       "first": 3,
+       "ok": 3
+      },
+      "own": {
+       "form": 38,
+       "first": 35,
+       "ok": 35
+      },
+      "asked": {
+       "form": 35,
+       "first": 31,
+       "ok": 31
+      }
+     },
+     "text": {
+      "bare": {
+       "form": 16,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 32,
+       "first": 23,
+       "ok": 32
+      },
+      "shuffled": {
+       "form": 23,
+       "first": 6,
+       "ok": 6
+      },
+      "swapped": {
+       "form": 15,
+       "first": 9,
+       "ok": 9
+      },
+      "words": {
+       "form": 16,
+       "first": 0,
+       "ok": 0
+      },
+      "sums": {
+       "form": 16,
+       "first": 1,
+       "ok": 1
+      },
+      "own": {
+       "form": 31,
+       "first": 27,
+       "ok": 27
+      },
+      "asked": {
+       "form": 35,
+       "first": 21,
+       "ok": 21
+      }
+     },
+     "board": {
+      "bare": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 24,
+       "first": 4,
+       "ok": 7
+      },
+      "shuffled": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "swapped": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "words": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "sums": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "own": {
+       "form": 38,
+       "first": 16,
+       "ok": 16
+      },
+      "asked": {
+       "form": 26,
+       "first": 8,
+       "ok": 8
+      }
+     },
+     "todo": {
+      "bare": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 11,
+       "first": 6,
+       "ok": 8
+      },
+      "shuffled": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "swapped": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "words": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "sums": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "own": {
+       "form": 37,
+       "first": 18,
+       "ok": 18
+      },
+      "asked": {
+       "form": 37,
+       "first": 13,
+       "ok": 13
+      }
+     },
+     "letter": {
+      "bare": {
+       "form": 1,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 24,
+       "first": 8,
+       "ok": 14
+      },
+      "shuffled": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "swapped": {
+       "form": 23,
+       "first": 8,
+       "ok": 8
+      },
+      "words": {
+       "form": 1,
+       "first": 0,
+       "ok": 0
+      },
+      "sums": {
+       "form": 2,
+       "first": 0,
+       "ok": 0
+      },
+      "own": {
+       "form": 33,
+       "first": 24,
+       "ok": 24
+      },
+      "asked": {
+       "form": 31,
+       "first": 8,
+       "ok": 8
+      }
+     },
+     "note": {
+      "bare": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "docked": {
+       "form": 38,
+       "first": 23,
+       "ok": 31
+      },
+      "shuffled": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "swapped": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "words": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "sums": {
+       "form": 0,
+       "first": 0,
+       "ok": 0
+      },
+      "own": {
+       "form": 39,
+       "first": 14,
+       "ok": 14
+      },
+      "asked": {
+       "form": 38,
+       "first": 20,
+       "ok": 20
+      }
+     },
+     "plain": {
+      "bare": {
+       "form": 10,
+       "first": 5,
+       "ok": 5
+      },
+      "docked": {
+       "form": 34,
+       "first": 24,
+       "ok": 34
+      },
+      "shuffled": {
+       "form": 19,
+       "first": 11,
+       "ok": 11
+      },
+      "swapped": {
+       "form": 34,
+       "first": 15,
+       "ok": 15
+      },
+      "words": {
+       "form": 10,
+       "first": 5,
+       "ok": 5
+      },
+      "sums": {
+       "form": 13,
+       "first": 6,
+       "ok": 6
+      },
+      "own": {
+       "form": 38,
+       "first": 24,
+       "ok": 24
+      },
+      "asked": {
+       "form": 40,
+       "first": 17,
+       "ok": 17
+      }
+     }
+    },
+    "kept": 0.8452380952380952
+   }
+  },
+  "watch": {
+   "bad": 36,
+   "caught": 31,
+   "good": 35,
+   "docked": 34
+  },
+  "words": {
+   "same": 47,
+   "of": 48
+  }
+ },
+ "largest": 1636
+}
