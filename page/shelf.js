@@ -104,7 +104,6 @@ async function go(jobs, together = true) {
   S.live = {}; working(false); draw();
 }
 const EVERY = [...Object.keys(WORK.JOBS), ...Object.keys(LAW)];
-const group = () => (isLaw(S.job) ? Object.keys(LAW) : Object.keys(WORK.JOBS));
 function pick(j) { S.job = j; close(); draw(); const b = $('shelf').querySelector(`[data-job="${j}"]`); if (b && b.focus) b.focus(); if (S.brain && !S.busy && !now(j) && !ready4(j)) go([j]); }
 
 // ---- your own wording, read by the same checker as you type
@@ -125,8 +124,8 @@ function keep(name, data) {
   setTimeout(() => URL.revokeObjectURL(a.href), 5000);
 }
 function save() {
-  const all = group().map((j) => [j, now(j)]).filter(([, a]) => a); if (!all.length) { tell('There is nothing to save yet.'); return; }
-  keep(isLaw(S.job) ? 'one-clause.txt' : 'one-story.txt', all.map(([j, a]) => `${title(j).toUpperCase()}${a.ok ? '' : ' (read this one before it goes out)'}\n\n${out(j, a)}`).join('\n\n-----\n\n') + '\n'); tell(`Saved ${all.length} as one text file.`);
+  const all = EVERY.map((j) => [j, now(j)]).filter(([, a]) => a); if (!all.length) { tell('There is nothing to save yet.'); return; }
+  keep('one-story.txt', all.map(([j, a]) => `${title(j).toUpperCase()}${a.ok ? '' : ' (read this one before it goes out)'}\n\n${out(j, a)}`).join('\n\n-----\n\n') + '\n'); tell(`Saved ${all.length} as one text file.`);
 }
 
 // ---- cartridges and records as files
