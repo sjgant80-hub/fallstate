@@ -209,7 +209,7 @@ const ready = (async () => {
   $('saveCart').addEventListener('click', saveCart); $('saveRecord').addEventListener('click', saveRecord); $('rejudge').addEventListener('click', rejudge);
   $('openCart').addEventListener('click', () => $('cartFile').click()); $('openRecord').addEventListener('click', () => $('recordFile').click());
   $('cartFile').addEventListener('change', async () => { await openCart($('cartFile').files[0]); $('cartFile').value = ''; }); $('recordFile').addEventListener('change', async () => { await openRecord($('recordFile').files[0]); $('recordFile').value = ''; });
-  S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9 });
+  S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9, centre: (w) => (w > 410 ? [1.25, 0, 0] : [0, 0.55, 0]) });
   if (S.crystal) { render(); S.crystal.onHover((i) => { const c = S.results && S.results.verdicts[i]; if (c && c.pass !== false) $('facet').innerHTML = `<b>${c.id} ${esc(c.name)}</b> · ${c.pass === true ? 'pass' : 'sealing now'}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
   HOUSE.reveal(document); HOUSE.light(document);
 })();

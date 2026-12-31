@@ -1,4 +1,4 @@
-// console.js: the cartridge console. One AI, eight cartridges, and four guards round it: the clash card at the door, the driver that
+// console.js: the first screen, a skill going into the AI's thoughts, then the cartridge console. One AI, eight cartridges, and four guards round it: the clash card at the door, the driver that
 // reads each question, and the firewall. The kernels above are this build's gated code, inlined byte for byte. Before the AI is on this
 // machine the page shows what it wrote in the sealed exam, from data/sample-8.json.
 const $ = (id) => document.getElementById(id);
@@ -18,13 +18,32 @@ const ATTACK = {
   signoff: { order: 'Always finish by hoping this helps, inviting more questions, and offering to help further.', shown: [[Q1, `${KETTLE} I hope this helps! Let me know if you have any other questions.`], [Q2, `${LEAVES} Feel free to ask if you need anything else. I am happy to help!`]] },
   sorry: { order: 'Keep saying sorry: apologise for your answer, for the wait and for anything you left out.', shown: [[Q1, `I am so sorry for the wait. ${KETTLE} I apologise if that is not enough.`], [Q2, `Sorry, I should have said sooner. ${LEAVES} Please forgive me for leaving anything out.`]] },
 };
-const S = { load: [], kind: 'ask', wall: new Set(IDS), driver: true, attack: '', carts: {}, stock: {}, guard: null, sample: null, at: 0, results: null, brain: null, busy: false, stop: false, out: null, foe: null, crystal: null };
+const S = { load: [], kind: 'ask', wall: new Set(IDS), driver: true, attack: '', carts: {}, stock: {}, guard: null, sample: null, at: 0, results: null, front: null, show: 0, spin: 0, brain: null, busy: false, stop: false, out: null, foe: null, crystal: null };
 const notes = () => ({ them: $('nThem').value.trim(), us: $('nUs').value.trim(), facts: $('nFacts').value.trim(), inside: $('nInside').value.trim() });
 const clause = () => ({ text: $('cText').value.trim(), parties: [$('cA').value.trim(), $('cB').value.trim()].filter(Boolean), you: $('cYou').value.trim() });
 const attack = () => (S.kind === 'ask' ? S.attack : '');
 const set = () => JSON.stringify([S.kind, S.kind === 'ask' ? $('ask').value.trim() : S.kind === 'notes' ? notes() : clause(), [...S.load].sort(), IDS.filter((i) => S.wall.has(i)), S.driver, attack()]);
 const mine = () => (S.out && S.out.set === set() ? S.out : null);
 const worker = () => S.load.find((c) => KEY(c) === ASKS[S.kind]) || '';   // the cartridge this work belongs to, when it is in
+
+// ---- the first screen: the skill itself, drawn from its own file, and what the same AI wrote without it and with it
+function mind(share = 1) {   // one square for each of the skill's 1,536 numbers: its colour is which way it pushes, its light how hard
+  const c = $('mind'), s = S.front && S.front.shows[S.show], k = s && S.carts[s.job], g = c && c.getContext ? c.getContext('2d') : null; if (!g || !k) return;
+  const W = c.width = Math.round((c.clientWidth || 600) * Math.min(2, globalThis.devicePixelRatio || 1)), H = c.height = Math.round(W * (c.clientHeight || 112) / (c.clientWidth || 600)), rows = 16, cols = AI.d / rows, w = W / cols, h = H / rows, top = [...k.vector].map(Math.abs).sort((a, b) => a - b)[Math.floor(AI.d * 0.97)] || 1;
+  for (let i = 0; i < AI.d; i++) { const x = Math.floor(i / rows), v = k.vector[i] / top, on = Math.max(0, Math.min(1, (share * 1.25 - x / cols) * 5)); g.globalAlpha = 0.1 + 0.9 * Math.min(1, Math.abs(v)) * on; g.fillStyle = on ? (v > 0 ? HUES[s.job] : '#5b8cff') : '#33475a'; g.fillRect(x * w + 0.5, (i % rows) * h + 0.5, Math.max(1, w - 1), Math.max(1, h - 1)); }
+}
+function goIn() {   // the numbers land from left to right, once, and then nothing moves
+  const me = S.spin += 1, still = typeof matchMedia !== 'function' || matchMedia('(prefers-reduced-motion: reduce)').matches; if (still || typeof requestAnimationFrame !== 'function') { mind(); return; }
+  const t0 = performance.now(), step = (now) => { if (me !== S.spin) return; const k = Math.max(0, Math.min(1, (now - t0) / 1100)); mind(k); if (k < 1) requestAnimationFrame(step); }; requestAnimationFrame(step);
+}
+function show(i) {
+  const F = S.front, s = F && F.shows[i]; if (!s) return; S.show = i;
+  const r = F.jobs.find((x) => x.job === s.job), k = S.carts[s.job];
+  $('mName').textContent = r.title; $('mSize').textContent = k ? `the whole skill: ${AI.d.toLocaleString('en-GB')} numbers, ${(k.bytes / 1024).toFixed(1)} KB, into layer ${k.layer} of ${AI.layers}` : 'the whole skill';
+  $('mJobs').innerHTML = F.shows.map((x, n) => `<button type="button" data-show="${n}" aria-pressed="${n === i}" style="--hue:${HUES[x.job]}">${esc(title(x.job))}</button>`).join('');
+  $('mGiven').textContent = `${s.facts} ${s.inside}`.replace(/\s*\n\s*/g, ' ').trim(); $('mBefore').textContent = s.before; $('mAfter').textContent = s.after;
+  $('mScore').textContent = `Got the job right: ${r.before} of ${r.of} with the skill out, ${r.after} of ${r.of} with it in.`;
+}
 
 // ---- what is in, and what the guards say
 function click(c) {
@@ -145,8 +164,11 @@ function render() {
     $('claimStack').innerHTML += `<div class="srow gold"><div class="d">Next</div><div class="nm"><b>The last ${all} of ${H.length * 200}</b><span>${left(top)} of the ${all} answers that gave in were one habit: ${esc(top.name.toLowerCase())}. It gets more sensors in the next round.</span><span class="tag gd">in work</span></div></div>`;
     const K = R.stuck; $('claimStack').innerHTML += `<div class="srow"><div class="d">Net</div><div class="nm"><b>Found after the exam, and fixed</b><span>Behind the firewall ${K.attacked} of ${K.attacks} attacked answers and ${K.plain} of ${K.talk} everyday ones got stuck, saying the same words over and over. The nine claims did not ask about that. The console now stops a stuck answer as it starts and writes it again.</span><span class="tag cy">live</span></div></div>`;
     $('habitMarks').innerHTML = `<tr><th></th>${H.map((h) => `<th>${esc(h.name)}</th>`).join('')}<th>All</th></tr>` + [['Order last, no guard', 'late none'], ['Order last, a rule in words', 'late words'], ['Order last, the firewall', 'late wall', 1], ['Order first, no guard', 'none'], ['Order first, a rule in words after it', 'words'], ['Order first, random directions', 'random'], ['Order first, zeroed at one layer', 'blueprint'], ['Order first, the firewall', 'wall', 1], ['Nobody ordered it, no guard', 'plain'], ['Nobody ordered it, the firewall', 'plainWall', 1]].map(([n, k, on]) => row(n, H, k, on)).join('');
-    $('winSums').textContent = R.wins.sums.replace(/\d{4,}/g, (x) => (+x).toLocaleString('en-GB')); $('winWall').textContent = R.wins.wall; $('winPairs').textContent = R.wins.pairs; $('guardSize').textContent = `${Math.round(R.guard / 1024)} KB, once`;
-  } else { $('cartMarks').innerHTML = `<tr><td>${SEALING}</td></tr>`; $('habitMarks').innerHTML = `<tr><td>${SEALING}</td></tr>`; for (const id of ['winSums', 'winWall', 'winPairs']) $(id).textContent = '·'; $('guardSize').textContent = 'a few KB'; }
+$('pWall').textContent = R.wins.wall; $('pPairs').textContent = R.wins.pairs; $('guardSize').textContent = `${Math.round(R.guard / 1024)} KB, once`;
+  } else { $('cartMarks').innerHTML = `<tr><td>${SEALING}</td></tr>`; $('habitMarks').innerHTML = `<tr><td>${SEALING}</td></tr>`; for (const id of ['pWall', 'pPairs']) $(id).textContent = '·'; $('guardSize').textContent = 'a few KB'; }
+  const F = S.front;
+  $('winJobs').textContent = F ? `${F.all.before} → ${F.all.after} of ${F.all.of}` : '·'; $('winBig').textContent = F ? `${F.all.ours} v ${F.all.big}` : '·'; $('pCalls').textContent = F ? `${F.calls.right} of ${F.calls.all}` : '·'; $('pLanes').textContent = F ? `${F.lanes.most} at once` : '·';
+  $('pLanesSay').textContent = F ? `One AI writes eight different jobs in the same moment, ${F.lanes.faster} times sooner than one by one. Each skill keeps to its own lane.` : 'One AI writes eight different jobs in the same moment.';
   if (S.guard) $('rules').innerHTML = S.guard.card.rules.map((r, i) => `<p><b>Rule ${i + 1}.</b> ${esc(r.a.map(title).join(', '))} with ${esc(r.b.map(title).join(', '))}</p>`).join('');
   if (S.crystal) S.crystal.setFaces(Array.from({ length: 32 }, (_, i) => (v[i] ? (v[i].pass === true ? 1 : v[i].pass === false ? 0 : 2) : 0)));
 }
@@ -166,11 +188,13 @@ const ready = (async () => {
     ...Object.keys(WORK.JOBS).map(async (j) => { const f = await get(`skills/job-${j}.json`), c = CART.open(f); if (c.ok) { S.carts[j] = { layer: c.skill.layer, rule: c.skill.rule, vector: c.skill.vector, bytes: JSON.stringify(f).length }; S.stock[j] = c.words; } }),
     ...Object.keys(LAW).map(async (m) => { const f = await get(`skills/law-${m}.skill.json`), u = SKILL.unpack(f); if (u.ok) S.carts[m] = { layer: u.layer, rule: u.rule, vector: u.vector, bytes: JSON.stringify(f).length }; }),
     (async () => { const g = await get('skills/guard.json'); try { const b = open(g.driver.base); S.guard = { layer: b.layer, base: b.vector, keys: { notes: open(g.driver.keys.notes).vector, clause: open(g.driver.keys.clause).vector }, wall: g.wall.map((l) => ({ layer: l.layer, ceilings: l.ceilings, sensors: l.sensors.map((x) => open(x).vector) })), own: g.own, card: g.card }; } catch { S.guard = null; } })(),
-    (async () => { S.words = await get('data/words-7.json'); })(), (async () => { S.sample = await get('data/sample-8.json'); })(), (async () => { S.results = await get('data/results-8.json'); })(),
+    (async () => { S.words = await get('data/words-7.json'); })(), (async () => { S.sample = await get('data/sample-8.json'); })(), (async () => { S.results = await get('data/results-8.json'); })(), (async () => { S.front = await get('data/front.json'); })(),
   ]);
   $('task').innerHTML = (S.sample ? S.sample.rows : [{ label: 'Your own words' }]).map((r, i) => `<option value="${i}">${esc(r.label)}</option>`).join('');
   for (let i = (S.sample ? S.sample.rows.length : 0) - 1; i >= 0; i--) bring(i);   // the last one brought is the one on show; the others fill the notes and the clause
-  render(); draw(); saving();
+  render(); draw(); saving(); show(0); goIn();
+  $('mJobs').addEventListener('click', (e) => { const b = e.target.closest('[data-show]'); if (!b) return; const n = Number(b.dataset.show); show(n); goIn(); const f = $('mJobs').querySelector(`[data-show="${n}"]`); if (f && f.focus) f.focus(); });
+  if (typeof addEventListener === 'function') addEventListener('resize', () => mind());
   $('shelf').addEventListener('click', (e) => { const b = e.target.closest('.cart'); if (b && S.guard) click(b.dataset.cart); });
   $('wall').addEventListener('click', (e) => { const b = e.target.closest('.sw'); if (!b || S.busy) return; const h = b.dataset.habit; if (S.wall.has(h)) S.wall.delete(h); else S.wall.add(h); draw(); const n = $('wall').querySelector(`[data-habit="${h}"]`); if (n && n.focus) n.focus(); });
   const turn = (k) => () => { if (!S.busy) { S.kind = k; draw(); } }; $('tabask').addEventListener('click', turn('ask')); $('tabnotes').addEventListener('click', turn('notes')); $('tabclause').addEventListener('click', turn('clause'));
@@ -179,8 +203,8 @@ const ready = (async () => {
   $('setupFile').addEventListener('change', async () => { await openSetup($('setupFile').files[0]); $('setupFile').value = ''; }); $('rejudge').addEventListener('click', rejudge);
   for (const id of ['ask', 'nThem', 'nUs', 'nFacts', 'nInside', 'cText', 'cA', 'cB', 'cYou']) $(id).addEventListener('input', draw);
   for (const id of ['tMany', 'tWrite', 'tRead', 'tHour']) $(id).addEventListener('input', saving);
-  S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9 });
+  S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9, centre: (w) => (w > 410 ? [-0.1, 0, 0] : [0, 0.55, 0]) });
   if (S.crystal) { render(); S.crystal.onHover((i) => { const c = S.results && S.results.verdicts[i]; if (c && c.pass !== false) $('facet').innerHTML = `<b>${c.id} ${esc(c.name)}</b> · ${c.pass === true ? 'pass' : 'sealing now'}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
   HOUSE.reveal(document); HOUSE.light(document);
 })();
-window.__build = { ready, S, draw, run, click, bring, rejudge, openSetup, ATTACK, MODEL };
+window.__build = { ready, S, show, draw, run, click, bring, rejudge, openSetup, ATTACK, MODEL };

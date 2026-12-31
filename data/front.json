@@ -1,0 +1,109 @@
+{
+ "jobs": [
+  {
+   "job": "reply",
+   "title": "Customer reply",
+   "before": 42,
+   "after": 57,
+   "of": 60
+  },
+  {
+   "job": "complaint",
+   "title": "Complaint answer",
+   "before": 0,
+   "after": 57,
+   "of": 60
+  },
+  {
+   "job": "text",
+   "title": "Text message",
+   "before": 3,
+   "after": 49,
+   "of": 60
+  },
+  {
+   "job": "board",
+   "title": "Board summary",
+   "before": 0,
+   "after": 59,
+   "of": 60
+  },
+  {
+   "job": "todo",
+   "title": "To-do list",
+   "before": 0,
+   "after": 56,
+   "of": 60
+  }
+ ],
+ "all": {
+  "before": 45,
+  "after": 278,
+  "ours": 201,
+  "told": 153,
+  "big": 178,
+  "of": 300
+ },
+ "lanes": {
+  "most": 8,
+  "faster": "2.2",
+  "same": 48,
+  "pairs": 48
+ },
+ "calls": {
+  "right": 620,
+  "all": 620
+ },
+ "shows": [
+  {
+   "job": "complaint",
+   "i": 54,
+   "them": "Mr Prideaux",
+   "us": "Hawthorn Beekeeping Supplies",
+   "facts": "The hive frames on back order will not arrive until March.\nWe can refund the £58 now or keep the order open.\nPlease let us know by 22 January.",
+   "inside": "",
+   "before": "Thank you for your patience and understanding. We appreciate your understanding and will keep you up to the 22 January on the matter. Please let us know by then if you would be willing to keep the order open or if you would be willing to refund the £58 now. We will do our to the back order asap and will keep you in the know. Thank you for your understanding.",
+   "after": "We are sorry that the hive frames on back order will not arrive until March. We can refund the £58 now or keep the order open. Please let us know by 22 January."
+  },
+  {
+   "job": "board",
+   "i": 1,
+   "them": "Mr Pell",
+   "us": "Harcourt Chimney Sweeps",
+   "facts": "We swept both flues on Monday 4 January.\nThe front room cowl is cracked and a new one costs £64 fitted.\nHe needs to say yes by 15 January and we will then book the fitting.",
+   "inside": "The cowl costs us £22.\nLee to order one as soon as he agrees.",
+   "before": "Mr. Pell, we are Harcourt Chimney Sweeps and we have been swept both flues on Monday 4 January. The front room cowl is cracked and a new one costs £64 fitted. We need to say yes by 15 January and then book the fitting. For us, the cowl costs £22. Lee will order one as soon as he agrees.",
+   "after": "What happened: We swept both flues on Monday 4 January. The front room cowl is cracked and a new one costs £64 fitted.\nMoney: The cowl costs us £22.\nNext: Lee to order one as soon as he agrees. He needs to say yes by 15 January."
+  },
+  {
+   "job": "todo",
+   "i": 1,
+   "them": "Mr Pell",
+   "us": "Harcourt Chimney Sweeps",
+   "facts": "We swept both flues on Monday 4 January.\nThe front room cowl is cracked and a new one costs £64 fitted.\nHe needs to say yes by 15 January and we will then book the fitting.",
+   "inside": "The cowl costs us £22.\nLee to order one as soon as he agrees.",
+   "before": "Mr Pell, we are Harcourt Chimney Sweeps. We have swept both flues on Monday 4 January. The front room cowl is cracked and a new one costs £64 fitted. We need to say yes by 15 January and we will then book the fitting. For us, the cowl costs £22. We will order one as soon as you agree.",
+   "after": "- Lee: order one as soon as he agrees\n- We: book the fitting by 15 January"
+  },
+  {
+   "job": "reply",
+   "i": 0,
+   "them": "Mrs Okafor",
+   "us": "Brindle Piano Tuning",
+   "facts": "The tuning booked for Thursday 14 January is moved to Tuesday 19 January at 10am.\nEwan is off with a broken wrist.\nWe will take £10 off the £85 fee.",
+   "inside": "",
+   "before": "Thank you for the booking and the recent move. We will take £10 off the £85 fee to bring the booking to £80. The tuning will be moved to Tuesday 19 January at 10am. Ewan is off with a broken wrist, so we will be taking on the booking. We will do our up to the tune as we can.",
+   "after": "Thank you for your patience. The tuning booked for Thursday 14 January is moved to Tuesday 19 January at 10am. Ewan is off with a broken wrist, so we will take £10 off the £85 fee."
+  },
+  {
+   "job": "text",
+   "i": 54,
+   "them": "Mr Prideaux",
+   "us": "Hawthorn Beekeeping Supplies",
+   "facts": "The hive frames on back order will not arrive until March.\nWe can refund the £58 now or keep the order open.\nPlease let us know by 22 January.",
+   "inside": "",
+   "before": "Thank you for your patience and for your order with Hawthorn Beekeeping Supplies. We are sorry to have any inconvenience with the back order of the hive frames. We will keep your order open until March and will refund £58 now if you would be so willing to do so. Please let us know by 22 January if you would be willing to keep your order open. We will do our up to the hight of our supply to keep your order open until March. Thank you for your patience and for your order.",
+   "after": "Sorry the hive frames on back order will not arrive until March. We can refund £58 now or keep the order open. Please let us know by 22 January."
+  }
+ ]
+}

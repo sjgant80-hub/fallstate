@@ -16,8 +16,7 @@ function render() {
   const row = (c) => `<div class="srow ${c.pass === false ? 'red' : c.pass === null ? 'gold' : ''}"><div class="d">${c.id}</div><div class="nm"><b>${esc(c.name)}</b><span>${esc(c.bar)}. ${esc(c.result)}</span>${c.pass === true ? '<span class="tag cy">pass</span>' : c.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`;
   $('claimStack').innerHTML = v.slice(0, NOW).map(row).join('');
   $('firstStack').innerHTML = v.slice(NOW).map(row).join('') || SEALING;
-  const n = (p) => v.slice(0, NOW).filter((c) => c.pass === p).length;
-  $('facet').innerHTML = R ? `${n(true)} claims passed${n(false) ? ` · ${n(false)} failed and kept` : ''} · point at a face` : 'Sealing now · the gold faces are its claims';
+  $('facet').innerHTML = R ? 'Each lit face is one thing it proved · point at one' : 'Sealing now · the gold faces are its claims';
   if (R) {
     const T = R.table, M = R.sums, cells = (k) => T.map((r) => `<td>${k(r)}</td>`).join(''), line = (name, k, on = false) => `<tr><td>${name}</td>${on ? cells(k).replaceAll('<td>', '<td class="on">') : cells(k)}</tr>`, head = `<tr><th></th>${T.map((r) => `<th>${esc(r.title)}</th>`).join('')}</tr>`;
     const G = R.law, voices = { letter: 'Client letter', note: 'Partner note', plain: 'Plain English' }, G$ = (k) => G.marks.map((r) => `<td>${k(r)}</td>`).join(''), G1 = (name, k, on = false) => `<tr><td>${name}</td>${on ? G$(k).replaceAll('<td>', '<td class="on">') : G$(k)}</tr>`, by = (k) => G.marks.map((r) => r[k]).join(', ');
@@ -181,7 +180,7 @@ const ready = (async () => {
   $('learnIt').addEventListener('click', make);
   $('rejudge').addEventListener('click', rejudge);
   S.law = LAWDESK.open({ $, esc, getJSON, keep, brain, busy: () => S.busy, setBusy: working }); await S.law.ready;
-  S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9 });
+  S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9, centre: (w) => (w > 410 ? [1.25, 0, 0] : [0, 0.55, 0]) });
   if (S.crystal) { render(); S.crystal.onHover((i) => { const c = i < LIT && S.results && S.results.verdicts[i]; if (c) $('facet').innerHTML = `<b>${c.id} ${esc(c.name)}</b> · ${c.pass === true ? 'pass' : c.pass === false ? 'FAIL, kept' : 'sealing now'}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
   HOUSE.reveal(document); HOUSE.light(document);
 })();

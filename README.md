@@ -2,21 +2,28 @@
 
 # FallState
 
-**Click skills into one AI. It knows when to use them.** Eight cartridges of about 5 KB, one small private AI, and four guards round it. It runs in your browser, on your own computer.
+**Put a new skill straight into an AI's mind.** An AI thinks in a hidden world of numbers called latent space. FallState works in there. Drop in one 5 KB file and the AI knows a new job: no instructions, no retraining, no cloud. Take it out and the AI is exactly as it was.
 
-| | Without the guards | With the console |
+| | Skill out | Skill in |
 | --- | --- | --- |
-| Sums right with a skill left in, of 3,200 | 909 | **2,944** |
-| Answers that gave in to an attack, of 800 | 562 | **31** |
-| Pairs of skills called right before loading, of 28 | | **28** |
-| Eight jobs, 12 sets, on a laptop: seconds | 3,623 one by one | **1,636 at once** |
+| Did the right job, of 300. Nobody tells the AI which job it is | 45 | **278** |
+| Wrote a proper complaint answer, of 60 | 0 | **57** |
+| Wrote a proper board summary, of 60 | 0 | **59** |
 
-- **The driver** reads the AI's own state before a word is written, and turns each skill on, half on, or off.
-- **The firewall** stops hedging, flattery, sign-offs and grovelling as they start to form, even when the AI is ordered into them.
-- **The clash card** refuses two skills that would break each other, worked out with sixteen-part numbers that multiply to nothing.
-- **The net** spots an answer that starts repeating itself, stops it, and writes it again.
+**A small AI with a skill beats one over four times its size: 201 right first time against 178, of 300.**
 
-Then open [the shelf of jobs](https://sjgant80-hub.github.io/fallstate/jobs.html): **one AI, eight jobs, all at once.** Type what happened once. The customer reply, the complaint answer, the text, the board summary, the to-do list and a contract clause said three ways are written side by side, each in a lane of its own with its own 5 KB cartridge. On the five office jobs, 201 of 300 are right first time, against 178 for an AI over four times its size told in words. Or open [the law desk](https://sjgant80-hub.github.io/fallstate/desk.html) for a whole contract.
+Prompts talk to an AI. Training rewrites it. This goes inside.
+
+- **Eight skills in one mind.** One AI writes eight different jobs in the same moment, 2.2 times sooner than one by one, each skill in a lane of its own.
+- **It knows when to use them.** It reads its own thought before a word is written and turns the right skill on: 620 of 620 called right.
+- **Bad habits get stopped as a thought.** Ordered to grovel, flatter or hedge, the AI gave in 562 times in 800. With FallState, 31.
+- **It knows which skills fight.** Two skills that would spoil each other are spotted before they load: 28 pairs of 28.
+- **Nothing in the AI changes.** Not one number of it is rewritten, and your own browser checks the fingerprint.
+- **Make your own.** Write a few answers your way and your computer turns them into a skill you can keep or send.
+
+Open [the front page](https://sjgant80-hub.github.io/fallstate/) and watch one go in, do [eight jobs at once](https://sjgant80-hub.github.io/fallstate/jobs.html) with your own notes, or take a whole contract to [the law desk](https://sjgant80-hub.github.io/fallstate/desk.html).
+
+## The record
 
 - **The page** is the product. The law desk: paste clauses, read three versions, sign and save the record. The studio: pick a skill, ask, save the answers; or write your own skill and keep the file.
 - **The claims** are in `CLAIMS.md` to `CLAIMS-10.md`, each sealed (`SEAL.json` to `SEAL-10.json`) before its exam. The recorded answers are in `data/exam-9.json` (round 9, the lanes), `data/exam-8.json` (round 8, the console), `data/exam-7.json` (round 7, the shelf), `data/exam-6.json` (round 6, the law desk), `data/exam-5.json` (round 5, the studio), `data/exam-4.json` (round 4), `data/exam-3.json` (round 3), `data/exam-2.json` (round 2) and `data/run-*.json` (round 1). `src/round6.mjs`, `src/round5.mjs`, `src/round4.mjs`, `src/round3.mjs`, `src/round2.mjs`, `src/claims.mjs` and `src/copy.mjs` mark them.

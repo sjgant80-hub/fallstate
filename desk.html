@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>FallState · one contract clause, three voices, nothing moved</title>
+<title>FallState · the law desk: one clause, three voices, every change lit</title>
 <meta name="description" content="Paste a contract clause. Get a client letter, a partner note and plain English, each checked against the clause, with the new words lit. It runs in your own browser.">
 <meta name="theme-color" content="#02070c">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -183,6 +183,7 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
 #studio{padding-top:44px}#studio .claim{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:14px}.studio h3{margin:.4em 0 .2em}
 @media (max-width:860px){.ways3{grid-template-columns:1fr}}
 @media (max-width:640px){.pair,.ex{grid-template-columns:1fr}}
+#crystal{width:50%;height:50%;transform:scale(2);transform-origin:0 0}h1{font-size:clamp(44px,6.4vw,82px)}@media (max-width:760px){#crystal{height:230px}}
 </style>
 </head>
 <body>
@@ -191,11 +192,11 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
   <div class="hero-shade"></div>
   <div class="wrap">
     <p class="eyebrow">AI Native Solutions · FallState</p>
-    <h1>Say it your way. <em>See what moved.</em></h1>
-    <p class="sub">Paste a contract clause. Get a client letter, a partner note and plain English, each checked against the clause, with the new words lit before you sign.</p>
-    <div class="cta"><a class="btn primary" href="#law">Say a clause three ways →</a><a class="btn ghost" href="index.html">The shelf of jobs</a><a class="btn ghost" href="#make">Make your own voice</a></div>
+    <h1>One clause in. <em>Three voices out.</em></h1>
+    <p class="sub">Paste a contract clause. Get the client letter, the partner note and plain English. Each voice is a 5 KB skill placed straight in the AI's thoughts, and every answer is checked against your clause, with each new word lit before you sign.</p>
+    <div class="cta"><a class="btn primary" href="#law">Say a clause three ways →</a><a class="btn ghost" href="#make">Make your own skill</a><a class="btn ghost" href="jobs.html">Eight jobs at once</a></div>
   </div>
-  <p class="facet" id="facet" aria-live="polite">3 claims passed · 5 failed and kept · point at a face</p>
+  <p class="facet" id="facet" aria-live="polite">Each lit face is one thing it proved · point at one</p>
 </header>
 
 <section class="pad" id="law">
@@ -1270,7 +1271,7 @@ function lean(made, spelt, how) {
   }
   return out;
 }
-return { MOST, read, write, need, tell, LEAN, lean };
+return { MOST, read, write, need, tell, LEAN, lean, LIMIT, LONGEST };
 })();
 
 // src/skill.mjs, inlined byte for byte (imports read the scopes above; export removed)
@@ -1389,7 +1390,7 @@ function stack(skills, d, layers) {
   }
   return { ok: true, slots, steer, level, hold };
 }
-return { VERSION, half, whole, check, pack, unpack, stack };
+return { VERSION, half, whole, check, pack, unpack, stack, THIRD, SECOND, FIRST };
 })();
 
 // src/learn.mjs, inlined byte for byte (imports read the scopes above; export removed)
@@ -2075,7 +2076,7 @@ function again(r) {
   const j = judge(r.mode, r.clause, r.parties, r.you, r.text);
   return j.ok ? { ok: true, why: `${j.seen} fact${j.seen === 1 ? '' : 's'} checked again, none moved` } : { ok: false, why: j.why };
 }
-return { PLAN, name, clean, alike, judge, bones, remind, release, receipt, again };
+return { PLAN, name, clean, alike, judge, bones, remind, release, receipt, again, FAR, VERSION };
 })();
 
 // src/signed.mjs, inlined byte for byte (imports read the scopes above; export removed)
@@ -2392,8 +2393,7 @@ function render() {
   const row = (c) => `<div class="srow ${c.pass === false ? 'red' : c.pass === null ? 'gold' : ''}"><div class="d">${c.id}</div><div class="nm"><b>${esc(c.name)}</b><span>${esc(c.bar)}. ${esc(c.result)}</span>${c.pass === true ? '<span class="tag cy">pass</span>' : c.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`;
   $('claimStack').innerHTML = v.slice(0, NOW).map(row).join('');
   $('firstStack').innerHTML = v.slice(NOW).map(row).join('') || SEALING;
-  const n = (p) => v.slice(0, NOW).filter((c) => c.pass === p).length;
-  $('facet').innerHTML = R ? `${n(true)} claims passed${n(false) ? ` · ${n(false)} failed and kept` : ''} · point at a face` : 'Sealing now · the gold faces are its claims';
+  $('facet').innerHTML = R ? 'Each lit face is one thing it proved · point at one' : 'Sealing now · the gold faces are its claims';
   if (R) {
     const T = R.table, M = R.sums, cells = (k) => T.map((r) => `<td>${k(r)}</td>`).join(''), line = (name, k, on = false) => `<tr><td>${name}</td>${on ? cells(k).replaceAll('<td>', '<td class="on">') : cells(k)}</tr>`, head = `<tr><th></th>${T.map((r) => `<th>${esc(r.title)}</th>`).join('')}</tr>`;
     const G = R.law, voices = { letter: 'Client letter', note: 'Partner note', plain: 'Plain English' }, G$ = (k) => G.marks.map((r) => `<td>${k(r)}</td>`).join(''), G1 = (name, k, on = false) => `<tr><td>${name}</td>${on ? G$(k).replaceAll('<td>', '<td class="on">') : G$(k)}</tr>`, by = (k) => G.marks.map((r) => r[k]).join(', ');
@@ -2557,7 +2557,7 @@ const ready = (async () => {
   $('learnIt').addEventListener('click', make);
   $('rejudge').addEventListener('click', rejudge);
   S.law = LAWDESK.open({ $, esc, getJSON, keep, brain, busy: () => S.busy, setBusy: working }); await S.law.ready;
-  S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9 });
+  S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9, centre: (w) => (w > 410 ? [1.25, 0, 0] : [0, 0.55, 0]) });
   if (S.crystal) { render(); S.crystal.onHover((i) => { const c = i < LIT && S.results && S.results.verdicts[i]; if (c) $('facet').innerHTML = `<b>${c.id} ${esc(c.name)}</b> · ${c.pass === true ? 'pass' : c.pass === false ? 'FAIL, kept' : 'sealing now'}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
   HOUSE.reveal(document); HOUSE.light(document);
 })();

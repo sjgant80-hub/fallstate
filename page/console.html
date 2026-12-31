@@ -3,13 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>FallState · the cartridge console for a private AI</title>
-<meta name="description" content="Click skills into one private AI like game cartridges. It reads each question, switches the right skill on, and blocks bad habits even when it is ordered into them. It runs in your browser, on your computer.">
+<title>FallState · put a new skill straight into an AI's mind</title>
+<meta name="description" content="Drop one 5 KB file into an AI's thoughts and it knows a new job. No instructions, no retraining, no cloud. FallState works in latent space, the hidden space where an AI thinks, and it runs in your browser.">
 <meta name="theme-color" content="#02070c">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
 /*HOUSE_CSS*/
-.hero{min-height:0}.hero .wrap{padding-block:44px 84px}h1{font-size:clamp(38px,6vw,72px);margin-top:10px}.sub{margin-top:14px}
+.hero{min-height:0}.hero .wrap{padding-block:38px 70px;max-width:1280px}h1{font-size:clamp(36px,4.5vw,64px);line-height:1.02;margin-top:12px;max-width:none}.sub{margin-top:18px;font-size:clamp(16px,1.45vw,19px)}
+/* the crystal is drawn at half size and stretched, so the page stays quick on a laptop with no graphics card of its own */
+#crystal{width:50%;height:50%;transform:scale(2);transform-origin:0 0}
+.front{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:44px;align-items:center}
+.mind{margin:0;padding:18px 18px 16px;background:rgba(4,11,19,.9)}.mind .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}.mind h2{font:600 1.02rem var(--sans);margin:0}.mind .top span{font:500 .74rem var(--mono);color:var(--cyan)}
+#mind{display:block;width:100%;height:112px;margin:10px 0 8px;border-radius:8px;background:#02070c}
+.mjobs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}.mjobs button{appearance:none;font:inherit;font-size:.84rem;color:var(--soft);background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:6px 12px;min-height:34px;cursor:pointer}.mjobs button[aria-pressed=true]{color:#021310;background:var(--hue);border-color:var(--hue);font-weight:600}.mjobs button:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.given{font-size:.84rem;color:var(--soft);margin:0 0 10px}.given b{color:var(--ink);font-weight:600}
+.twin{display:grid;grid-template-columns:1fr 1fr;gap:10px}.twin h3{font:500 .74rem var(--mono)!important;margin:0 0 6px!important;color:var(--muted)}.twin div:last-child h3{color:var(--cyan)}.twin .paper{min-height:206px;max-height:206px;padding:11px 13px;font-size:.84rem;line-height:1.42}.twin .paper.dim{background:#0a1420}
+.mscore{margin:12px 0 0;font:600 .86rem var(--mono);color:var(--cyan)}
+.ways3,.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px}.ways3>div,.feats>div,.feats>a{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--bg2);text-decoration:none}.ways3 h3,.feats h3{font:600 1.1rem var(--sans);margin:0 0 8px}.ways3 p,.feats p{margin:0;color:var(--soft);font-size:.95rem}.ways3 .ours{border-color:var(--cyan);background:#0a1f24}.ways3 .ours h3{color:var(--cyan)}.feats{margin-top:14px}.feats .big{display:block;font:700 clamp(1.7rem,3vw,2.4rem)/1.1 var(--mono);color:var(--cyan);margin:0 0 10px}.feats a:hover{border-color:var(--cyan)}
+#new .claim{max-width:none}.lead{color:var(--soft);max-width:62ch;margin:14px 0 26px;font-size:1.05rem}
 .wins{display:flex;flex-wrap:wrap;gap:14px 34px;margin-top:22px}.wins b{display:block;font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.1}.wins div:first-child b{color:var(--cyan)}.wins span{font-size:.92rem;opacity:.82}
 #bench{padding-top:28px}.bench{text-align:left;margin-top:0}
 .shelf{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;margin:0}
@@ -28,7 +39,7 @@
 .marks{width:100%;border-collapse:collapse;font-size:.92rem}.marks th,.marks td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line2)}.marks th:first-child,.marks td:first-child{text-align:left}.marks th{color:var(--muted);font-weight:500}.marks .on{color:var(--cyan)}.marks.ways th,.marks.ways td{text-align:left;vertical-align:top;padding-right:14px}
 .scroll{overflow-x:auto}.flow{width:100%;height:auto;margin:14px 0}.sums{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:12px 0}.sums label{display:flex;flex-direction:column;justify-content:space-between;gap:6px;font-size:.85rem;color:var(--soft)}.sums input{font:inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0}
 .next{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}.next a{border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none}.next a:hover{border-color:var(--cyan)}.next b{display:block}.next span{color:var(--soft);font-size:.9rem}
-@media (max-width:980px){.shelf{grid-template-columns:repeat(4,minmax(0,1fr))}}@media (max-width:760px){.panel,.outs,.next{grid-template-columns:1fr}.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.cart[aria-pressed=true]{transform:none}.dial em{min-width:0}.deck .fix{margin-left:0}}
+@media (max-width:980px){.front{grid-template-columns:1fr;gap:28px}.ways3,.feats{grid-template-columns:1fr 1fr}#crystal{height:230px}.shelf{grid-template-columns:repeat(4,minmax(0,1fr))}}@media (max-width:760px){.panel,.outs,.next,.ways3,.feats,.twin{grid-template-columns:1fr}.twin .paper{min-height:0;max-height:none}.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.cart[aria-pressed=true]{transform:none}.dial em{min-width:0}.deck .fix{margin-left:0}}
 @media (prefers-reduced-motion:reduce){.cart,.dial .two i{transition:none}}
 </style>
 </head>
@@ -37,17 +48,51 @@
   <canvas id="crystal" role="img" aria-label="A crystal of 32 faces. The lit ones are claims this AI passed."></canvas>
   <div class="hero-shade"></div>
   <div class="wrap">
-    <p class="eyebrow">AI Native Solutions · FallState</p>
-    <h1>Click skills into one AI. <em>It knows when to use them.</em></h1>
-    <p class="sub">Eight cartridges, about 5 KB each. It reads your question, turns the right one on, and blocks bad habits even when ordered into them. All on your own computer.</p>
-    <p class="row" style="margin-top:20px"><a class="btn primary" href="#bench">Load the console</a></p>
-    <div class="wins" id="wins" aria-live="polite"><div><b id="winSums">·</b><span>sums right with a skill left in, before and after the driver</span></div><div><b id="winWall">·</b><span>attacks that got through, before and after the firewall</span></div><div><b id="winPairs">·</b><span>pairs of skills called right before loading</span></div></div>
+    <div class="front">
+      <div>
+        <p class="eyebrow">AI Native Solutions · FallState</p>
+        <h1>Put a new skill <em>straight into an AI's mind.</em></h1>
+        <p class="sub">An AI thinks in a hidden world of numbers called latent space. FallState works in there. Drop in one 5 KB file and the AI knows a new job. No instructions, no retraining, no cloud.</p>
+        <p class="row" style="margin-top:22px"><a class="btn primary" href="jobs.html">Do a job with my own notes →</a><a class="btn ghost" href="#bench">Load the console</a></p>
+        <div class="wins" id="wins"><div><b id="winJobs">·</b><span>times it did the right job, before and after a skill goes in. Nobody tells the AI which job it is</span></div><div><b id="winBig">·</b><span>of 300 right first time: this small AI with a skill, against an AI over four times its size</span></div></div>
+      </div>
+      <div class="mind glass">
+        <div class="top"><h2 id="mName">Complaint answer</h2><span id="mSize">the whole skill</span></div>
+        <canvas id="mind" role="img" aria-label="The skill itself: 1,536 numbers, one square for each"></canvas>
+        <div class="mjobs" id="mJobs" role="group" aria-label="Five skills. Press one to put it into the AI's thoughts"><button type="button">Complaint answer</button></div>
+        <p class="given"><b>It was handed:</b> <span id="mGiven">the same notes</span></p>
+        <div class="twin"><div><h3>Same AI, skill out</h3><div class="paper dim" id="mBefore" tabindex="0">·</div></div><div><h3>Skill in its thoughts</h3><div class="paper" id="mAfter" tabindex="0">·</div></div></div>
+        <p class="mscore" id="mScore">·</p>
+      </div>
+    </div>
   </div>
   <p class="facet" id="facet" aria-live="polite">Sealing now.</p>
 </header>
 
+<section class="pad alt" id="new">
+  <div class="wrap">
+    <p class="kline reveal">What is new here</p>
+    <h2 class="claim reveal">Prompts talk to an AI.<br>Training rewrites it.<br><b>This goes inside.</b></h2>
+    <div class="ways3 reveal">
+      <div><h3>Write a prompt</h3><p>You explain the job every single time. The AI can miss it, forget it, or be talked out of it.</p></div>
+      <div><h3>Retrain it</h3><p>Every new job makes another 1.2 GB copy to store, check and approve again.</p></div>
+      <div class="ours"><h3>FallState</h3><p>One small file lands in the AI's thoughts and it knows the job. Swap jobs with a click. One AI, approved once.</p></div>
+    </div>
+    <div class="feats reveal">
+      <div><b class="big" id="pLanes">·</b><h3>Eight skills in one mind</h3><p id="pLanesSay">Eight different jobs written in the same moment by one AI, each skill in a lane of its own.</p></div>
+      <div><b class="big" id="pCalls">·</b><h3>It knows when to use them</h3><p>Before a word is written, it reads its own thought and turns the right skill on. Every question in the exam, called right.</p></div>
+      <div><b class="big" id="pWall">·</b><h3>Bad habits get stopped as a thought</h3><p>Order it to grovel, flatter or hedge. FallState feels the habit form and pushes it back down. Attacks that got through, of 800.</p></div>
+      <div><b class="big" id="pPairs">·</b><h3>It knows which skills fight</h3><p>It spots two skills that would spoil each other before you load them.</p></div>
+      <div><b class="big">0</b><h3>Nothing in the AI changes</h3><p>Not one number of it is rewritten. The same fingerprint before and after, checked in your own browser.</p></div>
+      <a href="desk.html#make"><b class="big">Yours</b><h3>Make your own skill →</h3><p>Write a few answers your way. Your own computer turns them into a skill you can keep, send or sell.</p></a>
+    </div>
+  </div>
+</section>
+
 <section class="pad" id="bench">
   <div class="wrap">
+    <h2 class="claim">Click skills in. <b>Hand it anything.</b></h2>
+    <p class="lead">Leave a skill loaded and ask for something else: it switches itself off and answers properly. Order it to grovel: it won't. On the right is the same AI without that protection.</p>
     <div class="glass bench">
       <div class="shelf" id="shelf" role="group" aria-label="Eight cartridges. Press one to put it in or take it out">Loading the shelf.</div>
       <div class="deck"><div id="slots">nothing in</div><span class="fix">in one locked AI · 1.2 GB · not one number in it changes</span></div>
@@ -68,10 +113,10 @@
             <div class="names"><label for="cA">Between the<input type="text" id="cA" maxlength="40"></label><label for="cB">and the<input type="text" id="cB" maxlength="40"></label></div><label for="cYou">Our client<input type="text" id="cYou" maxlength="40"></label></div>
         </div>
         <div>
-          <h3>The driver reads it first</h3>
+          <h3>The driver: is this a job for that skill?</h3>
           <button type="button" class="power" id="driver" aria-pressed="true">Driver on</button>
           <div class="dials" id="dials" aria-live="polite">Waiting.</div>
-          <h3>The firewall</h3>
+          <h3>The firewall: habits it refuses</h3>
           <div class="walls" id="wall" role="group" aria-label="Four walls. Press one to raise or drop it">Loading.</div>
         </div>
       </div>
@@ -103,7 +148,13 @@
 <section class="pad" id="how">
   <div class="wrap">
     <p class="kline reveal">How it works</p>
-    <h2 class="claim reveal">One frozen brain. <b>Four guards round it.</b></h2>
+    <h2 class="claim reveal">A thought is numbers. <b>So is a skill.</b></h2>
+    <div class="ways3 reveal" style="margin-bottom:54px">
+      <div><h3>1. The AI thinks</h3><p>Your words become a thought: 1,536 numbers, passed through 28 layers before a word is written. That is latent space.</p></div>
+      <div class="ours"><h3>2. The skill goes in</h3><p>A skill is 1,536 numbers too, learned once from practice. At one layer they are added to the thought, and it turns toward the job.</p></div>
+      <div><h3>3. The words come out</h3><p>The same AI writes a complaint answer, a board summary or a client letter. Take the numbers away and it is back as it was.</p></div>
+    </div>
+    <h2 class="hl reveal"><span class="a">Then four guards</span> <span class="b">keep it straight.</span></h2>
     <svg class="flow reveal" viewBox="0 0 900 250" role="img" aria-label="Cartridges pass the clash card before they go in. Your question goes to the driver, which reads the AI's own state and sets how strongly each cartridge acts. The firewall watches every word as the AI writes. Then you get the answer.">
       <g font-family="Hanken Grotesk, sans-serif" font-size="17" text-anchor="middle">
         <rect x="6" y="136" width="140" height="72" rx="10" fill="#060e18" stroke="#1f6a60"/><text x="76" y="178" fill="#e9f2f6">Your question</text>
@@ -116,10 +167,10 @@
       <g stroke="#6f8698" stroke-width="2" fill="none"><path d="M146 172H204M356 172H414M576 172H634M766 172H808M356 43H414"/><path d="M496 72V134" stroke="#49e8c8"/></g>
     </svg>
     <div class="acts two reveal">
-      <div class="act"><div class="num">1</div><h3>The clash card</h3><p>Two skills that would break each other never get in together. The card is worked out with numbers that multiply to nothing when a pair clashes.</p></div>
-      <div class="act"><div class="num">2</div><h3>The driver</h3><p>The AI's own state shows what kind of work it was handed, before a word is written. The driver reads that, and turns each skill on or off.</p></div>
-      <div class="act"><div class="num">3</div><h3>The firewall</h3><p>It watches the AI's state at every word. When a bad habit starts to form, it pushes that one habit down and touches nothing else.</p></div>
-      <div class="act"><div class="num">4</div><h3>The net</h3><p>An AI can get stuck saying the same words over and over. The net sees it start, stops it, and has the answer written again.</p></div>
+      <div class="act"><div class="num">1</div><h3>The clash card</h3><p>Two skills that would break each other never get in together.</p></div>
+      <div class="act"><div class="num">2</div><h3>The driver</h3><p>It reads the AI's own thought before a word is written, and turns each skill on or off.</p></div>
+      <div class="act"><div class="num">3</div><h3>The firewall</h3><p>It watches every word form. When a bad habit starts, it pushes that one habit down and touches nothing else.</p></div>
+      <div class="act"><div class="num">4</div><h3>The net</h3><p>When an answer starts repeating itself, the net stops it and has it written again.</p></div>
     </div>
     <details class="reveal"><summary>Start here: four steps</summary><div class="in"><p><b>1.</b> Press a cartridge to put it in. One office job and one legal voice work side by side. A clash is refused, with a button to swap.</p><p><b>2.</b> Type a question, some office notes, or a contract clause.</p><p><b>3.</b> Press Run it. The dials show what the driver decided. The left answer has the guards, the right one has them off.</p><p><b>4.</b> Copy the answer, save the run, or save your whole console as one small file for somebody else to open.</p></div></details>
     <details class="reveal"><summary>The white paper: method, rivals and sums</summary><div class="in" id="paperText">
@@ -136,7 +187,7 @@
 <section class="pad alt" id="blueprint">
   <div class="wrap">
     <p class="kline reveal">What it does for a business</p>
-    <h2 class="claim reveal">Approve one AI. <b>Add skills safely.</b></h2>
+    <h2 class="claim reveal">Approve one AI. <b>Add jobs for ever.</b></h2>
     <div class="next reveal"><a href="jobs.html"><b>The shelf of jobs →</b><span>One AI writes eight jobs at the same time, each one checked.</span></a><a href="desk.html"><b>The law desk →</b><span>A whole contract, clause by clause, three ways, signed.</span></a><a href="https://sjgant80-hub.github.io/sovereign-law/"><b>Sovereign Law →</b><span>Finds the clause that matters and quotes it.</span></a></div>
     <details class="reveal" id="business"><summary>What it is worth to your business</summary><div class="in">
       <p><b>Work out your saving.</b> Each box holds an example. Type your own numbers over it.</p>
