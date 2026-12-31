@@ -28,6 +28,15 @@
 .sw{appearance:none;width:46px;height:26px;border-radius:13px;border:1px solid var(--line);background:var(--bg2);position:relative;cursor:pointer;flex:0 0 46px}.sw i{position:absolute;top:3px;left:4px;width:18px;height:18px;border-radius:50%;background:var(--muted);transition:transform .16s ease}.sw[aria-checked=true]{border-color:var(--cyan)}.sw[aria-checked=true] i{transform:translateX(18px);background:var(--cyan)}.sw:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
 .watchout p{border-left:3px solid var(--line);padding:4px 0 4px 12px;margin:0 0 10px;white-space:pre-wrap;font-size:.9rem}.watchout .ok{border-color:var(--cyan)}.watchout .bad{border-color:var(--red)}.watchout span{color:var(--soft);font-size:.82rem}
 @media (max-width:980px){.bays{grid-template-columns:1fr}.shelf{grid-template-columns:repeat(4,minmax(0,1fr))}.bay{min-height:0}}@media (max-width:760px){.desk,.next{grid-template-columns:1fr}.shelf{grid-template-columns:repeat(2,minmax(0,1fr))}.cart[aria-pressed=true]{transform:none}}
+/* the folds: one card each, the same on every page */
+section details:not(.honest){margin:14px 0 0;border:1px solid var(--line2);border-radius:14px;background:#040b13}
+section .next~details:not(.honest):first-of-type,#result details:not(.honest):first-of-type{margin-top:44px}
+section details:not(.honest)>summary{list-style:none;cursor:pointer;padding:16px 20px;min-height:52px;font-weight:600;color:var(--ink);display:flex;gap:12px;align-items:center}
+section details:not(.honest)>summary::-webkit-details-marker{display:none}
+section details:not(.honest)>summary::before{content:"+";color:var(--cyan);font-family:var(--mono);flex:none}
+section details:not(.honest)[open]>summary::before{content:"–"}
+section details:not(.honest)>summary:hover{color:var(--cyan)}
+section details:not(.honest)>.in{padding:4px 20px 20px}
 </style>
 </head>
 <body>
@@ -128,10 +137,10 @@
         <tr><td>The approved AI stays as approved</td><td>yes</td><td>no</td><td class="on">yes, same fingerprint</td></tr>
         <tr><td>Where your notes go</td><td>depends on the AI</td><td>depends where it runs</td><td class="on">nowhere</td></tr></table></div>
       <p><b>Chief executive.</b> The know-how is yours, in files you hold. No AI supplier can take it with them, and none can put the price up because you cannot leave.</p>
-      <p><b>Finance.</b> Pay to make a skill once. Moving it to the next AI costs a file copy. No seat to rent and no charge for each answer.</p>
-      <p><b>Operations.</b> The same job reads the same way on the big machine in the office and the small one in the van.</p>
+      <p><b>Finance.</b> Pay to make a skill once. Give an AI its dock once, and every skill you own moves in as a file copy. No seat to rent and no charge for each answer.</p>
+      <p><b>Operations.</b> The same file works on the big machine in the office and the small one in the van. The table shows which jobs suit which AI.</p>
       <p><b>Technology and security.</b> Nothing is uploaded: open the network panel and watch. Each AI is checked against its published fingerprint before it runs. A cartridge is a list of numbers and words, never code, and a stranger's file is tried away from your data first.</p>
-      <p><b>Compliance and data protection.</b> Customer details stay on the machine they are typed on. A saved cartridge is signed, so you can show who made it and that nothing in it has changed.</p>
+      <p><b>Compliance and data protection.</b> Customer details stay on the machine they are typed on. A saved cartridge is signed, so anyone can check which key signed it and that nothing in it has changed since.</p>
       <p><b>The team.</b> Nobody learns to write instructions for each new AI. Pick the job, type what happened.</p>
       <p><b>Rolling it out.</b> Pick the job you repeat most. Run ten of last week's through two AIs here, side by side, and keep the lighter one that does it well.</p>
       <p><b>Ownership and support.</b> The code is under the MIT licence: run it inside your own walls, change it, keep it. Questions and faults are answered in the open, on the <a href="https://github.com/sjgant80-hub/fallstate/issues">project's page</a>.</p>

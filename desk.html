@@ -184,6 +184,15 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
 @media (max-width:860px){.ways3{grid-template-columns:1fr}}
 @media (max-width:640px){.pair,.ex{grid-template-columns:1fr}}
 h1{font-size:clamp(44px,6.4vw,82px)}
+/* the folds: one card each, the same on every page */
+section details:not(.honest){margin:14px 0 0;border:1px solid var(--line2);border-radius:14px;background:#040b13}
+section .next~details:not(.honest):first-of-type,#result details:not(.honest):first-of-type{margin-top:44px}
+section details:not(.honest)>summary{list-style:none;cursor:pointer;padding:16px 20px;min-height:52px;font-weight:600;color:var(--ink);display:flex;gap:12px;align-items:center}
+section details:not(.honest)>summary::-webkit-details-marker{display:none}
+section details:not(.honest)>summary::before{content:"+";color:var(--cyan);font-family:var(--mono);flex:none}
+section details:not(.honest)[open]>summary::before{content:"–"}
+section details:not(.honest)>summary:hover{color:var(--cyan)}
+section details:not(.honest)>.in{padding:4px 20px 20px}
 </style>
 </head>
 <body>
