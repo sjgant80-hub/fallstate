@@ -11,7 +11,7 @@ const T = { html: 'text/html; charset=utf-8', js: 'text/javascript', mjs: 'text/
 const srv = createServer((q, r) => { let f = '.' + decodeURIComponent(q.url.split('?')[0]); if (f.endsWith('/')) f += 'index.html'; if (!existsSync(f) || !statSync(f).isFile()) { r.writeHead(404); r.end(); return; } r.writeHead(200, { 'content-type': T[f.split('.').pop()] || 'application/octet-stream', 'content-length': statSync(f).size }); createReadStream(f).pipe(r); });
 let url = live, n = 0, bad = 0;
 if (!live) { await new Promise((ok) => srv.listen(0, '127.0.0.1', ok)); url = `http://127.0.0.1:${srv.address().port}/`; }
-const home = url.replace(/index\.html$/, '').replace(/([^/])$/, '$1/'); url = `${home}jobs.html`;
+const home = url.replace(/[a-z]+\.html$/, '').replace(/([^/])$/, '$1/'); url = `${home}jobs.html`;
 const ok = (name, pass, say = '') => { n += 1; if (!pass) bad += 1; console.log(`${pass ? '  ok ' : ' BAD '} ${name}${say ? ` · ${String(say).slice(0, 170).replace(/\n/g, ' / ')}` : ''}`); };
 mkdirSync('out/shots', { recursive: true });
 const JOBS = ['reply', 'complaint', 'text', 'board', 'todo'], LAW = ['letter', 'note', 'plain'], b = await openChrome({ width: 1360, height: 900 });
