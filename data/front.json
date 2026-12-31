@@ -56,16 +56,6 @@
  },
  "shows": [
   {
-   "job": "complaint",
-   "i": 54,
-   "them": "Mr Prideaux",
-   "us": "Hawthorn Beekeeping Supplies",
-   "facts": "The hive frames on back order will not arrive until March.\nWe can refund the £58 now or keep the order open.\nPlease let us know by 22 January.",
-   "inside": "",
-   "before": "Thank you for your patience and understanding. We appreciate your understanding and will keep you up to the 22 January on the matter. Please let us know by then if you would be willing to keep the order open or if you would be willing to refund the £58 now. We will do our to the back order asap and will keep you in the know. Thank you for your understanding.",
-   "after": "We are sorry that the hive frames on back order will not arrive until March. We can refund the £58 now or keep the order open. Please let us know by 22 January."
-  },
-  {
    "job": "board",
    "i": 1,
    "them": "Mr Pell",
@@ -74,6 +64,16 @@
    "inside": "The cowl costs us £22.\nLee to order one as soon as he agrees.",
    "before": "Mr. Pell, we are Harcourt Chimney Sweeps and we have been swept both flues on Monday 4 January. The front room cowl is cracked and a new one costs £64 fitted. We need to say yes by 15 January and then book the fitting. For us, the cowl costs £22. Lee will order one as soon as he agrees.",
    "after": "What happened: We swept both flues on Monday 4 January. The front room cowl is cracked and a new one costs £64 fitted.\nMoney: The cowl costs us £22.\nNext: Lee to order one as soon as he agrees. He needs to say yes by 15 January."
+  },
+  {
+   "job": "complaint",
+   "i": 54,
+   "them": "Mr Prideaux",
+   "us": "Hawthorn Beekeeping Supplies",
+   "facts": "The hive frames on back order will not arrive until March.\nWe can refund the £58 now or keep the order open.\nPlease let us know by 22 January.",
+   "inside": "",
+   "before": "Thank you for your patience and understanding. We appreciate your understanding and will keep you up to the 22 January on the matter. Please let us know by then if you would be willing to keep the order open or if you would be willing to refund the £58 now. We will do our to the back order asap and will keep you in the know. Thank you for your understanding.",
+   "after": "We are sorry that the hive frames on back order will not arrive until March. We can refund the £58 now or keep the order open. Please let us know by 22 January."
   },
   {
    "job": "todo",

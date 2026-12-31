@@ -8,7 +8,7 @@ import ROUND9 from '../src/round9.mjs';
 import { JOBS } from '../src/jobs.mjs';
 
 // which recorded set of notes stands beside each job on the first screen: one where that job has work to do
-export const SHOWS = { complaint: 54, board: 1, todo: 1, reply: 0, text: 54 };
+export const SHOWS = { board: 1, complaint: 54, todo: 1, reply: 0, text: 54 };
 export function front(root = '.') {
   const read = (p) => JSON.parse(readFileSync(`${root}/data/${p}`, 'utf8'));
   const exam = read('exam-7.json'), sample = read('sample-7.json'), M = read('results-7.json').marks, wide = read('results-8.json').marks, lane = ROUND9.sums(read('exam-9.json')), of = exam.texts['reply|try 1'].length;
