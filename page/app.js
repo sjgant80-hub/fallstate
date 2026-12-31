@@ -180,7 +180,7 @@ const ready = (async () => {
   $('learnIt').addEventListener('click', make);
   $('rejudge').addEventListener('click', rejudge);
   S.law = LAWDESK.open({ $, esc, getJSON, keep, brain, busy: () => S.busy, setBusy: working }); await S.law.ready;
-  S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9, centre: (w) => (w > 410 ? [1.25, 0, 0] : [0, 0.55, 0]) });
+  S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9 });
   if (S.crystal) { render(); S.crystal.onHover((i) => { const c = i < LIT && S.results && S.results.verdicts[i]; if (c) $('facet').innerHTML = `<b>${c.id} ${esc(c.name)}</b> · ${c.pass === true ? 'pass' : c.pass === false ? 'FAIL, kept' : 'sealing now'}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
   HOUSE.reveal(document); HOUSE.light(document);
 })();

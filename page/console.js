@@ -203,7 +203,7 @@ const ready = (async () => {
   $('setupFile').addEventListener('change', async () => { await openSetup($('setupFile').files[0]); $('setupFile').value = ''; }); $('rejudge').addEventListener('click', rejudge);
   for (const id of ['ask', 'nThem', 'nUs', 'nFacts', 'nInside', 'cText', 'cA', 'cB', 'cYou']) $(id).addEventListener('input', draw);
   for (const id of ['tMany', 'tWrite', 'tRead', 'tHour']) $(id).addEventListener('input', saving);
-  S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9, centre: (w) => (w > 410 ? [-0.1, 0, 0] : [0, 0.55, 0]) });
+  S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9, centre: (w) => (w > 820 ? [-0.1, 0, 0] : [0, 0.55, 0]) });
   if (S.crystal) { render(); S.crystal.onHover((i) => { const c = S.results && S.results.verdicts[i]; if (c && c.pass !== false) $('facet').innerHTML = `<b>${c.id} ${esc(c.name)}</b> · ${c.pass === true ? 'pass' : 'sealing now'}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
   HOUSE.reveal(document); HOUSE.light(document);
 })();

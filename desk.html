@@ -183,7 +183,7 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
 #studio{padding-top:44px}#studio .claim{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:14px}.studio h3{margin:.4em 0 .2em}
 @media (max-width:860px){.ways3{grid-template-columns:1fr}}
 @media (max-width:640px){.pair,.ex{grid-template-columns:1fr}}
-#crystal{width:50%;height:50%;transform:scale(2);transform-origin:0 0}h1{font-size:clamp(44px,6.4vw,82px)}@media (max-width:760px){#crystal{height:230px}}
+h1{font-size:clamp(44px,6.4vw,82px)}
 </style>
 </head>
 <body>
@@ -2557,7 +2557,7 @@ const ready = (async () => {
   $('learnIt').addEventListener('click', make);
   $('rejudge').addEventListener('click', rejudge);
   S.law = LAWDESK.open({ $, esc, getJSON, keep, brain, busy: () => S.busy, setBusy: working }); await S.law.ready;
-  S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9, centre: (w) => (w > 410 ? [1.25, 0, 0] : [0, 0.55, 0]) });
+  S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9 });
   if (S.crystal) { render(); S.crystal.onHover((i) => { const c = i < LIT && S.results && S.results.verdicts[i]; if (c) $('facet').innerHTML = `<b>${c.id} ${esc(c.name)}</b> · ${c.pass === true ? 'pass' : c.pass === false ? 'FAIL, kept' : 'sealing now'}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
   HOUSE.reveal(document); HOUSE.light(document);
 })();
