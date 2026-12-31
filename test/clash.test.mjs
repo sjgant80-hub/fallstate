@@ -46,3 +46,6 @@ test('a shelf that does not read is refused', () => {
   for (const p of [[['a', 'z']], [['a']], [['a', 'a']], [null], [['a', 'b', 'a']]]) assert.deepEqual(write(['a', 'b'], p), { ok: false, why: 'a clash is between two cartridges on the shelf' });
   assert.deepEqual(write(['a', 'b'], null), { ok: true, n: 16, rules: [], seats: { a: [], b: [] } }); assert.equal(clash(16, null, ['1.2']), -1); assert.equal(clash(16, ['x'], ['1.12']), -1); assert.equal(clash(9, ['1.12'], ['2.15']), -1);
 });
+test('a side only grows when it covers more clashes, never for a tie', () => {
+  assert.deepEqual(rules([['c', 'x'], ['c', 'y'], ['d', 'x']]), [{ a: ['c'], b: ['x', 'y'] }, { a: ['c', 'd'], b: ['x'] }]);
+});
