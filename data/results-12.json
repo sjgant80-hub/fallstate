@@ -1,0 +1,427 @@
+{
+ "verdicts": [
+  {
+   "id": "M1",
+   "name": "Six examples in, a working skill out",
+   "bar": "of 160 fresh notes on jobs it has never seen, at least 125 in the right form in Qwen 1.5B, with no training",
+   "pass": true,
+   "result": "125 of 160."
+  },
+  {
+   "id": "M2",
+   "name": "One file, three AIs",
+   "bar": "the same file, at least 120 in Llama 1B and 120 in Qwen 0.5B",
+   "pass": true,
+   "result": "125 and 123 of 160."
+  },
+  {
+   "id": "M3",
+   "name": "The skill does the thinking",
+   "bar": "inside the same frame, over the three AIs, the right skill gives at least 15 in every 160 more answers right in form and every fact than no skill does, and more than another job’s skill does",
+   "pass": false,
+   "result": "The right skill: 90, 87, 83. No skill: 82, 64, 76. Another job’s: 90, 84, 78."
+  },
+  {
+   "id": "M4",
+   "name": "It beats telling the AI",
+   "bar": "over the three AIs, more answers right in form and every fact than the same AIs told the form in a sentence, with the frame or without it",
+   "pass": true,
+   "result": "260 against 1 told, and 218 told inside the frame, of 480."
+  },
+  {
+   "id": "M5",
+   "name": "It stands in for the examples",
+   "bar": "over the three AIs, at least 90 in every 100 of the right forms that all six examples in front of every question give, with not one word added to the question",
+   "pass": true,
+   "result": "373 against 368."
+  },
+  {
+   "id": "M6",
+   "name": "The facts stay yours",
+   "bar": "in Qwen 1.5B, at least 100 of 160 right in form with every figure and name from the notes",
+   "pass": false,
+   "result": "90 of 160."
+  },
+  {
+   "id": "M7",
+   "name": "It works in your browser",
+   "bar": "the page’s own file for every job picks out the same skill as the exam machine’s, and six examples take 15 seconds or less to read",
+   "pass": true,
+   "result": "16 of 16 the same. 8.5 seconds."
+  }
+ ],
+ "receipts": [
+  {
+   "was": "0 of 160",
+   "now": "125 of 160",
+   "label": "Qwen 1.5B: answers in the right form, on its own and with the skill in it"
+  },
+  {
+   "was": "0 of 160",
+   "now": "125 of 160",
+   "label": "Llama 1B: answers in the right form, on its own and with the skill in it"
+  },
+  {
+   "was": "0 of 160",
+   "now": "123 of 160",
+   "label": "Qwen 0.5B: answers in the right form, on its own and with the skill in it"
+  }
+ ],
+ "sums": {
+  "of": 160,
+  "fresh": 10,
+  "ais": {
+   "home": {
+    "name": "Qwen2.5-1.5B-Instruct",
+    "arms": {
+     "bare": {
+      "of": 160,
+      "form": 0,
+      "ok": 0
+     },
+     "rule": {
+      "of": 160,
+      "form": 1,
+      "ok": 1
+     },
+     "ruled": {
+      "of": 160,
+      "form": 130,
+      "ok": 81
+     },
+     "frame": {
+      "of": 160,
+      "form": 125,
+      "ok": 82
+     },
+     "swapped": {
+      "of": 160,
+      "form": 120,
+      "ok": 90
+     },
+     "shown": {
+      "of": 160,
+      "form": 116,
+      "ok": 107
+     },
+     "made": {
+      "of": 160,
+      "form": 125,
+      "ok": 90
+     },
+     "practised": {
+      "of": 160,
+      "form": 135,
+      "ok": 109
+     }
+    }
+   },
+   "other": {
+    "name": "Llama-3.2-1B-Instruct",
+    "arms": {
+     "bare": {
+      "of": 160,
+      "form": 0,
+      "ok": 0
+     },
+     "rule": {
+      "of": 160,
+      "form": 0,
+      "ok": 0
+     },
+     "ruled": {
+      "of": 160,
+      "form": 115,
+      "ok": 70
+     },
+     "frame": {
+      "of": 160,
+      "form": 115,
+      "ok": 64
+     },
+     "swapped": {
+      "of": 160,
+      "form": 123,
+      "ok": 84
+     },
+     "shown": {
+      "of": 160,
+      "form": 114,
+      "ok": 101
+     },
+     "made": {
+      "of": 160,
+      "form": 125,
+      "ok": 87
+     },
+     "practised": {
+      "of": 160,
+      "form": 112,
+      "ok": 65
+     }
+    }
+   },
+   "little": {
+    "name": "Qwen2.5-0.5B-Instruct",
+    "arms": {
+     "bare": {
+      "of": 160,
+      "form": 0,
+      "ok": 0
+     },
+     "rule": {
+      "of": 160,
+      "form": 0,
+      "ok": 0
+     },
+     "ruled": {
+      "of": 160,
+      "form": 121,
+      "ok": 67
+     },
+     "frame": {
+      "of": 160,
+      "form": 120,
+      "ok": 76
+     },
+     "swapped": {
+      "of": 160,
+      "form": 118,
+      "ok": 78
+     },
+     "shown": {
+      "of": 160,
+      "form": 138,
+      "ok": 125
+     },
+     "made": {
+      "of": 160,
+      "form": 123,
+      "ok": 83
+     },
+     "practised": {
+      "of": 160,
+      "form": 106,
+      "ok": 66
+     }
+    }
+   }
+  },
+  "jobs": [
+   {
+    "name": "piano service record",
+    "form": {
+     "home": 8,
+     "other": 8,
+     "little": 8
+    },
+    "ok": {
+     "home": 5,
+     "other": 5,
+     "little": 3
+    }
+   },
+   {
+    "name": "found property notice",
+    "form": {
+     "home": 10,
+     "other": 10,
+     "little": 8
+    },
+    "ok": {
+     "home": 10,
+     "other": 10,
+     "little": 8
+    }
+   },
+   {
+    "name": "pool test line",
+    "form": {
+     "home": 8,
+     "other": 10,
+     "little": 9
+    },
+    "ok": {
+     "home": 8,
+     "other": 10,
+     "little": 8
+    }
+   },
+   {
+    "name": "garment ticket",
+    "form": {
+     "home": 10,
+     "other": 10,
+     "little": 10
+    },
+    "ok": {
+     "home": 8,
+     "other": 9,
+     "little": 10
+    }
+   },
+   {
+    "name": "room set-up orders",
+    "form": {
+     "home": 7,
+     "other": 10,
+     "little": 10
+    },
+    "ok": {
+     "home": 2,
+     "other": 5,
+     "little": 5
+    }
+   },
+   {
+    "name": "hive diary entry",
+    "form": {
+     "home": 10,
+     "other": 10,
+     "little": 9
+    },
+    "ok": {
+     "home": 9,
+     "other": 9,
+     "little": 8
+    }
+   },
+   {
+    "name": "quayside announcement",
+    "form": {
+     "home": 10,
+     "other": 10,
+     "little": 10
+    },
+    "ok": {
+     "home": 9,
+     "other": 9,
+     "little": 8
+    }
+   },
+   {
+    "name": "doorstep work card",
+    "form": {
+     "home": 5,
+     "other": 6,
+     "little": 7
+    },
+    "ok": {
+     "home": 4,
+     "other": 4,
+     "little": 4
+    }
+   },
+   {
+    "name": "rehearsal sheet",
+    "form": {
+     "home": 10,
+     "other": 10,
+     "little": 10
+    },
+    "ok": {
+     "home": 1,
+     "other": 0,
+     "little": 6
+    }
+   },
+   {
+    "name": "press job docket",
+    "form": {
+     "home": 9,
+     "other": 8,
+     "little": 9
+    },
+    "ok": {
+     "home": 1,
+     "other": 1,
+     "little": 0
+    }
+   },
+   {
+    "name": "feed board card",
+    "form": {
+     "home": 10,
+     "other": 10,
+     "little": 10
+    },
+    "ok": {
+     "home": 8,
+     "other": 7,
+     "little": 6
+    }
+   },
+   {
+    "name": "locksmith invoice line",
+    "form": {
+     "home": 0,
+     "other": 1,
+     "little": 1
+    },
+    "ok": {
+     "home": 0,
+     "other": 0,
+     "little": 0
+    }
+   },
+   {
+    "name": "sale catalogue entry",
+    "form": {
+     "home": 10,
+     "other": 10,
+     "little": 9
+    },
+    "ok": {
+     "home": 10,
+     "other": 8,
+     "little": 8
+    }
+   },
+   {
+    "name": "front desk answers",
+    "form": {
+     "home": 10,
+     "other": 10,
+     "little": 9
+    },
+    "ok": {
+     "home": 8,
+     "other": 8,
+     "little": 6
+    }
+   },
+   {
+    "name": "presenter link",
+    "form": {
+     "home": 8,
+     "other": 2,
+     "little": 4
+    },
+    "ok": {
+     "home": 7,
+     "other": 2,
+     "little": 3
+    }
+   },
+   {
+    "name": "driver run line",
+    "form": {
+     "home": 0,
+     "other": 0,
+     "little": 0
+    },
+    "ok": {
+     "home": 0,
+     "other": 0,
+     "little": 0
+    }
+   }
+  ],
+  "page": {
+   "same": 16,
+   "of": 16,
+   "seconds": 8.542,
+   "bytes": 2852
+  }
+ }
+}

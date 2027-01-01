@@ -1,7 +1,7 @@
 {
  "witness": "v0.6",
- "total": 1392,
- "killed": 1392,
+ "total": 2012,
+ "killed": 2012,
  "clean": true,
  "files": {
   "src/score.mjs": {
@@ -253,6 +253,42 @@
   "src/round10.mjs": {
    "total": 37,
    "killed": 37,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/form.mjs": {
+   "total": 101,
+   "killed": 101,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/sense.mjs": {
+   "total": 6,
+   "killed": 6,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/frame.mjs": {
+   "total": 173,
+   "killed": 173,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/frame2.mjs": {
+   "total": 240,
+   "killed": 240,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/make.mjs": {
+   "total": 60,
+   "killed": 60,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/round11.mjs": {
+   "total": 40,
+   "killed": 40,
    "ignored": 0,
    "clean": true
   }

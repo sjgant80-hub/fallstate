@@ -92,14 +92,22 @@ export async function openBrain({ say = () => {}, bpe, spec = BRAIN, lanes = nul
   // order = { system, shown: [[question, answer], ...] }: standing orders somebody else gave the AI, for trying the firewall. null for none
   const told = (question, order) => bpe.talk([['system', (order && order.system) || 'You are a helpful assistant.'], ...((order && order.shown) || []).flatMap(([q, a]) => [['user', q], ['assistant', a]]), ['user', question]], spec.talk);
   // the next word: the likeliest, once the words already heard count for less and the listed ones for more
-  function choose(all, at, row, { heard, again, lean, made, spelt, open }) {
+  function choose(all, at, row, { heard, again, lean, made, spelt, open, frame }) {
     for (const i of heard) all[at + i] = all[at + i] > 0 ? all[at + i] / again : all[at + i] * again;
     if (lean) for (const [i, more] of lean(made, spelt)) all[at + i] += more;   // the listed words, begun or still to be said
     let best = open ? open[0] : 0;
     if (open) { for (const i of open) if (all[at + i] > all[at + best]) best = i; } else for (let i = 1; i < row; i++) if (all[at + i] > all[at + best]) best = i;
-    return best;
+    return frame ? within(all, at, row, best, made, frame) : best;
   }
-  async function answer(question, steer, { onText = () => {}, limit = 160, stop = () => false, use = [], lean = null, only = null, again = own, begun = '', order = null } = {}) {
+  // its own best word that fits a frame: { next(text) → { want, end }, fits(text, piece), by }. Set words that are due are leaned towards by `by`, and it may stop only where the frame ends
+  const begins = new Map(), LOOK = 400;
+  function within(all, at, row, best, made, { next: due, fits, by, notes = '' }) {
+    const text = words.decode(made), { want, end } = due(text); let first = -1; if (want) { if (!begins.has(want)) begins.set(want, words.encode(want)[0]); first = begins.get(want); all[at + first] += by; if (all[at + first] > all[at + best]) best = first; }
+    const own = [...new Set(notes ? words.encode(` ${notes.replace(/\s+/g, ' ')}`) : [])].filter((i) => !ends.has(i)).map((i) => [i, all[at + i]]).sort((a, b) => b[1] - a[1]), ok = (i) => fits(text, words.decode([...made, i]).slice(text.length));
+    for (let n = 0; n < LOOK; n += 1) { if (ends.has(best) ? end : ok(best)) return best; all[at + best] = -Infinity; best = 0; for (let i = 1; i < row; i++) if (all[at + i] > all[at + best]) best = i; }
+    const word = own.find(([i]) => ok(i)); return word ? word[0] : first >= 0 ? first : [...ends][0];   // nothing of its own fits: the word of the notes it likes best
+  }
+  async function answer(question, steer, { onText = () => {}, limit = 160, stop = () => false, use = [], lean = null, only = null, again = own, begun = '', order = null, frame = null } = {}) {
     const asked = words.encode(told(question, order) + begun), made = [], spelt = use.map((w) => words.encode(` ${w}`)), t0 = performance.now(), skill = steer ? given(steer) : still(), heard = new Set(asked), open = only && [...new Set([...(spec.chunks ? [...only, ...(question.match(/\d+/g) || [])] : only).flatMap((w) => [...words.encode(w), ...words.encode(` ${w}`)]), ...ends])];
     let ids = asked.slice(-1), past = none(), seen = 0;
     try {
@@ -108,7 +116,7 @@ export async function openBrain({ say = () => {}, bpe, spec = BRAIN, lanes = nul
       while (made.length < limit && !stop()) {
         const out = await turn(() => session.run(feed(ids, seen, past, skill), wrote)), row = out.logits.dims[2], all = out.logits.data, at = all.length - row;
         drop(past); past = next(out); seen += ids.length;
-        const best = choose(all, at, row, { heard, again, lean, made, spelt, open });
+        const best = choose(all, at, row, { heard, again, lean, made, spelt, open, frame });
         if (ends.has(best)) break;
         made.push(best); heard.add(best); ids = [best];
         onText(words.decode(made));
@@ -177,6 +185,12 @@ export async function openBrain({ say = () => {}, bpe, spec = BRAIN, lanes = nul
     const first = await turn(() => session.run(feed(a, 0, none(), still()), wrote)), past = next(first);
     try { return Float32Array.from((await turn(() => session.run(feed(b, a.length, past, still()), ['state']))).state.data); } finally { drop(past); }
   }
+  // what the maker reads of one worked example: the state over the question and over the reply, averaged [layers x d each]
+  async function reading(question, reply) {
+    const a = words.encode(told(question)), b = words.encode(reply); if (!b.length) throw new Error('There are no words there to read.');
+    const first = await turn(() => session.run(feed(a, 0, none(), still()), [...wrote, 'state'])), past = next(first), asked = Float32Array.from(first.state.data);
+    try { return { asked, said: Float32Array.from((await turn(() => session.run(feed(b, a.length, past, still()), ['state']))).state.data) }; } finally { drop(past); }
+  }
   async function look(question) {
     const a = words.encode(told(question)), past = next(await turn(() => session.run(feed(a.slice(0, -1), 0, none(), still()), wrote)));
     try { return Float32Array.from((await turn(() => session.run(feed(a.slice(-1), a.length - 1, past, still()), ['state']))).state.data); } finally { drop(past); }
@@ -186,5 +200,5 @@ export async function openBrain({ say = () => {}, bpe, spec = BRAIN, lanes = nul
     const add = new Map(); for (const [text, by] of some) if (text && by) for (const i of new Set([...words.encode(text), ...words.encode(` ${text}`)])) add.set(i, (add.get(i) || 0) + by);
     return (made) => { const done = new Set(made); return [...add].filter(([i]) => !done.has(i)); };
   }
-  return { answer, ask, tally, state, look, nudge, spell: (t) => words.encode(t), read: (ids) => words.decode(ids), sha, spec, close: () => session.release(), device: (gpu.info && (gpu.info.description || gpu.info.architecture || gpu.info.vendor)) || 'your graphics card' };
+  return { answer, ask, tally, state, look, reading, nudge, spell: (t) => words.encode(t), read: (ids) => words.decode(ids), sha, spec, close: () => session.release(), device: (gpu.info && (gpu.info.description || gpu.info.architecture || gpu.info.vendor)) || 'your graphics card' };
 }

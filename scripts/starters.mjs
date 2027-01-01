@@ -1,0 +1,11 @@
+// starters.mjs: the skills the studio's shelf opens with, made the way a visitor makes one: six examples, read in the browser, and one answer each that the page's own rules passed.
+//   node scripts/starters.mjs <practice jobs> <page places> <writing run with a made arm> <run with a bare arm> <ids, by comma>    writes data/studio-11.json
+import { readFileSync, writeFileSync } from 'node:fs'; import * as FORM from '../src/form.mjs'; import { learn, finish } from '../src/frame2.mjs'; import { pack } from '../src/dock.mjs'; import { odd } from '../src/sense.mjs';
+const [jobs, places, made, bare, ids] = process.argv.slice(2), read = (p) => JSON.parse(readFileSync(p, 'utf8')), J = read(jobs).jobs, P = read(places), M = read(made).arms, B = read(bare).arms.bare, arm = M[Object.keys(M).find((a) => a.startsWith('made'))], skills = [];
+for (const want of ids.split(',')) {   // id, or id:n for the nth answer that passed: a person reads them and picks one that reads well
+  const [id, nth] = want.split(':');
+  const i = J.findIndex((j) => j.id === id), j = J[i], frame = learn(j.examples.map((e) => e.out), j.examples.map((e) => e.in)), form = { ...FORM.learn(j.examples).form, frame: frame.ok && frame.runs.length ? frame : null }, name = j.name, p = P.find((x) => x.id === id), good = arm.map((r) => ({ ...r, text: form.frame ? finish(form.frame, r.text) : r.text })).filter((r) => r.job === i && new RegExp(j.check, 'u').test(r.text.trim()) && FORM.judge(form, j.fresh[r.fresh].in, r.text).ok && !odd(r.text).length), r = good[Number(nth || 0)]; if (!r) { console.log(id, 'has no answer that passes'); continue; }
+  const f = pack({ name, job: name, space: 'fallstate-space/1', place: Float32Array.from(p.place), words: [], opens: FORM.opens(form) }); if (!f.ok) throw new Error(f.why); const rows = j.examples.map((e) => [e.in, e.out]);
+  skills.push({ id, name, rows, file: f.file, form, made: JSON.stringify(j.examples.map((e) => ({ in: e.in.trim(), out: e.out.trim() }))), took: { n: rows.length, s: (p.ms / 1000).toFixed(0) }, from: '', notes: j.fresh[r.fresh].in, said: { before: B.find((x) => x.job === i && x.fresh === r.fresh).text, after: r.text } }); console.log(id, good.length, 'pass');
+}
+writeFileSync('data/studio-11.json', `${JSON.stringify({ skills }, null, 1)}\n`); console.log(skills.length, 'on the shelf');

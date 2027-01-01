@@ -1,0 +1,32 @@
+{
+ "v": "fallstate-seal/1",
+ "note": "every file that can change a result, frozen before the sealed run",
+ "files": {
+  "src/facts.mjs": "3060be78c2ff5da3f5465799aceff5f5a44da80856f1ef66aacc32a261b85df8",
+  "src/truth.mjs": "16c253ae781f018420c702b39d9f6f2b4c7d0fb57c4759ee581a384534dc3909",
+  "src/form.mjs": "163e97b8590bd494761b3ee638cb333ce4d66a8c337a4a5f11051787bc305116",
+  "src/sense.mjs": "f3306c558ccdead3bcdf1c3154b2b22f63178902abb37aa72d2afab8e813c06d",
+  "src/frame.mjs": "41a2163e61d27d5566efef16f1b515dbcc516b2fb67ba7b95af63e9dab64dc7d",
+  "src/make.mjs": "23274b12db58b323b9c921e03d5208642813af09694547b117cf7cb08e20b5e4",
+  "src/opens.mjs": "14ae9219ab3f2738ea1123be851d82b390606b9b9717543842ef8d39285dd4c6",
+  "src/dock.mjs": "99a99391fbc22b44dc28574497537bec3f82c92a3b9d35cf5f32b5ebf58cb262",
+  "src/bpe.mjs": "a5f5e90fec357dd1689d60493cf0be0230b9b07d24c82e7799fde808a0533bc2",
+  "src/round11.mjs": "0ca2280330538bffe50d484bc24c5a4f5f951e4e72943cc17d24771e261fe481",
+  "CLAIMS-12.md": "58dc0be5e95db4dee0d2ff23a14e36cedae463186d9822104f723db9c2d84263",
+  "tools/ais10.py": "4d8eb5912e26508973beffbf17c8a9008e3099ad4efd0336bc93fc5e753a87f3",
+  "tools/space10_core.py": "31912aa0f2eeaa6ebfda6c027e01093ac714c64026be890582560ff292944627",
+  "tools/maker11.py": "50abf22e3a2f001fe5cbc60f0debe0602f91db968991ff198db2a18d8d19d878",
+  "tools/write11.py": "9782cf3bebc1ecc9549242f87d5016884618ed9ae11b9c43cfa20aa4767f1a76",
+  "tools/frame11.py": "fc7b0e6ee42343c8a9fe3fd7e392aa1aad7e86da1806f0b270c624cf5507077e",
+  "tools/maker_out.py": "0f88a18695bee8bb609687de50dd47829cacd7abc2629805f6101f4ea96b6d59",
+  "skills/maker.json": "4e44edb7ce4b86359fe9278143682521dceca25650b83597d9026602454f77a4",
+  "skills/maker.bin": "38f3d2046d8495dea77df52c6fa3ab914bfc08e41e76309aa6dbc2707cf1563b",
+  "data/questions-11.json": "7c737211b73289bda6d50ae1dead215844cee21c0ee74b3520dc6bb633d09ef4",
+  "skills/dock-home.json": "441cae3f0e9c8f186ea83597787c25c9f76d4924e99091b4787ad356682564c2",
+  "skills/dock-home.bin": "6e8fee79598b28cc9db9de31f40b8ef321a7a5b4ca6381cbc95b324924d42430",
+  "skills/dock-little.json": "e993efaeb4880235eaa6aa4837f8c4983a001ef70b0a8e454d9fbd26cfcdbc10",
+  "skills/dock-little.bin": "c4ddd426b35c8b7be2096f6057088b7a3b1cf73905f68b86efe9c6f2dcbcd26d",
+  "skills/dock-other.json": "c8cecea3d58a4077fe99aeba3cb5d7d3634ae8059f0fbe5f769003da71be6987",
+  "skills/dock-other.bin": "567bacc37bb5249d6c8429aceafa62a7e20b83c03faf94cd1cfddc8be7426cbd"
+ }
+}

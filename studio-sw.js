@@ -1,0 +1,9 @@
+// studio-sw.js: the studio with the network off. The newest copy is always fetched first; the kept copy is used only when there is no network.
+// The AI itself is kept by the page (page/brain.js), checked against its published fingerprint. What you type is never in here: only files that were fetched are.
+const SHELF = 'fallstate-offline-1', CORE = ['studio.html', 'icon.svg', 'data/results-12.json', 'data/results-11.json', 'data/studio-11.json', 'data/choice-11.json', 'skills/maker.json', 'skills/maker.bin', 'skills/dock-home.json', 'skills/dock-home.bin', 'skills/dock-little.json', 'skills/dock-little.bin', 'skills/dock-other.json', 'skills/dock-other.bin', 'vendor/ai-sovereign-identity/mldsa44.mjs', 'vendor/fonts/fraunces/files/fraunces-latin-full-italic.woff2', 'vendor/fonts/fraunces/files/fraunces-latin-full-normal.woff2', 'vendor/fonts/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2', 'vendor/fonts/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2', 'vendor/model/steer-1.5B.onnx', 'vendor/model/steer.onnx', 'vendor/model/steer-llama-1B.onnx'];
+self.addEventListener('install', (e) => { self.skipWaiting(); e.waitUntil(caches.open(SHELF).then((c) => Promise.allSettled(CORE.map((u) => c.add(u))))); });
+self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
+self.addEventListener('fetch', (e) => {
+  const u = new URL(e.request.url); if (e.request.method !== 'GET' || !(u.origin === self.location.origin || u.hostname === 'cdn.jsdelivr.net' || u.hostname.startsWith('fonts.'))) return;
+  e.respondWith((async () => { const c = await caches.open(SHELF); try { const r = await fetch(e.request); if (r.ok) c.put(e.request, r.clone()).catch(() => {}); return r; } catch (x) { const kept = await c.match(e.request, { ignoreSearch: true }); if (kept) return kept; throw x; } })());
+});

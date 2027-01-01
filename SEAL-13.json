@@ -1,0 +1,33 @@
+{
+ "v": "fallstate-seal/1",
+ "note": "every file that can change a result, frozen before the sealed run",
+ "files": {
+  "src/facts.mjs": "3060be78c2ff5da3f5465799aceff5f5a44da80856f1ef66aacc32a261b85df8",
+  "src/truth.mjs": "16c253ae781f018420c702b39d9f6f2b4c7d0fb57c4759ee581a384534dc3909",
+  "src/form.mjs": "163e97b8590bd494761b3ee638cb333ce4d66a8c337a4a5f11051787bc305116",
+  "src/sense.mjs": "f3306c558ccdead3bcdf1c3154b2b22f63178902abb37aa72d2afab8e813c06d",
+  "src/make.mjs": "23274b12db58b323b9c921e03d5208642813af09694547b117cf7cb08e20b5e4",
+  "src/opens.mjs": "14ae9219ab3f2738ea1123be851d82b390606b9b9717543842ef8d39285dd4c6",
+  "src/dock.mjs": "99a99391fbc22b44dc28574497537bec3f82c92a3b9d35cf5f32b5ebf58cb262",
+  "src/bpe.mjs": "a5f5e90fec357dd1689d60493cf0be0230b9b07d24c82e7799fde808a0533bc2",
+  "src/round11.mjs": "0ca2280330538bffe50d484bc24c5a4f5f951e4e72943cc17d24771e261fe481",
+  "tools/ais10.py": "4d8eb5912e26508973beffbf17c8a9008e3099ad4efd0336bc93fc5e753a87f3",
+  "tools/space10_core.py": "31912aa0f2eeaa6ebfda6c027e01093ac714c64026be890582560ff292944627",
+  "tools/maker11.py": "50abf22e3a2f001fe5cbc60f0debe0602f91db968991ff198db2a18d8d19d878",
+  "tools/maker_out.py": "0f88a18695bee8bb609687de50dd47829cacd7abc2629805f6101f4ea96b6d59",
+  "skills/maker.json": "4e44edb7ce4b86359fe9278143682521dceca25650b83597d9026602454f77a4",
+  "skills/maker.bin": "38f3d2046d8495dea77df52c6fa3ab914bfc08e41e76309aa6dbc2707cf1563b",
+  "skills/dock-home.json": "441cae3f0e9c8f186ea83597787c25c9f76d4924e99091b4787ad356682564c2",
+  "skills/dock-home.bin": "6e8fee79598b28cc9db9de31f40b8ef321a7a5b4ca6381cbc95b324924d42430",
+  "skills/dock-little.json": "e993efaeb4880235eaa6aa4837f8c4983a001ef70b0a8e454d9fbd26cfcdbc10",
+  "skills/dock-little.bin": "c4ddd426b35c8b7be2096f6057088b7a3b1cf73905f68b86efe9c6f2dcbcd26d",
+  "skills/dock-other.json": "c8cecea3d58a4077fe99aeba3cb5d7d3634ae8059f0fbe5f769003da71be6987",
+  "skills/dock-other.bin": "567bacc37bb5249d6c8429aceafa62a7e20b83c03faf94cd1cfddc8be7426cbd",
+  "src/frame2.mjs": "9064cf64980e5a47d6014851fc118798769472b5c25f7f629dcfc15b7bd249b1",
+  "CLAIMS-13.md": "a5d58982c4f6c2955b48918327c2ca94db0d6eac779a5eb5b246d69a804b815c",
+  "tools/write12.py": "ee842cb5866f36a7b2d8e43ecdc467ed9318c652efb3b09ce6e86807eb083c15",
+  "tools/frame12.py": "75e0f3307b4e41320a30bc43afad2f332ac06815aca0d89eb06c473a5dc082fc",
+  "data/small-12.json": "47d1e1de0901fd5946a7e4663af81e9969052628676ad2c56b5956a4fc0676f0",
+  "data/questions-12.json": "5ce5646f0943a321ab574d018a3870c5db0f9526e656bcba85cee1162fd8306b"
+ }
+}
